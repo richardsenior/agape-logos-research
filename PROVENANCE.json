@@ -305,8 +305,8 @@
   "current_files": [
     {
       "path": ".gitattributes",
-      "bytes": 231,
-      "sha256": "f8e1bce1f93f4dc9d8bec59f1bc0345949a9361caf6d8a8a58b5286a188bd43a"
+      "bytes": 356,
+      "sha256": "4645de33e621e53b24aff48e7796bb06f1e208ec4ea62b0bc478920a0288eec5"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/new-study.yml",
