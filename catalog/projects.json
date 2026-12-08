@@ -1,0 +1,1437 @@
+{
+  "schema_version": "1.0",
+  "collection": "Agape Logos — Research Collection",
+  "release": "2026.12.08",
+  "project_count": 16,
+  "projects": [
+    {
+      "id": "atomic-multiview",
+      "title": "Atomic Multiview — rozpoznawanie tego samego pierwiastka z różnych perspektyw",
+      "summary": "Wzajemne dekodery nieliniowe i dopasowanie jeden-do-jednego dla anonimowych rekordów pierwiastków.",
+      "category": "method",
+      "versions": [
+        "0.26D"
+      ],
+      "strengths": [
+        "93 rekordy fizykochemiczne i jawny podział55/18/20.",
+        "Odtworzone dopasowania holdout:65%,70%,55% dla par widoków, średnio63,33%."
+      ],
+      "limitations": [
+        "Konfiguracja elektronowa jest wejściem; nie wyprowadzono atomu z abstrakcyjnej relacji.",
+        "Tylko20 rekordów końcowego holdoutu; część widoków współdzieli cechy.",
+        "Nowość względem istniejącego multi-view matching nie została ustalona."
+      ],
+      "next_step": "Powtarzane zamrożone podziały i leave-period-out; szum/braki danych oraz CCA/PLS/Ridge jako porównania.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Przy zachowanym protokole 55/18/20 ponownie dopasowano dekodery na 73 rekordach rozwojowych i walidacyjnych, bez użycia 20 końcowych. Dla trzech par uzyskano 65%, 70%, 55% trafnych przypisań wzajemnych wobec 65%, 45%, 45% jednokierunkowych. Średnia wzajemna wynosi 63,33%. Zakres niewykonany ponownie: Selekcja hiperparametrów, pełne kontrole shuffle i shell oraz wcześniejszy liniowy baseline nie zostały ponowione.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1uCLb_aBqc0pkEC9RNsMjnKs8oo4omkwN/view",
+          "version": "v026d"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Końcowe dopasowanie wzajemne osiąga 65%, 70%, 55% dla trzech par widoków.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/holdout_pairwise_identity.csv",
+          "limits": "20 rekordów holdoutu; hiperparametry odziedziczone ze źródłowego zamrożenia."
+        }
+      ],
+      "title_en": "Atomic Multiview - recognizing the same element across representations",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Atomic Multiview bada, czy ten sam obiekt można rozpoznać w różnych zestawach jego własności. Materiałem eksperymentalnym są dane dotyczące 93 pierwiastków, przedstawione poprzez odmienne opisy fizykochemiczne. Model otrzymuje anonimowe rekordy i próbuje ustalić, które z nich odnoszą się do tego samego pierwiastka. Pozwala to sprawdzić ideę tożsamości zachowanej pomimo zmiany sposobu opisu. Praktyczne pytanie brzmi: jak łączyć informacje z różnych źródeł, kiedy ich wspólna etykieta została usunięta?\n\nAlgorytm uczy się przekształceń między reprezentacjami i ocenia zgodność przejścia w obu kierunkach. Następnie dopasowuje rekordy jeden do jednego. W odtworzonym eksperymencie na końcowej próbie 20 pierwiastków uzyskano odpowiednio 65%, 70% i 55% poprawnych przypisań dla trzech par opisów. W dwóch przypadkach uwzględnienie wzajemności poprawiło wynik względem samego przejścia jednokierunkowego. Oddzielono dane służące rozwojowi, doborowi ustawień i końcowemu sprawdzianowi, co umożliwia kontrolę sposobu oceny.\n\nKonfiguracja elektronowa oraz znane własności pierwiastków stanowią dane wejściowe. Wynik dotyczy więc jakości rozpoznawania i łączenia reprezentacji. Obiecującym kierunkiem zastosowania jest integracja zbiorów opisujących te same obiekty za pomocą różnych pomiarów. Obecna próba końcowa jest mała, a część opisów współdzieli cechy. Dalsza ocena powinna obejmować kolejne podziały danych, brakujące pomiary, szum oraz porównanie z dobrze dostrojonymi metodami referencyjnymi. Dopiero wtedy będzie można oszacować zakres przewagi tego podejścia.",
+      "description_en": "Atomic Multiview investigates whether the same object can be recognized through different sets of properties. Its experimental material comprises records for 93 chemical elements, organized into distinct physicochemical representations. Given anonymous records, the model attempts to match entries that refer to the same element. This tests identity across descriptions and addresses a practical integration problem: how can datasets be connected after their shared labels have been removed?\n\nThe algorithm learns transformations between representations and evaluates agreement in both directions. It then assigns records one to one. In the reproduced experiment, a final holdout of 20 elements yields matching accuracies of 65%, 70% and 55% for three pairs of views. Reciprocal matching improves two results compared with a directional cost alone. Development, validation and final test records are separated, allowing the evaluation procedure to be inspected.\n\nElectronic configurations and known elemental properties are supplied as inputs. The result therefore concerns recognition and representation matching, rather than deriving atomic structure. A possible application is integrating datasets that describe the same objects through different measurements. Current evidence is limited by the small final holdout and features shared between some views. Repeated splits, missing data, noise and equally tuned reference methods are needed before the size and scope of any practical advantage can be established.",
+      "summary_en": "Atomic Multiview investigates whether the same object can be recognized through different sets of properties.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Ponowny fit dekoderów przy zamrożonych hiperparametrach i końcowy holdout. Selekcja hiperparametrów, shuffle i shell audit nie były ponawiane.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/atomic-multiview",
+      "file_count": 79,
+      "size_bytes": 1185732
+    },
+    {
+      "id": "boundary-memory-tomograph",
+      "title": "Tomograf pamięci — odkrywanie ukrytej struktury",
+      "summary": "Parowanie i hierarchiczne grupowanie kanałów na podstawie odpowiedzi wielolagowych i kontrolowanych zacisków.",
+      "category": "research_prototype",
+      "versions": [
+        "0.29I",
+        "0.29J"
+      ],
+      "strengths": [
+        "Jawny kontrakt oracle oraz rozróżnienie obserwacji i interwencji.",
+        "Pary i makrogrupy odtwarzane27/27 także po zmianie nazw portów."
+      ],
+      "limitations": [
+        "Globalna klasyfikacja29J spada31/31→10/31 po samej permutacji portów.",
+        "Rodzina8→4→2 i konwencja orientacji są silnie zadane.",
+        "Nie naprawiono błędu gauge w tym wydaniu; dołączono kontrprzykład."
+      ],
+      "next_step": "Niezmiennicze podprzestrzenie lub orientacja z danych, potem niezależny generator i silny aktywny baseline.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Świeżo powtórzony oryginalny przypadek: klasy 31/31, pary 27/27, makrogrupy 27/27. Po permutacji portów [3,0,6,1,7,4,2,5], z poprawnie przepisanymi odpowiedziami i prawdą, klasy 10/31; pary i grupy nadal 27/27. Przypadek permutacji nie zawiera szumu, więc spadku nie wyjaśnia zaszumienie pomiaru. Zakres niewykonany ponownie: Szersze próby z nowymi ziarnami, bezszumowy oryginał i kampania 1%/2% szumu pozostają wynikami historycznymi; nie zostały ponowione w tej ocenie.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/12YcIf0HNx8-tMNxd2duVsXIb89Cj493Z/view",
+          "version": "v029i"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Ff_jwlrrLmg4IhdWOQUKxnjSWtHB9mg1/view",
+          "version": "v029j"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Permutacja portów zachowuje pary i grupy 27/27, lecz zmienia poprawność klasyfikacji 31/31→10/31.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/tomograph/audit_results.json",
+          "limits": "Potwierdzenie ograniczenia modelu; nie naprawiono zależności od orientacji."
+        }
+      ],
+      "title_en": "Memory Tomograph - reconstructing hidden structure from boundary responses",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Tomograf pamięci bada, ile można dowiedzieć się o wnętrzu układu, obserwując jego odpowiedzi na zewnętrzne pobudzenia. Punktem wyjścia jest sytuacja, w której dostępne są wejścia i wyjścia, natomiast połączenia wewnętrzne pozostają ukryte. Projekt analizuje odpowiedzi pojawiające się z różnym opóźnieniem oraz wyniki kontrolowanego blokowania wybranych kanałów. Na tej podstawie próbuje rozpoznać, które elementy tworzą pary i większe grupy. Rozdziela przy tym zwykłą obserwację od interwencji, która zmienia warunki działania badanego układu.\n\nW zaprojektowanej rodzinie eksperymentów poprawnie odtworzono wszystkie 27 sprawdzanych par i grup, także po zmianie nazw portów. Jednocześnie kontrola ujawniła słabość globalnego klasyfikatora: po zmianie numeracji tych samych portów skuteczność spadła z 31/31 do 10/31. Projekt zachowuje ten kontrprzykład: ujawnia on zależność globalnego klasyfikatora od numeracji portów, przy zachowanej poprawności parowania i grupowania.\n\nWartość badawcza polega na sprawdzaniu granic poznawania układu z jego zachowania. Zestaw pozwala porównywać skuteczność różnych pytań eksperymentalnych i oceniać, kiedy dostępne obserwacje wystarczają do rekonstrukcji. Obecne wyniki dotyczą syntetycznej, z góry określonej hierarchii. Dalsze prace obejmują odporność na szum, nowe struktury i usunięcie zależności od oznaczeń. Tak rozwijana metoda może stać się punktem wyjścia do identyfikacji układów dynamicznych oraz analizy sieci o częściowo niedostępnym wnętrzu.",
+      "description_en": "Memory Tomograph investigates what can be learned about a system's interior from responses to external stimulation. Inputs and outputs are accessible while internal connections remain hidden. The project studies responses across multiple delays and controlled clamping of selected channels. It uses this information to identify pairs and larger groups, distinguishing passive observation from interventions that change how the system operates.\n\nWithin the specified synthetic hierarchy, all 27 evaluated pairings and macrogroupings are recovered, including after port labels are permuted. A separate control reveals a serious weakness in the global classifier: correct classifications fall from 31 out of 31 to 10 out of 31 after relabeling the same ports. Pairing and grouping remain correct. The package retains this counterexample so that local reconstruction and global interpretation can be assessed separately.\n\nThe research value lies in testing the limits of identifying hidden structure from behavior. The setup supports comparisons between experimental queries and clarifies when observations contain enough information for reconstruction. Current results concern a constructed hierarchy of eight channels grouped into four pairs and two larger groups. Further work must remove dependence on label and orientation conventions, then test noise, independently generated structures and stronger comparison methods. The resulting evidence will determine whether the approach can support practical identification of partially observed dynamical networks.",
+      "summary_en": "Memory Tomograph investigates what can be learned about a system's interior from responses to external stimulation.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Sukces źródłowy i kontrprzykład po samej permutacji portów. Ten PASS oznacza odtworzenie także porażki klasyfikatora, a nie jego niezmienniczość.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/boundary-memory-tomograph",
+      "file_count": 147,
+      "size_bytes": 13164988
+    },
+    {
+      "id": "constants-flow-return",
+      "title": "FLOW–RETURN–LIFT — stałe matematyczne, powrót i pamięć",
+      "summary": "Warunkowe konstrukcje e, pi, phi i trygonometrii oraz rozwój obserwowalnej pamięci residualnej.",
+      "category": "research_prototype",
+      "versions": [
+        "POINTED25B",
+        "RAW_CARRY25C",
+        "COUPLED_RETURN25D",
+        "FINITE_RESOLUTION25F",
+        "GENESIS26A"
+      ],
+      "strengths": [
+        "Odtwarzalne wyjścia bez wpisania cyfr stałych do generatora.",
+        "Rozróżnienie rangi predykcyjnej, pamięci zachowanej i aktywnej; jawne progi histerezy."
+      ],
+      "limitations": [
+        "Klasa algebry, metryka, zegar i architektura LIFT są wejściem.",
+        "Trzy granice nie są dowodem, że sama pamięć i kolejność jednoznacznie wybierają wszystkie stałe.",
+        "POINTED25B–F i Genesis26A są odrębnymi gałęziami; nie tworzą automatycznie jednej chronologii."
+      ],
+      "next_step": "Jeden zamrożony mechanizm z treścią residualu wpływającą na przyszły przepływ, interwencje w kolejność i legalne zmiany zegara.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Świeżo odtworzono: niezmienność RETURN i LIFT po odłączeniu skalarnego odczytu FLOW; 257 punktów trygonometrycznych dla czterech rozdzielczości, z najdrobniejszym błędem około 9,83×10⁻⁹; kontrolę zmiany zegara; enumerację 6561 macierzy 2×2 z elementami 0–8, której minima w zadanej klasie mają promień Perrona równy φ. Odtworzono także kontrole algebry Genesis26A. Zakres niewykonany ponownie: Pełne bramki RAW_CARRY25C, COUPLED_RETURN25D i FINITE_RESOLUTION25F pozostają wynikami historycznymi; domyślny runner ich nie ponawia.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1yqyURse4TePSQ4IBbob5znPnrfotllhR/view",
+          "version": "pointed25b"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1hf7eygzXVw4_iT1w9CAg_q1YnZU2KT5X/view",
+          "version": "carry25c"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1h2zOvUEltZqkqes51Ss4VpgB8HeBWG8_/view",
+          "version": "return25d"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1dofxC2oiHMQrMqquORW9rvGSjzWNpJAU/view",
+          "version": "escrow25f"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1UV7GHwfixy9h9520c0qixOUNHLXBfCa4/view",
+          "version": "genesis26a"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Granice złożenia przyrostów, algebra J²=−I i macierz Fibonacciego dają e, pi, phi i trygonometrię.",
+          "status": "ZNANE",
+          "evidence": "audit/ASSESSMENT_PL.md",
+          "limits": "Klasa operatorów, geometria i normalizacja czasu są zadane."
+        },
+        {
+          "statement": "Odłączenie odczytu FLOW w 25B nie zmienia RETURN ani LIFT.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/pointed_controls.json",
+          "limits": "Kontrola konkretnej implementacji resolution_row; nie usuwa bramkowania liczby zdarzeń."
+        }
+      ],
+      "title_en": "FLOW-RETURN-LIFT - mathematical constants, return and memory",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "FLOW–RETURN–LIFT bada związki między przepływem, powrotem do wcześniejszego stanu i rozbudową pamięci potrzebnej do przewidywania. W centrum projektu znajduje się pytanie, jak znane stałe i funkcje matematyczne pojawiają się w prostych procesach obliczeniowych. Poszczególne konstrukcje prowadzą do liczby e, liczby π, złotej proporcji oraz sinusa i cosinusa, bez wpisywania rozwinięć dziesiętnych tych wartości do generatora. Ich źródłem są określone reguły składania zmian, obrotu i rekurencji.\n\nW przeprowadzonych kontrolach odtworzono zbieżność tych konstrukcji oraz sprawdzono ich zależność od rozdzielczości i przyjętego zegara. Eksperymenty pokazują, jak dokładność wyniku zmienia się wraz ze sposobem wykonywania kolejnych kroków. Osobno zbadano, które części mechanizmu rzeczywiście wpływają na wynik. Kontrola odłączenia jednego kanału pokazała, że jego obecność nie jest konieczna dla części rezultatów. Pomaga to precyzyjnie ustalić, co wynika z przepływu, a co zostało wcześniej zapisane w architekturze.\n\nProjekt rozwija także rozróżnienie między pamięcią przechowywaną, aktywnie wykorzystywaną i potrzebną do prognozowania. Wyniki są konstrukcjami warunkowymi: zależą od wybranej algebry, metryki, normalizacji czasu i reguł rozbudowy modelu. Ich znaczenie polega na pokazaniu tych zależności w uruchamialnym kodzie i poddaniu ich kontrolom. Kolejnym etapem jest jeden wspólny mechanizm, w którym zachowana historia wpływa na dalszy przepływ, oraz sprawdzenie odporności uzyskiwanych zależności na zmianę sposobu opisu.",
+      "description_en": "FLOW-RETURN-LIFT explores relationships between flow, return to an earlier state and the memory needed for prediction. It asks how familiar mathematical constants and functions arise in simple computational processes. Separate constructions approach e, pi, the golden ratio, sine and cosine without inserting their decimal expansions into the generators. The results follow from specified rules for composing increments, rotating states and updating recurrent memory.\n\nReproduction checks examine convergence, numerical resolution and clock normalization. They also test which components actually influence the outputs. Replacing the scalar FLOW readout leaves RETURN and LIFT unchanged in one implementation. This intervention helps identify which relationships are causal within the code and which follow from an architecture chosen beforehand. Changing the clock alters the measured return time, making the role of normalization explicit.\n\nThe project also distinguishes stored memory, active memory and memory required for prediction. Its scientific value lies in executable constructions and tests that expose their assumptions. The conclusions depend on the algebra, metric, clock and permitted update rules; they do not establish that memory and order alone uniquely determine every constant. The next step is a single frozen mechanism in which retained history affects subsequent flow, followed by interventions on order, timing and representation to test the robustness of its behavior.",
+      "summary_en": "FLOW-RETURN-LIFT explores relationships between flow, return to an earlier state and the memory needed for prediction.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Świeże kontrole 25B i 26A, w tym zegar, niezależność FLOW i RETURN/LIFT, algebra i trygonometria. Pełne gate 25C/D/F są dołączone, lecz ten entrypoint ich nie uruchamia.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/constants-flow-return",
+      "file_count": 380,
+      "size_bytes": 7270690
+    },
+    {
+      "id": "dimension-birth",
+      "title": "Dimension Birth Atlas — kiedy sygnał potrzebuje nowego wymiaru",
+      "summary": "Operacyjny wybór liczby niezależnych kordonów fazowych na podstawie residualu, transportu, testu poza próbką i kraty harmonicznej.",
+      "category": "research_prototype",
+      "versions": [
+        "0.4.5 REVIEW"
+      ],
+      "strengths": [
+        "Jawne kontrole kolejności, energii i transportu; abstencja dla szumu/chirpu.",
+        "Dwa kluczowe świadki quasiokresowy i harmoniczny odtworzono w audycie."
+      ],
+      "limitations": [
+        "Brak ustalonej przewagi nad Fourier/SSA/Koopman.",
+        "Ograniczone światy syntetyczne; realny sygnał nie był badany.",
+        "Cztery fazy w jednym kanale pozostają nierozstrzygnięte."
+      ],
+      "next_step": "Bliskie częstości i zaszumione nowe sygnały, porównanie przy tym samym budżecie obserwacji.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie przeszło 15 testów jednostkowych oraz audyt matematyczny. Obliczone od nowa przykłady dały wymiar 1 dla wspólnych harmonicznych i wymiar 2 dla pary quasiokresowej, z zachowaną integralnością obliczeń. Zakres niewykonany ponownie: Pełny zestaw światów, stress, chirp i eksperymenty szumowe pozostają historycznymi artefaktami źródłowymi; nie stanowią nowych uruchomień tego przeglądu.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1JEOFZeyMUSZEDMx3U23mmPV5vNm0VyLw/view",
+          "version": "v045"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Świadek harmoniczny daje wymiar 1, a quasiokresowy 2.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/latest.json",
+          "limits": "Światy syntetyczne; brak ustalonej przewagi nad Fourier/SSA/Koopman."
+        }
+      ],
+      "title_en": "Dimension Birth Atlas - when a signal needs another dimension",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Dimension Birth Atlas bada, ile niezależnych rytmów naprawdę kryje się w obserwowanym sygnale. Wiele widocznych częstotliwości może pochodzić z jednego procesu: być jego harmonicznymi, czyli wielokrotnościami podstawowego rytmu. Projekt szuka sposobu odróżnienia takiej sytuacji od obecności dodatkowej, niezależnej fazy. Nazwa „narodziny wymiaru” oznacza tutaj rozszerzenie opisu potrzebnego do wyjaśnienia danych. Jest to pytanie o budowę modelu, istotne wszędzie tam, gdzie z jednego przebiegu trzeba odtworzyć ukryte składowe.\n\nMetoda analizuje to, czego dotychczasowy opis nie potrafi wyjaśnić, sprawdza zgodność lokalnych reprezentacji oraz ocenia wynik na odłożonej części sygnału. Uwzględnia też zależności między częstotliwościami. W ponownie wykonanych eksperymentach syntetycznych poprawnie zachowała jeden wymiar dla wspólnych harmonicznych i rozpoznała dwa wymiary dla pary niezależnych rytmów quasiokresowych. Pakiet zawiera również kontrole matematyczne i testy programu. W sytuacjach niejednoznacznych algorytm może pozostawić wynik nierozstrzygnięty.\n\nWartością projektu jest jawne kryterium, kiedy dodawać modelowi nową składową, a kiedy wystarcza lepszy opis istniejącej. Dotychczasowe wyniki dotyczą ograniczonej rodziny sztucznie generowanych sygnałów. Cztery niezależne fazy zmieszane w jednym kanale pozostają trudnym przypadkiem. Kolejnym etapem są sygnały rzeczywiste, bliskie częstotliwości, szum oraz porównania ze standardowymi metodami analizy przy jednakowej długości obserwacji. Takie sprawdzenie pozwoli ocenić przydatność podejścia w praktycznych zadaniach rozpoznawania dynamiki.",
+      "description_en": "Dimension Birth Atlas asks how many independent rhythms are present in an observed signal. Several visible frequencies may originate from a single process as harmonics of its fundamental rhythm. The project seeks to distinguish that situation from an additional, independent phase. Here, the birth of a dimension means expanding the model needed to describe the data. It addresses a practical question: how can hidden components be inferred from a limited observation?\n\nThe method examines unexplained residuals, checks consistency between local representations and evaluates predictions on a reserved part of the signal. It also accounts for harmonic relationships. In repeated synthetic experiments, it retains one dimension for shared harmonics and identifies two dimensions for a quasiperiodic pair. The package includes mathematical controls and software tests. Ambiguous cases can remain unresolved instead of forcing a confident answer.\n\nIts potential contribution is an explicit decision procedure for adding a component or improving the description of an existing one. Current evidence covers a limited family of generated signals. Four independent phases mixed into one channel remain unresolved. The next stage requires real observations, closely spaced frequencies, noise and comparisons with standard analysis methods under the same observation budget. Those tests will establish whether the approach offers a useful advantage in practical dynamical identification.",
+      "summary_en": "Dimension Birth Atlas asks how many independent rhythms are present in an observed signal.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "A",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Świeże 15 testów jednostkowych, audyt matematyczny i dwa świadki harmoniczny/quasiokresowy. Pozostałe światy i stress są historycznymi wynikami w source.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/dimension-birth",
+      "file_count": 109,
+      "size_bytes": 557873
+    },
+    {
+      "id": "genesis-memory",
+      "title": "Genesis — jak kolejność działań staje się pamięcią",
+      "summary": "Dokładna enumeracja reguł pamięci i kontrolowane interwencje w układzie dwóch sprzężonych rejestrów.",
+      "category": "research_prototype",
+      "versions": [
+        "binary classification 2026-09-21",
+        "shared-state 2026-09-21"
+      ],
+      "strengths": [
+        "Pełna enumeracja 512 reguł; sześć minimalnych reguł nieprzemiennych należy do D4.",
+        "Jawne eksperymenty cięcia, transplantacji i mediacji; zachowane dokładne certyfikaty."
+      ],
+      "limitations": [
+        "Binarność, centralna pamięć, koszt zapisu i sposób sprzężenia są założeniami.",
+        "Brak dowodu fizycznej genezy cząstek, uniwersalności lub samoczynnego dostrajania stabilności."
+      ],
+      "next_step": "Nowe alfabety i niezależne zaburzenia bez wyboru portów pod oczekiwany okres.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponowna enumeracja: 512 znormalizowanych reguł, 16 łącznych, 8 nieprzemiennych, 6 minimów kosztu w klasie D4 rzędu 8. Ponowne obliczenia symboliczne potwierdziły mediację, cięcie, transplantację i opóźnienie; sprawdzono 625 stanów całkowitoliczbowych. Okres wspólnej mapy wynosi dokładnie 6. Zakres niewykonany ponownie: Szersza kampania numeryczna run_shared_response.py pozostaje materiałem historycznym w source/shared/results; nie została ponowiona w tym wydaniu.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1zJLW9zWl95G0CR_UrnMXA9EH8_CXSopY/view",
+          "version": "shared"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "W zadanej binarnej klasie 512 reguł dokładna enumeracja wybiera sześć minimalnych nieprzemiennych rozszerzeń klasy D4.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/binary_classification.json",
+          "limits": "Wynik dokładnego rachunku skończonego; nie fizyczny mechanizm wyboru aksjomatów."
+        },
+        {
+          "statement": "Pamięć centralna, normalizacja i koszt zapisu określają przestrzeń poszukiwań.",
+          "status": "DEFINICJA",
+          "evidence": "audit/classify_binary_genesis.py",
+          "limits": "Zmiana aksjomatów może zmienić optimum."
+        }
+      ],
+      "title_en": "Genesis - how the order of actions becomes memory",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Genesis bada, jak najprostszy układ może zachować informację o kolejności zdarzeń. Punktem wyjścia są dwie współrzędne binarne oraz dodatkowy bit pamięci. Projekt sprawdza, kiedy wykonanie tych samych działań w różnym porządku prowadzi do odmiennego wyniku i jaki koszt zapisu wiąże się z taką zdolnością. Dzięki niewielkiej liczbie możliwości można przeanalizować całą przyjętą klasę reguł, zamiast opierać wnioski wyłącznie na wybranych przykładach.\n\nPełna enumeracja objęła 512 reguł. Sześć najtańszych reguł spełniających założone warunki i zachowujących znaczenie kolejności należy do znanej grupy symetrii kwadratu, oznaczanej D4. Druga część projektu bada dwa sprzężone rejestry i ich wspólną pamięć. Kontrolowane odcięcie połączenia, przeniesienie stanu oraz sprawdzenie kierunku oddziaływania pozwalają ustalić, przez jaki element rzeczywiście przechodzi obserwowany efekt. Wynikom towarzyszą obliczenia symboliczne i dokładne kontrole stanów.\n\nWartość projektu leży w połączeniu wyczerpującej klasyfikacji z eksperymentami, które rozdzielają samo podobieństwo zachowania od wpływu wspólnej pamięci. Wyniki dotyczą jasno określonej architektury: binarnego opisu, centralnego bitu i wybranego sposobu liczenia kosztu. Stanowią podstawę do badania minimalnych mechanizmów pamięci w modelach obliczeniowych. Dalszy rozwój obejmuje większe alfabety stanów, inne koszty zapisu oraz zaburzenia sprzężenia. Pozwoli sprawdzić, które zależności przetrwają zmianę konstrukcji, a które wynikają z jej szczególnych założeń matematycznych i konstrukcyjnych.",
+      "description_en": "Genesis investigates how a minimal system can retain information about the order of events. It begins with two binary coordinates and an additional memory bit. The project asks when applying the same actions in a different order changes the outcome, and how much memory writing this ability requires. Because the model is small, the entire specified class of rules can be examined rather than a few selected examples.\n\nThe exhaustive search covers 512 rules. Six rules achieve the lowest writing cost while satisfying the imposed conditions and preserving order dependence. They belong to D4, the known symmetry group of a square. A second experiment studies two coupled registers with shared memory. Cutting their connection, transplanting a state and checking the direction of influence reveal which intermediate component carries the effect. Symbolic calculations and exact checks of 625 states support these results.\n\nThe project offers a transparent framework for studying minimal computational memory. Its conclusions are conditional on binary states, central memory, the coupling scheme and a particular cost measure. They do not establish a physical origin of particles. Future work will test larger state alphabets, alternative writing costs and independently selected coupling perturbations to distinguish robust relationships from consequences of the chosen construction.",
+      "summary_en": "Genesis investigates how a minimal system can retain information about the order of events.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "A",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Pełna enumeracja512 oraz dokładne testy mediacji, cięcia, transplantacji, opóźnienia i 625 stanów. Nie powtórzono pełnej kampanii run_shared_response.py.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/genesis-memory",
+      "file_count": 64,
+      "size_bytes": 1013457
+    },
+    {
+      "id": "global-cell-gluing",
+      "title": "Lokalne i globalne - jak części tworzą wspólną strukturę",
+      "summary": "Odtwarzalny benchmark lokalnego i globalnego składania zliczeń punktów krzywych eliptycznych: relacyjne warstwy tensorowe, prognoza z krótkiej pamięci i kontrola rozdzielająca dualność od dodatniości.",
+      "category": "benchmark",
+      "versions": [
+        "0.22.0"
+      ],
+      "strengths": [
+        "Bezpośrednie zliczanie lokalnych punktów nad ciałami skończonymi, bez rekurencji w generatorze.",
+        "Odtworzone 21/21 kryteriów oryginalnych i 32/32 zmian współrzędnych.",
+        "Dodana prognoza stopni 5–7 z q i macierzy uczonych wyłącznie na stopniach 1–4; wszystkie błędy całkowite równe zero.",
+        "Jawna kontrola negatywna: wzajemność widmowa nie wymusza dodatniej metryki."
+      ],
+      "limitations": [
+        "Globalne liczności generatora są z definicji iloczynem lokalnych liczności; nie jest to odkrycie ogólnej reguły globalności.",
+        "Oryginalny wybór q używa wszystkich siedmiu obserwacji; oryginalna ablacja warstw jest warunkową rekonstrukcją. Dodana kontrola treningowa oddzielnie usuwa tę zależność.",
+        "Tylko trzy wybrane krzywe nad rozszerzeniami F_5 i trzy stopnie prognozy.",
+        "Podstawowe tożsamości rekurencji, iloczynów tensorowych i polaryzacji są znane; nowości matematycznej nie wykazano.",
+        "Brak globalnego certyfikatu dodatniości dla klasycznej funkcji xi; brak dowodu RH."
+      ],
+      "next_step": "Zamrozić dobór modeli i sprawdzić rozpoznawanie sumy, produktu oraz odmowę identyfikacji na nowych rodzinach krzywych, z całym preprocessingiem ograniczonym do treningu.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "Krótka reprodukcja bramki (smoke, około 31 sekund)",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        },
+        {
+          "name": "Oryginalna bramka i prognoza wyłącznie z treningu",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie wykonano 21/21 kryteriów oryginalnych i kontrolę prognozy. Wybór q=5 oraz macierzy z pierwszych czterech lokalnych zliczeń daje błędy [0,0,0] na stopniach 5–7. Niezależne potęgowanie całkowitoliczbowe odtwarza wszystkie globalne liczności. Oryginalna bramka obejmuje 32/32 kontroli bazy i ujemną metrykę dla q=5,a=5 mimo wzajemności. Zakres niewykonany ponownie: Nie wykonywano dodatkowej szerokiej kampanii nowych krzywych. Ten bieg odtwarza zamrożony protokół z archiwum oraz jego osobną kontrolę treningową.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1tqKLv4o5ogCYEL3DrJS7d9WHiJGTSOBj/view",
+          "version": "0.22.0"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Liczność globalnego produktu jest iloczynem lokalnych liczności.",
+          "status": "DEFINICJA",
+          "evidence": "source/v022/mrk_global_zeta/experiment.py",
+          "limits": "Tak zdefiniowano generator; nie dotyczy automatycznie innych relacji globalnych."
+        },
+        {
+          "statement": "Ślad potęgi iloczynu tensorowego jest iloczynem odpowiednich śladów.",
+          "status": "ZNANE",
+          "evidence": "source/v022/mrk_global_zeta/global_glue.py",
+          "limits": "Znana tożsamość algebraiczna, nie nowy wynik matematyczny."
+        },
+        {
+          "statement": "Trzy globalne liczności holdout są dokładnie odtwarzane z q i rekurencji uczonych wyłącznie na 4 obserwacjach lokalnych.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/verification.json",
+          "limits": "Trzy wybrane krzywe nad rozszerzeniami F_5; brak szerokiej oceny generalizacji."
+        },
+        {
+          "statement": "Dualność wartości własnych bez dodatniej formy nie zapewnia okręgu widmowego.",
+          "status": "ZNANE",
+          "evidence": "results/original_gate.json",
+          "limits": "W pakiecie ilustruje to skończona kontrola q=5,a=5; nie rozstrzyga klasycznej RH."
+        },
+        {
+          "statement": "Przeniesienie skończonej konstrukcji do klasycznej funkcji xi wymaga skonstruowania odpowiedniej globalnej dodatniej polaryzacji.",
+          "status": "OBOWIĄZEK_DOWODOWY",
+          "evidence": "results/original_gate.json",
+          "limits": "Oryginalny status NO_GLOBAL_POLARIZATION_CERTIFICATE; certyfikatu nie dostarczono."
+        }
+      ],
+      "title_en": "Local and global - composing a shared structure from parts",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Projekt sprawdza, jak z lokalnych opisów odtworzyć całość i jaką rolę odgrywają relacje między częściami. Posługuje się kontrolowanym przykładem matematycznym: zlicza punkty trzech krzywych eliptycznych w arytmetyce ciał skończonych, a następnie buduje opis ich wspólnego obiektu. Lokalna pamięć przyjmuje postać krótkiej reguły odtwarzającej kolejne zliczenia. Połączenie tych reguł wymaga uwzględnienia składników związanych z pojedynczymi częściami, parami i całą trójką. Dzięki temu można dokładnie prześledzić, skąd bierze się informacja potrzebna na poziomie globalnym.\n\nW osobnym teście parametry wyznaczono wyłącznie z czterech pierwszych zliczeń dla każdej z trzech krzywych. Otrzymany model poprawnie przewidział trzy następne globalne liczności, z błędami równymi zeru. Kontrole zmian współrzędnych sprawdziły, czy wynik zależy od struktury, czy od sposobu jej zapisania. Dodatkowy kontrprzykład pokazał, że symetria wzajemności sama nie gwarantuje dodatniości formy matematycznej używanej w opisie.\n\nBadanie stanowi wykonywalny przykład znanych konstrukcji algebraicznych. Reguła globalnego iloczynu jest zadana w generatorze, dlatego wynik dotyczy konkretnej rodziny obiektów. Jego znaczenie polega na precyzyjnym rozwinięciu intuicji, że lokalna perspektywa może ujawniać część większej struktury. Odtworzenie całości wymaga odpowiednich danych, zgodności oraz właściwej reguły składania. Dalsze eksperymenty mają rozróżniać sumę, iloczyn i bardziej złożone zależności, a także wskazywać sytuacje, w których dostępna informacja nie pozwala jednoznacznie wyznaczyć całości.",
+      "description_en": "This project examines how local descriptions can determine a larger object and why relations between parts matter. It uses a controlled mathematical setting: directly counting points on three elliptic curves over finite fields and constructing a description of their combined object. Local memory takes the form of a short recurrence for subsequent counts. Combining the recurrences requires contributions associated with individual parts, pairs, and the full triple. This makes the information needed at the global level explicit.\n\nIn a separate forecasting check, parameters were inferred only from the first four local counts for each curve. The resulting model predicted the next three global cardinalities with zero integer error. Coordinate-change checks tested whether the outcome depended on the underlying structure or its representation. An additional counterexample showed that spectral reciprocity alone does not ensure a positive mathematical form.\n\nThe package is an executable benchmark of established algebraic constructions. The product rule for global cardinalities is imposed by the generator. Its value lies in making a local-to-global intuition precise: reconstruction requires suitable data, compatibility, and the correct composition rule. Further experiments should distinguish disjoint sums, products, and constructions with dependencies, and identify cases where the available observations do not determine the whole uniquely. The current finite example does not provide a proof concerning the classical Riemann hypothesis.",
+      "summary_en": "This project examines how local descriptions can determine a larger object and why relations between parts matter.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "C",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "21/21 oryginalnych kryteriów; q=5 z 4 pierwszych obserwacji dla 3 komórek, prognoza 3 dalszych stopni z błędami [0,0,0]; niezależne potęgi macierzy całkowitych zgodne. Około 31 sekund.",
+        "report": "results/verification.json"
+      },
+      "path": "projects/global-cell-gluing",
+      "file_count": 93,
+      "size_bytes": 1572618
+    },
+    {
+      "id": "hysteresis-decoder",
+      "title": "Hysteretic Law Decoder — przewidywanie układów z pamięcią",
+      "summary": "Przyczynowa prognoza odpowiedzi układu z histerezą, warunkowa na znanym przyszłym wymuszeniu.",
+      "category": "research_prototype",
+      "versions": [
+        "0.9B"
+      ],
+      "strengths": [
+        "Odtworzono 60 prognoz syntetycznych; pełny model nadal wygrywa po korekcie słabego baseline.",
+        "Jawna separacja dyskretnej trasy od ciągłego stanu i wag."
+      ],
+      "limitations": [
+        "Uczenie osobno na każdym z pięciu światów; nie transfer zero-shot.",
+        "Źródłowy baseline bez historii pomija wyraz wolny. Audyt go koryguje bez zmiany wag.",
+        "Wpływ samego DNA jest mały: około 0,35% względem ablacji."
+      ],
+      "next_step": "Zamrożony test na nowym wymuszeniu i obiekcie, z poprawnym baseline i takim samym budżetem danych.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie nauczono pięć modeli i odtworzono 60 prognoz, z zerową różnicą względem zapisanych predykcji. Mediana NRMSE: pełny model 0,05031; wariant bez historii po korekcie wyrazu wolnego 0,08164; pierwotny błędny wariant 0,95631. Pełny model wygrywa 52/60. Historyczna ablacja DNA ma medianę około 0,05049, czyli jego własny wkład to około 0,35% poprawy względnej mediany. Zakres niewykonany ponownie: Szczegółowe ablacją rozdzielone wyniki DNA oraz inne historyczne kampanie pozostają w źródłach. Obecne uruchomienie nie dodaje nowej domeny ani pomiarów.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1Yytem41uMDNHrN7E6EvaN9KqLkHyYJvV/view",
+          "version": "v09b"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Pełny model wygrywa 52/60 prognoz z baseline bez historii po korekcie wyrazu wolnego.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/audit_direct_intercept.json",
+          "limits": "Pięć syntetycznych światów uczonych osobno; przyszłe wymuszenie znane."
+        }
+      ],
+      "title_en": "Hysteretic Law Decoder - predicting systems with memory",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Hysteretic Law Decoder bada układy, których odpowiedź zależy od aktualnego wejścia oraz przebytej drogi. Przy tej samej wartości wymuszenia mogą one zachowywać się inaczej, ponieważ zachowują ślad wcześniejszych zmian. Celem projektu jest wykorzystanie tej historii do prognozowania dalszego przebiegu. Model rozdziela dyskretną trasę zmian, ciągły stan oraz wyuczone wagi. Poszczególne składniki można niezależnie wyłączać, aby sprawdzić ich rzeczywisty udział w trafności przewidywań.\n\nBadania objęły pięć syntetycznych światów, z osobnym uczeniem dla każdego z nich i łącznie 60 prognozami. Powtórny audyt odtworzył wyniki oraz poprawił porównanie z wariantem pozbawionym historii. Po tej korekcie pełny model nadal uzyskiwał lepszy wynik w 52 przypadkach, choć jego przewaga była mniejsza niż w pierwotnym porównaniu. Eksperymenty pokazują użyteczność pamięci w tej klasie zadań i pozwalają oddzielić wpływ całego modelu od wkładu poszczególnych mechanizmów.\n\nPrognozy zakładają znajomość przyszłego wymuszenia: model przewiduje odpowiedź układu na zadane działanie. Obecne wyniki dotyczą danych sztucznych oraz obiektów, na których model wcześniej się uczył. Projekt jest prototypem identyfikacji dynamiki, z możliwym kierunkiem zastosowań w analizie sygnałów i sterowaniu. Następny etap to test według wcześniej ustalonej procedury na nowym obiekcie pomiarowym oraz nowych wymuszeniach. Porównanie z silnymi metodami odniesienia przy jednakowym budżecie danych pozwoli określić, kiedy dodatkowa reprezentacja historii przynosi praktyczną korzyść.",
+      "description_en": "Hysteretic Law Decoder studies systems whose response depends on both the current input and the path taken to reach it. The same forcing value can produce different outputs because earlier changes leave a memory. The project uses that history to predict subsequent behavior. Its model separates a discrete trajectory, a continuous state and learned weights. Components can be disabled independently to measure their contribution to prediction quality.\n\nExperiments cover five synthetic worlds, trained separately, with 60 forecasts in total. Reproduction checks also repair a comparison model that originally omitted an intercept. After this correction, the full model still performs better in 52 cases, although the advantage is much smaller than the original comparison suggested. These controls distinguish the benefit of the complete representation from the effect of individual mechanisms.\n\nForecasts assume that future forcing is known: the task is to predict the response to a specified input. Current evidence concerns artificial data and worlds on which the model has already been trained. The project is a prototype for identifying dynamics, with possible applications in signal analysis and control. Its next step is a frozen evaluation on a new measured system and new forcing patterns. Strong reference methods with the same data and tuning budgets are needed to determine when the additional memory representation provides a practical advantage.",
+      "summary_en": "Hysteretic Law Decoder studies systems whose response depends on both the current input and the path taken to reach it.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "A",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Ponowne uczenie na pięciu syntetycznych treningach i 60 prognoz. Poprawka baseline jest jawna; nie zmienia źródłowego modelu full.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/hysteresis-decoder",
+      "file_count": 363,
+      "size_bytes": 19881942
+    },
+    {
+      "id": "measured-dynamics",
+      "title": "Dynamika na pomiarach — sprawdzian modeli poza symulacją",
+      "summary": "Procedura wyboru reprezentacji dynamiki oraz konserwatywna bramka poszukiwania nowej osi na publicznych pomiarach.",
+      "category": "benchmark",
+      "versions": [
+        "MEASURED0.4",
+        "FLOOR0.8A"
+      ],
+      "strengths": [
+        "Rzeczywiste benchmarki Silverbox i Cascaded Tanks oraz jawna syntetyczna kontrola Bouc–Wena.",
+        "Sukces Silverbox i negatywny test zbiorników zachowano razem.",
+        "0.8A odmawia narodzin nowej osi w niezmodyfikowanych pomiarach, przy dodatnich kontrolach."
+      ],
+      "limitations": [
+        "Wybrany Silverbox jest wielomianowym NARX; brak dowodu nowego prawa fizycznego.",
+        "Cascaded Tanks wypada gorzej niż ablacją; wynik częściowy.",
+        "0.8A jest retrospektywny, a część runnerów korzysta z zapisanych wyników discovery."
+      ],
+      "next_step": "Niezależny protokół porównawczy i własny obiekt pomiarowy; błąd długiej symulacji i koszt modelu.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180,
+          "blocked_exit_codes": [
+            2
+          ]
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Świeżo odtworzono 15 trajektorii zamrożonych modeli i potwierdzono brak użycia niedostępnego ogona odpowiedzi. Silverbox: RMSE około 0,379 mV na multisine i 0,654 mV na pełnym arrowhead. Cascaded Tanks: pełny wariant około 0,759 V, ablacja 0,621 V. Ponowione certyfikaty FLOOR0.8A przeszły kontrole liftu, ilorazu względem widocznej przestrzeni i przyrostu rangi. Zakres niewykonany ponownie: Wybór modeli MEASURED0.4 i pełne wyniki discovery FLOOR0.8A pozostają archiwalne. Konserwatywna odmowa nowej osi w surowych pomiarach to wynik zachowanej kampanii.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1TTcgQxB19j3rR7QIFBQiPTswmr5n2-Ve/view",
+          "version": "benchmark04"
+        },
+        {
+          "url": "https://drive.google.com/file/d/13wDoyRvvFu8Buy6yOuVxkyFr9FxpMXXl/view",
+          "version": "floor08a"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Zapisane modele odtwarzają 15 trajektorii i nie czytają niedostępnego ogona odpowiedzi.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/measured_frozen_replay.json",
+          "limits": "Nie powtórzono wyboru i uczenia; wynik Cascaded Tanks pozostaje słabszy niż ablacja."
+        }
+      ],
+      "title_en": "Measured Dynamics - evaluating models on experimental data",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Projekt przenosi badanie pamięci i reprezentacji dynamiki na publiczne dane pomiarowe Silverbox i Cascaded Tanks. Sprawdza, jak wybór modelu wpływa na przewidywanie odpowiedzi rzeczywistego układu oraz kiedy pozostający błąd uzasadnia dodanie nowej zmiennej opisowej. Syntetyczny model Bouc–Wena służy jako dodatkowa kontrola. Takie zestawienie pozwala porównywać zachowanie metod w warunkach kontrolowanych i w danych, których szczegółów nie ustala autor generatora.\n\nW zbiorze Silverbox dobre rezultaty osiągnął wielomianowy model NARX, wykorzystujący wcześniejsze wartości sygnałów. W Cascaded Tanks pełny wariant wypadł gorzej od wariantu uproszczonego. Oba wyniki pozostają częścią oceny, dzięki czemu zakres skuteczności metody jest widoczny. Osobna procedura bada, czy błąd przewidywania zawiera informację wymagającą dodatkowej osi. W niezmodyfikowanych pomiarach odmówiła jej utworzenia; kontrolowane dodawanie sygnałów pozwalało sprawdzać zdolność wykrywania nowych wymiarów. Audyt ponownie zasymulował 15 zapisanych modeli, bez powtarzania całego procesu ich wyboru i uczenia.\n\nWartość projektu wynika z zestawienia trafnych prognoz, nieudanego przeniesienia metody i procedury ograniczającej niepotrzebną rozbudowę opisu. Jest to narzędzie do oceny modeli na konkretnych danych, z jawnymi warunkami porównania. Dalsze prace powinny objąć niezależny obiekt pomiarowy, długie przebiegi symulacji oraz koszt obliczeniowy. Szczególnie istotne będzie ustalenie, czy zwiększenie złożoności daje powtarzalną poprawę poza danymi użytymi do wyboru modelu i czy utrzymuje się ona przy zmianie wymuszenia. Do odtworzenia części Silverbox trzeba osobno pobrać oryginalny zbiór danych.",
+      "description_en": "Measured Dynamics brings the study of memory and dynamical representations to public Silverbox and Cascaded Tanks measurements. It examines how model selection affects predictions of a real system and when the remaining error justifies an additional descriptive variable. A synthetic Bouc-Wen model provides a controlled comparison. Together, these datasets expose methods to both constructed examples and observations whose details are not defined by the project generator.\n\nFor Silverbox, a polynomial NARX model using earlier signal values achieves good results. For Cascaded Tanks, the full variant performs worse than a simpler ablation. Both outcomes remain part of the assessment. A separate procedure tests whether residual error supports an additional axis. It declines to introduce one in the unmodified measurements, while injected signals serve as positive controls. Reproduction checks simulate 15 saved models without repeating the complete selection and training process.\n\nThe project's value is methodological: it combines successful predictions, unsuccessful transfer and a mechanism for limiting unnecessary model growth. Its claims concern particular datasets and explicit evaluation conditions. Future work should include an independently measured system, long simulation horizons and computational cost. A decisive question is whether greater complexity delivers repeatable improvements beyond the data used to choose the model, and whether those improvements survive changes in forcing and initialization. Reproducing Silverbox requires obtaining its original dataset separately.",
+      "summary_en": "Measured Dynamics brings the study of memory and dynamical representations to public Silverbox and Cascaded Tanks measurements.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "A",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "15 symulacji z zamrożonych modeli oraz formalne kontrole 0.8A z pomiarami. Bez ponownego wyboru/fitu modeli 0.4 i bez pełnego discovery 0.8A.",
+        "report": "verification/latest.json"
+      },
+      "external_data": {
+        "status": "local_import_required",
+        "instructions": "external_data/README.md",
+        "manifest": "external_data/silverbox_manifest.json",
+        "publication_excludes": "PUBLICATION_EXCLUDES.json"
+      },
+      "path": "projects/measured-dynamics",
+      "file_count": 174,
+      "size_bytes": 21085336
+    },
+    {
+      "id": "molecular-shape-transfer",
+      "title": "Molecular Shape Transfer — przenoszenie kształtu oddziaływania między cząsteczkami",
+      "summary": "Przenoszenie krzywej energii dimeru z kotwicy wodnej przy zadanej energii równowagi i skali odległości celu.",
+      "category": "method",
+      "versions": [
+        "K124.C9"
+      ],
+      "strengths": [
+        "Mały, w pełni przejrzysty algorytm i zewnętrzne referencyjne obliczenia S66x8.",
+        "Dobry wynik na pięciu wybranych układach wodorowych i jawne porażki dla innych rodzin."
+      ],
+      "limitations": [
+        "E(re) i re celu są podane; nie jest to ab initio force field.",
+        "Źródłowy status PASS jest stałym napisem, dlatego używać metryk liczbowych.",
+        "Mały wybrany podzbiór benchmarku; brak dowodu szerokiej nowości."
+      ],
+      "next_step": "Pełny S66x8, leave-family-out, identyczna liczba kotwic dla baseline; również siły/pochodne.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponowne pełne obliczenie małego modelu: kotwica wodna i 12 układów nowych/stress, w tym 5 wybranych wodorowych. Średni względny MAE dla tych pięciu wynosi 1,8929%, dla wszystkich dwunastu 14,2203%; występują błędy przekraczające 50%. Odwzorowanie samej kotwicy ma błąd numerycznie zerowy. Zakres niewykonany ponownie: Dane referencyjne i wybór układów pochodzą z archiwalnej konfiguracji; nie dodano nowych cząsteczek ani niezależnego pomiaru.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1rbra74CvpMZTzIf63E2fHHDu2YelLXjV/view",
+          "version": "c9"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Znormalizowany kształt kotwicy wodnej przenosi się na pięć wybranych układów wodorowych z około 1,89% średnim względnym MAE.",
+          "status": "TRANSFER",
+          "evidence": "verification/holdout/k124_c9_new_molecule_holdout_summary.json",
+          "limits": "Energia i skala równowagi celu podane; 12 układów łącznie ma 14,22% błędu."
+        }
+      ],
+      "title_en": "Molecular Shape Transfer - transferring interaction curves between molecules",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Molecular Shape Transfer sprawdza, czy kształt krzywej energii oddziaływania można przenieść między parami cząsteczek po odpowiednim przeskalowaniu. Punktem odniesienia jest para cząsteczek wody. Jej krzywa zostaje znormalizowana, a następnie wykorzystana do odtworzenia przebiegu energii w innych układach. Projekt bada w ten sposób zakres wspólnej struktury różnych oddziaływań. Jest to prosty, przejrzysty eksperyment: niewielka liczba założeń pozwala dokładnie zobaczyć zarówno działanie metody, jak i przyczyny jej ograniczeń.\n\nModel korzysta z podanej energii minimum oraz odpowiadającej mu odległości badanego układu. Na tej podstawie przewiduje pozostały kształt krzywej. Porównanie wykonano z referencyjnymi obliczeniami chemii kwantowej S66x8. Dla pięciu wybranych układów z wiązaniem wodorowym średni względny błąd bezwzględny wyniósł około 1,9%. W całej próbie 12 nowych układów wzrósł do około 14,2%, a niektóre przypadki oddziaływań dyspersyjnych dały znacznie większe odchylenia. Wyniki wskazują więc na wyraźną zależność jakości transferu od rodziny oddziaływania.\n\nProjekt może służyć jako niewielki wzorzec porównawczy dla metod przenoszenia informacji między podobnymi układami molekularnymi. Jego zakres obejmuje przewidywanie kształtu przy znanych punktach odniesienia, co pozwala oddzielić to zadanie od obliczania całej energii od podstaw. Następnym krokiem jest badanie pełnego zestawu referencyjnego, sprawdzanie nowych rodzin cząsteczek oraz ocena pochodnych energii, związanych z siłami. Szczególnie istotne będzie porównanie metod korzystających z dokładnie takiej samej informacji wejściowej.",
+      "description_en": "Molecular Shape Transfer tests whether an interaction energy curve can be transferred between molecular pairs after rescaling. A water dimer supplies the reference shape. Its normalized curve is used to predict energies in other systems, exploring how much structure different interactions share. The algorithm is small and transparent, making both its successful behavior and its limitations directly inspectable.\n\nThe model receives the target system's equilibrium energy and corresponding distance. It then predicts the remaining curve shape from those anchors. Evaluation uses S66x8 reference calculations from quantum chemistry. For five selected systems with hydrogen bonds, mean relative absolute error is approximately 1.9%. Across all 12 new or stress systems, the mean increases to approximately 14.2%, with substantially larger errors for some dispersion interactions. These results show that transfer quality depends strongly on the interaction family.\n\nThe project can serve as a compact benchmark for transferring information between related molecular systems. Its task is shape prediction with supplied anchors, so it does not calculate the complete energy surface from first principles. Further work should cover the full reference collection, hold out entire molecular families and evaluate energy derivatives associated with forces. Comparisons must receive the same input information. The key question is how much predictive value remains once target anchors and family selection are accounted for.",
+      "summary_en": "Molecular Shape Transfer tests whether an interaction energy curve can be transferred between molecular pairs after rescaling.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "C",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Pełne ponowne obliczenie małego C9 z referencji S66x8, wraz z negatywnymi układami. Energia równowagi celu jest wejściem.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/molecular-shape-transfer",
+      "file_count": 40,
+      "size_bytes": 141527
+    },
+    {
+      "title": "Gramatyka nieliniowa - odkrywanie i składanie reguł",
+      "summary": "Rzadkie dokładne reguły nieliniowe, ich złożenia i certyfikacja zgodnych lokalnych przekrojów.",
+      "category": "research_prototype",
+      "versions": [
+        "0.25K",
+        "0.25L"
+      ],
+      "strengths": [
+        "Nowa reguła 3/7 trafia 12/12 punktów",
+        "Jawny rejestr kompozycji i pochodzenia",
+        "13 kontroli sklejenia i odmowy przy konflikcie"
+      ],
+      "limitations": [
+        "Znany błąd składania pierwszego slotu",
+        "Ograniczony budżet syntezy",
+        "Syntetyczne nakładania i dane wymierne",
+        "Historyczny holdout służy też walidacji"
+      ],
+      "next_step": "Naprawić wszystkie sloty kompozycji; niezależny test i szum.",
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1ih5o4tyUxKUPUlrLPWaElBS2ig18nLWa/view",
+          "version": "0.25L"
+        },
+        {
+          "url": "https://drive.google.com/file/d/16o4kvxIA4X8zGgAM8K0UGIOM6hJLeT_5/view",
+          "version": "0.25K"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Nowa reguła 3/7 trafia 12/12 niezależnych punktów w zadanej klasie.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/release_quick_check.json",
+          "limits": "Dokładna ograniczona metagramatyka; błąd ogólnej kompozycji pozostaje."
+        },
+        {
+          "statement": "Zgodne lokalne dekodery pokrywają 20 zdarzeń i odrzucają konflikty.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/audit_local_global.json",
+          "limits": "Skończone punkty; nakładania przygotowane przez generator."
+        }
+      ],
+      "id": "nonlinear-grammar",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "quick",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        },
+        {
+          "name": "local-global",
+          "command": [
+            "python",
+            "independent_local_global.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        },
+        {
+          "name": "full",
+          "command": [
+            "python",
+            "reproduce.py",
+            "--full"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 1800
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "partial",
+        "details": "Ponownie wykonano syntezę współczynnika 3/7: 8 przykładów uczących, 2 walidacyjne, 12 nietkniętych przez wybór punktów. Uzyskano 12/12 prognoz i odwróceń. Ponownie odtworzono 6 błędów w 18 kontrolach złożenia. Osobna kontrola lokalne/globalne uzyskała 13/13 bramek i 4/4 ilustracje algebraiczne. Zakres niewykonany ponownie: Pełnych historycznych RUN_GATE.py i RUN_TESTS.py nie wykonano ponownie; dodatni wynik dawnego gate nie unieważnia kontrprzykładu kompozycji.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "title_en": "Nonlinear grammar - inducing and composing transformation rules",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Projekt bada, jak z przykładów zmian stanu odtworzyć prostą regułę matematyczną, a następnie włączyć ją do większej biblioteki przekształceń. Punktem wyjścia są niewielkie, rzadkie wielomiany o współczynnikach wymiernych. Reguła zmienia jedną współrzędną na podstawie pozostałych, dzięki czemu można analizować zarówno jej wykonanie, jak i odwrócenie. Rejestr przechowuje pochodzenie reguł oraz sposoby ich składania. Towarzyszący moduł sprawdza, czy lokalne opisy zgadzają się tam, gdzie obejmują te same zdarzenia.\n\nW teście kontrolnym ze współczynnikiem 3/7 system odtworzył właściwy argument, stopień wielomianu i sposób działania reguły. Na 12 punktach niewykorzystanych przy wyborze rozwiązania uzyskał 12 poprawnych przewidywań oraz 12 poprawnych odwróceń. Dodatkowe przykłady pokazały, że złożenie lokalnych widoków wymaga kontroli ich zgodności, nakładania i brakujących informacji. Takie eksperymenty pozwalają badać, kiedy mała kolekcja zasad wystarcza do opisu bogatszej struktury.\n\nProjekt pozostaje prototypem z jawnie opisanym błędem składania funkcji: kontrola podstawień ujawniła sześć niepowodzeń w 18 przypadkach. Ponadto uznanie reguły za nową oznacza jedynie, że nie znaleziono jej wyjaśnienia w dostępnej bibliotece i przy danym budżecie poszukiwań. Kolejne etapy obejmują naprawę składania, testy odporności na szum oraz sprawdzanie lokalnych modeli na nowych obszarach. Wartością naukową jest tu możliwość badania samego procesu budowania języka przekształceń, wraz z jego ograniczeniami.",
+      "description_en": "This project studies how examples of state changes can identify a simple mathematical rule and how that rule can enter a larger library of transformations. Its starting point is a restricted class of small, sparse polynomials with rational coefficients. A rule changes one coordinate using other coordinates, which allows both execution and inversion to be checked. A registry records each rule's origin and composition history. A companion module tests whether local descriptions agree on shared events.\n\nIn a controlled example with coefficient 3/7, the system recovered the relevant argument, polynomial degree, and transformation. It predicted all 12 held-out points correctly and inverted all 12 results. These points were excluded from candidate selection. Additional local-to-global checks illustrate why combining local views requires compatible overlaps and information about what each view omits.\n\nThe implementation remains a research prototype with a documented composition bug: six of 18 substitution cases fail. A rule classified as new is only unexplained within the available library and search budget; this is not a proof of absolute irreducibility. The next steps are to repair composition, separate selection from evaluation throughout the pipeline, and test noisy observations and unfamiliar overlapping regions. Its scientific potential is the explicit study of how a usable transformation language grows while keeping its limitations inspectable.",
+      "summary_en": "This project studies how examples of state changes can identify a simple mathematical rule and how that rule can enter a larger library of transformations.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "partial",
+        "details": "Nowa reguła: 12/12 prognoz i odwróceń. Osobno 13 kontroli sklejenia i 4 ilustracje algebraiczne. Jawnie odtworzono 6 błędów na 18 kontroli kompozycji; nie certyfikuje to operadu.",
+        "report": "results/release_validation.json"
+      },
+      "path": "projects/nonlinear-grammar",
+      "file_count": 206,
+      "size_bytes": 4239633
+    },
+    {
+      "title": "Liczby pierwsze bliźniacze - struktura, przerwy i pamięć",
+      "summary": "Odwracalny kod 6k±1, kontrola wielowarstwowej selekcji i kontrprzykłady operatorowe.",
+      "category": "hypothesis_lab",
+      "versions": [
+        "DNA-audit-2026-11-16",
+        "0.31B",
+        "0.31L"
+      ],
+      "strengths": [
+        "Niezależne sito i 20 kontroli kolejności",
+        "Zachowanie przerw i genealogii",
+        "Precyzyjne granice pasywności i dodatniości"
+      ],
+      "limitations": [
+        "Wzrost 11 wyjaśnia w dużej mierze selekcja",
+        "Brak dowodu RH i modelu fizycznej bramy",
+        "Historyczny protokół AUROC nieodzyskany"
+      ],
+      "next_step": "Nadwyżka struktury ponad lokalne sito i trend; zamrożony operator dla hipotezy bariery.",
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1iSfVQhb13wcSkvRXdQc5X3cXAUToDAfL/view",
+          "version": "0.31B"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1FsbJt96y-w1LIhxO3RPq6jEuk4FBcr_7/view",
+          "version": "0.31L"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Końcowy udział 11 wynosi 0,720930, a średnia 20 przestawień 0,720488.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/release_quick_check.json",
+          "limits": "Zrekonstruowana jawna reguła; 87 komórek na warstwie 5."
+        },
+        {
+          "statement": "Bliźniacze mają szczególny fizyczny mechanizm bariery.",
+          "status": "HIPOTEZA",
+          "evidence": "README.md",
+          "limits": "Nie zdefiniowano i nie potwierdzono takiego operatora na materiale fizycznym."
+        }
+      ],
+      "id": "prime-pair-memory",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "quick",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie odtworzono milion komórek: 00=625068, 01=168430, 10=168587, 11=37915. Na warstwie 5 udział 11 w aktywnych wynosi 0,720930, wobec średniej 0,720488 dla 20 przestawień; pozostaje 87 komórek. Bieg ponownie wykonuje root_controls.py, audit_twin_claims.py i audit_dna_sequence.py. Zakres niewykonany ponownie: Pełnej siatki 500 000 i pełnej kampanii 31L nie wykonano ponownie. Nie odzyskano ani nie odtworzono historycznego modelu AUROC.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "title_en": "Twin primes - structure, gaps, and memory",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Projekt bada strukturę liczb pierwszych przez układ par otaczających wielokrotności sześciu. Dla liczb 6k−1 i 6k+1 zapisuje dwa bity wskazujące ich pierwszość. W tym obrazie para bliźniacza otrzymuje kod 11, a obie liczby złożone kod 00; para 3 i 5 stanowi osobny wyjątek. Pierwszość wyznacza sito, natomiast reprezentacja pozwala analizować kolejność, sąsiedztwo i odległości między zdarzeniami. Metafora „DNA liczb” odnosi się tutaj do zapisu struktury i historii kolejnych przekształceń tego kodu.\n\nWeryfikacja objęła milion komórek oraz wielowarstwową selekcję, porównaną z dwudziestoma przestawieniami kolejności. Pokazała, że wzrost udziału par bliźniaczych w głębszych warstwach w dużej mierze wynika z samej reguły wyboru. To pozwala postawić precyzyjniejsze pytanie: jaka informacja o pierwszych pozostaje ponad efekt sita, lokalnej gęstości i selekcji? Zachowanie długości przerw i granic badanego zakresu umożliwia odwrócenie operacji usuwania pustych komórek, która bez tej pamięci traciłaby część informacji.\n\nProjekt łączy eksperymenty na ciągach z kontrolami matematycznych modeli bram. Analogia między bliźniaczymi pierwszymi a bramą półprzewodnika pozostaje hipotezą wymagającą określenia mierzalnej odpowiedzi fizycznej. Obecna wartość leży w odtwarzalnych testach, jawnych kontrprzykładach i sposobie rozliczania informacji traconej podczas kompresji. Kolejny etap to sprawdzenie z góry ustalonych miar na nowych zakresach liczb oraz porównanie ich z odpowiednio dobranymi modelami kontrolnymi.",
+      "description_en": "This project studies prime-number structure through pairs surrounding multiples of six. For 6k−1 and 6k+1, it records two bits indicating primality. A twin-prime pair receives code 11, while two composite endpoints receive code 00; the pair 3 and 5 is a separate exception. Primality is supplied by a sieve. The representation then supports analysis of order, neighbourhoods, and distances between events. The “number DNA” metaphor refers to this recorded structure and the history of transformations applied to it.\n\nVerification covers one million cells and a multilayer selection rule compared with 20 order shuffles. The rising proportion of twin pairs in deeper layers is largely explained by selection itself. This motivates a sharper question: which information remains beyond sieving constraints, local density, and the selection procedure? Retaining gap lengths and range boundaries makes deletion of empty cells reversible.\n\nSequence experiments are accompanied by checks of mathematical gate models and explicit counterexamples. The suggested analogy with a semiconductor gate remains a hypothesis requiring a defined physical observable and a measured response. Current value lies in reproducible hypothesis testing and accounting for information lost through compression. The next stage should freeze a residual-structure statistic, evaluate new numerical ranges, and compare suitable controls before making predictive or physical claims.",
+      "summary_en": "This project studies prime-number structure through pairs surrounding multiples of six.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "C",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Nowe sito miliona komórek, jawna sześciowarstwowa reguła i 20 przestawień oraz kontrole operatorowe. Bez odtwarzania nieodzyskanego modelu AUROC i bez pełnej kampanii 31L.",
+        "report": "results/release_validation.json"
+      },
+      "path": "projects/prime-pair-memory",
+      "file_count": 136,
+      "size_bytes": 14825570
+    },
+    {
+      "id": "qed-one-loop",
+      "title": "QED One-Loop - kontrola obliczeń elektrodynamiki kwantowej",
+      "summary": "Bezpośrednia kwadratura standardowego jednopętlowego vertexu oraz odrębny test przypisania zer zeta do warstw.",
+      "category": "benchmark",
+      "versions": [
+        "0.6"
+      ],
+      "strengths": [
+        "Odtwarzalne residuale Warda i jawna baza ośmiu tensorów.",
+        "Zachowany negatywny wynik mocnej hipotezy uprzywilejowania kanonicznej kolejności zer."
+      ],
+      "limitations": [
+        "Algebra Diraca, QED i regulatory są zadane; nie wyłoniły się z MRK.",
+        "Spadek rangi8→7 po usunięciu kanału diagonalnego jest skutkiem projekcji.",
+        "Nowość odkrywcza nie jest potwierdzona; status benchmarku obliczeniowego."
+      ],
+      "next_step": "Porównanie z niezależną implementacją/analityką i kontrola regulatorów.",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "reproducibility_check",
+          "command": [
+            "python",
+            "run_checks.py"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie wykonano 38 016 punktów kwadratury i cztery zmiany bazy. Residual pełnej tożsamości Warda wyniósł około 2,86e-16, poprzeczności 3,93e-11, a względny błąd rekonstrukcji 2,07e-7. Pełna ranga 8 spada do 7 po projekcji i wraca do 8 po przywróceniu kanału. Zakres niewykonany ponownie: Zachowana źródłowa kampania przypisania zer zeta ma wynik negatywny. Nie została ponownie wykonana 08.12.2026.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1hAAQ-DG8WKgXv_v7Z3_KKm_7YGVVlfL_/view",
+          "version": "v06"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Kwadratura 38 016 punktów odtwarza spójny z tożsamością Warda jednopętlowy vertex.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "verification/one_loop_recompute.json",
+          "limits": "Standardowe QED, zadane regulatory; bez niezależnego usuwania regulatorów."
+        }
+      ],
+      "title_en": "QED One-Loop - auditing numerical quantum electrodynamics",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "QED One-Loop jest demonstratorem numerycznym jednopętlowej poprawki do oddziaływania elektronu z fotonem. Projekt wykorzystuje standardową elektrodynamikę kwantową i algebrę Diraca, aby sprawdzić, czy wynik obliczeń pozostaje zgodny z wymaganymi relacjami matematycznymi. Jego celem jest zbudowanie przejrzystego punktu odniesienia dla dalszych eksperymentów z reprezentacją informacji. Szczególne znaczenie ma pytanie, które własności wyniku zachowują się przy zmianie opisu, a które zależą od pominięcia części danych.\n\nW odtworzonej kontroli całkę obliczono na 38 016 punktach. Sprawdzono zgodność z tożsamością Warda, poprzeczność oraz możliwość rekonstrukcji wyniku w bazie ośmiu tensorów. Otrzymane małe błędy zgodności wskazują na spójność implementacji w zastosowanych warunkach obliczeniowych. Osobny test pokazał, jak odrzucenie jednego rodzaju informacji zmniejsza rozpoznawaną rangę z ośmiu do siedmiu. Przywrócenie tego kanału odzyskuje pełną rangę. Pozwala to badać utratę informacji wynikającą z samego sposobu obserwacji znanej struktury.\n\nZachowano także negatywny wynik eksperymentu łączącego warstwy modelu z zerami funkcji zeta: ich kanoniczna kolejność nie uzyskała przewagi nad porównywanymi przypisaniami. Dzięki temu pakiet dokumentuje zarówno poprawnie odtwarzane obliczenia, jak i ograniczenie dodatkowej hipotezy. Status projektu to benchmark obliczeniowy oparty na zadanej teorii fizycznej. Dalsze prace powinny obejmować niezależną implementację, wyniki analityczne oraz systematyczne badanie zbieżności i wpływu regulatorów. Taka podstawa pozwala oceniać kolejne pomysły przy zachowaniu kontroli nad dokładnością i znaczeniem uzyskanych rezultatów.",
+      "description_en": "QED One-Loop is a numerical demonstrator of the one-loop correction to the interaction between an electron and a photon. It uses standard quantum electrodynamics and Dirac algebra to examine whether the calculation respects the required mathematical relations. The aim is to establish a transparent reference for experiments with information representation. A central question concerns which properties survive a change of description and which change when part of the information is discarded.\n\nThe reproduced calculation evaluates the integral at 38,016 quadrature points. Checks cover the Ward identity, transversality, and reconstruction in a basis of eight tensors. Small residuals support the internal consistency of this implementation under its chosen numerical and regulator settings. A separate experiment shows how removing one information channel reduces the observed rank from eight to seven. Restoring that channel recovers the full rank.\n\nThe package also retains a negative result for a proposed connection between model layers and zeta zeros: their canonical ordering did not outperform the compared assignments. Its scientific value lies in reproducible calculations and explicit limits on interpretation. The project is a computational benchmark within an assumed physical theory. Further work should compare an independent implementation and analytical results, and examine convergence and regulator dependence before advancing new physical claims.",
+      "summary_en": "QED One-Loop is a numerical demonstrator of the one-loop correction to the interaction between an electron and a photon.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "C",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Jedna pełna kwadratura 38 016 punktów i cztery zmiany bazy. Nie powtórzono całej kampanii zbieżności/regulatorów ani holdoutu zeta. Warstwa zeta ma w archiwum wynik negatywny.",
+        "report": "verification/latest.json"
+      },
+      "path": "projects/qed-one-loop",
+      "file_count": 126,
+      "size_bytes": 19933777
+    },
+    {
+      "title": "Strumienie relacyjne - od zdarzeń do struktury",
+      "summary": "Rekonstrukcja grafu, geometrii i holonomii bitu z uporządkowanych sesji.",
+      "category": "benchmark",
+      "versions": [
+        "0.29E"
+      ],
+      "strengths": [
+        "Odtworzono 24/24 zapisane światy",
+        "Nowe interwencje kolejności i nazw",
+        "Jawne odmowy przy niewystarczającej relacji"
+      ],
+      "limitations": [
+        "Globalne ID stanów i segmentacja są wejściem",
+        "Jedna syntetyczna rodzina",
+        "Ograniczony język reguł orbity"
+      ],
+      "next_step": "Niezależna rodzina bez globalnych ID; porównanie z macierzą przejść.",
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1NYwXeyPcMpPAk5qaarZI9Z0ks_d2UbFo/view",
+          "version": "0.29E"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Globalna zmiana nazw zachowuje wynik; tasowanie czasu i bitów niszczy odpowiednie struktury.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/release_quick_check.json",
+          "limits": "Jeden nowy świat i cztery interwencje; nie kampania statystyczna."
+        }
+      ],
+      "id": "relational-streams",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "quick",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        },
+        {
+          "name": "full",
+          "command": [
+            "python",
+            "reproduce.py",
+            "--full"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 1800
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Po instalacji zadeklarowanego networkx ponownie wykonano pełne 24 światy; plik prognoz jest bajtowo identyczny z archiwum. Cztery interwencje na jednym świecie potwierdzają niezmienniczość na wspólne przemianowanie oraz utratę odpowiednich własności po tasowaniu kolejności, bitów i słowników między sesjami. Zakres niewykonany ponownie: Pełnej kampanii 312 prób szumowych oraz wszystkich wcześniejszych gate nie odtwarzano w tym audycie.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "title_en": "Relational streams - recovering structure from events",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "Jak odtworzyć strukturę układu, mając do dyspozycji jedynie kolejne obserwacje jego zachowania? Projekt analizuje sesje zdarzeń i próbuje odzyskać graf przejść, określoną geometrię dyskretną oraz stabilne pętle. Bada także transport pojedynczego bitu, czyli sposób, w jaki binarna cecha zmienia się podczas przechodzenia przez układ. Algorytm otrzymuje identyfikatory stanów, granice sesji i wartości bitu, lecz nie dostaje gotowego grafu ani informacji o rodzaju obserwowanej sesji.\n\nPonowne wykonanie ewaluatora odtworzyło wyniki dla wszystkich 24 zapisanych światów, z identycznym plikiem prognoz. Dodatkowe interwencje na jednym świecie kontrolnym pozwoliły sprawdzić, z czego korzysta metoda. Jednolita zmiana nazw stanów zachowała rezultat. Pomieszanie kolejności zdarzeń zniszczyło stabilną relację, natomiast pomieszanie samych bitów pozostawiło rozpoznaną geometrię, ale usunęło poprawny transport informacji. Rozdzielenie tych efektów pokazuje, że odtworzenie struktury przejść i odtworzenie pamięci drogi są odrębnymi zadaniami.\n\nWszystkie badane światy pochodzą jednak z jednej rodziny syntetycznego generatora. Ważnym założeniem jest również trwała tożsamość stanów między sesjami: system otrzymuje gotowe, zgodne identyfikatory. Dalsze badania powinny objąć niezależne generatory, ciągłe sygnały bez takich etykiet oraz porównanie z prostymi modelami przejść. Projekt stanowi platformę do sprawdzania, jakie informacje o relacji można odzyskać z historii zdarzeń i jakie dodatkowe dane są do tego potrzebne. Szczególnie istotna jest możliwość oddzielnego testowania wpływu kolejności, nazewnictwa oraz przenoszonej informacji.",
+      "description_en": "How much of a system's structure can be recovered from sequences of observations? This project analyses sessions of events to reconstruct a transition graph, a specified discrete geometry, and stable loops. It also examines the transport of a single bit: how a binary attribute changes while the system is traversed. The algorithm receives state identifiers, session boundaries, and paired bit values, but no explicit graph or labels identifying session types.\n\nRe-running the evaluator reproduces the predictions for all 24 archived synthetic worlds byte for byte. Interventions in one controlled world help identify what the method uses. A consistent renaming of states preserves the result. Shuffling event order destroys the stable relation. Shuffling only the bits preserves the recovered geometry but removes reliable bit transport. These controls distinguish the recovery of transitions from the recovery of information carried along a path.\n\nAll tested worlds nevertheless come from one designed generator family. Persistent state identity across sessions is another important input: the system is given mutually consistent identifiers. Further evaluation should use independent generators, continuous observations without ready-made labels, and strong transition-model baselines. The research value is a testable account of which relational properties depend on order, naming, and paired information. It does not yet establish equivalent reconstruction from unrestricted real-world signals.",
+      "summary_en": "How much of a system's structure can be recovered from sequences of observations? This project analyses sessions of events to reconstruct a transition graph, a specified discrete geometry, and stable loops.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Ponownie wykonano jeden syntetyczny świat i cztery interwencje. Wcześniejszy audyt odtworzył 24/24 światy; nie powtarzano pełnej kampanii szumowej.",
+        "report": "results/release_validation.json"
+      },
+      "path": "projects/relational-streams",
+      "file_count": 112,
+      "size_bytes": 26928525
+    },
+    {
+      "title": "MRK-RIL - język relacji i kompilator adapterów",
+      "summary": "Wykonywalny język zgodności modeli; typy, runtime i kontrola granicy transferu.",
+      "category": "method",
+      "versions": [
+        "0.24A",
+        "0.24B"
+      ],
+      "strengths": [
+        "Nowy automat i 63/63 słowa",
+        "Jawny kontrakt danych i typów",
+        "Rozdzielenie schematu od mechanizmu"
+      ],
+      "limitations": [
+        "Ewaluator izomorfizmu nazwany bisymulacją",
+        "Cztery porty adaptera narzucone",
+        "Empiryczny transfer mechanizmu niepotwierdzony"
+      ],
+      "next_step": "Minimalizować automaty przed porównaniem; zewnętrzny adapter i kontrola transferu.",
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1Fonw8NNpq4AXgeEjni38YAzj5KLvZHXc/view",
+          "version": "0.24B"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1cFupSebpH8S5FKB-N8A_s0YmhO5ntn7W/view",
+          "version": "0.24A"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "63 słowa nowego automatu wykonane zgodnie z jego tablicą przejść.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/release_quick_check.json",
+          "limits": "Skończony syntetyczny automat; nie dowód wspólnego prawa fizycznego."
+        }
+      ],
+      "id": "ril-compiler",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "quick",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        },
+        {
+          "name": "full",
+          "command": [
+            "python",
+            "reproduce.py",
+            "--full"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 1800
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie odtworzono 63/63 słowa automatu pięciostanowego, odmowę dla złego portu, zgodność po zmianie reprezentacji, ukryte przemianowanie i wykrycie uszkodzonej krawędzi. Zmiana holdoutu nie zmienia kalibracji. Kontrprzykład potwierdza, że funkcja exact_blind_bisimulation odrzuca obserwacyjnie równoważne automaty o różnej liczbie stanów. Zakres niewykonany ponownie: Wyniki EEG, białek i wody zachowano z oryginalnej kampanii; pełnego RECOMPUTE_ALL.py nie wykonano w obecnym audycie.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "title_en": "MRK-RIL - a relational language and adapter compiler",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "MRK-RIL bada, czy różne modele można opisywać wspólnym językiem działań, zachowując jasno określone znaczenie wykonywanych operacji. Projekt obejmuje składnię, interpreter oraz kompilator adapterów, które łączą ten język z konkretnymi układami. Podstawowe działania dotyczą kierowania przepływem, zapisywania zmian i przechodzenia między reprezentacjami. Typowanie pozwala sprawdzić, czy dana operacja pasuje do wybranego obiektu i jego dostępnych połączeń. Dzięki temu podobieństwo dwóch opisów można analizować poprzez ich wykonanie i obserwowalne skutki.\n\nW teście kontrolnym pięciostanowego automatu poprawnie wykonano wszystkie 63 badane sekwencje działań. Kontrole sprawdzały również błędne porty, ukryte przemianowanie stanów, uszkodzenie połączeń i zachowanie odczytu po zmianie reprezentacji. Wynik pokazuje, że wspólny interpreter potrafi obsłużyć przygotowany przykład i ujawnić określone naruszenia jego struktury. Obecny test równoważności wymaga jednak identycznej liczby stanów, przez co odrzuca także niektóre automaty dające ten sam obserwowalny wynik.\n\nNaukowa wartość projektu polega na precyzyjnym badaniu przenośności reguł między modelami. Dotychczasowe próby transferu do EEG, białek i modelu wody nie wykazały przewagi nad przyjętym prostym punktem odniesienia. Dlatego dalsze prace koncentrują się na rozdzieleniu wspólnego języka od wspólnego mechanizmu, porównywaniu uproszczonych reprezentacji automatów oraz sprawdzeniu nowego adaptera na niezależnych danych. Pakiet stanowi wykonywalne laboratorium takich porównań, z zachowanymi wynikami dodatnimi i ujemnymi.",
+      "description_en": "MRK-RIL investigates whether different models can share a language of actions while retaining a precise meaning for each operation. The project includes a syntax, interpreter, and adapter compiler that connect this language to specific systems. Its basic actions concern routing, recording changes, and switching representations. Types check whether an operation fits the selected object and its available connections. Similarity between descriptions can therefore be examined through execution and observable consequences.\n\nIn a controlled five-state automaton, all 63 tested action sequences were executed correctly. Further checks cover incorrect ports, hidden state renaming, damaged transitions, calibration isolation, and preserved observations after a representation change. These results establish functionality for the tested finite system. The current equivalence checker, however, requires the same number of states and a bijection. It therefore rejects some machines that have identical observable behaviour.\n\nThe project's research value lies in making portability claims operational and testable. Historical attempts to transfer a mechanism to EEG, proteins, and a water model did not demonstrate gains over the chosen persistence baseline. Further work should compare minimized automata and evaluate an independent adapter with predefined observables and stronger reference methods. The package provides an executable environment for distinguishing a common descriptive language from an empirically shared mechanism, with both successful checks and failed transfers retained.",
+      "summary_en": "MRK-RIL investigates whether different models can share a language of actions while retaining a precise meaning for each operation.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Uruchomiono nowy automat i 63 słowa oraz kontrolowane odmowy i granicę bisymulacji. Pełnego historycznego transferu fizycznego nie powtarzano.",
+        "report": "results/release_validation.json"
+      },
+      "path": "projects/ril-compiler",
+      "file_count": 199,
+      "size_bytes": 10849463
+    },
+    {
+      "title": "RNQL Developmental - uczenie działania w kontekście",
+      "summary": "Rozszczepianie pozornie tej samej relacji, gdy obserwowane działania prowadzą do różnych przyszłości.",
+      "category": "research_prototype",
+      "versions": [
+        "0.8",
+        "0.9"
+      ],
+      "strengths": [
+        "Świeżo odtworzony pełny witness 0.9",
+        "71/71 przejść i 6/6 brakujących centrów",
+        "Jawna granica danych rzeczywistych"
+      ],
+      "limitations": [
+        "Ustalona klasa rzędów, kierunków i algebry",
+        "Brak pomiaru MIT-BIH w 0.9",
+        "Wersje 0.8 i 0.9 badają różne zadania"
+      ],
+      "next_step": "Nowa rodzina stanów i działań poza szablonem oraz porównanie z modelem stanowym.",
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/12zKVd8c5pKBvPmr3wKt5VJvObQSyfkIf/view",
+          "version": "0.9"
+        },
+        {
+          "url": "https://drive.google.com/file/d/11_b85lYIB1mST8ZRwhP2woSnfhMQ4lP1/view",
+          "version": "0.8"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Pełny wynik syntetyczny 0.9 odtworzony jako identyczny JSON: 71/71 przejść i 6/6 centrów.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/release_full_v009_comparison.json",
+          "limits": "Ta sama zamrożona rodzina; rzeczywisty sygnał BLOCK."
+        }
+      ],
+      "id": "rnql-developmental",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "quick",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        },
+        {
+          "name": "full-v009",
+          "command": [
+            "python",
+            "reproduce.py",
+            "--full",
+            "--version",
+            "0.9"
+          ],
+          "cwd": ".",
+          "kind": "reproduce",
+          "timeout_seconds": 1800
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie wykonano szybki świadek algebraiczny 625 stanów i okresy 3/12. Pełny bieg 0.9 ma PASS syntetyczny, BLOCK rzeczywistego sygnału oraz cały JSON identyczny z archiwum. Zachowuje 71/71 przejść, 142/142 końców i 6/6 przypadków braku wspólnego centrum. Zakres niewykonany ponownie: Gałąź 0.8 ma zachowane pełne źródła i rezultaty, lecz jej pełnej indukcji nie odtwarzano. Brak zmierzonych danych potwierdzających transfer.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "title_en": "RNQL Developmental - learning actions in context",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "RNQL Developmental bada, jak rozpoznawać działania na podstawie śladów ruchu i zmian stanu. Szczególne znaczenie ma kontekst: podobnie wyglądająca relacja może prowadzić do innych skutków zależnie od miejsca rozpoczęcia lub wcześniejszych działań. Projekt obejmuje dwie gałęzie eksperymentów: rozpoznawanie gestów w syntetycznym świecie o 625 stanach oraz budowanie częściowego atlasu, w którym nie zawsze istnieje jeden wspólny punkt odniesienia. Pozwala to pytać, kiedy potrzebna jest dodatkowa informacja o stanie.\n\nPełne powtórzenie zapisanego eksperymentu wersji 0.9 odtworzyło cały obiekt wynikowy: 71 przejść, 142 stany końcowe i sześć przypadków braku wspólnego centrum. To potwierdzenie odtwarzalności konkretnego świata i protokołu. Metoda pracuje jednak w ustalonej rodzinie konstrukcji: dopuszczalne pierwotne okresy ograniczono do 3, 4 i 5, a schemat rozdzielania relacji jest z góry określony. Wyniki dotyczą więc rozpoznawania struktury w przygotowanej klasie modeli.\n\nWartość projektu polega na sprawdzaniu, czy uwzględnienie kontekstu zmienia przewidywanie skutków działania i pozwala poprawnie rozdzielić pozornie identyczne przypadki. Transfer do rzeczywistych danych pomiarowych pozostaje otwarty. Przygotowany zapis dźwiękowy pochodzi z modelu; potwierdzenie metody na niezależnych pomiarach wymaga osobnego eksperymentu. Kolejne badania powinny wprowadzić generator o innych okresach i geometrii, porównanie z klasycznym modelem stanowym oraz testy nowych przyszłych przebiegów. Dzięki temu można ocenić, czy dodatkowa struktura służy przewidywaniu, czy przede wszystkim odtwarza założenia konstrukcji.",
+      "description_en": "RNQL Developmental studies how actions can be identified from movement traces and state changes. Context is central: an apparently similar relation may produce different consequences depending on the starting point or preceding actions. The project contains two experimental branches. One recognises gestures in a synthetic world with 625 states; the other constructs a partial atlas in which a common reference point need not exist. Both examine when an additional description of state becomes necessary.\n\nRe-running the complete frozen version 0.9 experiment reproduces its entire result object, including 71 transitions, 142 endpoint states, and six cases without a common centre. This establishes reproducibility for that world and protocol. The construction nevertheless assumes a restricted model family: primitive periods are drawn from 3, 4, and 5, and the relation-splitting scheme is predefined.\n\nThe scientific question is whether adding context improves prediction of action outcomes and separates cases that otherwise appear identical. Transfer to measured data remains unverified. The accompanying sound recording is generated from the model, not an independent physiological measurement. Further work should introduce different periods and geometry, compare classical state models, and test unseen future trajectories. Such experiments would distinguish useful predictive memory from a representation that mainly recovers the assumptions built into its generator.",
+      "summary_en": "RNQL Developmental studies how actions can be identified from movement traces and state changes.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Krótki test obu rdzeni oraz świeży pełny witness 0.9: dokładna zgodność całego JSON z archiwum, 71/71 przejść i 6/6 centrów. Pełnego 0.8 nie powtarzano; sygnał mierzony pozostaje BLOCK.",
+        "report": "results/release_validation.json"
+      },
+      "path": "projects/rnql-developmental",
+      "file_count": 173,
+      "size_bytes": 7577587
+    },
+    {
+      "title": "RNQL - język pytań i kontrola znaczenia",
+      "summary": "Ograniczony język pytań oraz rozliczalny kontrakt między użyciem słowa, typem i wykonaniem.",
+      "category": "research_prototype",
+      "versions": [
+        "0.1",
+        "0.2.1",
+        "0.3"
+      ],
+      "strengths": [
+        "Wykonywalna składnia i typy",
+        "Realny archiwalny eksperyment UD",
+        "Jawna odmowa awansu bez świadectw"
+      ],
+      "limitations": [
+        "Zamknięty słownik, role UD podane",
+        "Brak ogólnej przewagi samej struktury",
+        "0/12 nowych aliasów przeszło wszystkie bramki",
+        "Prywatny korpus 10k celowo wyłączony"
+      ],
+      "next_step": "Nowe zdania z wieloznacznością i test poprawnego wykonania konkretnej rodziny pytań.",
+      "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1-iX4_oeLmc4dn6yPyrW1rDryOxq9HI6w/view",
+          "version": "0.3"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1M9C0yBMA6o4qMWzdPB0fLPJ68ijgOr_h/view",
+          "version": "0.2.1"
+        },
+        {
+          "url": "https://drive.google.com/file/d/10cgPsCysB02y-Ad1XQvOA-1lt6WpOEJL/view",
+          "version": "0.1"
+        }
+      ],
+      "claims": [
+        {
+          "statement": "Bramka 12 reguł odtwarza 0 PASS, 7 ROUTE, 5 BLOCK.",
+          "status": "WYNIK_NUMERYCZNY",
+          "evidence": "results/release_quick_check.json",
+          "limits": "Replay zamrożonych dowodów, bez nowego biegu pełnego korpusu."
+        },
+        {
+          "statement": "Numery pierwsze indeksują cechy histogramu.",
+          "status": "DEFINICJA",
+          "evidence": "source/v003/src/rnql_dependency_induction/factorization.py",
+          "limits": "Indeks nie jest naturalnym znaczeniem danej liczby."
+        }
+      ],
+      "id": "rnql-language",
+      "requirements": "requirements.txt",
+      "entrypoints": [
+        {
+          "name": "quick",
+          "command": [
+            "python",
+            "reproduce.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        },
+        {
+          "name": "public-polish-demo",
+          "command": [
+            "python",
+            "examples/native_public_demo.py"
+          ],
+          "cwd": ".",
+          "kind": "smoke",
+          "timeout_seconds": 180
+        }
+      ],
+      "verification": {
+        "date": "2026-12-08",
+        "status": "passed",
+        "details": "Ponownie wykonana bramka 12 kandydatów daje 0 PASS / 7 ROUTE / 5 BLOCK. Angielski przykład przechodzi round-trip i wykonanie. Publiczna demonstracja polska z sześcioma syntetycznymi zdaniami działa. W historycznym PUD sama struktura daje 200/3942 unikalnych top1, a sąsiedztwo 195/3942; na PDB struktura przegrywa 403/6463 do 452/6463. Zakres niewykonany ponownie: Wyniki pełnych korpusów UD 2.18 pochodzą z archiwum, nie z nowego biegu. Prywatny korpus nie jest częścią wydania.",
+        "report": "verification/release-2026-12-08/INDEX.json"
+      },
+      "title_en": "RNQL - typed questions and accountable interpretation",
+      "homepage": "https://www.agapelogos.pl",
+      "public_attribution": "Agape Logos",
+      "description_pl": "RNQL bada przejście od zdania do jawnie określonej operacji: co dane pytanie oznacza, jakiego kontekstu wymaga i kiedy można je poprawnie wykonać. Projekt łączy parser ograniczonego podjęzyka polskiego, opis gramatyki, typowanie operatorów i analizę profili użycia słów. Celem jest język, którego interpretację można prześledzić krok po kroku. Każda proponowana reguła znaczenia musi przejść kontrolę zgodności z zadaniem i dostępnym świadectwem wykonania, zanim zostanie uznana za obowiązującą.\n\nW aktualnej kontroli oceniono 12 kandydatów na nowe reguły lub aliasy. Żaden nie spełnił wszystkich warunków zatwierdzenia nowego znaczenia. Jednocześnie kontrolowany przykład potwierdził możliwość przejścia od zdania do reprezentacji, ponownego odtworzenia zdania i wykonania jawnie zdefiniowanej operacji. Publiczna demonstracja polska korzysta z sześciu syntetycznych zdań. Wyniki pokazują działanie określonego języka oraz jego mechanizmu kwalifikowania hipotez, przy zachowaniu widocznej granicy między przygotowaną interpretacją a nowo rozpoznanym znaczeniem.\n\nBadania profili gramatycznych korzystają z wcześniej oznaczonych ról składniowych i zamkniętego słownika. Kodowanie cech za pomocą liczb pierwszych służy ich odwracalnemu adresowaniu. Naukowy potencjał projektu dotyczy przejrzystego łączenia gramatyki, kontekstu i działania. Następnym krokiem jest jedna dobrze określona rodzina czynności, obejmująca wieloznaczność, nowe zdania i porównanie z mocną metodą leksykalną. RNQL może w ten sposób stać się narzędziem badania, kiedy uzasadnione jest wykonanie polecenia, a kiedy potrzebne jest doprecyzowanie.",
+      "description_en": "RNQL studies how a sentence can become an explicitly defined operation: what a question means, which context it requires, and when it can be executed. The project combines a parser for a restricted Polish sublanguage, a grammar specification, typed operators, and profiles of word usage. Its aim is an interpretation process that can be inspected step by step. A proposed meaning rule must satisfy checks against the task and available execution evidence before it is promoted.\n\nThe current gate evaluates 12 candidate rules or aliases. None satisfies every condition for promotion: seven receive ROUTE and five receive BLOCK. A controlled English example nevertheless passes parsing, rendering, parsing again, and execution of its explicit operator witness. The public Polish demonstration uses six synthetic sentences. These results establish functionality within the designed language while making the boundary between predefined interpretation and newly supported meaning visible.\n\nThe grammatical-profile experiments use annotated syntactic roles and a closed vocabulary. Prime-number encoding provides reversible feature addresses; it does not derive natural meaning from the primes. The research potential concerns transparent links between grammar, context, and action. The next step is a well-defined task family with ambiguity, previously unseen sentences, and a strong lexical baseline, measuring both correct execution and appropriate requests for clarification.",
+      "summary_en": "RNQL studies how a sentence can become an explicitly defined operation: what a question means, which context it requires, and when it can be executed.",
+      "description_status": "reviewed",
+      "license_spdx": "AGPL-3.0-or-later",
+      "scientific_assessment": {
+        "date": "2026-12-08",
+        "development_priority": "B",
+        "priority_is_not_a_proof_or_novelty_score": true,
+        "report": "SCIENTIFIC_VALUE_PL.md"
+      },
+      "previous_verification": {
+        "date": "2026-11-16",
+        "status": "passed",
+        "details": "Odtworzono zamrożoną bramkę 12 kandydatów (0 PASS / 7 ROUTE / 5 BLOCK), angielski round-trip z wykonaniem oraz polski przykład syntetyczny. Pełnego UD i prywatnego korpusu nie uruchamiano.",
+        "report": "results/release_validation.json"
+      },
+      "path": "projects/rnql-language",
+      "file_count": 173,
+      "size_bytes": 1172623
+    }
+  ]
+}

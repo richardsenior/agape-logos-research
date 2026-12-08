@@ -1,0 +1,142 @@
+{
+  "crystals": [
+    {
+      "claim_boundary": {
+        "all_eight_transverse_tensor_coefficients_at_generic_gauge": true,
+        "dimensional_regularization_continuum": false,
+        "direct_numerical_one_loop_integral": true,
+        "massive_photon_ir_regulated": true,
+        "pauli_villars_uv_regulated": true,
+        "two_loop_qed": false
+      },
+      "crystal_witness": "c18af8a9b5a58949dad09459230cd73c48a9988f73a9307d16fc463fc351910a",
+      "identity": "WARD_CONSISTENT_ONE_LOOP_FERMION_PHOTON_VERTEX",
+      "open_debt": [
+        "dimensional regularization cross-provider replication",
+        "continuum and regulator removal",
+        "natural physical layer holdout for zero-block assignment",
+        "operator meaning of the eighth Hodge memory beyond the seven directed transverse modes"
+      ],
+      "public_ports": {
+        "EXTERNAL_ZETA_READBACK_PORT": {
+          "canonical_layer_prediction_advantage": false,
+          "cumulative_redundancy": {
+            "cumulative_readback_improves_noise_robustness": true,
+            "improvement_factor_first_to_last": 8.750639295737999,
+            "median_errors_by_block_depth": [
+              0.002973779858313769,
+              0.0006614158992711413,
+              0.0005997296785604808,
+              0.00045596784740429,
+              0.0004497786919412804,
+              0.0004103286858704043,
+              0.00038150861464783287,
+              0.0003398357260322854
+            ],
+            "relative_noise": 0.001,
+            "trials": 256
+          },
+          "lossless_coordinate_frames": true
+        },
+        "FOUR_ANCHOR_TRACE_PORT": {
+          "diagonal_bed_rank_recovery": 8,
+          "hodge_residual_dimension": 8,
+          "transfer_rank": 7
+        },
+        "LONGITUDINAL_READBACK": {
+          "mom_Z1_equals_Z2": true,
+          "ward_residual": 2.8620910736067704e-16
+        },
+        "TRANSVERSE_EIGHT_TENSOR_PORT": {
+          "coefficients": [
+            {
+              "abs": 4.4980773847868726e-05,
+              "imag": 4.5416213857675e-20,
+              "real": -4.4980773847868726e-05
+            },
+            {
+              "abs": 8.31000759297564e-06,
+              "imag": 8.31000759297564e-06,
+              "real": -2.192915152037382e-19
+            },
+            {
+              "abs": 0.00024867892250230285,
+              "imag": 0.00024867892250230285,
+              "real": 9.732898518399336e-20
+            },
+            {
+              "abs": 5.897460005839909e-06,
+              "imag": -3.0050148181782146e-19,
+              "real": 5.897460005839909e-06
+            },
+            {
+              "abs": 1.7528244010491783e-05,
+              "imag": 5.070603030518134e-21,
+              "real": -1.7528244010491783e-05
+            },
+            {
+              "abs": 4.079743014936e-06,
+              "imag": 4.079743014936e-06,
+              "real": 1.0755580358190184e-19
+            },
+            {
+              "abs": 2.656889656800271e-05,
+              "imag": 1.6878277091441517e-19,
+              "real": 2.656889656800271e-05
+            },
+            {
+              "abs": 0.0003246179124624071,
+              "imag": -0.0003246179124624071,
+              "real": -2.271315261425225e-20
+            }
+          ],
+          "full_rank": 8
+        }
+      },
+      "schema": "RELATIONAL_QED_ONE_LOOP_TRANSVERSE_VERTEX_CRYSTAL_V0_6"
+    }
+  ],
+  "environment_witness": "f43e5ce38f1b56bb6d1c7af7d5cba68681a28d76fcfbf67656f207e39d0e8177",
+  "execution_plans": [
+    {
+      "admitted_inputs": [
+        "DIRAC_CHARGE_CRYSTAL",
+        "DYNAMIC_U1_FIELD"
+      ],
+      "environment_witness": "3a40617f5f5cf789b9fd093c89c10086433be6f156b4ab81ed5fd966b2b9b442",
+      "layer_id": "QED_FULL_ONE_LOOP_TRANSVERSE_VERTEX",
+      "plan_id": "3f0987b956c632d5356f5e54bdaed76fadda80a94c7fb44d28815e0055f30848",
+      "plan_type": "FULL_ONE_LOOP_TRANSVERSE_VERTEX_PLAN",
+      "required_terms": [
+        "DIRECT_VERTEX_INTEGRAL",
+        "SELF_ENERGY",
+        "WARD_TAKAHASHI",
+        "MOM_Z1_EQUALS_Z2",
+        "BALL_CHIU_LONGITUDINAL",
+        "EIGHT_TRANSVERSE_TENSORS",
+        "PV_AND_QUADRATURE_CONVERGENCE"
+      ]
+    },
+    {
+      "admitted_inputs": [
+        "TWELVE_CHANNEL_TRACE",
+        "EXTERNAL_ZERO_BLOCKS",
+        "MATCHED_CONTROLS"
+      ],
+      "environment_witness": "3a40617f5f5cf789b9fd093c89c10086433be6f156b4ab81ed5fd966b2b9b442",
+      "layer_id": "QED_EXTERNAL_ZETA_LAYER_HOLDOUT",
+      "plan_id": "453a58328fc28a0a0c0a9dedbd37cf2aa3d27f268e70c6ce51b50b2a8d2bfaa8",
+      "plan_type": "EXTERNAL_ZETA_LAYER_HOLDOUT_PLAN",
+      "required_terms": [
+        "EXTERNAL_ODLYZKO_ZERO_BLOCKS_37_84",
+        "MATCHED_CONTROL_FRAMES",
+        "FRAME_FREEZE_BEFORE_QED_TARGETS",
+        "ISOLATED_BLIND_PREDICTOR",
+        "NATIVE_HODGE_CONTROL",
+        "NO_REORDERING_AFTER_UNBLIND"
+      ]
+    }
+  ],
+  "schema": "RELATIONAL_CRYSTALLIZED_ENVIRONMENT_OMEGA_QED6",
+  "upstream_environment": "OMEGA_QED5"
+}

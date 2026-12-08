@@ -1,0 +1,6 @@
+item,level,source,claim_boundary,result
+formal opaque D4,EXHAUSTIVE,generated finite machine,evaluator validation only,exact accepted; near miss rejected
+EEG stream,MEASURED,UCI EEG Eye State copy inherited from v0.24A,unlabeled channel relations; chronological replay,BLIND_OPERATOR_TRANSFER_NOT_CERTIFIED
+protein torsions,MEASURED,11 archived PDB/mmCIF coordinate files,backbone geometry only; post-exploratory group replay,STABLE_TARGET_OPERATOR_MISMATCH
+water rotor,PROJECT_DERIVED,COHERENCE_ROTOR project output,"degeneracy challenge, not independent measurement",BLIND_OPERATOR_TRANSFER_NOT_CERTIFIED
+common physical mechanism,OPEN,cross-pillar frozen transfer,requires no-refit holdout pass,NOT_CERTIFIED

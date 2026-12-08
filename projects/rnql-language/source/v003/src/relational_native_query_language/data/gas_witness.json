@@ -1,0 +1,16 @@
+{
+  "schema": "rnql-gas-witness/v0.1",
+  "claim_scope": "EXACT_STANDARD_GENETIC_CODE_AND_NEUTRAL_FREE_AMINO_ACID_FORMULA_WITNESS",
+  "amino_acids": {
+    "G": {"name": "glycine", "formula": {"C": 2, "H": 5, "N": 1, "O": 2}, "synonymous_codons": 4},
+    "A": {"name": "alanine", "formula": {"C": 3, "H": 7, "N": 1, "O": 2}, "synonymous_codons": 4},
+    "S": {"name": "serine", "formula": {"C": 3, "H": 7, "N": 1, "O": 3}, "synonymous_codons": 6}
+  },
+  "condensation_rule": "subtract one H2O per peptide bond",
+  "expected": {
+    "sequence": "GAS",
+    "formula": "C8H15N3O5",
+    "peptide_bonds": 2,
+    "synonymous_dna_histories": 96
+  }
+}

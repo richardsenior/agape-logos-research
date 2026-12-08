@@ -1,0 +1,265 @@
+{
+  "actions": [
+    "KEEP",
+    "FLIP_B",
+    "FLIP_A",
+    "FLIP_AB"
+  ],
+  "adapter_id": "WATER_LOCAL_GLOBAL_ROTOR_QUADRANT_TARGET_v1",
+  "calibration": {
+    "center": [
+      1.682799830118098,
+      -0.367957864960725
+    ],
+    "rule": "median+mad",
+    "scale": [
+      1.1831361514029348,
+      0.3612729361040934
+    ]
+  },
+  "claims_boundary": "Project-derived rotor trajectory, not an independent physical measurement. Used as a degeneracy challenge only.",
+  "compile_split_receipt": {
+    "calibration_index_sha256": "f6d97e107cbd43da7a4e89daa0afca5b5edd265c7bba392ad7a0956d606dc1b7",
+    "calibration_rows": 1866,
+    "compile_phase_reads_only_calibration_values": true,
+    "development_declared": true,
+    "holdout_declared": true,
+    "mode": "groups"
+  },
+  "compiled_sha256": "9ca6909494032cd3c7b38d206ff7a474319057cd3547a5931a52e32dc4dca888",
+  "coordinate_columns": [
+    "amp_L",
+    "rho_L",
+    "theta_G",
+    "theta_L"
+  ],
+  "coordinate_names": [
+    "wrapped_local_global_phase_difference",
+    "log_local_amplitude_density_product"
+  ],
+  "coordinates": [
+    {
+      "arg": {
+        "args": [
+          {
+            "name": "theta_L",
+            "op": "column"
+          },
+          {
+            "name": "theta_G",
+            "op": "column"
+          }
+        ],
+        "op": "sub"
+      },
+      "op": "wrap_pi"
+    },
+    {
+      "arg": {
+        "args": [
+          {
+            "name": "amp_L",
+            "op": "column"
+          },
+          {
+            "name": "rho_L",
+            "op": "column"
+          }
+        ],
+        "op": "mul"
+      },
+      "op": "log"
+    }
+  ],
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "PROJECT_DERIVED",
+  "forbidden_columns": [
+    "energy",
+    "target_label"
+  ],
+  "kind": "relational_stream",
+  "pillar": "chemistry_water",
+  "ports": [
+    "Q00",
+    "Q01",
+    "Q10",
+    "Q11"
+  ],
+  "schema_version": "MRK-RIL-ADAPTER-COMPILED-1.0",
+  "sequence": {
+    "group_column": "R_OO_A",
+    "order_column": "beta_deg"
+  },
+  "skeleton": {
+    "actions": [
+      "KEEP",
+      "FLIP_B",
+      "FLIP_A",
+      "FLIP_AB"
+    ],
+    "evidence_boundary": "Schema identity only; not physical mechanism evidence.",
+    "initial_state": "Q00",
+    "origin": "compiler_induced_quadrant_xor_skeleton",
+    "outputs": {
+      "Q00": "Q00",
+      "Q01": "Q01",
+      "Q10": "Q10",
+      "Q11": "Q11"
+    },
+    "states": [
+      "Q00",
+      "Q01",
+      "Q10",
+      "Q11"
+    ],
+    "transitions": {
+      "FLIP_A": {
+        "Q00": "Q10",
+        "Q01": "Q11",
+        "Q10": "Q00",
+        "Q11": "Q01"
+      },
+      "FLIP_AB": {
+        "Q00": "Q11",
+        "Q01": "Q10",
+        "Q10": "Q01",
+        "Q11": "Q00"
+      },
+      "FLIP_B": {
+        "Q00": "Q01",
+        "Q01": "Q00",
+        "Q10": "Q11",
+        "Q11": "Q10"
+      },
+      "KEEP": {
+        "Q00": "Q00",
+        "Q01": "Q01",
+        "Q10": "Q10",
+        "Q11": "Q11"
+      }
+    }
+  },
+  "source": {
+    "loader": "csv",
+    "path": "data/water_rotor_state.csv",
+    "provenance_id": "COHERENCE_ROTOR_v1_PROJECT_OUTPUT",
+    "sha256": "cccc9580fae60f2d207453e4a5d0c3d372aa02964a2c88b475b7c6259bad942b"
+  },
+  "source_spec_sha256": "6c2236bbeac973882560bd6fdc9a46de856277c9e328e2b0fc15683c0f397996",
+  "split": {
+    "calibration": [
+      2.75,
+      2.755,
+      2.76,
+      2.765,
+      2.77,
+      2.775,
+      2.78,
+      2.785,
+      2.79,
+      2.795,
+      2.8,
+      2.805,
+      2.81,
+      2.815,
+      2.82,
+      2.825,
+      2.83,
+      2.835,
+      2.84,
+      2.845,
+      2.85,
+      2.855,
+      2.86,
+      2.865,
+      2.87,
+      2.875,
+      2.88,
+      2.885,
+      2.89,
+      2.895,
+      2.9,
+      2.905,
+      2.91,
+      2.915,
+      2.92,
+      2.925,
+      2.93,
+      2.935,
+      2.94,
+      2.945,
+      2.95,
+      2.955,
+      2.96,
+      2.965,
+      2.97,
+      2.975,
+      2.98,
+      2.985,
+      2.99,
+      2.995,
+      3.0,
+      3.005,
+      3.01,
+      3.015,
+      3.02,
+      3.025,
+      3.03,
+      3.035,
+      3.04,
+      3.045,
+      3.05
+    ],
+    "development": [
+      3.055,
+      3.06,
+      3.065,
+      3.07,
+      3.075,
+      3.08,
+      3.085,
+      3.09,
+      3.095,
+      3.1,
+      3.105,
+      3.11,
+      3.115,
+      3.12,
+      3.125,
+      3.13,
+      3.135,
+      3.14,
+      3.145,
+      3.15
+    ],
+    "group_column": "R_OO_A",
+    "holdout": [
+      3.155,
+      3.16,
+      3.165,
+      3.17,
+      3.175,
+      3.18,
+      3.185,
+      3.19,
+      3.195,
+      3.2,
+      3.205,
+      3.21,
+      3.215,
+      3.22,
+      3.225,
+      3.23,
+      3.235,
+      3.24,
+      3.245,
+      3.25
+    ],
+    "mode": "groups",
+    "split_status": "POST_EXPLORATORY_SEALED_R_OO_EXTRAPOLATION"
+  }
+}

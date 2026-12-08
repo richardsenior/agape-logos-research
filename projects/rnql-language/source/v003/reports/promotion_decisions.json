@@ -1,0 +1,2344 @@
+[
+  {
+    "frame_id": "PREDICATIVE_COMPARISON",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "inny::ADJ",
+          "candidate_present_in_all_required_splits": true,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": true,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "inny::ADJ",
+              "occurrences": 65,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 75082,
+                "numerator": 4721
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "podobny::ADJ",
+              "occurrences": 10,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 5190,
+                "numerator": 631
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "inny::ADJ",
+              "occurrences": 24,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 15743,
+                "numerator": 1156
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "podobny::ADJ",
+              "occurrences": 3,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 346,
+                "numerator": 35
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "inny::ADJ",
+              "occurrences": 65,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 770,
+                "numerator": 23
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "podobny::ADJ",
+              "occurrences": 10,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 165,
+                "numerator": 16
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "inny::ADJ",
+              "occurrences": 24,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 6105,
+                "numerator": 313
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "podobny::ADJ",
+              "occurrences": 3,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 165,
+                "numerator": 16
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "POSITIVE_BUT_NONUNIQUE_OR_INCOMPLETE_DEPENDENCY_EVIDENCE",
+        "status": "ROUTE"
+      },
+      {
+        "evidence": {
+          "operator_signature": "C0_NODE_STATE->C1_EDGE_RELATION",
+          "sense_signature": "PAIR_OF_NODE_STATES->COMPARISON_PREDICATE"
+        },
+        "lane": "T",
+        "reason": "LEXICAL_FRAME_DENOTES_A_RESULT_OR_PREDICATE_NOT_THE_OPERATOR",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "contract": "context may express non-identity, but adjective does not implement C0_NODE_STATE->C1_EDGE_RELATION",
+          "frame_id": "PREDICATIVE_COMPARISON"
+        },
+        "lane": "C",
+        "reason": "FRAME_NAMES_A_STATE_OR_MODIFIER_NOT_AN_OPERATION",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "antisymmetric": true,
+            "forward": 5,
+            "node_state": [
+              2,
+              7
+            ],
+            "reverse": -5
+          },
+          "law": "d(x)_edge = x_target - x_source and reversing orientation changes sign",
+          "operator_id": "DIFFERENCE",
+          "witness_id": "ff040f3a0f151b475f3ccd3644842ac4d4922eaddef9cf82fde6702cebbe85e8"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "inny::ADJ",
+    "operator_id": "DIFFERENCE",
+    "prime": 2,
+    "promoted": false,
+    "reason": "HARD_GROUNDING_LANE_BLOCKED",
+    "sense_id": "PL_DIFFERENCE_INNY_PREDICATIVE",
+    "status": "BLOCK",
+    "token_id": "11dfc1d0cc2fe492e4b76fdd6331debd2f9c877edfa1c1d0f6a9858215ee9a11"
+  },
+  {
+    "frame_id": "DISTINGUISH_STATES",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "odróżniać::VERB",
+          "candidate_present_in_all_required_splits": false,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": false,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "odróżniać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "łączyć::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "odróżniać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "łączyć::VERB",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 341,
+                "numerator": 52
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "odróżniać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "łączyć::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "odróżniać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "łączyć::VERB",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 81,
+                "numerator": 2
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "NO_POSITIVE_DEPENDENCY_OVERLAP",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "operator_signature": "C0_NODE_STATE->C1_EDGE_RELATION",
+          "sense_signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+        },
+        "lane": "T",
+        "reason": "EXACT_SIGNATURE_UNIFICATION",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "frame_id": "DISTINGUISH_STATES",
+          "negative": "an adjective merely classifies an entity as different",
+          "positive": "operator distinguishes a node field along oriented edges",
+          "scope": "LEXICAL_SENSE_RULE__NOT_GLOBAL_LEMMA_ALIAS"
+        },
+        "lane": "C",
+        "reason": "POSITIVE_FRAME_ACCEPTED_AND_POLYSEMOUS_CONTROL_REJECTED",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "antisymmetric": true,
+            "forward": 5,
+            "node_state": [
+              2,
+              7
+            ],
+            "reverse": -5
+          },
+          "law": "d(x)_edge = x_target - x_source and reversing orientation changes sign",
+          "operator_id": "DIFFERENCE",
+          "witness_id": "ff040f3a0f151b475f3ccd3644842ac4d4922eaddef9cf82fde6702cebbe85e8"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "odróżniać::VERB",
+    "operator_id": "DIFFERENCE",
+    "prime": 2,
+    "promoted": false,
+    "reason": "GROUNDING_INCOMPLETE_WITHOUT_HARD_CONTRADICTION",
+    "sense_id": "PL_DIFFERENCE_ODROZNIAC_ACTION",
+    "status": "ROUTE",
+    "token_id": "6d16b36ffc45c7d3cb0420e8e9bf3c18cb381f87e900896281915e5b950e55e7"
+  },
+  {
+    "frame_id": "MEDIATED_MODIFIER",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "pośredni::ADJ",
+          "candidate_present_in_all_required_splits": false,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": false,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "pośredni::ADJ",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "pośredni::ADJ",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 609,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "pośredni::ADJ",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "pośredni::ADJ",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 210,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "NO_POSITIVE_DEPENDENCY_OVERLAP",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "operator_signature": "C1_EDGE_RELATION->C0_NODE_STATE",
+          "sense_signature": "RELATION_DESCRIPTION->PROPERTY_PREDICATE"
+        },
+        "lane": "T",
+        "reason": "LEXICAL_FRAME_DENOTES_A_RESULT_OR_PREDICATE_NOT_THE_OPERATOR",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "contract": "modifier is not the typed return C1_EDGE_RELATION->C0_NODE_STATE",
+          "frame_id": "MEDIATED_MODIFIER"
+        },
+        "lane": "C",
+        "reason": "FRAME_NAMES_A_STATE_OR_MODIFIER_NOT_AN_OPERATION",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "edge_relation": 5,
+            "ledger_total": 0,
+            "node_return": [
+              -5,
+              5
+            ]
+          },
+          "law": "d_star returns an oriented edge relation to its incident nodes with zero total",
+          "operator_id": "MEDIATION",
+          "witness_id": "6310d218efc2ecaf7927de2e7950d9f9471c952d5aa90f0cfe75b53c703b91c2"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "pośredni::ADJ",
+    "operator_id": "MEDIATION",
+    "prime": 3,
+    "promoted": false,
+    "reason": "HARD_GROUNDING_LANE_BLOCKED",
+    "sense_id": "PL_MEDIATION_POSREDNI_MODIFIER",
+    "status": "BLOCK",
+    "token_id": "a50053e60ed1758463de8df3f33bfac9541370b7c9c1e246c7b7f29f83b545f3"
+  },
+  {
+    "frame_id": "MEDIATE_EDGE_FIELD",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "pośredniczyć::VERB",
+          "candidate_present_in_all_required_splits": false,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": false,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "pośredniczyć::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "pośredniczyć::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 609,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "pośredniczyć::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "pośredniczyć::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "bezpośredni::ADJ",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 210,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "NO_POSITIVE_DEPENDENCY_OVERLAP",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "operator_signature": "C1_EDGE_RELATION->C0_NODE_STATE",
+          "sense_signature": "C1_EDGE_RELATION->C0_NODE_STATE"
+        },
+        "lane": "T",
+        "reason": "EXACT_SIGNATURE_UNIFICATION",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "frame_id": "MEDIATE_EDGE_FIELD",
+          "negative": "intermediate is only a property modifier",
+          "positive": "mediator returns an edge relation to incident nodes",
+          "scope": "LEXICAL_SENSE_RULE__NOT_GLOBAL_LEMMA_ALIAS"
+        },
+        "lane": "C",
+        "reason": "POSITIVE_FRAME_ACCEPTED_AND_POLYSEMOUS_CONTROL_REJECTED",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "edge_relation": 5,
+            "ledger_total": 0,
+            "node_return": [
+              -5,
+              5
+            ]
+          },
+          "law": "d_star returns an oriented edge relation to its incident nodes with zero total",
+          "operator_id": "MEDIATION",
+          "witness_id": "6310d218efc2ecaf7927de2e7950d9f9471c952d5aa90f0cfe75b53c703b91c2"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "pośredniczyć::VERB",
+    "operator_id": "MEDIATION",
+    "prime": 3,
+    "promoted": false,
+    "reason": "GROUNDING_INCOMPLETE_WITHOUT_HARD_CONTRADICTION",
+    "sense_id": "PL_MEDIATION_POSREDNICZYC_ACTION",
+    "status": "ROUTE",
+    "token_id": "8cf5de8ad6e2d17637a523dc8a6c5c5341dc48eaaeb14de8503a8ed5cdd53a57"
+  },
+  {
+    "frame_id": "CONTEXTUAL_TOKEN_REFINEMENT",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "rozwijać::VERB",
+          "candidate_present_in_all_required_splits": false,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": true,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "rozwijać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "upraszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "spłaszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "rozwijać::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 53,
+                "numerator": 6
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "upraszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "spłaszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "rozwijać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "upraszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "spłaszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "rozwijać::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 54,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "upraszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "spłaszczać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "POSITIVE_BUT_NONUNIQUE_OR_INCOMPLETE_DEPENDENCY_EVIDENCE",
+        "status": "ROUTE"
+      },
+      {
+        "evidence": {
+          "operator_signature": "COARSE_TOKEN->REFINED_TOKEN",
+          "sense_signature": "COARSE_TOKEN->REFINED_TOKEN"
+        },
+        "lane": "T",
+        "reason": "EXACT_SIGNATURE_UNIFICATION",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "frame_id": "CONTEXTUAL_TOKEN_REFINEMENT",
+          "negative": "a city develops industry without token refinement",
+          "positive": "runtime refines a committed coarse token under context",
+          "scope": "LEXICAL_SENSE_RULE__NOT_GLOBAL_LEMMA_ALIAS"
+        },
+        "lane": "C",
+        "reason": "POSITIVE_FRAME_ACCEPTED_AND_POLYSEMOUS_CONTROL_REJECTED",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "coarse": "BECOME",
+            "context": "atom",
+            "folded": "BECOME",
+            "missing_context_blocked": true,
+            "refined": "PHOTOIONIZATION"
+          },
+          "law": "fold(refine(token, committed_context)) = token and absent detail is not invented",
+          "operator_id": "REFINE",
+          "witness_id": "1d77377a1d169dd2d70699189f6f5e9d4576e0d41c622c5b5156893894f8013e"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "rozwijać::VERB",
+    "operator_id": "REFINE",
+    "prime": 5,
+    "promoted": false,
+    "reason": "GROUNDING_INCOMPLETE_WITHOUT_HARD_CONTRADICTION",
+    "sense_id": "PL_REFINE_ROZWIJAC_TOKEN",
+    "status": "ROUTE",
+    "token_id": "48bc108b0a834dc0eab42d83a347bca8b68e161f75679d3a7f77a73ef6f1ed9f"
+  },
+  {
+    "frame_id": "ORDER_RESULT_NOUN",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "następstwo::NOUN",
+          "candidate_present_in_all_required_splits": false,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": true,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "następstwo::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 3212,
+                "numerator": 633
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "przypadek::NOUN",
+              "occurrences": 13,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 292,
+                "numerator": 99
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "chaos::NOUN",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "następstwo::NOUN",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "przypadek::NOUN",
+              "occurrences": 9,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 9052,
+                "numerator": 2183
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "chaos::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 292,
+                "numerator": 51
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "następstwo::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 159,
+                "numerator": 8
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "przypadek::NOUN",
+              "occurrences": 13,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 5406,
+                "numerator": 499
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "chaos::NOUN",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "następstwo::NOUN",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "przypadek::NOUN",
+              "occurrences": 9,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 53,
+                "numerator": 3
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "chaos::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "POSITIVE_BUT_NONUNIQUE_OR_INCOMPLETE_DEPENDENCY_EVIDENCE",
+        "status": "ROUTE"
+      },
+      {
+        "evidence": {
+          "operator_signature": "ITEM_STREAM->ORDERED_HISTORY",
+          "sense_signature": "ORDERED_HISTORY->ORDER_PREDICATE"
+        },
+        "lane": "T",
+        "reason": "LEXICAL_FRAME_DENOTES_A_RESULT_OR_PREDICATE_NOT_THE_OPERATOR",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "contract": "a noun naming succession is not the operation ITEM_STREAM->ORDERED_HISTORY",
+          "frame_id": "ORDER_RESULT_NOUN"
+        },
+        "lane": "C",
+        "reason": "FRAME_NAMES_A_STATE_OR_MODIFIER_NOT_AN_OPERATION",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "distinct_history": true,
+            "first": [
+              "G",
+              "A",
+              "S"
+            ],
+            "same_inventory": true,
+            "second": [
+              "A",
+              "G",
+              "S"
+            ]
+          },
+          "law": "ordered history is noncommutative even when its inventory is unchanged",
+          "operator_id": "ORDER",
+          "witness_id": "87675ae7f8940d40f1b6eb1866465a98f7e4c383c413da6e27647636112e4629"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "następstwo::NOUN",
+    "operator_id": "ORDER",
+    "prime": 7,
+    "promoted": false,
+    "reason": "HARD_GROUNDING_LANE_BLOCKED",
+    "sense_id": "PL_ORDER_NASTEPSTWO_STATE",
+    "status": "BLOCK",
+    "token_id": "c976b1598f8c995dfccb9f386eae2a70583a294b76d64b7fba86e6b947240148"
+  },
+  {
+    "frame_id": "ORDER_ITEM_STREAM",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "uporządkować::VERB",
+          "candidate_present_in_all_required_splits": false,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": false,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "uporządkować::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "mieszać::VERB",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 146,
+                "numerator": 9
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "uporządkować::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "mieszać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "uporządkować::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "mieszać::VERB",
+              "occurrences": 2,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 159,
+                "numerator": 13
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "uporządkować::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "mieszać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "NO_POSITIVE_DEPENDENCY_OVERLAP",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "operator_signature": "ITEM_STREAM->ORDERED_HISTORY",
+          "sense_signature": "ITEM_STREAM->ORDERED_HISTORY"
+        },
+        "lane": "T",
+        "reason": "EXACT_SIGNATURE_UNIFICATION",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "frame_id": "ORDER_ITEM_STREAM",
+          "negative": "a noun names an already ordered result",
+          "positive": "runtime orders an item stream into history",
+          "scope": "LEXICAL_SENSE_RULE__NOT_GLOBAL_LEMMA_ALIAS"
+        },
+        "lane": "C",
+        "reason": "POSITIVE_FRAME_ACCEPTED_AND_POLYSEMOUS_CONTROL_REJECTED",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "distinct_history": true,
+            "first": [
+              "G",
+              "A",
+              "S"
+            ],
+            "same_inventory": true,
+            "second": [
+              "A",
+              "G",
+              "S"
+            ]
+          },
+          "law": "ordered history is noncommutative even when its inventory is unchanged",
+          "operator_id": "ORDER",
+          "witness_id": "87675ae7f8940d40f1b6eb1866465a98f7e4c383c413da6e27647636112e4629"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "uporządkować::VERB",
+    "operator_id": "ORDER",
+    "prime": 7,
+    "promoted": false,
+    "reason": "GROUNDING_INCOMPLETE_WITHOUT_HARD_CONTRADICTION",
+    "sense_id": "PL_ORDER_UPORZADKOWAC_ACTION",
+    "status": "ROUTE",
+    "token_id": "bb06e7d35921acb92f76bed212b9f9afa5bfee00720f27209cf8330807823065"
+  },
+  {
+    "frame_id": "INSTRUMENTAL_MEASUREMENT",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "mierzyć::VERB",
+          "candidate_present_in_all_required_splits": true,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": true,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "mierzyć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 1113,
+                "numerator": 337
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "wiedzieć::VERB",
+              "occurrences": 46,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 69801,
+                "numerator": 23422
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "myśleć::VERB",
+              "occurrences": 17,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 20511,
+                "numerator": 6007
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "mierzyć::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 477,
+                "numerator": 121
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "wiedzieć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 7632,
+                "numerator": 2149
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "myśleć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 477,
+                "numerator": 140
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "mierzyć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 990,
+                "numerator": 73
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "wiedzieć::VERB",
+              "occurrences": 46,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 11220,
+                "numerator": 3107
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "myśleć::VERB",
+              "occurrences": 17,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 704,
+                "numerator": 211
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "mierzyć::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 220,
+                "numerator": 61
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "wiedzieć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1155,
+                "numerator": 278
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "myśleć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 220,
+                "numerator": 63
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "POSITIVE_BUT_NONUNIQUE_OR_INCOMPLETE_DEPENDENCY_EVIDENCE",
+        "status": "ROUTE"
+      },
+      {
+        "evidence": {
+          "operator_signature": "SYSTEM_STATE->READBACK",
+          "sense_signature": "SYSTEM_STATE->READBACK"
+        },
+        "lane": "T",
+        "reason": "EXACT_SIGNATURE_UNIFICATION",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "frame_id": "INSTRUMENTAL_MEASUREMENT",
+          "negative": "a rod measures two metres and denotes extent",
+          "positive": "observer measures system state through an instrument",
+          "scope": "LEXICAL_SENSE_RULE__NOT_GLOBAL_LEMMA_ALIAS"
+        },
+        "lane": "C",
+        "reason": "POSITIVE_FRAME_ACCEPTED_AND_POLYSEMOUS_CONTROL_REJECTED",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "mismatch_blocked": true,
+            "mismatched_observer": {
+              "convention": "CENTROID_WITHOUT_HFS_BRIDGE",
+              "quantity": "FINE_STRUCTURE_CENTROID",
+              "unit": "Hz"
+            },
+            "observer": {
+              "convention": "COMMON_F1_REGISTER",
+              "quantity": "6P_F1_SPLITTING",
+              "unit": "Hz"
+            },
+            "readback": 405164610,
+            "system_frequency_hz": 405164610
+          },
+          "law": "readback is typed by observer quantity and convention; a mismatched observer is blocked",
+          "operator_id": "OBSERVE",
+          "witness_id": "f8d0509050d0064fa454325717f848d123a04193c33ebca8d6fa0db00dbdfc3c"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "mierzyć::VERB",
+    "operator_id": "OBSERVE",
+    "prime": 11,
+    "promoted": false,
+    "reason": "GROUNDING_INCOMPLETE_WITHOUT_HARD_CONTRADICTION",
+    "sense_id": "PL_OBSERVE_MIERZYC_INSTRUMENT",
+    "status": "ROUTE",
+    "token_id": "7e2fb800e71d64cfc0dd0e49bbc2ef2ce9212136f8a3240bc1a434917e8e9e22"
+  },
+  {
+    "frame_id": "PERCEPTUAL_READBACK",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "widzieć::VERB",
+          "candidate_present_in_all_required_splits": true,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": true
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": true
+            }
+          },
+          "positive_overlap": true,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "widzieć::VERB",
+              "occurrences": 17,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 8162,
+                "numerator": 3645
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "wiedzieć::VERB",
+              "occurrences": 46,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 69801,
+                "numerator": 23422
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "myśleć::VERB",
+              "occurrences": 17,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 20511,
+                "numerator": 6007
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "widzieć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 3816,
+                "numerator": 1181
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "wiedzieć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 7632,
+                "numerator": 2149
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "myśleć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 477,
+                "numerator": 140
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "widzieć::VERB",
+              "occurrences": 17,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 330,
+                "numerator": 67
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "wiedzieć::VERB",
+              "occurrences": 46,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 11220,
+                "numerator": 3107
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "myśleć::VERB",
+              "occurrences": 17,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 704,
+                "numerator": 211
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "widzieć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 1980,
+                "numerator": 503
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "wiedzieć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1155,
+                "numerator": 278
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "myśleć::VERB",
+              "occurrences": 4,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 220,
+                "numerator": 63
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "POSITIVE_BUT_NONUNIQUE_OR_INCOMPLETE_DEPENDENCY_EVIDENCE",
+        "status": "ROUTE"
+      },
+      {
+        "evidence": {
+          "operator_signature": "SYSTEM_STATE->READBACK",
+          "sense_signature": "SYSTEM_STATE->READBACK"
+        },
+        "lane": "T",
+        "reason": "EXACT_SIGNATURE_UNIFICATION",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "frame_id": "PERCEPTUAL_READBACK",
+          "negative": "I see that the theorem is true expresses understanding",
+          "positive": "observer sees a system through a sensory channel",
+          "scope": "LEXICAL_SENSE_RULE__NOT_GLOBAL_LEMMA_ALIAS"
+        },
+        "lane": "C",
+        "reason": "POSITIVE_FRAME_ACCEPTED_AND_POLYSEMOUS_CONTROL_REJECTED",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "mismatch_blocked": true,
+            "mismatched_observer": {
+              "convention": "CENTROID_WITHOUT_HFS_BRIDGE",
+              "quantity": "FINE_STRUCTURE_CENTROID",
+              "unit": "Hz"
+            },
+            "observer": {
+              "convention": "COMMON_F1_REGISTER",
+              "quantity": "6P_F1_SPLITTING",
+              "unit": "Hz"
+            },
+            "readback": 405164610,
+            "system_frequency_hz": 405164610
+          },
+          "law": "readback is typed by observer quantity and convention; a mismatched observer is blocked",
+          "operator_id": "OBSERVE",
+          "witness_id": "f8d0509050d0064fa454325717f848d123a04193c33ebca8d6fa0db00dbdfc3c"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "widzieć::VERB",
+    "operator_id": "OBSERVE",
+    "prime": 11,
+    "promoted": false,
+    "reason": "GROUNDING_INCOMPLETE_WITHOUT_HARD_CONTRADICTION",
+    "sense_id": "PL_OBSERVE_WIDZIEC_PERCEPTUAL",
+    "status": "ROUTE",
+    "token_id": "1c48a05991d35f6f440bf77f36a72162e1623c820a6a20f0def300ee765f13c3"
+  },
+  {
+    "frame_id": "MEMORY_CONTENT_NOUN",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "wspomnienie::NOUN",
+          "candidate_present_in_all_required_splits": true,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": true,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": true,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "wspomnienie::NOUN",
+              "occurrences": 4,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 346,
+                "numerator": 27
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "brak::NOUN",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 173,
+                "numerator": 16
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "zapomnienie::NOUN",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "wspomnienie::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 346,
+                "numerator": 17
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "brak::NOUN",
+              "occurrences": 6,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 173,
+                "numerator": 11
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "zapomnienie::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 346,
+                "numerator": 15
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "wspomnienie::NOUN",
+              "occurrences": 4,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 308,
+                "numerator": 3
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "brak::NOUN",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "zapomnienie::NOUN",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "wspomnienie::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 308,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "brak::NOUN",
+              "occurrences": 6,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 154,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "zapomnienie::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "POSITIVE_BUT_NONUNIQUE_OR_INCOMPLETE_DEPENDENCY_EVIDENCE",
+        "status": "ROUTE"
+      },
+      {
+        "evidence": {
+          "operator_signature": "EXPERIENCE->MEMORY_STATE",
+          "sense_signature": "MEMORY_STATE->MEMORY_CONTENT"
+        },
+        "lane": "T",
+        "reason": "LEXICAL_FRAME_DENOTES_A_RESULT_OR_PREDICATE_NOT_THE_OPERATOR",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "contract": "memory content is not the append operation EXPERIENCE->MEMORY_STATE",
+          "frame_id": "MEMORY_CONTENT_NOUN"
+        },
+        "lane": "C",
+        "reason": "FRAME_NAMES_A_STATE_OR_MODIFIER_NOT_AN_OPERATION",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "deterministic_replay": true,
+            "first": "c11d85365c6b82c591c69d89f05077e6e4d89f32ae8ef05726dd1a9112fe5326",
+            "prefix_retained": true,
+            "root": "0000000000000000000000000000000000000000000000000000000000000000",
+            "second": "3cb051ca2ed2028ed10d07d68f964041d2a664257d5fde3073fad3b56e90e76f"
+          },
+          "law": "append-only imprint retains causal prefix and replays deterministically",
+          "operator_id": "MEMORY_APPEND",
+          "witness_id": "86e9686d0ec233202cc041fb5d39dcdd947db1c0abe77a9db05abbe1681ba820"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "wspomnienie::NOUN",
+    "operator_id": "MEMORY_APPEND",
+    "prime": 13,
+    "promoted": false,
+    "reason": "HARD_GROUNDING_LANE_BLOCKED",
+    "sense_id": "PL_MEMORY_WSPOMNIENIE_STATE",
+    "status": "BLOCK",
+    "token_id": "2a65e38221a28636921cceeb721e8987f6aff6812afdb42d1832087b9365ef17"
+  },
+  {
+    "frame_id": "IMPRINT_RESULT_NOUN",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "ślad::NOUN",
+          "candidate_present_in_all_required_splits": true,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": true,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "ślad::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 692,
+                "numerator": 31
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "brak::NOUN",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 173,
+                "numerator": 16
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "ślad::NOUN",
+              "occurrences": 2,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 173,
+                "numerator": 10
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "brak::NOUN",
+              "occurrences": 6,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 173,
+                "numerator": 11
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "ślad::NOUN",
+              "occurrences": 1,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "brak::NOUN",
+              "occurrences": 8,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "ślad::NOUN",
+              "occurrences": 2,
+              "present": true,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "brak::NOUN",
+              "occurrences": 6,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 154,
+                "numerator": 1
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "POSITIVE_BUT_NONUNIQUE_OR_INCOMPLETE_DEPENDENCY_EVIDENCE",
+        "status": "ROUTE"
+      },
+      {
+        "evidence": {
+          "operator_signature": "EXPERIENCE->MEMORY_STATE",
+          "sense_signature": "MEMORY_STATE->IMPRINT"
+        },
+        "lane": "T",
+        "reason": "LEXICAL_FRAME_DENOTES_A_RESULT_OR_PREDICATE_NOT_THE_OPERATOR",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "contract": "an imprint result is not the append operation",
+          "frame_id": "IMPRINT_RESULT_NOUN"
+        },
+        "lane": "C",
+        "reason": "FRAME_NAMES_A_STATE_OR_MODIFIER_NOT_AN_OPERATION",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "deterministic_replay": true,
+            "first": "c11d85365c6b82c591c69d89f05077e6e4d89f32ae8ef05726dd1a9112fe5326",
+            "prefix_retained": true,
+            "root": "0000000000000000000000000000000000000000000000000000000000000000",
+            "second": "3cb051ca2ed2028ed10d07d68f964041d2a664257d5fde3073fad3b56e90e76f"
+          },
+          "law": "append-only imprint retains causal prefix and replays deterministically",
+          "operator_id": "MEMORY_APPEND",
+          "witness_id": "86e9686d0ec233202cc041fb5d39dcdd947db1c0abe77a9db05abbe1681ba820"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "ślad::NOUN",
+    "operator_id": "MEMORY_APPEND",
+    "prime": 13,
+    "promoted": false,
+    "reason": "HARD_GROUNDING_LANE_BLOCKED",
+    "sense_id": "PL_MEMORY_SLAD_STATE",
+    "status": "BLOCK",
+    "token_id": "79fd762388d313e65edac7ccdab741063e7a5b19287b57942e405580340cee8e"
+  },
+  {
+    "frame_id": "APPEND_EXPERIENCE_TO_MEMORY",
+    "lanes": [
+      {
+        "evidence": {
+          "candidate": "zapisywać::VERB",
+          "candidate_present_in_all_required_splits": false,
+          "dominance": {
+            "pdb_test": {
+              "lexical_roles": false,
+              "structural": false
+            },
+            "pud_holdout": {
+              "lexical_roles": false,
+              "structural": false
+            }
+          },
+          "positive_overlap": false,
+          "scores": [
+            {
+              "channel": "structural",
+              "key": "zapisywać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "usuwać::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 692,
+                "numerator": 79
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "zapominać::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 346,
+                "numerator": 45
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "structural",
+              "key": "zapisywać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "usuwać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "structural",
+              "key": "zapominać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "zapisywać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "usuwać::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 308,
+                "numerator": 1
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "zapominać::VERB",
+              "occurrences": 1,
+              "present": true,
+              "role": "contrast",
+              "score": {
+                "denominator": 154,
+                "numerator": 3
+              },
+              "split": "pdb_test"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "zapisywać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "candidate",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "usuwać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            },
+            {
+              "channel": "lexical_roles",
+              "key": "zapominać::VERB",
+              "occurrences": 0,
+              "present": false,
+              "role": "contrast",
+              "score": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "split": "pud_holdout"
+            }
+          ],
+          "source_evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223"
+        },
+        "lane": "D",
+        "reason": "NO_POSITIVE_DEPENDENCY_OVERLAP",
+        "status": "BLOCK"
+      },
+      {
+        "evidence": {
+          "operator_signature": "EXPERIENCE->MEMORY_STATE",
+          "sense_signature": "EXPERIENCE->MEMORY_STATE"
+        },
+        "lane": "T",
+        "reason": "EXACT_SIGNATURE_UNIFICATION",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "frame_id": "APPEND_EXPERIENCE_TO_MEMORY",
+          "negative": "memory content is present without an append event",
+          "positive": "observer records an experience into append-only memory",
+          "scope": "LEXICAL_SENSE_RULE__NOT_GLOBAL_LEMMA_ALIAS"
+        },
+        "lane": "C",
+        "reason": "POSITIVE_FRAME_ACCEPTED_AND_POLYSEMOUS_CONTROL_REJECTED",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "evidence": {
+            "deterministic_replay": true,
+            "first": "c11d85365c6b82c591c69d89f05077e6e4d89f32ae8ef05726dd1a9112fe5326",
+            "prefix_retained": true,
+            "root": "0000000000000000000000000000000000000000000000000000000000000000",
+            "second": "3cb051ca2ed2028ed10d07d68f964041d2a664257d5fde3073fad3b56e90e76f"
+          },
+          "law": "append-only imprint retains causal prefix and replays deterministically",
+          "operator_id": "MEMORY_APPEND",
+          "witness_id": "86e9686d0ec233202cc041fb5d39dcdd947db1c0abe77a9db05abbe1681ba820"
+        },
+        "lane": "W",
+        "reason": "EXACT_OPERATIONAL_WITNESS_CLOSED",
+        "status": "PASS"
+      }
+    ],
+    "lexical_key": "zapisywać::VERB",
+    "operator_id": "MEMORY_APPEND",
+    "prime": 13,
+    "promoted": false,
+    "reason": "GROUNDING_INCOMPLETE_WITHOUT_HARD_CONTRADICTION",
+    "sense_id": "PL_MEMORY_ZAPISYWAC_ACTION",
+    "status": "ROUTE",
+    "token_id": "6ed84eccc84004304797036e1c12dfe9ef8287f4187cbd2c7553b79a87f10460"
+  }
+]

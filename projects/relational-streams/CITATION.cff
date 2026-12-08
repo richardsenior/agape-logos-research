@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: Cite the release and the original data sources listed in THIRD_PARTY_NOTICES.md;
+  state the supported scope.
+type: software
+title: Relational streams - recovering structure from events
+authors:
+- name: Agape Logos
+  website: https://www.agapelogos.pl
+version: 2026.12.08
+date-released: '2026-12-08'
+url: https://www.agapelogos.pl
+license: AGPL-3.0-or-later
+abstract: How much of a system's structure can be recovered from sequences of observations?
+  This project analyses sessions of events to reconstruct a transition graph, a specified
+  discrete geometry, and stable loops.
+keywords:
+- memory
+- hysteresis
+- relational models
+- reproducibility
+- local-global reconstruction

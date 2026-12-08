@@ -1,0 +1,38 @@
+{
+  "schema": "RELATIONAL_QED_V0_6_RUNTIME_CONFIG",
+  "primary_kinematics": {
+    "incoming": [0.21, -0.33, 0.47, 0.59],
+    "outgoing": [-0.44, 0.38, 0.17, 0.92],
+    "mass": 1.0
+  },
+  "primary_regulator": {
+    "photon_mass": 0.15,
+    "pauli_villars_mass": 30.0,
+    "gauge_xi": 0.25
+  },
+  "primary_quadrature": {
+    "radial": 22,
+    "chi": 12,
+    "theta": 9,
+    "phi": 16,
+    "radial_scale": 1.0
+  },
+  "holdout": {
+    "track_count": 8,
+    "layer_count": 8,
+    "training_layers": 5,
+    "scale_min": 0.62,
+    "scale_max": 1.62,
+    "seed": 20260728,
+    "quadrature": [10, 6, 5, 8]
+  },
+  "gates": {
+    "ward_residual_max": 1e-8,
+    "transverse_residual_max": 1e-7,
+    "tensor_reconstruction_relative_max": 5e-5,
+    "full_transverse_rank": 8,
+    "directed_transfer_rank": 7,
+    "mom_ward_residual_max": 1e-7,
+    "zeta_advantage_required": false
+  }
+}

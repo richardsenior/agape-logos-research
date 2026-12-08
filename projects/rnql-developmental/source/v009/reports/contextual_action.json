@@ -1,0 +1,34 @@
+{
+  "interpretation": "one local motor relation has one visible curvature word but two state-dependent world effects",
+  "parent_action_id": "ACT_A573A1A902BB",
+  "rules": [
+    {
+      "accepted_levels": [
+        0,
+        1
+      ],
+      "coordinate_axis": 2,
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "variant_id": "ACT_A573A1A902BB_RETURN_3"
+    },
+    {
+      "accepted_levels": [
+        2,
+        3,
+        4
+      ],
+      "coordinate_axis": 2,
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "variant_id": "ACT_A573A1A902BB_RETURN_12"
+    }
+  ],
+  "status": "PASS"
+}

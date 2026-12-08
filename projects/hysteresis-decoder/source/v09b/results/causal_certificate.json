@@ -1,0 +1,43 @@
+{
+  "gates": {
+    "H09B_01_MEDIAN_3S_NRMSE": true,
+    "H09B_02_P90_3S_NRMSE": true,
+    "H09B_03_LOOP_ENERGY": true,
+    "H09B_04_SOFT_PORT_IMPRINT": true,
+    "H09B_05_TRAJECTORY_DNA": true,
+    "H09B_06_HISTORY_CAUSALITY": true,
+    "H09B_07_FINITE_FREE_RUN": true,
+    "H09B_08_UNCERTAINTY_COVERAGE": true,
+    "H09B_09_MULTI_TRAJECTORY_HORIZON": true
+  },
+  "metrics": {
+    "finite_prediction_fraction": 1.0,
+    "history_improvement_fraction": 0.48356019198388217,
+    "median_energy_relative_error": 0.160496052696955,
+    "median_frozen_state_nrmse_3s": 0.09742043709930986,
+    "median_no_history_nrmse_3s": 0.9563089258283649,
+    "median_no_trajectory_dna_nrmse_3s": 0.050491035357984604,
+    "median_nrmse_3s": 0.05031179183241387,
+    "median_port_cosine": 0.988584818519626,
+    "median_shuffled_history_nrmse_3s": 0.15272862056781872,
+    "median_trajectory_count": 3.0,
+    "median_trajectory_dna_edit": 0.0,
+    "median_uncertainty_2sigma_coverage": 0.9717607973421927,
+    "p90_nrmse_3s": 0.08126984005959866,
+    "request_count": 60,
+    "trajectory_dna_improvement_fraction": 0.0035500069329117037
+  },
+  "required_pass": true,
+  "schema": "rnql-hysteretic-causal-certificate/v0.9B",
+  "thresholds": {
+    "finite_prediction_fraction": 1.0,
+    "history_improvement_fraction": 0.25,
+    "median_energy_relative_error": 0.22,
+    "median_nrmse_3s": 0.18,
+    "median_port_cosine": 0.93,
+    "median_trajectory_dna_edit": 0.25,
+    "p90_nrmse_3s": 0.34,
+    "uncertainty_coverage_2sigma": 0.8
+  },
+  "trajectory_dna_ablation_note": "reported diagnostically; not a required gate in this representation-correction release"
+}

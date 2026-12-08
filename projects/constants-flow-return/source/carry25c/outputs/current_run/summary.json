@@ -1,0 +1,26 @@
+{
+  "gate_name": "MRK_RAW_RELATIONAL_CARRY_MULTIPLICITY_SELECTION_AND_PREDICTIVE_RANK_LIFT_BIRTH_v0_25C",
+  "protocol_sha256": "32f58bb378227729be8ce601c32cba816169e3fa17e0ffbf10ff9537af778a15",
+  "structural_pass": true,
+  "statuses": [
+    "PASS_ENDOGENOUS_PREDICTIVE_CARRY_RANK",
+    "PASS_K_GREATER_THAN_ONE_ADMISSIBLE",
+    "PASS_GOLDEN_AS_RANK_ONE_BRANCH",
+    "PASS_COLLAPSED_K_REQUIRES_SUBLATTICE_OR_TAG",
+    "PASS_FLOW_RETURN_CLOCK_COUPLING",
+    "NO_UNIVERSAL_K_SELECTED",
+    "K_DEPENDS_ON_PERSPECTIVE_HORIZON_AND_RELATIONAL_FUTURE",
+    "CONDITIONAL_ON_EXACT_FINITE_DIMENSIONAL_FUTURE_WITNESS",
+    "NO_PHYSICAL_CLAIM"
+  ],
+  "selected_ranks": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "purity_violations": 0,
+  "failed_checks": [],
+  "failed_controls": []
+}

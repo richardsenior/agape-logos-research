@@ -1,0 +1,73 @@
+{
+  "id": "hysteresis-decoder",
+  "title": "Hysteretic Law Decoder — przewidywanie układów z pamięcią",
+  "summary": "Przyczynowa prognoza odpowiedzi układu z histerezą, warunkowa na znanym przyszłym wymuszeniu.",
+  "category": "research_prototype",
+  "versions": [
+    "0.9B"
+  ],
+  "strengths": [
+    "Odtworzono 60 prognoz syntetycznych; pełny model nadal wygrywa po korekcie słabego baseline.",
+    "Jawna separacja dyskretnej trasy od ciągłego stanu i wag."
+  ],
+  "limitations": [
+    "Uczenie osobno na każdym z pięciu światów; nie transfer zero-shot.",
+    "Źródłowy baseline bez historii pomija wyraz wolny. Audyt go koryguje bez zmiany wag.",
+    "Wpływ samego DNA jest mały: około 0,35% względem ablacji."
+  ],
+  "next_step": "Zamrożony test na nowym wymuszeniu i obiekcie, z poprawnym baseline i takim samym budżetem danych.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponownie nauczono pięć modeli i odtworzono 60 prognoz, z zerową różnicą względem zapisanych predykcji. Mediana NRMSE: pełny model 0,05031; wariant bez historii po korekcie wyrazu wolnego 0,08164; pierwotny błędny wariant 0,95631. Pełny model wygrywa 52/60. Historyczna ablacja DNA ma medianę około 0,05049, czyli jego własny wkład to około 0,35% poprawy względnej mediany. Zakres niewykonany ponownie: Szczegółowe ablacją rozdzielone wyniki DNA oraz inne historyczne kampanie pozostają w źródłach. Obecne uruchomienie nie dodaje nowej domeny ani pomiarów.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1Yytem41uMDNHrN7E6EvaN9KqLkHyYJvV/view",
+      "version": "v09b"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Pełny model wygrywa 52/60 prognoz z baseline bez historii po korekcie wyrazu wolnego.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "verification/audit_direct_intercept.json",
+      "limits": "Pięć syntetycznych światów uczonych osobno; przyszłe wymuszenie znane."
+    }
+  ],
+  "title_en": "Hysteretic Law Decoder - predicting systems with memory",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Hysteretic Law Decoder bada układy, których odpowiedź zależy od aktualnego wejścia oraz przebytej drogi. Przy tej samej wartości wymuszenia mogą one zachowywać się inaczej, ponieważ zachowują ślad wcześniejszych zmian. Celem projektu jest wykorzystanie tej historii do prognozowania dalszego przebiegu. Model rozdziela dyskretną trasę zmian, ciągły stan oraz wyuczone wagi. Poszczególne składniki można niezależnie wyłączać, aby sprawdzić ich rzeczywisty udział w trafności przewidywań.\n\nBadania objęły pięć syntetycznych światów, z osobnym uczeniem dla każdego z nich i łącznie 60 prognozami. Powtórny audyt odtworzył wyniki oraz poprawił porównanie z wariantem pozbawionym historii. Po tej korekcie pełny model nadal uzyskiwał lepszy wynik w 52 przypadkach, choć jego przewaga była mniejsza niż w pierwotnym porównaniu. Eksperymenty pokazują użyteczność pamięci w tej klasie zadań i pozwalają oddzielić wpływ całego modelu od wkładu poszczególnych mechanizmów.\n\nPrognozy zakładają znajomość przyszłego wymuszenia: model przewiduje odpowiedź układu na zadane działanie. Obecne wyniki dotyczą danych sztucznych oraz obiektów, na których model wcześniej się uczył. Projekt jest prototypem identyfikacji dynamiki, z możliwym kierunkiem zastosowań w analizie sygnałów i sterowaniu. Następny etap to test według wcześniej ustalonej procedury na nowym obiekcie pomiarowym oraz nowych wymuszeniach. Porównanie z silnymi metodami odniesienia przy jednakowym budżecie danych pozwoli określić, kiedy dodatkowa reprezentacja historii przynosi praktyczną korzyść.",
+  "description_en": "Hysteretic Law Decoder studies systems whose response depends on both the current input and the path taken to reach it. The same forcing value can produce different outputs because earlier changes leave a memory. The project uses that history to predict subsequent behavior. Its model separates a discrete trajectory, a continuous state and learned weights. Components can be disabled independently to measure their contribution to prediction quality.\n\nExperiments cover five synthetic worlds, trained separately, with 60 forecasts in total. Reproduction checks also repair a comparison model that originally omitted an intercept. After this correction, the full model still performs better in 52 cases, although the advantage is much smaller than the original comparison suggested. These controls distinguish the benefit of the complete representation from the effect of individual mechanisms.\n\nForecasts assume that future forcing is known: the task is to predict the response to a specified input. Current evidence concerns artificial data and worlds on which the model has already been trained. The project is a prototype for identifying dynamics, with possible applications in signal analysis and control. Its next step is a frozen evaluation on a new measured system and new forcing patterns. Strong reference methods with the same data and tuning budgets are needed to determine when the additional memory representation provides a practical advantage.",
+  "summary_en": "Hysteretic Law Decoder studies systems whose response depends on both the current input and the path taken to reach it.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "A",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Ponowne uczenie na pięciu syntetycznych treningach i 60 prognoz. Poprawka baseline jest jawna; nie zmienia źródłowego modelu full.",
+    "report": "verification/latest.json"
+  }
+}

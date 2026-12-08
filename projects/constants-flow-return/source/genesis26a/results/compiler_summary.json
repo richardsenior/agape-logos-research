@@ -1,0 +1,128 @@
+{
+  "genesis_3plus1": {
+    "identity": 1,
+    "flow_invariant_e_compound": 2.718279110260366,
+    "flow_invariant_e_series": 2.7182818284590455,
+    "closure_half_turn": 3.141592653589794,
+    "closure_period": 6.283185307179588,
+    "closure_wallis_witness": 3.1415926531972147,
+    "projective_memory": 1.618033988749895,
+    "projective_ratio_witness": 1.618033988749894,
+    "orientation_generator": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "projective_memory_generator": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "projective_equivalence_class_size": 2,
+    "genesis_certificate": {
+      "external_return_error": 0.0,
+      "distinct_internal_states": 4,
+      "winding_nonzero": true,
+      "passes": true
+    }
+  },
+  "compiled_cell": {
+    "ports": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "child_count": 4,
+    "character_orthogonality_error": 0.0,
+    "hilbert_local_motif_count": 8,
+    "scale_order": {
+      "scale_after_fine_order": 72,
+      "coarse_order_after_scale": 72,
+      "naive_order_after_scale": 69,
+      "commuting_error": 0,
+      "naive_residual": 3
+    }
+  },
+  "arithmetic": {
+    "derived_primes_to_100": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97
+    ],
+    "euler_fold": {
+      "local_product": 2.6438922850714137,
+      "global_sum": 2.643892285071405,
+      "absolute_error": 8.881784197001252e-15,
+      "states": 4096
+    },
+    "mobius_residual_to_200": 0,
+    "character_error": 1.889182392841407e-14,
+    "prime_power_event_count_to_1000": 193
+  },
+  "theta_mirror": {
+    "derived_half_turn_residual": 4.437446836342175e-16,
+    "controls": {
+      "low": 0.025645969126061652,
+      "high": 0.02320820459888145,
+      "integer_three": 0.011244035605941219,
+      "projective": 0.14758524706681134
+    },
+    "best_control": 0.011244035605941219
+  },
+  "noncommutative_skeleton": {
+    "a_square": 0.0,
+    "b_square": 0.0,
+    "anticommutator": 0.0,
+    "product_square": 0.0
+  },
+  "hardcoding_audit": {
+    "banned_attribute_hits": [],
+    "suspicious_float_literals": [],
+    "passes": true
+  }
+}

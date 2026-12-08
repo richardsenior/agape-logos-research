@@ -1,0 +1,344 @@
+{
+  "version": "MRK measured external benchmark and residual-chain certification v0.4",
+  "protocol_sha256": "9a461db4972f0227e101186bf23d7f3881ac2090baaee327ebb0d998f0e327ca",
+  "official_test_used_for_selection": false,
+  "dataset": {
+    "dataset": "silverbox",
+    "selected_chain": [
+      "PORT",
+      "REFINE",
+      "EXTEND"
+    ],
+    "validation_median_nrmse": 0.0059154791441602276,
+    "selected_model": {
+      "ops": [
+        "PORT",
+        "REFINE",
+        "EXTEND"
+      ],
+      "delay": 0,
+      "ridge_alpha": 0.01,
+      "cycle_alpha": 0.98,
+      "p_short": 4,
+      "p_long": 12,
+      "feature_variant": {},
+      "seed": 20260804
+    },
+    "validation_windows": [
+      {
+        "start": 0,
+        "end": 2048,
+        "nrmse": 0.006230426632483455,
+        "rmse": 0.0003465194612300367,
+        "r2": 0.9999611817839759,
+        "clip_rate": 0.0
+      },
+      {
+        "start": 5482,
+        "end": 7530,
+        "nrmse": 0.00581955278949704,
+        "rmse": 0.00030450839917573526,
+        "r2": 0.999966132805329,
+        "clip_rate": 0.0
+      },
+      {
+        "start": 10965,
+        "end": 13013,
+        "nrmse": 0.0059154791441602276,
+        "rmse": 0.00031896602615141313,
+        "r2": 0.9999650071064937,
+        "clip_rate": 0.0
+      }
+    ],
+    "trace": [
+      {
+        "step": 0,
+        "current_ops": [],
+        "current_score": 0.9966209687929309,
+        "candidates": [
+          {
+            "dataset": "silverbox",
+            "step": 0,
+            "current_ops": "RETURN",
+            "operation": "PORT",
+            "proper_score": 0.10038937633352821,
+            "control_score": 0.9936997570336921,
+            "relative_gain": 0.8992702547127669,
+            "control_gain": 0.8989741361776107,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 0,
+            "current_ops": "RETURN",
+            "operation": "REFINE",
+            "proper_score": 0.9970349307941768,
+            "control_score": 0.9968771725679644,
+            "relative_gain": -0.00041536553434837095,
+            "control_gain": -0.00015825242121444177,
+            "window_win_rate": 0.0,
+            "control_win_rate": 0.6666666666666666,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 0,
+            "current_ops": "RETURN",
+            "operation": "EXTEND",
+            "proper_score": 0.9946725932784801,
+            "control_score": null,
+            "relative_gain": 0.0019549814578040236,
+            "control_gain": NaN,
+            "window_win_rate": 0.6666666666666666,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          }
+        ]
+      },
+      {
+        "step": 1,
+        "current_ops": [
+          "PORT"
+        ],
+        "current_score": 0.10038937633352821,
+        "candidates": [
+          {
+            "dataset": "silverbox",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "REFINE",
+            "proper_score": 0.006700249879701495,
+            "control_score": 0.042413568659891744,
+            "relative_gain": 0.9332573811558086,
+            "control_gain": 0.8420257928713366,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "EXTEND",
+            "proper_score": 0.10668427751431724,
+            "control_score": null,
+            "relative_gain": -0.06270485394602399,
+            "control_gain": NaN,
+            "window_win_rate": 0.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "BRANCH",
+            "proper_score": 0.024394927895625983,
+            "control_score": 0.05970469774903594,
+            "relative_gain": 0.756996917529056,
+            "control_gain": 0.5914068939975281,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "CYCLE",
+            "proper_score": 0.04944502534587168,
+            "control_score": 0.07105138068676702,
+            "relative_gain": 0.5074675513262908,
+            "control_gain": 0.30409479916855886,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "current_ops": [
+          "PORT",
+          "REFINE"
+        ],
+        "current_score": 0.006700249879701495,
+        "candidates": [
+          {
+            "dataset": "silverbox",
+            "step": 2,
+            "current_ops": "PORT+REFINE",
+            "operation": "EXTEND",
+            "proper_score": 0.0059154791441602276,
+            "control_score": null,
+            "relative_gain": 0.11712559225613603,
+            "control_gain": NaN,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 2,
+            "current_ops": "PORT+REFINE",
+            "operation": "BRANCH",
+            "proper_score": 0.006708089381209344,
+            "control_score": 0.006629583399384687,
+            "relative_gain": -0.0011700312148699,
+            "control_gain": -0.011841766983442931,
+            "window_win_rate": 0.6666666666666666,
+            "control_win_rate": 0.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 2,
+            "current_ops": "PORT+REFINE",
+            "operation": "CYCLE",
+            "proper_score": 0.008174473474677124,
+            "control_score": 0.006856942041118804,
+            "relative_gain": -0.2200251664078657,
+            "control_gain": -0.1921456278127153,
+            "window_win_rate": 0.0,
+            "control_win_rate": 0.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "current_ops": [
+          "PORT",
+          "REFINE",
+          "EXTEND"
+        ],
+        "current_score": 0.0059154791441602276,
+        "candidates": [
+          {
+            "dataset": "silverbox",
+            "step": 3,
+            "current_ops": "PORT+REFINE+EXTEND",
+            "operation": "BRANCH",
+            "proper_score": 0.005787317464663863,
+            "control_score": 0.005874703519791542,
+            "relative_gain": 0.02166547736056519,
+            "control_gain": 0.014874972808143407,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "silverbox",
+            "step": 3,
+            "current_ops": "PORT+REFINE+EXTEND",
+            "operation": "CYCLE",
+            "proper_score": 0.0068923188510926535,
+            "control_score": 0.005955256538203812,
+            "relative_gain": -0.1651328122307102,
+            "control_gain": -0.15735045278404108,
+            "window_win_rate": 0.0,
+            "control_win_rate": 0.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          }
+        ]
+      }
+    ],
+    "port_only_baseline": {
+      "validation_median_nrmse": 0.10038937633352821,
+      "model": {
+        "ops": [
+          "PORT"
+        ],
+        "delay": 0,
+        "ridge_alpha": 0.01,
+        "cycle_alpha": 0.98,
+        "p_short": 4,
+        "p_long": 12,
+        "feature_variant": {},
+        "seed": 20260804
+      }
+    },
+    "mechanism_ablation": {
+      "ops": [
+        "PORT"
+      ],
+      "validation_median_nrmse": 0.10038937633352821,
+      "model": {
+        "ops": [
+          "PORT"
+        ],
+        "delay": 0,
+        "ridge_alpha": 0.01,
+        "cycle_alpha": 0.98,
+        "p_short": 4,
+        "p_long": 12,
+        "feature_variant": {},
+        "seed": 20260804
+      }
+    },
+    "windows": [
+      [
+        0,
+        2048
+      ],
+      [
+        5482,
+        7530
+      ],
+      [
+        10965,
+        13013
+      ]
+    ]
+  }
+}

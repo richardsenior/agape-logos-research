@@ -1,0 +1,31 @@
+gate_id,description,status,value,threshold_or_expectation
+V06_R01,DNA has no numerical target answers,PASS,0,0
+V06_R02,direct one-loop integral executed,PASS,38016,> 10000 points
+V06_R03,correction Ward identity,PASS,1.83419422569946e-16,1e-08
+V06_R04,full Ward-Takahashi identity,PASS,2.8620910736067704e-16,1e-08
+V06_R05,MOM counterterm preserves Ward with Z1=Z2,PASS,3.2534474262925743e-16,1e-07
+V06_R06,transverse residual,PASS,3.931571859899267e-11,1e-07
+V06_R07,eight transverse tensors full rank,PASS,8,8
+V06_R08,full transverse vertex reconstructed by eight tensors,PASS,2.065177292507219e-07,5e-05
+V06_R09,all eight generic-gauge coefficients nonzero,PASS,4.079743014936e-06,>1e-8
+V06_R10,"Feynman gauge suppresses tau4,tau5,tau7",PASS,2.9400484818672406e-19,<1e-10; other five >1e-8
+V06_R11,PV scan contracts at high regulator mass,PASS,0.0014566020954416212,0.02
+V06_R12,quadrature scan contracts,PASS,3.840298029026735e-06,0.02
+V06_R13,full transverse Lorentz-spinor rank is eight,PASS,8,8
+V06_R14,directed transfer rank is seven,PASS,7,7
+V06_R15,T1 is anchor-diagonal bed mode,PASS,6.175978536281319e-16,offdiag <1e-12
+V06_R16,combined diagonal and transfer map recovers rank eight,PASS,8,8
+V06_R17,bridge survives unitary gamma chart changes,PASS,9.992007221626409e-16,1e-10
+V06_R18,frame and predictor frozen before targets,PASS,True,True
+V06_R19,blind workspace has no evaluation directory,PASS,False,False
+V06_R20,blind runtime evaluation reads,PASS,0,0
+V06_R21,blind runtime network attempts,PASS,0,0
+V06_R22,every external zeta frame is full rank,PASS,"[12, 12, 12, 12, 12, 12, 12, 12]",all 12
+V06_R23,prediction seal written before evaluation,PASS,d308a67c94f923ffced1912c474341dddd3e95f84501fea98e35562ed008329a,64 hex witness
+V06_R24,cumulative zeta blocks improve noisy reconstruction,PASS,8.750639295737999,>1
+V06_S01,canonical zeta blocks beat best matched frame by 10%,FAIL,2.2217532473270287,<=0.9*best control
+V06_S02,canonical zeta blocks beat native Hodge coordinates,FAIL,0.046553777349290754,zeta lower
+V06_S03,canonical zero-to-layer ordering is top 5%,FAIL,0.8752436647173489,<=0.05
+V06_S04,eight transverse tensors equal eight Hodge memories one-to-one,FAIL,7,8
+V06_O01,dimensional-regularization and continuum removal,OPEN,not executed,independent provider required
+V06_O02,natural external physical layer labels for zeta blocks,OPEN,not available,future holdout

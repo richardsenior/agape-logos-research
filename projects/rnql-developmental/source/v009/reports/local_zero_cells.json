@@ -1,0 +1,31 @@
+{
+  "common_spatial_rest_point_found": false,
+  "definition": "the unique interior sample where discrete motor-energy current changes sign from positive to negative with positive margin",
+  "direction_atlas": {
+    "axis_diagonal_cut": {
+      "denominator": 8946,
+      "numerator": 4253
+    },
+    "direction_count": 8,
+    "high_ratio_min": {
+      "denominator": 71,
+      "numerator": 63
+    },
+    "low_ratio_max": {
+      "denominator": 63,
+      "numerator": 4
+    },
+    "reasons": [
+      "AXIS_AND_DIAGONAL_TANGENTS_ARE_SEPARATED_BY_THE_UNIQUE_LARGEST_RATIO_GAP",
+      "THE_CUT_IS_INFERRED_FROM_THE_VISIBLE_MOTOR_TRACE"
+    ],
+    "status": "PASS"
+  },
+  "energy_margin_max": 3591,
+  "energy_margin_min": 567,
+  "episode_count": 181,
+  "interpretation": "LOCAL_REFERENCE_SECTION_OF_ONE_RELATION;_NOT_A_ZERO_OF_XI_AND_NOT_AN_RH_TERMINAL_AXIS",
+  "minimum_motor_step_linf": 63,
+  "status": "PASS",
+  "unique_local_zero_positions": 181
+}

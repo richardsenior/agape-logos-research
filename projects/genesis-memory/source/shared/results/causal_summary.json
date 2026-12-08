@@ -1,0 +1,28 @@
+{
+  "baseline_states": 512,
+  "steps": 24,
+  "amplitudes": [
+    1e-06,
+    0.001,
+    0.1
+  ],
+  "A_to_B_intervention_cases": 1536,
+  "A_to_B_expected_private_response_at_step1": "delta_w=epsilon",
+  "A_to_B_max_gain_error": 3.043112428713357e-10,
+  "A_to_B_projective_positive_fraction": 1.0,
+  "matched_baseline_memory_replay_max_receiver_error": 0.0,
+  "perturbed_memory_transplant_max_receiver_error": 0.0,
+  "wrong_marker_cut_max_change": 0.0,
+  "B_to_A_cases": 512,
+  "B_to_A_private_response_delay": 2,
+  "B_to_A_gain_error": 1.1013412404281553e-13,
+  "B_to_A_early_response_max": 0.0,
+  "B_to_A_cut_error": 0.0,
+  "B_to_A_transplant_error": 0.0,
+  "scale_control_cases": 2560,
+  "scale_invariance_max_error": 7.355227538141662e-16,
+  "normalization_max_ray_error": 1.4042733865534859e-15,
+  "normalization_max_receiver_effect_error": 1.4671423798073846e-14,
+  "state_perturbation_return_error_max": 8.881784197001252e-16,
+  "normalization_rule": "raw matched units for mediation; projective readout or separate global rescaling for normalization controls"
+}

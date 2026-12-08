@@ -1,0 +1,9 @@
+{
+  "counterflow_labelled_schedule_cases": 24,
+  "exact_period6_cases": 8,
+  "counterflow_inequivalent_port_choices": 6,
+  "bounded_inequivalent_port_choices": 2,
+  "forward_schedule_cases": 24,
+  "forward_bounded_cases": 0,
+  "port_selection_not_derived": true
+}

@@ -1,0 +1,34 @@
+{
+  "conjugation_formula": "P3^-1 P2 P3 = P2 P5; P2^-1(P3^-1 P2 P3)=P5",
+  "context_counts": [
+    [
+      1,
+      1
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      25,
+      25
+    ],
+    [
+      125,
+      85
+    ],
+    [
+      625,
+      125
+    ]
+  ],
+  "core_transition": "q --P2--> P2(q)",
+  "direct_context_count": 125,
+  "generated_context_count": 625,
+  "internal_generator_ids": [
+    "P5_COMMUTATOR",
+    "P7_NESTED_COMMUTATOR"
+  ],
+  "occurrence_count": 625,
+  "relation_id": "GESTURE_0BE98C368EEFB34B"
+}

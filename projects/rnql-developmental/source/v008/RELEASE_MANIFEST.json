@@ -1,0 +1,367 @@
+{
+  "files": [
+    {
+      "bytes": 975,
+      "path": "CLAIM_LEDGER.md",
+      "sha256": "9c8638078f65b471f008600a76034b74ba9ae2a98d7f474d1a1790f92f067861"
+    },
+    {
+      "bytes": 1080,
+      "path": "LICENSE",
+      "sha256": "653af9c13673bd75bab4267bd93ca8ae2b1f5f75dad829a529a2ab324623408b"
+    },
+    {
+      "bytes": 1877,
+      "path": "PARENT_KERNEL_LOCK.json",
+      "sha256": "15ec7314dd01ebbb3ce4037942e047a360023e520e9292b527ec01ca4dd58e5d"
+    },
+    {
+      "bytes": 3350,
+      "path": "PROTOCOL_SEAL.json",
+      "sha256": "6504f7ae02aa08a8d1728b4b4c80a07998a78ab1bbf23b8b0983fb9cf0e9e013"
+    },
+    {
+      "bytes": 3538,
+      "path": "README_PL.md",
+      "sha256": "35a2124f2a25c1dd54235bca2ed33b09ebce56466171833eb401440652822f03"
+    },
+    {
+      "bytes": 433,
+      "path": "RELEASE_NOTES_PL.md",
+      "sha256": "2bcc6c69091f364470aa12f158376306c2ac9a1bfe971d6c8a51d4b7f5e4333c"
+    },
+    {
+      "bytes": 6891,
+      "path": "SOURCE_LOCK.json",
+      "sha256": "6ac302842ca3648659b87ccd07b5e1ca75673a8de582997d8ac2f5c51c453f75"
+    },
+    {
+      "bytes": 372,
+      "path": "SOURCE_PROVENANCE.md",
+      "sha256": "2cf6a8fefaba5fabf5a616c1c3a49a0bda386ae9f91f469e5238566ed1ccdbba"
+    },
+    {
+      "bytes": 166,
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "4a773ffb71a570655d8803a203b35642ca0f928eef28b113d5c278fd508caee8"
+    },
+    {
+      "bytes": 41555,
+      "path": "dist/rnql_developmental_motor_trace_learner-0.8.0-py3-none-any.whl",
+      "sha256": "f6d4a7758dcea3e84ab0c4b89e4647efdee9a94791eb890cbe775f21e60eedf3"
+    },
+    {
+      "bytes": 1768,
+      "path": "docs/BRAMA_CIAGLEGO_SLADU_RUCHU_PL.md",
+      "sha256": "e79e96213bb0f2ebfe19376da1cc9e169198ead644ec21a384012de419ec0d7e"
+    },
+    {
+      "bytes": 1369,
+      "path": "docs/KOD_I_STRUKTURA_PL.md",
+      "sha256": "b22a9b1287c9c3af500993d3bfd53435a4becddbbcaff992aac740499cbecbb3"
+    },
+    {
+      "bytes": 1329,
+      "path": "docs/METODYKA_I_GRANICE_PL.md",
+      "sha256": "efd5fe8b3cbe7239c10b35942ecd45239d0e4b700f7363714446722d16fde37a"
+    },
+    {
+      "bytes": 1387,
+      "path": "docs/MINIMALNA_RELACJA_PAMIEC_WZROST_PL.md",
+      "sha256": "9e8bc8581e2f86ffae646ec8c19a630628b5301297fcb6d2b359f6743a0e6355"
+    },
+    {
+      "bytes": 1713,
+      "path": "docs/PODOBIENSTWO_DO_NEURONOW_PL.md",
+      "sha256": "79e22fd07d434484c9b0d94b79854f0147729fd7c375e50b43a7575ea99d8e38"
+    },
+    {
+      "bytes": 1416,
+      "path": "docs/REFERENCJE_NAUKOWE.md",
+      "sha256": "22358fd28758bb4cf81cbb0a97cb213f5788045115ef9d93eb4b4dad67449164"
+    },
+    {
+      "bytes": 2356,
+      "path": "docs/WEWNETRZNE_GENERATORY_KOMUTATORY_PL.md",
+      "sha256": "555621d5eade8234165672c231b0af8108579c262e2c975e55bc9116f408f04b"
+    },
+    {
+      "bytes": 112,
+      "path": "examples/run_witness.ps1",
+      "sha256": "6a8bbb164a5bdf943af62927cf076d86d62a755fb97ade6e1048e9fb3f3d0e89"
+    },
+    {
+      "bytes": 181,
+      "path": "examples/run_witness.py",
+      "sha256": "536a0b5049542d4a37a8faf7809e3adfd1e9d9fd51f0acca7b53a35780eca918"
+    },
+    {
+      "bytes": 608,
+      "path": "pyproject.toml",
+      "sha256": "27a727dbcf56d7796dfcc6376811ce37fd8d51792417f7d26a8b39a572f65862"
+    },
+    {
+      "bytes": 2032,
+      "path": "reports/VALIDATION_REPORT_PL.md",
+      "sha256": "32855cc106d25b1dc49c51bc7dd5294049706ae612a824f90dd2d9f2e870b540"
+    },
+    {
+      "bytes": 17533,
+      "path": "reports/action_algebra.json",
+      "sha256": "62e2cc5820fb241f199ca709800a418096f011d76d0b5508fa312dc189ce4f93"
+    },
+    {
+      "bytes": 3515,
+      "path": "reports/controls.json",
+      "sha256": "27e246d0f42f131356d617313bfd629321fa9571f96b2991ddd88db4ed5bdf73"
+    },
+    {
+      "bytes": 17330,
+      "path": "reports/internal_generators.json",
+      "sha256": "ee4e8863020c2aa45da7b549d10583044c2581b943cc27c17b378c3f1e877e0e"
+    },
+    {
+      "bytes": 229,
+      "path": "reports/kernel_witness.json",
+      "sha256": "3c63d7f56a137ec0c51cbca500d97e5424767f57ecf8cff2e60a76682aa570cc"
+    },
+    {
+      "bytes": 2818974,
+      "path": "reports/motor_trace_discovery.json",
+      "sha256": "67b04da52a57a1f43e2b15d086c9426c83735d5c041eae51734bdb3936e36216"
+    },
+    {
+      "bytes": 519,
+      "path": "reports/relation_memory.json",
+      "sha256": "a4e15068deb6b8e82431cb58f3967f741d31ed33b9d47072c28cfca5d472b961"
+    },
+    {
+      "bytes": 3195180,
+      "path": "reports/results.json",
+      "sha256": "438329122d7f8add00bf39f21f7a9b6273359ba03ce20c3f7d4627af196d5f94"
+    },
+    {
+      "bytes": 9185,
+      "path": "reports/test_log.txt",
+      "sha256": "c738410e168a3ff4634ed9453898ccfdd2128e7fda5a9a8daf881fc7c3e948c3"
+    },
+    {
+      "bytes": 299,
+      "path": "reports/verification_summary.json",
+      "sha256": "e47c786376e2caa6a7c623575597b47f97502c9c2bed0e0f3cc135a8ea56d20f"
+    },
+    {
+      "bytes": 2431215,
+      "path": "sources/parent/RNQL_DEVELOPMENTAL_ACTION_ALGEBRA_LEARNER_v0_7.zip",
+      "sha256": "2ee8b964b99a16e84abf160f98edf5d8a1d6b9ced23d57413f0c8cecd0c33f0b"
+    },
+    {
+      "bytes": 2305,
+      "path": "spec/CONTINUOUS_MOTOR_TRACE_CONTRACT_v0_8.md",
+      "sha256": "3d301cfda1a4750cc5301bf2b5d3b4bbdd514f99b948c42c684a85c928dbbb62"
+    },
+    {
+      "bytes": 872,
+      "path": "src/relational_kernel/__init__.py",
+      "sha256": "1bc3ceddd2602b6320cffe419d3acf0c3b87174b40d7eda59a1d41c8a9731162"
+    },
+    {
+      "bytes": 3367,
+      "path": "src/relational_kernel/canonical.py",
+      "sha256": "3b3dd8ef5bd93f4001cbc680f855a6fb5ed82ee3415607d0bda7a032165470f5"
+    },
+    {
+      "bytes": 2351,
+      "path": "src/relational_kernel/causal.py",
+      "sha256": "4b71e5b7abad099c1d5134da5845feb631757948387a3334c6535f0fecf89feb"
+    },
+    {
+      "bytes": 2228,
+      "path": "src/relational_kernel/compiler.py",
+      "sha256": "a21236aeb105bd007b74c9b45fbd9384e08dfa28ac442576864b8b37aec1b69c"
+    },
+    {
+      "bytes": 2456,
+      "path": "src/relational_kernel/contracts.py",
+      "sha256": "e7e15d86d26fc808c1297f37df799906da04c8c1585ff7e6304b6064ee2bc330"
+    },
+    {
+      "bytes": 185,
+      "path": "src/relational_kernel/decision.py",
+      "sha256": "bba18ff962e44f3bf5a5f3b9bacdeb93bb36ea21ba5dc2bba91826dd2f2414e0"
+    },
+    {
+      "bytes": 888,
+      "path": "src/relational_kernel/ledger.py",
+      "sha256": "9d4fb101b45d0b17e2b1133c0725a7f4a62ef7138c915b934c76ce19593567c8"
+    },
+    {
+      "bytes": 2872,
+      "path": "src/relational_kernel/model.py",
+      "sha256": "1c417860f3115af8dbfb3764e236d7441e02be3999078c99e874d3361da6a158"
+    },
+    {
+      "bytes": 3240,
+      "path": "src/relational_kernel/runtime.py",
+      "sha256": "e8b2af4ce980893fbe0e198803a79bad3b24c276738463b88ada886e14c0faaa"
+    },
+    {
+      "bytes": 296,
+      "path": "src/rnql_developmental_motor_trace_learner/__init__.py",
+      "sha256": "b818803820489e34912b194cf1981938c8b1f4cc0ca72123882132b004135023"
+    },
+    {
+      "bytes": 30,
+      "path": "src/rnql_developmental_motor_trace_learner/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    },
+    {
+      "bytes": 15076,
+      "path": "src/rnql_developmental_motor_trace_learner/actions.py",
+      "sha256": "079995fa9836e0e456831e3ecde656cae914e1fe45ebfb7f906357808ae142fd"
+    },
+    {
+      "bytes": 782,
+      "path": "src/rnql_developmental_motor_trace_learner/cli.py",
+      "sha256": "bcc6b94545021b3e2e8652155ae07e7b7bd6a3edd02fbd93503eee4ac562c1d6"
+    },
+    {
+      "bytes": 8347,
+      "path": "src/rnql_developmental_motor_trace_learner/controls.py",
+      "sha256": "f60533b99fbb0fea21a9db66a527cf6df2c716304584ff0e36f850bd10328da4"
+    },
+    {
+      "bytes": 1834,
+      "path": "src/rnql_developmental_motor_trace_learner/exact.py",
+      "sha256": "1dd1288f9751da650cb8fa213d1958f85dc87c4a8c8402839a40fdd5247d2235"
+    },
+    {
+      "bytes": 6102,
+      "path": "src/rnql_developmental_motor_trace_learner/group.py",
+      "sha256": "fd615ca099ea348ad1bb3c0465144e57a0dacb0375721e9c2e4aa2bf0d9bd93d"
+    },
+    {
+      "bytes": 3907,
+      "path": "src/rnql_developmental_motor_trace_learner/kernel_bridge.py",
+      "sha256": "e813fd9ee1cd8a7b1f3741c5f24642b6df85bf17332b65afa88e9376fcefabbd"
+    },
+    {
+      "bytes": 6096,
+      "path": "src/rnql_developmental_motor_trace_learner/learner.py",
+      "sha256": "b885a2a9c7f7ec38404e119f019e346f295727c966b47db66453f90a4f53dc42"
+    },
+    {
+      "bytes": 3582,
+      "path": "src/rnql_developmental_motor_trace_learner/memory.py",
+      "sha256": "9a25a4562af1db604d8dc08cbce8f6e19cf9a77d60fe190137f148bea8da4c69"
+    },
+    {
+      "bytes": 6377,
+      "path": "src/rnql_developmental_motor_trace_learner/model.py",
+      "sha256": "b0ff992c426cb84e33705ce3bd59719cbbec4a12af58cf983e34d51b98c9caf1"
+    },
+    {
+      "bytes": 8325,
+      "path": "src/rnql_developmental_motor_trace_learner/motor.py",
+      "sha256": "7e450da594fa46fa1e652b7c4c3e9f7a49e08776c983fe0adc40e9c5699a5871"
+    },
+    {
+      "bytes": 3528,
+      "path": "src/rnql_developmental_motor_trace_learner/quotient.py",
+      "sha256": "cc60fff68bf7e067639787b3a2b6f33c0c472d1ecf225d7f3d2febba9231f6c0"
+    },
+    {
+      "bytes": 8576,
+      "path": "src/rnql_developmental_motor_trace_learner/report.py",
+      "sha256": "6fc1421004f866106ec903a2f9ce1ce1c015ca0d1d7b29269d015ded037e3d10"
+    },
+    {
+      "bytes": 1341,
+      "path": "src/rnql_developmental_motor_trace_learner/serialization.py",
+      "sha256": "59d4d59e244f3ab4974943fdaa9b67f99706ceebc6ae682e14cc9f5744f0c78c"
+    },
+    {
+      "bytes": 10429,
+      "path": "src/rnql_developmental_motor_trace_learner/world.py",
+      "sha256": "c5e0ebeede1a8b0ceb4a672040a38b9e5ef79740218f01eb12d2e068c683cfe9"
+    },
+    {
+      "bytes": 0,
+      "path": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 920,
+      "path": "tests/_fixture.py",
+      "sha256": "b77418d10dfcacf457d2b2d7ff30ce39f21f967ddcd9b8b0c2629c95762f2a2f"
+    },
+    {
+      "bytes": 2925,
+      "path": "tests/test_actions.py",
+      "sha256": "a70ee4f0989cd83ec7309005c5d45c7ec2e3b3f4a90fd7db5ce5c8e8f33abb9e"
+    },
+    {
+      "bytes": 1577,
+      "path": "tests/test_controls.py",
+      "sha256": "da0375cfd4d3bd43c8710eb38beb7f6c3c71925a0535cca67c5b75aa4fc65141"
+    },
+    {
+      "bytes": 1686,
+      "path": "tests/test_group.py",
+      "sha256": "b2d74346f7ca2d5730f7054bbdf66c24c4c24900ef054b0b06641aa869e57826"
+    },
+    {
+      "bytes": 1861,
+      "path": "tests/test_holdout.py",
+      "sha256": "29c893604749ae035b1e204c942a05a067c55fcc5aecec31f8b3daea4f19d700"
+    },
+    {
+      "bytes": 1638,
+      "path": "tests/test_kernel_report.py",
+      "sha256": "0962ebdb74a88651adfffabda135bc8241ec2830fc8887bfefcb43c37dd2291a"
+    },
+    {
+      "bytes": 2898,
+      "path": "tests/test_locks_release.py",
+      "sha256": "62348314b2ca0bd8438f423df558377914fda4d0c8cface1763d2ab2b1a750c1"
+    },
+    {
+      "bytes": 1145,
+      "path": "tests/test_memory.py",
+      "sha256": "cd44aea6a797b6e416d957c54c9a5dd880d3199d60aff3aa198ead934b133674"
+    },
+    {
+      "bytes": 2382,
+      "path": "tests/test_motor.py",
+      "sha256": "b581eafe8d43e91535a55efe2ba014ccd85d360c4ef671f0d7616aea44b50b56"
+    },
+    {
+      "bytes": 1306,
+      "path": "tests/test_quotient.py",
+      "sha256": "32312848677030f0b902f9cddf7bf3fb450a279048aa39d15df1e2f4daf21199"
+    },
+    {
+      "bytes": 980,
+      "path": "tests/test_scientific_boundaries.py",
+      "sha256": "cb75831beeaf5519f6a0a1c1c02fae8361fa49e90bc5f7b2452e2dd36c9729a9"
+    },
+    {
+      "bytes": 2669,
+      "path": "tools/build_release.py",
+      "sha256": "3714ad49f3eb78c671527b809dd9810db4a3a66f0e464992fe78fe25bc0abb77"
+    },
+    {
+      "bytes": 3023,
+      "path": "tools/generate_locks.py",
+      "sha256": "9464d8ec0dd8af03f2251c1a1ff7f911cdfbaf518f7453117f39115eb93189b8"
+    },
+    {
+      "bytes": 1042,
+      "path": "tools/verify_release.py",
+      "sha256": "ae35a71b30611ce81f09a5e36fd902a9ee013b78059f333d3eb1a41300d77ecb"
+    }
+  ],
+  "manifest_body_sha256": "2516bd9ba72fa50c0fe27e2bb99fe0edbd16b5c8d198f9e97616ff3f2ea38c01",
+  "project": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8",
+  "schema": "rnql-release-manifest/v0.8"
+}

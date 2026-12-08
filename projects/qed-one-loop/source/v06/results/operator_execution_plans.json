@@ -1,0 +1,40 @@
+[
+  {
+    "admitted_inputs": [
+      "DIRAC_CHARGE_CRYSTAL",
+      "DYNAMIC_U1_FIELD"
+    ],
+    "environment_witness": "3a40617f5f5cf789b9fd093c89c10086433be6f156b4ab81ed5fd966b2b9b442",
+    "layer_id": "QED_FULL_ONE_LOOP_TRANSVERSE_VERTEX",
+    "plan_id": "3f0987b956c632d5356f5e54bdaed76fadda80a94c7fb44d28815e0055f30848",
+    "plan_type": "FULL_ONE_LOOP_TRANSVERSE_VERTEX_PLAN",
+    "required_terms": [
+      "DIRECT_VERTEX_INTEGRAL",
+      "SELF_ENERGY",
+      "WARD_TAKAHASHI",
+      "MOM_Z1_EQUALS_Z2",
+      "BALL_CHIU_LONGITUDINAL",
+      "EIGHT_TRANSVERSE_TENSORS",
+      "PV_AND_QUADRATURE_CONVERGENCE"
+    ]
+  },
+  {
+    "admitted_inputs": [
+      "TWELVE_CHANNEL_TRACE",
+      "EXTERNAL_ZERO_BLOCKS",
+      "MATCHED_CONTROLS"
+    ],
+    "environment_witness": "3a40617f5f5cf789b9fd093c89c10086433be6f156b4ab81ed5fd966b2b9b442",
+    "layer_id": "QED_EXTERNAL_ZETA_LAYER_HOLDOUT",
+    "plan_id": "453a58328fc28a0a0c0a9dedbd37cf2aa3d27f268e70c6ce51b50b2a8d2bfaa8",
+    "plan_type": "EXTERNAL_ZETA_LAYER_HOLDOUT_PLAN",
+    "required_terms": [
+      "EXTERNAL_ODLYZKO_ZERO_BLOCKS_37_84",
+      "MATCHED_CONTROL_FRAMES",
+      "FRAME_FREEZE_BEFORE_QED_TARGETS",
+      "ISOLATED_BLIND_PREDICTOR",
+      "NATIVE_HODGE_CONTROL",
+      "NO_REORDERING_AFTER_UNBLIND"
+    ]
+  }
+]

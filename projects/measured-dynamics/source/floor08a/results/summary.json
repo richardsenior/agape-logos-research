@@ -1,0 +1,11 @@
+{
+  "all_pass": 32,
+  "all_total": 33,
+  "interpretation": "The certifier passes conservatively; no autonomous floor is claimed in unmodified measured data.",
+  "nonrequired_research_target_met": false,
+  "raw_emitted_axis_count": 0,
+  "required_pass": 32,
+  "required_total": 32,
+  "verdict": "PASS_CONSERVATIVE_NO_BIRTH",
+  "version": "MRK v0.8A — measured autonomous floor crystallization"
+}

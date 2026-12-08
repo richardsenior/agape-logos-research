@@ -1,0 +1,97 @@
+{
+  "near_degenerate_subspace_stress": {
+    "classification": "RANK_2_SUBSPACE_NECESSARY_AXIS_BASIS_AMBIGUOUS",
+    "median_best_axiswise_cosine": 0.9265926375305786,
+    "median_min_subspace_cosine": 0.9999945657009424,
+    "minimum_subspace_cosine": 0.9999753377491917,
+    "singular_ratio_2_to_1": 0.9995129918296956,
+    "singular_values": [
+      0.3604093738780794,
+      0.3602338515683475,
+      9.421474328717817e-05
+    ]
+  },
+  "null": {
+    "any_contextual": false,
+    "decision": "NO_BIRTH",
+    "selected_ranks": []
+  },
+  "positive_rank1": {
+    "decision": "GLOBAL_FLOOR",
+    "development_first_axis": {
+      "axis_index": 1,
+      "direction_stability": 0.9998678800360498,
+      "environment_gains": [
+        0.39267717373158895,
+        0.3874282407499797,
+        0.2784649705894837
+      ],
+      "mdl_threshold": 0.025,
+      "median_gain": 0.3848823244114683,
+      "min_environment_gain": 0.2784649705894837,
+      "orbit_readback": 0.9997685612229996,
+      "random_q95_gain": 0.2466489303554445,
+      "selection_frequency": 1.0,
+      "status": "GLOBAL_AXIS_CANDIDATE"
+    },
+    "holdout": {
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.0707584251622729,
+          "axis_index": 1,
+          "full_loss": 0.04832380911119012,
+          "marginal_gain": 0.31705929010760675,
+          "random_q95_gain": 0.19918096803475904,
+          "status": "NECESSARY_AXIS"
+        }
+      ],
+      "base_loss": 0.0707584251622729,
+      "dataset": "POSITIVE_SNLS_HOLDOUT",
+      "depth": 1,
+      "floor_gain": 0.31705929010760675,
+      "full_loss": 0.04832380911119012,
+      "rank": 1,
+      "stage_status": "NECESSARY_FLOOR",
+      "topology_gain": 0.27612076977441236,
+      "topology_loss": 0.05122055433844069
+    },
+    "selected_ranks": [
+      1
+    ]
+  },
+  "positive_rank2": {
+    "decision": "GLOBAL_FLOOR",
+    "holdout": {
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.08244303380867767,
+          "axis_index": 1,
+          "full_loss": 0.0631805861387384,
+          "marginal_gain": 0.23364554626459572,
+          "random_q95_gain": 0.16907896627885804,
+          "status": "NECESSARY_AXIS"
+        },
+        {
+          "ablated_loss": 0.07641893073166899,
+          "axis_index": 2,
+          "full_loss": 0.0631805861387384,
+          "marginal_gain": 0.1732338370372443,
+          "random_q95_gain": 0.05257108104005038,
+          "status": "NECESSARY_AXIS"
+        }
+      ],
+      "base_loss": 0.09279289094516043,
+      "dataset": "RANK2_SNLS_HOLDOUT",
+      "depth": 1,
+      "floor_gain": 0.31912255890294705,
+      "full_loss": 0.0631805861387384,
+      "rank": 2,
+      "stage_status": "NECESSARY_FLOOR",
+      "topology_gain": 0.2031769488089125,
+      "topology_loss": 0.07393951449176436
+    },
+    "selected_ranks": [
+      2
+    ]
+  }
+}

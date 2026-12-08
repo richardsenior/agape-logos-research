@@ -1,0 +1,11 @@
+theorem_id,title,status,scope,main_obligation
+T8.1,Projection novelty,exact_with_ridge_numerical_certificate,linear candidate quotient,Control residual correlation with full old span
+T8.2,Cyclic shift covariance of the lift,exact_for_frozen_operator,12-site cyclic chart,Do not identify model covariance with physical topology
+T8.3,Redundant axis does not increase rank,exact,finite-dimensional linear representation,None
+T8.4,Axiswise holdout necessity,conditional,declared model and holdout class,Transfer beyond audited environments
+T8.5,Topology specificity,conditional,one fixed topology-destroyed control,Expand competing topology class
+T8.6,Conservative no-birth certificate,empirically_supported,Silverbox and Cascaded Tanks with measured-carrier controls,Independent preregistered replication
+T8.7,Measured autonomous raw floor existence,not_established,audited datasets and frozen lift,Discover and transfer a valid relational lift
+T8.8,Fundamentality of twelve,open,project-wide,Derive 12 rather than assume it
+T8.9,Stable subspace with ambiguous basis,exact_and_controlled,near-degenerate singular block,Natural-data example
+T8.10,Holdout non-reselection,algorithmically_enforced,v0.8A pipeline,Independent audit of workflow

@@ -1,0 +1,1382 @@
+{
+  "schema_version": "2.0",
+  "release_date": "2026-12-08",
+  "project": "prime-pair-memory",
+  "public_attribution": "Agape Logos",
+  "homepage": "https://www.agapelogos.pl",
+  "input_collection_sha256": "d1b666438eb703ebd19180fb6c72bc3685d907d368bcc6a523f19c015156a241",
+  "license_scope": "AGPL-3.0-or-later for original code and new release material; retained historical and third-party grants as specified in LICENSE_SCOPE.md and THIRD_PARTY_NOTICES.md.",
+  "historical_import": {
+    "note": "Verbatim provenance record from the 2026-11-16 curated input. Its hashes and unchanged-source statements refer to that earlier snapshot, not the current publication.",
+    "record": {
+      "schema_version": 1,
+      "packaged_date": "2026-11-16",
+      "source_policy": "Unchanged research sources except explicitly excluded files; release wrappers are separate. No original source claims have been upgraded by packaging.",
+      "snapshots": [
+        {
+          "snapshot": "prime-pair-memory/source/v031b",
+          "files_unchanged": [
+            {
+              "path": "GATE_MANIFEST.json",
+              "bytes": 626,
+              "sha256": "a9b1d251b2556649538af4dd44d64186fb99eab078a78b9de4583326dc960c45"
+            },
+            {
+              "path": "MANIFEST_SHA256.csv",
+              "bytes": 3262,
+              "sha256": "bd006d9249c5af9b14345be34d5d2268ac3a2e14057092a072959dbd39835dfd"
+            },
+            {
+              "path": "README_PL.md",
+              "bytes": 1475,
+              "sha256": "dd4d6788dfa3c898bbb90e8f1513be6a1a219abf453294b0b0e73ee39fe24c7c"
+            },
+            {
+              "path": "REFERENCES.md",
+              "bytes": 2291,
+              "sha256": "eba56d0fa4db0a6c85212c876a5a673161cd0aeff89721b7ff0c9283c81a35a7"
+            },
+            {
+              "path": "REPORT_PL.md",
+              "bytes": 19403,
+              "sha256": "85a3f898475cdc65216273f70387d3551412d1c76dc24255919d6d4c346f0f58"
+            },
+            {
+              "path": "RESULTS_AT_A_GLANCE_PL.md",
+              "bytes": 1878,
+              "sha256": "3f020fb12864b1d9dab6dfbc1d3e58b2256c36543d855f053cef2767664201f3"
+            },
+            {
+              "path": "VERSION.txt",
+              "bytes": 75,
+              "sha256": "88b6c37ab3d5f5eea527434c0ed5d87a5c192d13a36e6fd6341a6765fa5ee66b"
+            },
+            {
+              "path": "WERYFIKACJA_PAKIETU.txt",
+              "bytes": 2728,
+              "sha256": "862e0727e4507d4ef68600d678405e38b7c50d6009de1c9575f0ce53f733bc4c"
+            },
+            {
+              "path": "figures/01_BRUN_BED_VS_DERIVATIVE.svg",
+              "bytes": 55666,
+              "sha256": "f9a943d0b1448d5adf3514da48ed299f0349867ddce1d0cf357f04681ed3d4d4"
+            },
+            {
+              "path": "figures/02_DERIVATIVE_ENERGY_BY_SIGMA.svg",
+              "bytes": 49584,
+              "sha256": "b69112a5d8af445390d935ccaddeb8432f083371574c266ab6771d77923b10e9"
+            },
+            {
+              "path": "figures/03_XI_INNER_REFLECTION_GRID.svg",
+              "bytes": 37957,
+              "sha256": "43c74f980e5cf2f1c406c03d9f7d131866e8b8c8540f1f9219fb69d64960026b"
+            },
+            {
+              "path": "figures/04_INTERGATE_ECHO_AND_GAIN.svg",
+              "bytes": 54485,
+              "sha256": "6e61c71280df463fd7047fa1aebfbd9fee08a1f3c75e41d31c8d25044e7893ee"
+            },
+            {
+              "path": "figures/05_FIXED_GAP_COMPACT_LAYERS.svg",
+              "bytes": 61817,
+              "sha256": "f502fff51434b178297d9290334ef42c7b863512a1d7f7dcc5befa59ee39557f"
+            },
+            {
+              "path": "figures/06_NAIVE_PASSIVITY_NO_GO.svg",
+              "bytes": 47518,
+              "sha256": "d85d0a5a063b659353583b5cbaf0f9abf8e787320cdc310e97eb5cfc0ab004be"
+            },
+            {
+              "path": "requirements.txt",
+              "bytes": 52,
+              "sha256": "c30e594d01432f79b28171159ecac69531715b0d5b60722722a9d481237d16e4"
+            },
+            {
+              "path": "results/BRUN_LAYER_SUMMARY.json",
+              "bytes": 784,
+              "sha256": "ba5845eb196472f9f8768524cee8b47f9465f3e53abd81f307d037ace877aa2c"
+            },
+            {
+              "path": "results/BRUN_LOG_BED_DERIVATIVE_ENERGY.csv",
+              "bytes": 2008,
+              "sha256": "6fc8d09155f89af439cfd95ed4629a960cd89fcd32877b7e3e5dcb6619f40b4a"
+            },
+            {
+              "path": "results/FINAL_STATUS.json",
+              "bytes": 9059,
+              "sha256": "d257cd1e0df64dceea2787045534ef10c7cb03d28323b732ceba53866cff2a2c"
+            },
+            {
+              "path": "results/FIXED_GAP_RECIPROCAL_LAYERS.csv",
+              "bytes": 1651,
+              "sha256": "1739b986bdcbe5bc72d8b7df851f91bd6ba67697a0df72c1d73c08e64d0db911"
+            },
+            {
+              "path": "results/HERMITE_BIEHLER_CONTROLS.json",
+              "bytes": 1093,
+              "sha256": "53648e00d3afb4fd3dfe2d18ee39c801c6995c7dfe5f99112c89096239902ccd"
+            },
+            {
+              "path": "results/INTERGATE_HANDLE_ECHO.csv",
+              "bytes": 12117844,
+              "sha256": "07398497892d3ecba32c99fd87b9d84350b267216c5e5b6949e1b5bfb27dad2a"
+            },
+            {
+              "path": "results/INTERGATE_HANDLE_SUMMARY.json",
+              "bytes": 701,
+              "sha256": "f93c076410e6fcd955569e503474cd95ec49c553a077b07f23f4e89255049e80"
+            },
+            {
+              "path": "results/INTERGATE_THRESHOLD_SUMMARY.csv",
+              "bytes": 813,
+              "sha256": "1a5e067ccd579f844d07b27534cf251b0dcdfd4e82d7c12f10dbfcef28053dba"
+            },
+            {
+              "path": "results/KEY_EQUATIONS.md",
+              "bytes": 1472,
+              "sha256": "95b4459c47d84581d1a5161267d28b4841bb8054d4310bbd605224a213b36786"
+            },
+            {
+              "path": "results/NAIVE_INTERGATE_INTERVAL_MAXIMA.csv",
+              "bytes": 213336,
+              "sha256": "ec414b05667aeff6a0ee6a11f17bf95280807fd82b606559019cbd265217be70"
+            },
+            {
+              "path": "results/NAIVE_INTERGATE_PASSIVITY.json",
+              "bytes": 919,
+              "sha256": "84849a524da387f0e4bed218ce454af9ca145382b8444666fb577357a0764e3d"
+            },
+            {
+              "path": "results/PYTEST_OUTPUT.txt",
+              "bytes": 99,
+              "sha256": "ae8d2eb1a641a6ebff46fcc5b9a66dafe114e3b390a9c84615e98f0a31451f1a"
+            },
+            {
+              "path": "results/TRACE_CLASS_SANDWICH.json",
+              "bytes": 634,
+              "sha256": "5b7cae573328bbaabd96359c531150b604c08815adec684af4a53a748f6eabea"
+            },
+            {
+              "path": "results/XI_INNER_GRID.csv",
+              "bytes": 82950,
+              "sha256": "88640cb9baffc15b612a41024623cda65f0c57ff6603295845f6e56945bc49b5"
+            },
+            {
+              "path": "results/XI_INNER_GRID_SUMMARY.csv",
+              "bytes": 766,
+              "sha256": "a899e1bc4245478f5791f5853866e38149022ad3c16701d25d8ee3f735d6adda"
+            },
+            {
+              "path": "results/XI_TWIN_PORT_IDENTITY.json",
+              "bytes": 1098,
+              "sha256": "ea4dc151f6babdeee413d696babe00121123c940871e6310051bd306c4c12007"
+            },
+            {
+              "path": "results/XI_TWIN_PORT_IDENTITY_POINTS.csv",
+              "bytes": 693,
+              "sha256": "243a759e0f6bcbdd15dfce28e1b34a479077bba4d1d9cc59564047877bfa4c98"
+            },
+            {
+              "path": "run_gate.py",
+              "bytes": 35091,
+              "sha256": "cd6fc6f33412bf379f8403c1ccd3346197f70fdafdb94ba7d980f97ae048af79"
+            },
+            {
+              "path": "tests/test_gate.py",
+              "bytes": 4291,
+              "sha256": "76cf843fa5b79d59ba39a3f5ef35003963c2a2aa41ff9b9a9154ff61040e0e67"
+            },
+            {
+              "path": "verify_package.py",
+              "bytes": 4355,
+              "sha256": "960775506a34df71e9b94d9833cbb813a9848f475f3b1d9cd0b56294c587b420"
+            }
+          ],
+          "excluded": []
+        },
+        {
+          "snapshot": "prime-pair-memory/source/v031l",
+          "files_unchanged": [
+            {
+              "path": "CLAIM_BOUNDARY_PL.md",
+              "bytes": 1767,
+              "sha256": "a653513d80487495c4667de547085866556c3d27958de4985915bba93e67569d"
+            },
+            {
+              "path": "GATE_MANIFEST.json",
+              "bytes": 510,
+              "sha256": "16dfb0e6d69c76d14667d1121c8d509608fde93fa45852b45ce82b9143ec7e35"
+            },
+            {
+              "path": "MANIFEST_SHA256.csv",
+              "bytes": 6909,
+              "sha256": "cf0aa0c5bf6a19386ef7e2b7e876df93a4dacf383a7584806ae6db8ffe70c838"
+            },
+            {
+              "path": "README_PL.md",
+              "bytes": 620,
+              "sha256": "03bb9b122246ba9bd011ac0ea1e1b319396b9224ab6456476afa7563a1accf49"
+            },
+            {
+              "path": "REFERENCES.md",
+              "bytes": 1268,
+              "sha256": "d81c90a4ce38655ecb16fed0cbea87697ed24232b66eb90b1cd0f9dbdedc31fc"
+            },
+            {
+              "path": "REPORT_PL.md",
+              "bytes": 15931,
+              "sha256": "ad7e35b6083d2bf5dc5068f53a6961b2fc8bf0606ea27d6b90fbd47f3b5eada9"
+            },
+            {
+              "path": "RESULTS_AT_A_GLANCE_PL.md",
+              "bytes": 1649,
+              "sha256": "428e06e8be942aed9964d5085a73a8e7c2ef3b92985f81b173e96aa73098211d"
+            },
+            {
+              "path": "VERSION.txt",
+              "bytes": 7,
+              "sha256": "692b230b53731dd661da3b9109599baacf7de9d653f3f329d9e3d71d2c273f63"
+            },
+            {
+              "path": "WERYFIKACJA_PAKIETU.txt",
+              "bytes": 9774,
+              "sha256": "59505ae0e48b436dbe7085eeb353b758b1fc0d90aab38d46b03f901a94fc2ade"
+            },
+            {
+              "path": "build_manifest.py",
+              "bytes": 622,
+              "sha256": "d205c71877cdbd1f10f015959e886ec5b9f38db8dce24dd40036afbc0d2e823e"
+            },
+            {
+              "path": "data/CAUSAL_SHELL_PIVOTS.npz",
+              "bytes": 10746,
+              "sha256": "8ff78af5a4a0b42972d54ffb2402f0ad5c79a922a3c36dc85e1a193a0c520cc7"
+            },
+            {
+              "path": "data/SCREW_BOUNDARY_FILLING_DATA.npz",
+              "bytes": 33470,
+              "sha256": "045b2f35467f8e3a6670346e9836dda0cb83eb48007c697fdf0a64765efa2e7b"
+            },
+            {
+              "path": "figures/01_EDGE_CONNECTS_AND_DISTINGUISHES.png",
+              "bytes": 38912,
+              "sha256": "c309b00b2a07fa57c906818c44e42200de82a8d97e696755f3ccc160581fbafe"
+            },
+            {
+              "path": "figures/02_CLOSED_VS_FILLED_ANNULUS.png",
+              "bytes": 117928,
+              "sha256": "cbac75c34c35545aa5f3e060fb4519a4fa13931ceef6d7322d75d99ee5f49adc"
+            },
+            {
+              "path": "figures/03_NESTED_SCHUR_FILLING.png",
+              "bytes": 75673,
+              "sha256": "90e2cddf06617a2ef6a9a042e1c451b0affbbcdbfa1c90b1bfadfcd15d735cda"
+            },
+            {
+              "path": "figures/04_FEATURE_GAUGE_IDENTITY.png",
+              "bytes": 64399,
+              "sha256": "155d87599ff7fec698d92960920c387c175f177d7a4f3db50f81636c7d0342f5"
+            },
+            {
+              "path": "figures/05_TWIN_ANNULUS_TWO_CHANNELS.png",
+              "bytes": 109361,
+              "sha256": "ea67bf7db2efb9fb24a4c0181c097e79a924308879e41d4a6709776f625cdbef"
+            },
+            {
+              "path": "figures/06_PAIR_SHELL_ORDER_MEMORY.png",
+              "bytes": 231259,
+              "sha256": "188fa59b4ced441f330d08f03c5f694f70cebc27705ade6a4b8fc362b18aba09"
+            },
+            {
+              "path": "figures/07_JORDAN_NONLOCAL_DIRECT_LIMIT.png",
+              "bytes": 80086,
+              "sha256": "c4810faf33f37b5e45af6f22c5ad1544f66b895b4a2ef598e139f803293644ed"
+            },
+            {
+              "path": "figures/08_DELAYED_NEGATIVE_CELL.png",
+              "bytes": 72790,
+              "sha256": "0a18dc0d0224346365db11d7ea523fb4fea6989053e4f1b896813e6dcb82820f"
+            },
+            {
+              "path": "figures/09_HYPERBOLIC_FILLING_OBSTRUCTION.png",
+              "bytes": 91043,
+              "sha256": "c677c28e0b78032fd5b77f352b63446fa68c8f1b6db6ba2f2c3dbae83bec4e0c"
+            },
+            {
+              "path": "figures/10_JULIA_DEFECT_PORT_LEAKAGE.png",
+              "bytes": 47211,
+              "sha256": "564337bc138d4fffd7dec6a5d03f244156f473d84f2fca45422ba10aeb69615d"
+            },
+            {
+              "path": "figures/11_GATE_ARCHITECTURE.png",
+              "bytes": 92735,
+              "sha256": "7aa9a7b0610786f42fbcd474f4c29d0981a7cbd5aac53d761f91b3d538f995d9"
+            },
+            {
+              "path": "figures/MONTAGE.png",
+              "bytes": 286001,
+              "sha256": "5b00cd7635a0e73fe33ed4948ed0ebba09262b4ecce45e8ee16d29949b5b6038"
+            },
+            {
+              "path": "inherited/LINEAGE_AUDIT.json",
+              "bytes": 800,
+              "sha256": "e48374f7e6058d5e78d03541f73e21222e7a26ed0f989fda58f59ca7c443fa57"
+            },
+            {
+              "path": "inherited/V0_31K_CLAIM_BOUNDARY_PL.md",
+              "bytes": 1558,
+              "sha256": "15409c320db6723e52b85702221c1fa7f3f689aaa0e6e1d2b3dada5f9b1e7c5f"
+            },
+            {
+              "path": "inherited/V0_31K_FINAL_STATUS.json",
+              "bytes": 2214,
+              "sha256": "c4bac01625cb724e5fbfa811c69d34df052f0927e49537c9576787cef7ac9ec0"
+            },
+            {
+              "path": "inherited/V0_31K_REPORT_PL.md",
+              "bytes": 21838,
+              "sha256": "6af70ff581b196903a3fccfe557319de5132d4b49e6c7810c6a14c62218ec264"
+            },
+            {
+              "path": "inherited/V0_31K_RESULTS_AT_A_GLANCE_PL.md",
+              "bytes": 1635,
+              "sha256": "8bf32d76854b6328303429b6fe29c80b5edf9932442e7d525d8210da23679ace"
+            },
+            {
+              "path": "requirements.txt",
+              "bytes": 50,
+              "sha256": "847d23f5b127456b1b9e784b841f1dd5c8596d4f24964f2d497309d9d4a4155d"
+            },
+            {
+              "path": "results/CAUSAL_SHELL_ORDER_DIAGNOSTIC.csv",
+              "bytes": 2720,
+              "sha256": "8e922eaaa9f72392383a5ea1481ccde6cbeb13d24a9ee7b791a4c3a9c317eafd"
+            },
+            {
+              "path": "results/DELAYED_NEGATIVE_CELL_OBSTRUCTION.json",
+              "bytes": 355,
+              "sha256": "d6202fcb8509b1343c442b91c5e9a5f95688bc675628f0d67c9bed858451b501"
+            },
+            {
+              "path": "results/DELAYED_NEGATIVE_CELL_PREFIXES.csv",
+              "bytes": 1159,
+              "sha256": "ba8a05a60585d1eb1606aafb96b8ce8d310393239e24792fcb6826002d613473"
+            },
+            {
+              "path": "results/FEATURE_GAUGE_ALIGNMENT.csv",
+              "bytes": 405,
+              "sha256": "a1c7b15d5c337dc6b193ee91200957bc8beaf50c92b6ee837daf73347a0ea2d3"
+            },
+            {
+              "path": "results/FINAL_STATUS.json",
+              "bytes": 2557,
+              "sha256": "962d41eac07748b902c0bbe722a9e2ba029773da3af70d6fd6116b145798c70c"
+            },
+            {
+              "path": "results/HYPERBOLIC_TWO_BOUNDARY_OBSTRUCTION.json",
+              "bytes": 286,
+              "sha256": "81b3b21bd80bfc3f0ab3b490e5ab663fdfcba25d54f86a855d2adb64b4461544"
+            },
+            {
+              "path": "results/JORDAN_DIRECT_LIMIT_DEFECT.csv",
+              "bytes": 260,
+              "sha256": "03fcd55ed65faab9a349709aab117f6ef46f9a94d5f38c657a93d52f35c3978e"
+            },
+            {
+              "path": "results/JORDAN_POSITIVE_PART_EXACT_NO_GO.json",
+              "bytes": 178,
+              "sha256": "130691fad44bdba54fd512f28a77d162f5e36c56a041de912afb135e2a879532"
+            },
+            {
+              "path": "results/JULIA_DEFECT_COMPATIBILITY_NO_GO.json",
+              "bytes": 283,
+              "sha256": "37657c6110a528824ea4cd57d8d269ddea7ac7ac4882f948507134906daaaf32"
+            },
+            {
+              "path": "results/KEY_EQUATIONS.md",
+              "bytes": 699,
+              "sha256": "74b5147e886615d9a883f0ffaba6161f542c8bae491ca7ba985b9a54e4a3b889"
+            },
+            {
+              "path": "results/METRICS.json",
+              "bytes": 3104,
+              "sha256": "3dc169e5aac8134794b0c5bf16074603f6b37d3554081964ce32d2e014e7e7d0"
+            },
+            {
+              "path": "results/NESTED_FILLING_SWEEP.csv",
+              "bytes": 5730,
+              "sha256": "f5f36283578c74bf2194126e17c5761799d6b3e27c0b57aae5a9b60c981a99d6"
+            },
+            {
+              "path": "results/PROOF_LEDGER.csv",
+              "bytes": 1822,
+              "sha256": "1be25f1f3de1261578b2e5af440cc1e7012eb0ea64d6b75e844dab648d58a121"
+            },
+            {
+              "path": "results/PROOF_OBLIGATION.json",
+              "bytes": 628,
+              "sha256": "130fd7f287f3ada141dc31b0c643cc3bca463758c9c4efa8f4d36cfa991fe638"
+            },
+            {
+              "path": "results/PYTEST_OUTPUT.txt",
+              "bytes": 99,
+              "sha256": "a20368d3dd921d9ef1e9595decde4c3a53485604704f83246b078137418cdca0"
+            },
+            {
+              "path": "results/REPRODUCED_METRICS.json",
+              "bytes": 504,
+              "sha256": "e050e0ea33c8f13a7cbe95f3f145e650411f32f29b1f3e561b954dda4571f756"
+            },
+            {
+              "path": "results/TOPOLOGICAL_FILLING_SUMMARY.json",
+              "bytes": 531,
+              "sha256": "d66e11e7083cec399a1e7687b61157edd1c3820727ff1ccc18ef312fff917a1c"
+            },
+            {
+              "path": "results/TWIN_ANNULUS_SCHUR_SHELLS.csv",
+              "bytes": 14051,
+              "sha256": "082c00f367bc8a1c9027ef336030676b81f536c06179e3d98fc21462b784b827"
+            },
+            {
+              "path": "results/TWIN_SHELL_ORDER_SUMMARY.csv",
+              "bytes": 536,
+              "sha256": "b27cc66ce7c2463a91a09aea88f6e4b7da286e8bfac730c5ea904553a02dbb70"
+            },
+            {
+              "path": "run_gate.py",
+              "bytes": 1694,
+              "sha256": "145dbf60657d936897cdc2cd1e96df78e69e02554c97bee0b5a2ddc02aceacdb"
+            },
+            {
+              "path": "run_stdout.txt",
+              "bytes": 505,
+              "sha256": "2312f3f63e685d6de71579f8a5353583026b5528b8f3d4d58fb26f1622fce1ed"
+            },
+            {
+              "path": "tests/test_gate.py",
+              "bytes": 5191,
+              "sha256": "22b615767415af755a036468dc8238a606153abf5551f8c971a882d5e67093d5"
+            },
+            {
+              "path": "theorems/01_EDGE_DUALITY_PL.md",
+              "bytes": 187,
+              "sha256": "abcb02ca5487e777e049a493d2ede233abb35a165d05aaaa5934ce7ef2358e39"
+            },
+            {
+              "path": "theorems/02_CLOSED_NOT_FILLED_PL.md",
+              "bytes": 261,
+              "sha256": "561dfee6c06fcb512674a6c0a20c06afd35a4b224d05c88267bd7a72061ebb6e"
+            },
+            {
+              "path": "theorems/03_HILBERT_FILLING_PL.md",
+              "bytes": 194,
+              "sha256": "c0b7aa9c2cf2963572da3324b158488aa2f15ea2d8e4db84c5620365c76e48a1"
+            },
+            {
+              "path": "theorems/04_COMPATIBLE_DIRECT_LIMIT_PL.md",
+              "bytes": 206,
+              "sha256": "3d4b2e5a40e1d9687da595576021429fa7b05a5ab9c937b0d80344cb0c082f12"
+            },
+            {
+              "path": "theorems/05_TWIN_SCHUR_ANNULUS_PL.md",
+              "bytes": 175,
+              "sha256": "872309b39f6b5047ab615ba02fed71cedec18439e1f5d455ea2ebccf3ce87b84"
+            },
+            {
+              "path": "theorems/06_DENSE_TWO_CHANNEL_RH_EQUIVALENCE_PL.md",
+              "bytes": 236,
+              "sha256": "898046152c7a63385786114eed718e87143da97838947710a59cfe8a1b2768d1"
+            },
+            {
+              "path": "theorems/07_HYPERBOLIC_FILLING_OBSTRUCTION_PL.md",
+              "bytes": 220,
+              "sha256": "224ec83760680433261ebea3f7c0c90690e17f5ecfe99db8ac6ac1ee4712654c"
+            },
+            {
+              "path": "theorems/08_JORDAN_COMPRESSION_NO_GO_PL.md",
+              "bytes": 188,
+              "sha256": "20933ac621e4fa3dfd495f1fc3ad14baf3cad1a85da59709c9abfc163e83916f"
+            },
+            {
+              "path": "theorems/09_JULIA_DEFECT_COMPATIBILITY_NO_GO_PL.md",
+              "bytes": 231,
+              "sha256": "646e7fab36d003fab108a1ed76f7e2b6333ba06c274eb162b22667e7cb1ccfed"
+            },
+            {
+              "path": "theorems/10_CAUSAL_KREIN_FILLING_PL.md",
+              "bytes": 250,
+              "sha256": "d1e39e1437b52c3df13d82943109f609fcc8264fa5a1809cbc7584062b19a02d"
+            },
+            {
+              "path": "topology/ANNULUS_CYCLES.csv",
+              "bytes": 168,
+              "sha256": "cde44724bf5d56ffa72f8addd4918dfe25618f66d3745b6140a106ba0fad933b"
+            },
+            {
+              "path": "topology/ANNULUS_D1.csv",
+              "bytes": 182,
+              "sha256": "3be0834684c72b64dd02e94564c1082a3f0c9ba358ff9b520e54c334242468e2"
+            },
+            {
+              "path": "topology/ANNULUS_D2.csv",
+              "bytes": 165,
+              "sha256": "9a932dec1ccecf12702d73e50b16e5cd321fccd1195a23d3b9a04191225855ab"
+            },
+            {
+              "path": "topology/CIRCLE_D1.csv",
+              "bytes": 27,
+              "sha256": "2e8c6cbef3d8a202b540f74a966b64694d6fd5522b157614ded3513d34e2f2b6"
+            },
+            {
+              "path": "topology/DISK_D1.csv",
+              "bytes": 27,
+              "sha256": "2e8c6cbef3d8a202b540f74a966b64694d6fd5522b157614ded3513d34e2f2b6"
+            },
+            {
+              "path": "topology/DISK_D2.csv",
+              "bytes": 9,
+              "sha256": "c246fa989e416184c4368a83b2273e4f73e26e6b86f8d6e4a5f9ca951907cdb9"
+            },
+            {
+              "path": "verify_package.py",
+              "bytes": 1829,
+              "sha256": "ba111febe49bd19cb66c752c99c9bf81759afd5caa68fd50d4559e8bf6324270"
+            }
+          ],
+          "excluded": []
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1iSfVQhb13wcSkvRXdQc5X3cXAUToDAfL/view",
+          "version": "0.31B",
+          "archive_name": "MRK_RH_BRUN_HALF_DENSITY_DERIVATIVE_TWIN_PORT_INNER_LOOP_v0_31B.zip",
+          "archive_bytes": 5408095,
+          "archive_sha256": "c5770ec51dfd319e00fd28dcb504fb093bbdc53df245a2ffddbf3c8fe78f19c4",
+          "hash_status": "recomputed from cached original ZIP"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1FsbJt96y-w1LIhxO3RPq6jEuk4FBcr_7/view",
+          "version": "0.31L",
+          "archive_name": "MRK_RH_TWIN_CYCLOIDAL_BALANCING_CONTRACTION_BOUNDARY_FILLING_DIRECT_LIMIT_v0_31L.zip",
+          "archive_bytes": 1258978,
+          "archive_sha256": "8976808f531655e40a9283eed882f57deaf206541cf5b576c21a09af103c79ad",
+          "hash_status": "recomputed from cached original ZIP"
+        }
+      ],
+      "packaging_additions": [
+        {
+          "path": "PROJECT.json",
+          "bytes": 2196,
+          "sha256": "12c87ea184f9ddb2dfd86bd9282f8d3ab0db6a77882809f5e74070bbeee15a6a",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "README.md",
+          "bytes": 3621,
+          "sha256": "cbbc1ad9e82cc5898c46c096bcc9e87b2ae07987698e32ab05406cd0089cd863",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "audit/audit_dna_sequence.py",
+          "bytes": 7019,
+          "sha256": "dd4e3d8a1d0fc71b4347d6218b88c8e659ce2ac8c9fa68e78a85bc8f903f722e",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "audit/audit_twin_claims.py",
+          "bytes": 6492,
+          "sha256": "3b55fa32bbed9b8d487a055603c06ff20e5f20e05856f2862d823d9ea7fe9b4a",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "audit/dna_sequence_results.json",
+          "bytes": 93749,
+          "sha256": "f5e9f859fa9bdd07baffe850ecf8a74c814c859f722e4f1f6e8829cd14761ca9",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "audit/independent_results.json",
+          "bytes": 4203,
+          "sha256": "2d5fe6194ecf46951b6fc586cec67c6dc5d6ab876a5798a31a6a5ce629d5ee81",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "audit/plot_dna.py",
+          "bytes": 2373,
+          "sha256": "6971d425c2f9066966ef6c126b21d9c4e14079593cc8863cd5bf358b9ae842b5",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "audit/root_controls.py",
+          "bytes": 4044,
+          "sha256": "e14aa1138c0f1d7618bdb8200bb70ec9993742ea7ba1f46d0dcdbd05c0a7ee68",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "audit/root_controls_results.json",
+          "bytes": 4292,
+          "sha256": "b62e1f4636338d6daa0df23e01b41f7971e3733196e951e99a68d084980de402",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "reproduce.py",
+          "bytes": 1731,
+          "sha256": "22339d413df94a2a2cade381e8e9e02f3c7a43629130123052f6023e25c9040a",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "requirements.txt",
+          "bytes": 94,
+          "sha256": "fab2be4c2308142598da62ee2093fa3bca15b53cd9ea991ae68359599cf51e9d",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "results/archived/dna_kontrola_kolejnosci.pdf",
+          "bytes": 31344,
+          "sha256": "8292d6e37cff0a919c5ee7a5e7c41d7e3fc288b33704cf6445b86dfb15da3f17",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "results/archived/dna_kontrola_kolejnosci.png",
+          "bytes": 148680,
+          "sha256": "e66b7a8887f2b2cb1d1de52becbb4e93a3aa21c7f07b9559b7d169e42c8c19be",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "results/release_quick_check.json",
+          "bytes": 323,
+          "sha256": "20e674701ee84cea1cfcb3090cdde0d9292fe46098762bfe7eb1431dcaf61ba4",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        },
+        {
+          "path": "results/release_validation.json",
+          "bytes": 917,
+          "sha256": "8b40aa15afcef7eba28822d21f61b678eab2dd85f4522258e80b95a6e3229146",
+          "status": "release documentation, portable audit, or retained audit evidence"
+        }
+      ],
+      "original_scientific_core_modified": false,
+      "known_limitations": [
+        "Wzrost 11 wyjaśnia w dużej mierze selekcja",
+        "Brak dowodu RH i modelu fizycznej bramy",
+        "Historyczny protokół AUROC nieodzyskany"
+      ],
+      "privacy_check": {
+        "date": "2026-11-16",
+        "scope": "No raw conversations, private corpus, private audit PDF, signed URL or access credential included. Public EEG/PDB and synthetic ground truth are separately labelled.",
+        "pattern_scan_hits": 0
+      }
+    }
+  },
+  "release_changes": {
+    "modified": [
+      {
+        "path": "PROJECT.json",
+        "original_sha256": "12c87ea184f9ddb2dfd86bd9282f8d3ab0db6a77882809f5e74070bbeee15a6a",
+        "release_sha256": "02b294d96d5f550e4e0c5dd7751f5a1ea1124668df1ee18f3cad2558a24cbb40"
+      },
+      {
+        "path": "README.md",
+        "original_sha256": "cbbc1ad9e82cc5898c46c096bcc9e87b2ae07987698e32ab05406cd0089cd863",
+        "release_sha256": "07a35c308fd064fe971bdcb158098e8a6e6669f8cd6ae92fc10f724052f3c1b0"
+      }
+    ],
+    "added": [
+      ".gitignore",
+      "CITATION.cff",
+      "DESCRIPTION_EN.md",
+      "DESCRIPTION_PL.md",
+      "LICENSE",
+      "LICENSE_SCOPE.md",
+      "NOTICE",
+      "README_EN.md",
+      "README_PL.md",
+      "SCIENTIFIC_VALUE_PL.md",
+      "THIRD_PARTY_NOTICES.md",
+      "verification/release-2026-12-08/INDEX.json",
+      "verification/release-2026-12-08/runs/audit/dna_sequence_results.json",
+      "verification/release-2026-12-08/runs/audit/independent_results.json",
+      "verification/release-2026-12-08/runs/quick_check.json"
+    ],
+    "omitted_from_publication": [],
+    "scientific_source_code_unchanged": true,
+    "note": "Attribution, licenses, metadata, documentation and wrappers changed. Current hashes are listed below. Historical manifests inside source/history remain evidence of their own versions."
+  },
+  "current_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 474,
+      "sha256": "33149c6efae6f8630f2fc8810cc5ac9113cc0d0d300cd521d60f92a6da37e02e"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 574,
+      "sha256": "ce0eadf786d8bc5220cf4aab4b94b7db5750dc0704abb8f2b9372e9e9e489ac6"
+    },
+    {
+      "path": "DESCRIPTION_EN.md",
+      "bytes": 1529,
+      "sha256": "52bf00140975733af09a41ac4255030370a1f497467b1b1de65e8a798776ab04"
+    },
+    {
+      "path": "DESCRIPTION_PL.md",
+      "bytes": 1682,
+      "sha256": "69feb0be9fd9601c5deb507db5a3e796029872a7e4db6688bdd09f657554b2d0"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "bytes": 2376,
+      "sha256": "eabf4b1dbca5d3dcf70d83c3cc0181981ae0d94ba0c388d7a702b5d30c2b858d"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 661,
+      "sha256": "7c4232ef67492806bbe828d48791401a8833073528565479c454761c7ddd48b8"
+    },
+    {
+      "path": "PROJECT.json",
+      "bytes": 6573,
+      "sha256": "02b294d96d5f550e4e0c5dd7751f5a1ea1124668df1ee18f3cad2558a24cbb40"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5455,
+      "sha256": "07a35c308fd064fe971bdcb158098e8a6e6669f8cd6ae92fc10f724052f3c1b0"
+    },
+    {
+      "path": "README_EN.md",
+      "bytes": 2986,
+      "sha256": "c0a365479b8ec17cef1894ad3f6dd4bf285b0b3a4a480d92ed60a02a2bf50057"
+    },
+    {
+      "path": "README_PL.md",
+      "bytes": 5455,
+      "sha256": "07a35c308fd064fe971bdcb158098e8a6e6669f8cd6ae92fc10f724052f3c1b0"
+    },
+    {
+      "path": "SCIENTIFIC_VALUE_PL.md",
+      "bytes": 3011,
+      "sha256": "6e1d90e4c6de8da167d56ff9733f3f0ee6f808db195cb8f49c9ddf2faa6c9cd4"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 2319,
+      "sha256": "60e9ef2c406cdfe45f731493070fea85923e42b148c7dfddcfc839545ff092ad"
+    },
+    {
+      "path": "audit/audit_dna_sequence.py",
+      "bytes": 7019,
+      "sha256": "dd4e3d8a1d0fc71b4347d6218b88c8e659ce2ac8c9fa68e78a85bc8f903f722e"
+    },
+    {
+      "path": "audit/audit_twin_claims.py",
+      "bytes": 6492,
+      "sha256": "3b55fa32bbed9b8d487a055603c06ff20e5f20e05856f2862d823d9ea7fe9b4a"
+    },
+    {
+      "path": "audit/dna_sequence_results.json",
+      "bytes": 93749,
+      "sha256": "f5e9f859fa9bdd07baffe850ecf8a74c814c859f722e4f1f6e8829cd14761ca9"
+    },
+    {
+      "path": "audit/independent_results.json",
+      "bytes": 4203,
+      "sha256": "2d5fe6194ecf46951b6fc586cec67c6dc5d6ab876a5798a31a6a5ce629d5ee81"
+    },
+    {
+      "path": "audit/plot_dna.py",
+      "bytes": 2373,
+      "sha256": "6971d425c2f9066966ef6c126b21d9c4e14079593cc8863cd5bf358b9ae842b5"
+    },
+    {
+      "path": "audit/root_controls.py",
+      "bytes": 4044,
+      "sha256": "e14aa1138c0f1d7618bdb8200bb70ec9993742ea7ba1f46d0dcdbd05c0a7ee68"
+    },
+    {
+      "path": "audit/root_controls_results.json",
+      "bytes": 4292,
+      "sha256": "b62e1f4636338d6daa0df23e01b41f7971e3733196e951e99a68d084980de402"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 1731,
+      "sha256": "22339d413df94a2a2cade381e8e9e02f3c7a43629130123052f6023e25c9040a"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 94,
+      "sha256": "fab2be4c2308142598da62ee2093fa3bca15b53cd9ea991ae68359599cf51e9d"
+    },
+    {
+      "path": "results/archived/dna_kontrola_kolejnosci.pdf",
+      "bytes": 31344,
+      "sha256": "8292d6e37cff0a919c5ee7a5e7c41d7e3fc288b33704cf6445b86dfb15da3f17"
+    },
+    {
+      "path": "results/archived/dna_kontrola_kolejnosci.png",
+      "bytes": 148680,
+      "sha256": "e66b7a8887f2b2cb1d1de52becbb4e93a3aa21c7f07b9559b7d169e42c8c19be"
+    },
+    {
+      "path": "results/release_quick_check.json",
+      "bytes": 323,
+      "sha256": "20e674701ee84cea1cfcb3090cdde0d9292fe46098762bfe7eb1431dcaf61ba4"
+    },
+    {
+      "path": "results/release_validation.json",
+      "bytes": 917,
+      "sha256": "8b40aa15afcef7eba28822d21f61b678eab2dd85f4522258e80b95a6e3229146"
+    },
+    {
+      "path": "source/v031b/GATE_MANIFEST.json",
+      "bytes": 626,
+      "sha256": "a9b1d251b2556649538af4dd44d64186fb99eab078a78b9de4583326dc960c45"
+    },
+    {
+      "path": "source/v031b/MANIFEST_SHA256.csv",
+      "bytes": 3262,
+      "sha256": "bd006d9249c5af9b14345be34d5d2268ac3a2e14057092a072959dbd39835dfd"
+    },
+    {
+      "path": "source/v031b/README_PL.md",
+      "bytes": 1475,
+      "sha256": "dd4d6788dfa3c898bbb90e8f1513be6a1a219abf453294b0b0e73ee39fe24c7c"
+    },
+    {
+      "path": "source/v031b/REFERENCES.md",
+      "bytes": 2291,
+      "sha256": "eba56d0fa4db0a6c85212c876a5a673161cd0aeff89721b7ff0c9283c81a35a7"
+    },
+    {
+      "path": "source/v031b/REPORT_PL.md",
+      "bytes": 19403,
+      "sha256": "85a3f898475cdc65216273f70387d3551412d1c76dc24255919d6d4c346f0f58"
+    },
+    {
+      "path": "source/v031b/RESULTS_AT_A_GLANCE_PL.md",
+      "bytes": 1878,
+      "sha256": "3f020fb12864b1d9dab6dfbc1d3e58b2256c36543d855f053cef2767664201f3"
+    },
+    {
+      "path": "source/v031b/VERSION.txt",
+      "bytes": 75,
+      "sha256": "88b6c37ab3d5f5eea527434c0ed5d87a5c192d13a36e6fd6341a6765fa5ee66b"
+    },
+    {
+      "path": "source/v031b/WERYFIKACJA_PAKIETU.txt",
+      "bytes": 2728,
+      "sha256": "862e0727e4507d4ef68600d678405e38b7c50d6009de1c9575f0ce53f733bc4c"
+    },
+    {
+      "path": "source/v031b/figures/01_BRUN_BED_VS_DERIVATIVE.svg",
+      "bytes": 55666,
+      "sha256": "f9a943d0b1448d5adf3514da48ed299f0349867ddce1d0cf357f04681ed3d4d4"
+    },
+    {
+      "path": "source/v031b/figures/02_DERIVATIVE_ENERGY_BY_SIGMA.svg",
+      "bytes": 49584,
+      "sha256": "b69112a5d8af445390d935ccaddeb8432f083371574c266ab6771d77923b10e9"
+    },
+    {
+      "path": "source/v031b/figures/03_XI_INNER_REFLECTION_GRID.svg",
+      "bytes": 37957,
+      "sha256": "43c74f980e5cf2f1c406c03d9f7d131866e8b8c8540f1f9219fb69d64960026b"
+    },
+    {
+      "path": "source/v031b/figures/04_INTERGATE_ECHO_AND_GAIN.svg",
+      "bytes": 54485,
+      "sha256": "6e61c71280df463fd7047fa1aebfbd9fee08a1f3c75e41d31c8d25044e7893ee"
+    },
+    {
+      "path": "source/v031b/figures/05_FIXED_GAP_COMPACT_LAYERS.svg",
+      "bytes": 61817,
+      "sha256": "f502fff51434b178297d9290334ef42c7b863512a1d7f7dcc5befa59ee39557f"
+    },
+    {
+      "path": "source/v031b/figures/06_NAIVE_PASSIVITY_NO_GO.svg",
+      "bytes": 47518,
+      "sha256": "d85d0a5a063b659353583b5cbaf0f9abf8e787320cdc310e97eb5cfc0ab004be"
+    },
+    {
+      "path": "source/v031b/requirements.txt",
+      "bytes": 52,
+      "sha256": "c30e594d01432f79b28171159ecac69531715b0d5b60722722a9d481237d16e4"
+    },
+    {
+      "path": "source/v031b/results/BRUN_LAYER_SUMMARY.json",
+      "bytes": 784,
+      "sha256": "ba5845eb196472f9f8768524cee8b47f9465f3e53abd81f307d037ace877aa2c"
+    },
+    {
+      "path": "source/v031b/results/BRUN_LOG_BED_DERIVATIVE_ENERGY.csv",
+      "bytes": 2008,
+      "sha256": "6fc8d09155f89af439cfd95ed4629a960cd89fcd32877b7e3e5dcb6619f40b4a"
+    },
+    {
+      "path": "source/v031b/results/FINAL_STATUS.json",
+      "bytes": 9059,
+      "sha256": "d257cd1e0df64dceea2787045534ef10c7cb03d28323b732ceba53866cff2a2c"
+    },
+    {
+      "path": "source/v031b/results/FIXED_GAP_RECIPROCAL_LAYERS.csv",
+      "bytes": 1651,
+      "sha256": "1739b986bdcbe5bc72d8b7df851f91bd6ba67697a0df72c1d73c08e64d0db911"
+    },
+    {
+      "path": "source/v031b/results/HERMITE_BIEHLER_CONTROLS.json",
+      "bytes": 1093,
+      "sha256": "53648e00d3afb4fd3dfe2d18ee39c801c6995c7dfe5f99112c89096239902ccd"
+    },
+    {
+      "path": "source/v031b/results/INTERGATE_HANDLE_ECHO.csv",
+      "bytes": 12117844,
+      "sha256": "07398497892d3ecba32c99fd87b9d84350b267216c5e5b6949e1b5bfb27dad2a"
+    },
+    {
+      "path": "source/v031b/results/INTERGATE_HANDLE_SUMMARY.json",
+      "bytes": 701,
+      "sha256": "f93c076410e6fcd955569e503474cd95ec49c553a077b07f23f4e89255049e80"
+    },
+    {
+      "path": "source/v031b/results/INTERGATE_THRESHOLD_SUMMARY.csv",
+      "bytes": 813,
+      "sha256": "1a5e067ccd579f844d07b27534cf251b0dcdfd4e82d7c12f10dbfcef28053dba"
+    },
+    {
+      "path": "source/v031b/results/KEY_EQUATIONS.md",
+      "bytes": 1472,
+      "sha256": "95b4459c47d84581d1a5161267d28b4841bb8054d4310bbd605224a213b36786"
+    },
+    {
+      "path": "source/v031b/results/NAIVE_INTERGATE_INTERVAL_MAXIMA.csv",
+      "bytes": 213336,
+      "sha256": "ec414b05667aeff6a0ee6a11f17bf95280807fd82b606559019cbd265217be70"
+    },
+    {
+      "path": "source/v031b/results/NAIVE_INTERGATE_PASSIVITY.json",
+      "bytes": 919,
+      "sha256": "84849a524da387f0e4bed218ce454af9ca145382b8444666fb577357a0764e3d"
+    },
+    {
+      "path": "source/v031b/results/PYTEST_OUTPUT.txt",
+      "bytes": 99,
+      "sha256": "ae8d2eb1a641a6ebff46fcc5b9a66dafe114e3b390a9c84615e98f0a31451f1a"
+    },
+    {
+      "path": "source/v031b/results/TRACE_CLASS_SANDWICH.json",
+      "bytes": 634,
+      "sha256": "5b7cae573328bbaabd96359c531150b604c08815adec684af4a53a748f6eabea"
+    },
+    {
+      "path": "source/v031b/results/XI_INNER_GRID.csv",
+      "bytes": 82950,
+      "sha256": "88640cb9baffc15b612a41024623cda65f0c57ff6603295845f6e56945bc49b5"
+    },
+    {
+      "path": "source/v031b/results/XI_INNER_GRID_SUMMARY.csv",
+      "bytes": 766,
+      "sha256": "a899e1bc4245478f5791f5853866e38149022ad3c16701d25d8ee3f735d6adda"
+    },
+    {
+      "path": "source/v031b/results/XI_TWIN_PORT_IDENTITY.json",
+      "bytes": 1098,
+      "sha256": "ea4dc151f6babdeee413d696babe00121123c940871e6310051bd306c4c12007"
+    },
+    {
+      "path": "source/v031b/results/XI_TWIN_PORT_IDENTITY_POINTS.csv",
+      "bytes": 693,
+      "sha256": "243a759e0f6bcbdd15dfce28e1b34a479077bba4d1d9cc59564047877bfa4c98"
+    },
+    {
+      "path": "source/v031b/run_gate.py",
+      "bytes": 35091,
+      "sha256": "cd6fc6f33412bf379f8403c1ccd3346197f70fdafdb94ba7d980f97ae048af79"
+    },
+    {
+      "path": "source/v031b/tests/test_gate.py",
+      "bytes": 4291,
+      "sha256": "76cf843fa5b79d59ba39a3f5ef35003963c2a2aa41ff9b9a9154ff61040e0e67"
+    },
+    {
+      "path": "source/v031b/verify_package.py",
+      "bytes": 4355,
+      "sha256": "960775506a34df71e9b94d9833cbb813a9848f475f3b1d9cd0b56294c587b420"
+    },
+    {
+      "path": "source/v031l/CLAIM_BOUNDARY_PL.md",
+      "bytes": 1767,
+      "sha256": "a653513d80487495c4667de547085866556c3d27958de4985915bba93e67569d"
+    },
+    {
+      "path": "source/v031l/GATE_MANIFEST.json",
+      "bytes": 510,
+      "sha256": "16dfb0e6d69c76d14667d1121c8d509608fde93fa45852b45ce82b9143ec7e35"
+    },
+    {
+      "path": "source/v031l/MANIFEST_SHA256.csv",
+      "bytes": 6909,
+      "sha256": "cf0aa0c5bf6a19386ef7e2b7e876df93a4dacf383a7584806ae6db8ffe70c838"
+    },
+    {
+      "path": "source/v031l/README_PL.md",
+      "bytes": 620,
+      "sha256": "03bb9b122246ba9bd011ac0ea1e1b319396b9224ab6456476afa7563a1accf49"
+    },
+    {
+      "path": "source/v031l/REFERENCES.md",
+      "bytes": 1268,
+      "sha256": "d81c90a4ce38655ecb16fed0cbea87697ed24232b66eb90b1cd0f9dbdedc31fc"
+    },
+    {
+      "path": "source/v031l/REPORT_PL.md",
+      "bytes": 15931,
+      "sha256": "ad7e35b6083d2bf5dc5068f53a6961b2fc8bf0606ea27d6b90fbd47f3b5eada9"
+    },
+    {
+      "path": "source/v031l/RESULTS_AT_A_GLANCE_PL.md",
+      "bytes": 1649,
+      "sha256": "428e06e8be942aed9964d5085a73a8e7c2ef3b92985f81b173e96aa73098211d"
+    },
+    {
+      "path": "source/v031l/VERSION.txt",
+      "bytes": 7,
+      "sha256": "692b230b53731dd661da3b9109599baacf7de9d653f3f329d9e3d71d2c273f63"
+    },
+    {
+      "path": "source/v031l/WERYFIKACJA_PAKIETU.txt",
+      "bytes": 9774,
+      "sha256": "59505ae0e48b436dbe7085eeb353b758b1fc0d90aab38d46b03f901a94fc2ade"
+    },
+    {
+      "path": "source/v031l/build_manifest.py",
+      "bytes": 622,
+      "sha256": "d205c71877cdbd1f10f015959e886ec5b9f38db8dce24dd40036afbc0d2e823e"
+    },
+    {
+      "path": "source/v031l/data/CAUSAL_SHELL_PIVOTS.npz",
+      "bytes": 10746,
+      "sha256": "8ff78af5a4a0b42972d54ffb2402f0ad5c79a922a3c36dc85e1a193a0c520cc7"
+    },
+    {
+      "path": "source/v031l/data/SCREW_BOUNDARY_FILLING_DATA.npz",
+      "bytes": 33470,
+      "sha256": "045b2f35467f8e3a6670346e9836dda0cb83eb48007c697fdf0a64765efa2e7b"
+    },
+    {
+      "path": "source/v031l/figures/01_EDGE_CONNECTS_AND_DISTINGUISHES.png",
+      "bytes": 38912,
+      "sha256": "c309b00b2a07fa57c906818c44e42200de82a8d97e696755f3ccc160581fbafe"
+    },
+    {
+      "path": "source/v031l/figures/02_CLOSED_VS_FILLED_ANNULUS.png",
+      "bytes": 117928,
+      "sha256": "cbac75c34c35545aa5f3e060fb4519a4fa13931ceef6d7322d75d99ee5f49adc"
+    },
+    {
+      "path": "source/v031l/figures/03_NESTED_SCHUR_FILLING.png",
+      "bytes": 75673,
+      "sha256": "90e2cddf06617a2ef6a9a042e1c451b0affbbcdbfa1c90b1bfadfcd15d735cda"
+    },
+    {
+      "path": "source/v031l/figures/04_FEATURE_GAUGE_IDENTITY.png",
+      "bytes": 64399,
+      "sha256": "155d87599ff7fec698d92960920c387c175f177d7a4f3db50f81636c7d0342f5"
+    },
+    {
+      "path": "source/v031l/figures/05_TWIN_ANNULUS_TWO_CHANNELS.png",
+      "bytes": 109361,
+      "sha256": "ea67bf7db2efb9fb24a4c0181c097e79a924308879e41d4a6709776f625cdbef"
+    },
+    {
+      "path": "source/v031l/figures/06_PAIR_SHELL_ORDER_MEMORY.png",
+      "bytes": 231259,
+      "sha256": "188fa59b4ced441f330d08f03c5f694f70cebc27705ade6a4b8fc362b18aba09"
+    },
+    {
+      "path": "source/v031l/figures/07_JORDAN_NONLOCAL_DIRECT_LIMIT.png",
+      "bytes": 80086,
+      "sha256": "c4810faf33f37b5e45af6f22c5ad1544f66b895b4a2ef598e139f803293644ed"
+    },
+    {
+      "path": "source/v031l/figures/08_DELAYED_NEGATIVE_CELL.png",
+      "bytes": 72790,
+      "sha256": "0a18dc0d0224346365db11d7ea523fb4fea6989053e4f1b896813e6dcb82820f"
+    },
+    {
+      "path": "source/v031l/figures/09_HYPERBOLIC_FILLING_OBSTRUCTION.png",
+      "bytes": 91043,
+      "sha256": "c677c28e0b78032fd5b77f352b63446fa68c8f1b6db6ba2f2c3dbae83bec4e0c"
+    },
+    {
+      "path": "source/v031l/figures/10_JULIA_DEFECT_PORT_LEAKAGE.png",
+      "bytes": 47211,
+      "sha256": "564337bc138d4fffd7dec6a5d03f244156f473d84f2fca45422ba10aeb69615d"
+    },
+    {
+      "path": "source/v031l/figures/11_GATE_ARCHITECTURE.png",
+      "bytes": 92735,
+      "sha256": "7aa9a7b0610786f42fbcd474f4c29d0981a7cbd5aac53d761f91b3d538f995d9"
+    },
+    {
+      "path": "source/v031l/figures/MONTAGE.png",
+      "bytes": 286001,
+      "sha256": "5b00cd7635a0e73fe33ed4948ed0ebba09262b4ecce45e8ee16d29949b5b6038"
+    },
+    {
+      "path": "source/v031l/inherited/LINEAGE_AUDIT.json",
+      "bytes": 800,
+      "sha256": "e48374f7e6058d5e78d03541f73e21222e7a26ed0f989fda58f59ca7c443fa57"
+    },
+    {
+      "path": "source/v031l/inherited/V0_31K_CLAIM_BOUNDARY_PL.md",
+      "bytes": 1558,
+      "sha256": "15409c320db6723e52b85702221c1fa7f3f689aaa0e6e1d2b3dada5f9b1e7c5f"
+    },
+    {
+      "path": "source/v031l/inherited/V0_31K_FINAL_STATUS.json",
+      "bytes": 2214,
+      "sha256": "c4bac01625cb724e5fbfa811c69d34df052f0927e49537c9576787cef7ac9ec0"
+    },
+    {
+      "path": "source/v031l/inherited/V0_31K_REPORT_PL.md",
+      "bytes": 21838,
+      "sha256": "6af70ff581b196903a3fccfe557319de5132d4b49e6c7810c6a14c62218ec264"
+    },
+    {
+      "path": "source/v031l/inherited/V0_31K_RESULTS_AT_A_GLANCE_PL.md",
+      "bytes": 1635,
+      "sha256": "8bf32d76854b6328303429b6fe29c80b5edf9932442e7d525d8210da23679ace"
+    },
+    {
+      "path": "source/v031l/requirements.txt",
+      "bytes": 50,
+      "sha256": "847d23f5b127456b1b9e784b841f1dd5c8596d4f24964f2d497309d9d4a4155d"
+    },
+    {
+      "path": "source/v031l/results/CAUSAL_SHELL_ORDER_DIAGNOSTIC.csv",
+      "bytes": 2720,
+      "sha256": "8e922eaaa9f72392383a5ea1481ccde6cbeb13d24a9ee7b791a4c3a9c317eafd"
+    },
+    {
+      "path": "source/v031l/results/DELAYED_NEGATIVE_CELL_OBSTRUCTION.json",
+      "bytes": 355,
+      "sha256": "d6202fcb8509b1343c442b91c5e9a5f95688bc675628f0d67c9bed858451b501"
+    },
+    {
+      "path": "source/v031l/results/DELAYED_NEGATIVE_CELL_PREFIXES.csv",
+      "bytes": 1159,
+      "sha256": "ba8a05a60585d1eb1606aafb96b8ce8d310393239e24792fcb6826002d613473"
+    },
+    {
+      "path": "source/v031l/results/FEATURE_GAUGE_ALIGNMENT.csv",
+      "bytes": 405,
+      "sha256": "a1c7b15d5c337dc6b193ee91200957bc8beaf50c92b6ee837daf73347a0ea2d3"
+    },
+    {
+      "path": "source/v031l/results/FINAL_STATUS.json",
+      "bytes": 2557,
+      "sha256": "962d41eac07748b902c0bbe722a9e2ba029773da3af70d6fd6116b145798c70c"
+    },
+    {
+      "path": "source/v031l/results/HYPERBOLIC_TWO_BOUNDARY_OBSTRUCTION.json",
+      "bytes": 286,
+      "sha256": "81b3b21bd80bfc3f0ab3b490e5ab663fdfcba25d54f86a855d2adb64b4461544"
+    },
+    {
+      "path": "source/v031l/results/JORDAN_DIRECT_LIMIT_DEFECT.csv",
+      "bytes": 260,
+      "sha256": "03fcd55ed65faab9a349709aab117f6ef46f9a94d5f38c657a93d52f35c3978e"
+    },
+    {
+      "path": "source/v031l/results/JORDAN_POSITIVE_PART_EXACT_NO_GO.json",
+      "bytes": 178,
+      "sha256": "130691fad44bdba54fd512f28a77d162f5e36c56a041de912afb135e2a879532"
+    },
+    {
+      "path": "source/v031l/results/JULIA_DEFECT_COMPATIBILITY_NO_GO.json",
+      "bytes": 283,
+      "sha256": "37657c6110a528824ea4cd57d8d269ddea7ac7ac4882f948507134906daaaf32"
+    },
+    {
+      "path": "source/v031l/results/KEY_EQUATIONS.md",
+      "bytes": 699,
+      "sha256": "74b5147e886615d9a883f0ffaba6161f542c8bae491ca7ba985b9a54e4a3b889"
+    },
+    {
+      "path": "source/v031l/results/METRICS.json",
+      "bytes": 3104,
+      "sha256": "3dc169e5aac8134794b0c5bf16074603f6b37d3554081964ce32d2e014e7e7d0"
+    },
+    {
+      "path": "source/v031l/results/NESTED_FILLING_SWEEP.csv",
+      "bytes": 5730,
+      "sha256": "f5f36283578c74bf2194126e17c5761799d6b3e27c0b57aae5a9b60c981a99d6"
+    },
+    {
+      "path": "source/v031l/results/PROOF_LEDGER.csv",
+      "bytes": 1822,
+      "sha256": "1be25f1f3de1261578b2e5af440cc1e7012eb0ea64d6b75e844dab648d58a121"
+    },
+    {
+      "path": "source/v031l/results/PROOF_OBLIGATION.json",
+      "bytes": 628,
+      "sha256": "130fd7f287f3ada141dc31b0c643cc3bca463758c9c4efa8f4d36cfa991fe638"
+    },
+    {
+      "path": "source/v031l/results/PYTEST_OUTPUT.txt",
+      "bytes": 99,
+      "sha256": "a20368d3dd921d9ef1e9595decde4c3a53485604704f83246b078137418cdca0"
+    },
+    {
+      "path": "source/v031l/results/REPRODUCED_METRICS.json",
+      "bytes": 504,
+      "sha256": "e050e0ea33c8f13a7cbe95f3f145e650411f32f29b1f3e561b954dda4571f756"
+    },
+    {
+      "path": "source/v031l/results/TOPOLOGICAL_FILLING_SUMMARY.json",
+      "bytes": 531,
+      "sha256": "d66e11e7083cec399a1e7687b61157edd1c3820727ff1ccc18ef312fff917a1c"
+    },
+    {
+      "path": "source/v031l/results/TWIN_ANNULUS_SCHUR_SHELLS.csv",
+      "bytes": 14051,
+      "sha256": "082c00f367bc8a1c9027ef336030676b81f536c06179e3d98fc21462b784b827"
+    },
+    {
+      "path": "source/v031l/results/TWIN_SHELL_ORDER_SUMMARY.csv",
+      "bytes": 536,
+      "sha256": "b27cc66ce7c2463a91a09aea88f6e4b7da286e8bfac730c5ea904553a02dbb70"
+    },
+    {
+      "path": "source/v031l/run_gate.py",
+      "bytes": 1694,
+      "sha256": "145dbf60657d936897cdc2cd1e96df78e69e02554c97bee0b5a2ddc02aceacdb"
+    },
+    {
+      "path": "source/v031l/run_stdout.txt",
+      "bytes": 505,
+      "sha256": "2312f3f63e685d6de71579f8a5353583026b5528b8f3d4d58fb26f1622fce1ed"
+    },
+    {
+      "path": "source/v031l/tests/test_gate.py",
+      "bytes": 5191,
+      "sha256": "22b615767415af755a036468dc8238a606153abf5551f8c971a882d5e67093d5"
+    },
+    {
+      "path": "source/v031l/theorems/01_EDGE_DUALITY_PL.md",
+      "bytes": 187,
+      "sha256": "abcb02ca5487e777e049a493d2ede233abb35a165d05aaaa5934ce7ef2358e39"
+    },
+    {
+      "path": "source/v031l/theorems/02_CLOSED_NOT_FILLED_PL.md",
+      "bytes": 261,
+      "sha256": "561dfee6c06fcb512674a6c0a20c06afd35a4b224d05c88267bd7a72061ebb6e"
+    },
+    {
+      "path": "source/v031l/theorems/03_HILBERT_FILLING_PL.md",
+      "bytes": 194,
+      "sha256": "c0b7aa9c2cf2963572da3324b158488aa2f15ea2d8e4db84c5620365c76e48a1"
+    },
+    {
+      "path": "source/v031l/theorems/04_COMPATIBLE_DIRECT_LIMIT_PL.md",
+      "bytes": 206,
+      "sha256": "3d4b2e5a40e1d9687da595576021429fa7b05a5ab9c937b0d80344cb0c082f12"
+    },
+    {
+      "path": "source/v031l/theorems/05_TWIN_SCHUR_ANNULUS_PL.md",
+      "bytes": 175,
+      "sha256": "872309b39f6b5047ab615ba02fed71cedec18439e1f5d455ea2ebccf3ce87b84"
+    },
+    {
+      "path": "source/v031l/theorems/06_DENSE_TWO_CHANNEL_RH_EQUIVALENCE_PL.md",
+      "bytes": 236,
+      "sha256": "898046152c7a63385786114eed718e87143da97838947710a59cfe8a1b2768d1"
+    },
+    {
+      "path": "source/v031l/theorems/07_HYPERBOLIC_FILLING_OBSTRUCTION_PL.md",
+      "bytes": 220,
+      "sha256": "224ec83760680433261ebea3f7c0c90690e17f5ecfe99db8ac6ac1ee4712654c"
+    },
+    {
+      "path": "source/v031l/theorems/08_JORDAN_COMPRESSION_NO_GO_PL.md",
+      "bytes": 188,
+      "sha256": "20933ac621e4fa3dfd495f1fc3ad14baf3cad1a85da59709c9abfc163e83916f"
+    },
+    {
+      "path": "source/v031l/theorems/09_JULIA_DEFECT_COMPATIBILITY_NO_GO_PL.md",
+      "bytes": 231,
+      "sha256": "646e7fab36d003fab108a1ed76f7e2b6333ba06c274eb162b22667e7cb1ccfed"
+    },
+    {
+      "path": "source/v031l/theorems/10_CAUSAL_KREIN_FILLING_PL.md",
+      "bytes": 250,
+      "sha256": "d1e39e1437b52c3df13d82943109f609fcc8264fa5a1809cbc7584062b19a02d"
+    },
+    {
+      "path": "source/v031l/topology/ANNULUS_CYCLES.csv",
+      "bytes": 168,
+      "sha256": "cde44724bf5d56ffa72f8addd4918dfe25618f66d3745b6140a106ba0fad933b"
+    },
+    {
+      "path": "source/v031l/topology/ANNULUS_D1.csv",
+      "bytes": 182,
+      "sha256": "3be0834684c72b64dd02e94564c1082a3f0c9ba358ff9b520e54c334242468e2"
+    },
+    {
+      "path": "source/v031l/topology/ANNULUS_D2.csv",
+      "bytes": 165,
+      "sha256": "9a932dec1ccecf12702d73e50b16e5cd321fccd1195a23d3b9a04191225855ab"
+    },
+    {
+      "path": "source/v031l/topology/CIRCLE_D1.csv",
+      "bytes": 27,
+      "sha256": "2e8c6cbef3d8a202b540f74a966b64694d6fd5522b157614ded3513d34e2f2b6"
+    },
+    {
+      "path": "source/v031l/topology/DISK_D1.csv",
+      "bytes": 27,
+      "sha256": "2e8c6cbef3d8a202b540f74a966b64694d6fd5522b157614ded3513d34e2f2b6"
+    },
+    {
+      "path": "source/v031l/topology/DISK_D2.csv",
+      "bytes": 9,
+      "sha256": "c246fa989e416184c4368a83b2273e4f73e26e6b86f8d6e4a5f9ca951907cdb9"
+    },
+    {
+      "path": "source/v031l/verify_package.py",
+      "bytes": 1829,
+      "sha256": "ba111febe49bd19cb66c752c99c9bf81759afd5caa68fd50d4559e8bf6324270"
+    },
+    {
+      "path": "verification/release-2026-12-08/INDEX.json",
+      "bytes": 2138,
+      "sha256": "55ea9141e0a075ea7186ded97cf1f7d4297c46d07b0464b1e159d2d28b214b4c"
+    },
+    {
+      "path": "verification/release-2026-12-08/runs/audit/dna_sequence_results.json",
+      "bytes": 93749,
+      "sha256": "8c561b760f1ec687c908602ae97db17af917a3fa52adfa60692e804c8cfd81de"
+    },
+    {
+      "path": "verification/release-2026-12-08/runs/audit/independent_results.json",
+      "bytes": 4203,
+      "sha256": "ce95e9abec676bb71f69a1809fd98050b08abd654a386c766b2b666c74169a21"
+    },
+    {
+      "path": "verification/release-2026-12-08/runs/quick_check.json",
+      "bytes": 323,
+      "sha256": "20e674701ee84cea1cfcb3090cdde0d9292fe46098762bfe7eb1431dcaf61ba4"
+    }
+  ],
+  "inventory_excludes": [
+    "PROVENANCE.json",
+    "CHECKSUMS.sha256"
+  ]
+}

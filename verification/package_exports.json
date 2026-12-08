@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-16",
+  "projects": [
+    {
+      "project": "atomic-multiview",
+      "entries": 65,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "boundary-memory-tomograph",
+      "entries": 125,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "constants-flow-return",
+      "entries": 361,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "dimension-birth",
+      "entries": 86,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "genesis-memory",
+      "entries": 46,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "global-cell-gluing",
+      "entries": 80,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "hysteresis-decoder",
+      "entries": 346,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "measured-dynamics",
+      "entries": 166,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "molecular-shape-transfer",
+      "entries": 24,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "nonlinear-grammar",
+      "entries": 192,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "prime-pair-memory",
+      "entries": 121,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "qed-one-loop",
+      "entries": 110,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "relational-streams",
+      "entries": 98,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "ril-compiler",
+      "entries": 186,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "rnql-developmental",
+      "entries": 159,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    },
+    {
+      "project": "rnql-language",
+      "entries": 160,
+      "crc_ok": true,
+      "sha256_ok": true,
+      "paths_ok": true,
+      "required_files_present": true
+    }
+  ],
+  "passed": true
+}

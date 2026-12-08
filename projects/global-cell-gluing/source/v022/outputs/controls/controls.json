@@ -1,0 +1,15 @@
+{
+  "disjoint_union_rule": "DIRECT_SUM",
+  "disjoint_union_relation_birth": false,
+  "shuffled_holdout_relative_error": 4.183471074380165,
+  "shuffled_rejected": true,
+  "off_circle_trace": 5,
+  "off_circle_duality_defect": 0.0,
+  "off_circle_polarization_min_eigenvalue": -0.20156211871642438,
+  "off_circle_rejected": true,
+  "chart_trials": 32,
+  "chart_passed": 32,
+  "chart_max_spectrum_error": 4.2886810377193653e-14,
+  "chart_max_metric_invariance_error": 3.328473753915261e-12,
+  "all_controls_pass": true
+}

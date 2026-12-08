@@ -1,0 +1,7 @@
+{
+  "evidence_id": "9bd868cfdc3ade2211404bc3ded7f8d333685d747090ce957489eea55145a223",
+  "external_artifacts_zip_sha256": "604f7eecb499072f6efe9ba3c1c683378f6cebe9b58659415290063843e2934b",
+  "external_result_sha256": "3188fb9605d4df81cf0ee82ebd57ec0a1efc1979d97955af4b56f677a8df83c7",
+  "reason": "EXTERNAL_V0_2_1_ARTIFACT_REBUILDS_PACKAGED_EXACT_EVIDENCE",
+  "status": "PASS"
+}

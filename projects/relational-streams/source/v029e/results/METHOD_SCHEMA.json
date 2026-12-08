@@ -1,0 +1,35 @@
+{
+  "filtration": [
+    {
+      "certificate": "state recurrence and saturation",
+      "name": "opaque_state_vocabulary",
+      "stage": "B0"
+    },
+    {
+      "certificate": "independent-session reciprocal support and temporal saturation",
+      "name": "reciprocal_relation",
+      "stage": "B1"
+    },
+    {
+      "certificate": "exact Cartesian reconstruction K_q^square_d",
+      "name": "factorised_code_bed",
+      "stage": "B2"
+    },
+    {
+      "certificate": "low-entropy stable permutation, holdout consensus, graph automorphism",
+      "name": "context_loop",
+      "stage": "B3"
+    },
+    {
+      "certificate": "K=H^3, R=H^4, H=KR=RK",
+      "name": "self_decomposition",
+      "stage": "B4"
+    },
+    {
+      "certificate": "stable nonzero orbit holonomy not removable by gauge",
+      "name": "fiber_axis",
+      "stage": "B5"
+    }
+  ],
+  "promotion_rule": "No later-stage object is promoted unless every earlier certificate is sealed."
+}

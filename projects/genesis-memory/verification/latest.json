@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-16T00:14:07.639945+00:00",
+  "python": "3.12.14",
+  "status": "passed",
+  "scope": "Ukierunkowane odtworzenie z tej paczki. Status nie oznacza prawdziwości wszystkich hipotez źródłowych.",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "checks": {
+    "binary": {
+      "candidate_normalized_rules": 512,
+      "associative_rules": 16,
+      "rejected_nonassociative": 496,
+      "cocycle_triples_per_rule": 64,
+      "noncommutative_rules": 8,
+      "class_counts": {
+        "C2xC2xC2": 2,
+        "C4xC2": 6,
+        "D4_order_8": 6,
+        "Q8": 2
+      },
+      "minimum_memory_writes_per_16_ordered_visible_pairs": 4,
+      "minimum_rules": 6,
+      "unique_minimum_isomorphism_class": "D4_order_8 = UT(3,2)",
+      "assumptions": [
+        "two independent visible binary relations (V=C2xC2)",
+        "one central binary memory coordinate",
+        "normalized deterministic extension rule",
+        "associative composition",
+        "noncommutative order memory",
+        "minimize memory-write truth-table support"
+      ],
+      "status": "EXACT_CONDITIONAL_CLASSIFICATION_NOT_PHYSICAL_PROOF"
+    },
+    "shared_register_exact": {
+      "command": [
+        "python",
+        "validate_exact.py"
+      ],
+      "exit_code": 0,
+      "outputs": {
+        "results/independent_exact_validation.json": {
+          "symbolic_mediation": "PASS",
+          "symbolic_cut": "PASS",
+          "symbolic_transplant": "PASS",
+          "symbolic_reverse_latency": "PASS",
+          "exact_period": "6",
+          "integer_initial_states_verified": 625,
+          "F3_parameter_inheritance": "PASS",
+          "two_parameter_polynomial": "PASS",
+          "scope": "New shared-register embedding; no exchange statistics tested."
+        }
+      }
+    },
+    "scope": "Pełna enumeracja512 oraz dokładne mediacja/cięcie/transplantacja/opóźnienie i625 stanów. Nie powtórzono pełnej kampanii run_shared_response.py."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "module": "K124.C9",
+  "gate_result": "PASS_SECOND_EXTERNAL_NEW_MOLECULE_SHAPE_WITNESS",
+  "claim_boundary": "external new-molecule radial/tail shape witness, not arbitrary-molecule ab-initio force prediction",
+  "source": "S66x8 2022 sterling-silver reference table, selected molecules",
+  "frozen_anchor": "Water-Water",
+  "system_count": 13,
+  "new_or_stress_holdout_count": 12,
+  "hbond_holdout_count": 5,
+  "hbond_mean_relative_mae": 0.018928584850076754,
+  "hbond_mean_corr": 0.9993266239828575,
+  "hbond_pass_count": 5,
+  "stress_expected_fail_count": 3,
+  "overall_mean_relative_mae": 0.1422028845319777,
+  "water_anchor_self_mae": 6.344131569286608e-17
+}

@@ -1,0 +1,69 @@
+{
+  "adapter_id": "EEG_FORBIDDEN_LABEL_LEAK_TRAP",
+  "calibration": {
+    "center": "median",
+    "scale": "mad"
+  },
+  "claims_boundary": "Measured UCI EEG input. Only unlabeled channel relations enter compilation; eyeDetection is prohibited.",
+  "coordinate_names": [
+    "occipital_left_right_difference",
+    "temporal_left_right_difference"
+  ],
+  "coordinates": [
+    {
+      "name": "eyeDetection",
+      "op": "column"
+    },
+    {
+      "args": [
+        {
+          "name": "T7",
+          "op": "column"
+        },
+        {
+          "name": "T8",
+          "op": "column"
+        }
+      ],
+      "op": "sub"
+    }
+  ],
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "MEASURED",
+  "forbidden_columns": [
+    "eyeDetection"
+  ],
+  "kind": "relational_stream",
+  "pillar": "measured_eeg",
+  "requests_extend": false,
+  "schema_version": "MRK-RIL-ADAPTER-SOURCE-1.0",
+  "sequence": {
+    "group_column": null,
+    "order_column": null
+  },
+  "source": {
+    "loader": "arff",
+    "path": "data/EEG_Eye_State.arff",
+    "provenance_id": "UCI_EEG_EYE_STATE_COPY_FROM_v0.24A"
+  },
+  "split": {
+    "calibration": [
+      0,
+      8988
+    ],
+    "development": [
+      8988,
+      11984
+    ],
+    "holdout": [
+      11984,
+      14980
+    ],
+    "mode": "rows",
+    "split_status": "NONINDEPENDENT_CHRONOLOGICAL_REPLAY_FROM_v0.24A"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "body_sha256": "c1b0155d8dd5bd63f35f9f7d75455d0140352cfff0687d2b154e4c18c9d28897",
+  "files": [
+    {
+      "bytes": 1610,
+      "path": "CLAIM_LEDGER.md",
+      "sha256": "1aaa0f9d50270c5088e0eb34d2dda6c73e2a5e5e72bb935a02b21061014f4640"
+    },
+    {
+      "bytes": 4053,
+      "path": "README_PL.md",
+      "sha256": "ffe7ccfbbb46e3dc2b43837a4a343255df264f26dedbbe587ed4327f36ba1030"
+    },
+    {
+      "bytes": 3019,
+      "path": "SOURCE_REGISTRY.json",
+      "sha256": "d9958a1cd5a0678b4ed1b7a802e78c2139a1815cd98193346461502232df284b"
+    },
+    {
+      "bytes": 2201,
+      "path": "docs/KOD_I_STRUKTURA_PL.md",
+      "sha256": "dc35540b862dec3f3c04659b6f0ca4d91b0676ec45287af134fabf0689f554b6"
+    },
+    {
+      "bytes": 1600,
+      "path": "docs/METODYKA_I_GRANICE_PL.md",
+      "sha256": "648e8e77ea7b860eb4f73d542883d8c2f03c541af3df60cec3bbada4186ff7ca"
+    },
+    {
+      "bytes": 3032,
+      "path": "docs/MINIMALNA_RELACJA_WLASNE_ZERO_PL.md",
+      "sha256": "a98cec586e0921107a55509fad00496ec263903ed70b83145a802a9da02784e8"
+    },
+    {
+      "bytes": 2476,
+      "path": "docs/PRAWDZIWY_SYGNAL_WERDYKT_PL.md",
+      "sha256": "90f0bbae34508e45c4a2b03d819b701919a261e3607d35bea4780514cf5cc3e4"
+    },
+    {
+      "bytes": 3311,
+      "path": "docs/RH_GENEALOGY_LOCAL_ZERO_PL.md",
+      "sha256": "ab2563a212713b9897241d2fc3a2f95620538c4a74a655484b5c006b3b383de3"
+    },
+    {
+      "bytes": 264,
+      "path": "examples/run_witness.py",
+      "sha256": "3f40595749961fb3e5ff2b020d587290dbcf3b186983fac4092019094cbc1598"
+    },
+    {
+      "bytes": 11838,
+      "path": "sources/rh_genealogy/K12_ZERO_CELL_DESCRIPTOR.md",
+      "sha256": "0d11eefebc9909fb71def1725644099f622b51e64ce6a00e2a157b3eb42c07a7"
+    },
+    {
+      "bytes": 4009,
+      "path": "sources/rh_genealogy/K160_COMPLEMENT_RETURN.md",
+      "sha256": "6999d820f33b202c4f6952670e3938393661f5dba29b0cebe42e23ba52c6e4bd"
+    },
+    {
+      "bytes": 30485,
+      "path": "sources/rh_genealogy/K19_ZERO_SECTION_INTEGRATION_GATE.md",
+      "sha256": "cbb3763c55c3c117c470cfacc90900904b56d846ba8d680dc69effc5b007bde3"
+    },
+    {
+      "bytes": 7676,
+      "path": "sources/rh_genealogy/K43_DEBT_ZERO_FIBER.md",
+      "sha256": "9c2b08a3dc68c6ac29c0ce58c552d0e7ad8465bbb6586783cfb861667c0ad488"
+    },
+    {
+      "bytes": 7736,
+      "path": "sources/rh_genealogy/K44_ZERO_DEBT_CONFLUENCE.md",
+      "sha256": "8d29e18edfc4be572195754dc38535cf3f24825eefaa141d87e16d4aae1a882d"
+    },
+    {
+      "bytes": 6375,
+      "path": "sources/rh_genealogy/K50_ANTI_TAUTOLOGY_BRIDGE.md",
+      "sha256": "98ae0889834cae3ea7120747b151503dda0da3cdd498f6482bdae0f08a956abb"
+    },
+    {
+      "bytes": 12409,
+      "path": "sources/rh_genealogy/RH_CELL_STABILITY_MARGIN.md",
+      "sha256": "1e8d4695c1b6fa109f7aabde8cb3d7ea56ed3eab20f8432ca538cb8018a56a95"
+    },
+    {
+      "bytes": 9170,
+      "path": "sources/rh_genealogy/RH_LOCAL_GEOMETRY_MORSE_JET.md",
+      "sha256": "7d591ccc9e8cf26cdbc46b2448ffcdc1c3a15d0e07121f3123a445dd8b6b6e5e"
+    },
+    {
+      "bytes": 9007,
+      "path": "sources/rh_genealogy/hp_helix12x12_static_readout_v0_01.py",
+      "sha256": "d343d569e25cd04b5e2e22ef862274336fccd00b69bb95a703a569ec974777ea"
+    },
+    {
+      "bytes": 4049,
+      "path": "spec/LOCAL_ZERO_FIBER_CONTRACT_v0_9.md",
+      "sha256": "5f81ae70a47bb31d3a51802dc50629f6b1d771387034c8f26c5016c144e23306"
+    },
+    {
+      "bytes": 872,
+      "path": "src/relational_kernel/__init__.py",
+      "sha256": "1bc3ceddd2602b6320cffe419d3acf0c3b87174b40d7eda59a1d41c8a9731162"
+    },
+    {
+      "bytes": 3367,
+      "path": "src/relational_kernel/canonical.py",
+      "sha256": "3b3dd8ef5bd93f4001cbc680f855a6fb5ed82ee3415607d0bda7a032165470f5"
+    },
+    {
+      "bytes": 2351,
+      "path": "src/relational_kernel/causal.py",
+      "sha256": "4b71e5b7abad099c1d5134da5845feb631757948387a3334c6535f0fecf89feb"
+    },
+    {
+      "bytes": 2228,
+      "path": "src/relational_kernel/compiler.py",
+      "sha256": "a21236aeb105bd007b74c9b45fbd9384e08dfa28ac442576864b8b37aec1b69c"
+    },
+    {
+      "bytes": 2456,
+      "path": "src/relational_kernel/contracts.py",
+      "sha256": "e7e15d86d26fc808c1297f37df799906da04c8c1585ff7e6304b6064ee2bc330"
+    },
+    {
+      "bytes": 185,
+      "path": "src/relational_kernel/decision.py",
+      "sha256": "bba18ff962e44f3bf5a5f3b9bacdeb93bb36ea21ba5dc2bba91826dd2f2414e0"
+    },
+    {
+      "bytes": 888,
+      "path": "src/relational_kernel/ledger.py",
+      "sha256": "9d4fb101b45d0b17e2b1133c0725a7f4a62ef7138c915b934c76ce19593567c8"
+    },
+    {
+      "bytes": 2872,
+      "path": "src/relational_kernel/model.py",
+      "sha256": "1c417860f3115af8dbfb3764e236d7441e02be3999078c99e874d3361da6a158"
+    },
+    {
+      "bytes": 3240,
+      "path": "src/relational_kernel/runtime.py",
+      "sha256": "e8b2af4ce980893fbe0e198803a79bad3b24c276738463b88ada886e14c0faaa"
+    },
+    {
+      "bytes": 233,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/__init__.py",
+      "sha256": "31bfd1a10ed5cc6910aa12eeb7044a9bc415b7fd04969cc5debe3e5e965e83ef"
+    },
+    {
+      "bytes": 48,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "bytes": 5979,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/actions.py",
+      "sha256": "6d48dd7a36e7d74c05f5b91a4231358899a1ee946bce70d804b5b04060d2440c"
+    },
+    {
+      "bytes": 4402,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/atlas.py",
+      "sha256": "6dbe934cf65620b35cd6ef3b32d996419d006a49ee474c19d9540fdbd9bee8b5"
+    },
+    {
+      "bytes": 9007,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/chart.py",
+      "sha256": "b0281716efcb23a6fddc12f93b8969cf650357440f8c93497bf0953bfd6bae22"
+    },
+    {
+      "bytes": 1161,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/cli.py",
+      "sha256": "aa357de7b8a10512d3ac8eaccfaee2753b16b75cd9e4cefc43addfe947e80156"
+    },
+    {
+      "bytes": 5590,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/contextual.py",
+      "sha256": "8fd5252522b38439ecfef86e582a930a5186bb2d0723820d1e889dff466a9a8a"
+    },
+    {
+      "bytes": 9787,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/controls.py",
+      "sha256": "96684fd3878f70692de37ee7aa3171bd8983745dd7735b31e4664e6ba19101a5"
+    },
+    {
+      "bytes": 11446,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/decode.py",
+      "sha256": "91ef1ae07cdc4e0cc36909d5f940ec71699bd172eb8d4b1ad5a6733b30c9a0c0"
+    },
+    {
+      "bytes": 4411,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/exact.py",
+      "sha256": "d4d5721316a05e56ee3aee25c27b13c2f2bfdf1db97933ebb5a40f2b226c64ad"
+    },
+    {
+      "bytes": 4310,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/kernel_bridge.py",
+      "sha256": "7dc858533be2db07a5f4461d9ae9ca362b40787745c43907a0e6f6898a97e216"
+    },
+    {
+      "bytes": 14181,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/kinematics.py",
+      "sha256": "9f0bfbe487a8f8e70df3e2b3a567aa3124e378555398423edc9dbc77025fa15f"
+    },
+    {
+      "bytes": 1530,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/learner.py",
+      "sha256": "e0ed64b95a7ae55d12381894641ba1e3e6bffbc1270400757afe2a0b385b8ca5"
+    },
+    {
+      "bytes": 4337,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/memory.py",
+      "sha256": "69172539f5a2593969e4c11b495d22fce1ae3df9ff3934f55b4d51a6a9c3272f"
+    },
+    {
+      "bytes": 8006,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/model.py",
+      "sha256": "e78e9e3960c9a464bb1b50f2c5eb0058718c8637c5cdf76a1a0a64aabcf15a84"
+    },
+    {
+      "bytes": 6394,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/quotient.py",
+      "sha256": "3d2100f7a278fb7ac7fce1d0b6c5038ec581fe38e4fae571408c1e2c3e121f97"
+    },
+    {
+      "bytes": 12787,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/report.py",
+      "sha256": "4fe190d259c416db5a50dc700378bad8cef6edd3df4d9bbfd4db2683ce49d988"
+    },
+    {
+      "bytes": 1444,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/serialization.py",
+      "sha256": "d34167adbbfbac812886cc1ccdb944de35742c46a204298bfdf1baa88dce0258"
+    },
+    {
+      "bytes": 4811,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/signal_probe.py",
+      "sha256": "f012f5cf0f43b2ecd8505c6b6f1adafc50be74798653db2a92d2e4be6fbd54a8"
+    },
+    {
+      "bytes": 15069,
+      "path": "src/rnql_developmental_local_zero_fiber_learner/world.py",
+      "sha256": "83f2b4b551a37e26a79f41e6d838a28f457848125bd5e5fe19bd1690376943a6"
+    },
+    {
+      "bytes": 16502,
+      "path": "tests/test_gate.py",
+      "sha256": "a9028a3332c4047d18aefeedd9243e68f5bff1647c1f8b45f4af20674c46b778"
+    },
+    {
+      "bytes": 2640,
+      "path": "tools/build_release.py",
+      "sha256": "8a8f7844eb6811f06d0c9204c31ca0e5751836c669ac2c1d2f233c6815e82037"
+    },
+    {
+      "bytes": 3985,
+      "path": "tools/generate_locks.py",
+      "sha256": "80645e56fc37ab672cf45b6dfecf5fe48d811789e7d9d70b9b4ebf6771caed38"
+    },
+    {
+      "bytes": 1031,
+      "path": "tools/verify_release.py",
+      "sha256": "31f0b2600641a99d83834f341558e7826bd5d9fdf17e0acc54c5d4ecef55758f"
+    }
+  ],
+  "kernel_lock_sha256": "f404053d3db569752e3487847167490f06da259baf26b3773c97356396dcb995",
+  "parent_sha256": "da3d9d18804428275f1f8661788a2f8f6e3bd20ab4d1a692d5d92bd2fbb007b9",
+  "schema": "rnql-source-lock/v0.9",
+  "source_registry_sha256": "d9958a1cd5a0678b4ed1b7a802e78c2139a1815cd98193346461502232df284b"
+}

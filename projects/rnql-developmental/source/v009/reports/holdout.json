@@ -1,0 +1,17 @@
+{
+  "contextual_variants_correct": 8,
+  "contextual_variants_total": 8,
+  "decoded_endpoints": 142,
+  "expected_episodes": 71,
+  "legal_transitions": 71,
+  "missing_centers_exact": 6,
+  "missing_centers_total": 6,
+  "reasons": [
+    "UNSEEN_MOVING_ZERO_TRACES_DECODED_WITH_THE_TRAINING_LOCKED_DIRECTION_ATLAS",
+    "MISSING_STATE_CENTERS_AND_CONTEXTUAL_ACTION_VARIANTS_PREDICTED_BEFORE_UNBLIND"
+  ],
+  "segmented_episodes": 71,
+  "status": "PASS",
+  "total_endpoints": 142,
+  "total_transitions": 71
+}

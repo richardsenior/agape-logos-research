@@ -1,0 +1,86 @@
+{
+  "title": "Liczby pierwsze bliźniacze - struktura, przerwy i pamięć",
+  "summary": "Odwracalny kod 6k±1, kontrola wielowarstwowej selekcji i kontrprzykłady operatorowe.",
+  "category": "hypothesis_lab",
+  "versions": [
+    "DNA-audit-2026-11-16",
+    "0.31B",
+    "0.31L"
+  ],
+  "strengths": [
+    "Niezależne sito i 20 kontroli kolejności",
+    "Zachowanie przerw i genealogii",
+    "Precyzyjne granice pasywności i dodatniości"
+  ],
+  "limitations": [
+    "Wzrost 11 wyjaśnia w dużej mierze selekcja",
+    "Brak dowodu RH i modelu fizycznej bramy",
+    "Historyczny protokół AUROC nieodzyskany"
+  ],
+  "next_step": "Nadwyżka struktury ponad lokalne sito i trend; zamrożony operator dla hipotezy bariery.",
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1iSfVQhb13wcSkvRXdQc5X3cXAUToDAfL/view",
+      "version": "0.31B"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1FsbJt96y-w1LIhxO3RPq6jEuk4FBcr_7/view",
+      "version": "0.31L"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Końcowy udział 11 wynosi 0,720930, a średnia 20 przestawień 0,720488.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/release_quick_check.json",
+      "limits": "Zrekonstruowana jawna reguła; 87 komórek na warstwie 5."
+    },
+    {
+      "statement": "Bliźniacze mają szczególny fizyczny mechanizm bariery.",
+      "status": "HIPOTEZA",
+      "evidence": "README.md",
+      "limits": "Nie zdefiniowano i nie potwierdzono takiego operatora na materiale fizycznym."
+    }
+  ],
+  "id": "prime-pair-memory",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "quick",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponownie odtworzono milion komórek: 00=625068, 01=168430, 10=168587, 11=37915. Na warstwie 5 udział 11 w aktywnych wynosi 0,720930, wobec średniej 0,720488 dla 20 przestawień; pozostaje 87 komórek. Bieg ponownie wykonuje root_controls.py, audit_twin_claims.py i audit_dna_sequence.py. Zakres niewykonany ponownie: Pełnej siatki 500 000 i pełnej kampanii 31L nie wykonano ponownie. Nie odzyskano ani nie odtworzono historycznego modelu AUROC.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "title_en": "Twin primes - structure, gaps, and memory",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Projekt bada strukturę liczb pierwszych przez układ par otaczających wielokrotności sześciu. Dla liczb 6k−1 i 6k+1 zapisuje dwa bity wskazujące ich pierwszość. W tym obrazie para bliźniacza otrzymuje kod 11, a obie liczby złożone kod 00; para 3 i 5 stanowi osobny wyjątek. Pierwszość wyznacza sito, natomiast reprezentacja pozwala analizować kolejność, sąsiedztwo i odległości między zdarzeniami. Metafora „DNA liczb” odnosi się tutaj do zapisu struktury i historii kolejnych przekształceń tego kodu.\n\nWeryfikacja objęła milion komórek oraz wielowarstwową selekcję, porównaną z dwudziestoma przestawieniami kolejności. Pokazała, że wzrost udziału par bliźniaczych w głębszych warstwach w dużej mierze wynika z samej reguły wyboru. To pozwala postawić precyzyjniejsze pytanie: jaka informacja o pierwszych pozostaje ponad efekt sita, lokalnej gęstości i selekcji? Zachowanie długości przerw i granic badanego zakresu umożliwia odwrócenie operacji usuwania pustych komórek, która bez tej pamięci traciłaby część informacji.\n\nProjekt łączy eksperymenty na ciągach z kontrolami matematycznych modeli bram. Analogia między bliźniaczymi pierwszymi a bramą półprzewodnika pozostaje hipotezą wymagającą określenia mierzalnej odpowiedzi fizycznej. Obecna wartość leży w odtwarzalnych testach, jawnych kontrprzykładach i sposobie rozliczania informacji traconej podczas kompresji. Kolejny etap to sprawdzenie z góry ustalonych miar na nowych zakresach liczb oraz porównanie ich z odpowiednio dobranymi modelami kontrolnymi.",
+  "description_en": "This project studies prime-number structure through pairs surrounding multiples of six. For 6k−1 and 6k+1, it records two bits indicating primality. A twin-prime pair receives code 11, while two composite endpoints receive code 00; the pair 3 and 5 is a separate exception. Primality is supplied by a sieve. The representation then supports analysis of order, neighbourhoods, and distances between events. The “number DNA” metaphor refers to this recorded structure and the history of transformations applied to it.\n\nVerification covers one million cells and a multilayer selection rule compared with 20 order shuffles. The rising proportion of twin pairs in deeper layers is largely explained by selection itself. This motivates a sharper question: which information remains beyond sieving constraints, local density, and the selection procedure? Retaining gap lengths and range boundaries makes deletion of empty cells reversible.\n\nSequence experiments are accompanied by checks of mathematical gate models and explicit counterexamples. The suggested analogy with a semiconductor gate remains a hypothesis requiring a defined physical observable and a measured response. Current value lies in reproducible hypothesis testing and accounting for information lost through compression. The next stage should freeze a residual-structure statistic, evaluate new numerical ranges, and compare suitable controls before making predictive or physical claims.",
+  "summary_en": "This project studies prime-number structure through pairs surrounding multiples of six.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "C",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Nowe sito miliona komórek, jawna sześciowarstwowa reguła i 20 przestawień oraz kontrole operatorowe. Bez odtwarzania nieodzyskanego modelu AUROC i bez pełnej kampanii 31L.",
+    "report": "results/release_validation.json"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-16",
+  "projects": [
+    {
+      "id": "atomic-multiview",
+      "source_files_checked": 54,
+      "packaging_files_checked": 8,
+      "passed": true
+    },
+    {
+      "id": "boundary-memory-tomograph",
+      "source_files_checked": 104,
+      "packaging_files_checked": 10,
+      "passed": true
+    },
+    {
+      "id": "constants-flow-return",
+      "source_files_checked": 343,
+      "packaging_files_checked": 10,
+      "passed": true
+    },
+    {
+      "id": "dimension-birth",
+      "source_files_checked": 67,
+      "packaging_files_checked": 7,
+      "passed": true
+    },
+    {
+      "id": "genesis-memory",
+      "source_files_checked": 31,
+      "packaging_files_checked": 8,
+      "passed": true
+    },
+    {
+      "id": "global-cell-gluing",
+      "source_files_checked": 70,
+      "packaging_files_checked": 0,
+      "passed": true
+    },
+    {
+      "id": "hysteresis-decoder",
+      "source_files_checked": 332,
+      "packaging_files_checked": 8,
+      "passed": true
+    },
+    {
+      "id": "measured-dynamics",
+      "source_files_checked": 154,
+      "packaging_files_checked": 7,
+      "passed": true
+    },
+    {
+      "id": "molecular-shape-transfer",
+      "source_files_checked": 12,
+      "packaging_files_checked": 7,
+      "passed": true
+    },
+    {
+      "id": "nonlinear-grammar",
+      "source_files_checked": 180,
+      "packaging_files_checked": 0,
+      "passed": true
+    },
+    {
+      "id": "prime-pair-memory",
+      "source_files_checked": 104,
+      "packaging_files_checked": 0,
+      "passed": true
+    },
+    {
+      "id": "qed-one-loop",
+      "source_files_checked": 100,
+      "packaging_files_checked": 7,
+      "passed": true
+    },
+    {
+      "id": "relational-streams",
+      "source_files_checked": 87,
+      "packaging_files_checked": 0,
+      "passed": true
+    },
+    {
+      "id": "ril-compiler",
+      "source_files_checked": 171,
+      "packaging_files_checked": 0,
+      "passed": true
+    },
+    {
+      "id": "rnql-developmental",
+      "source_files_checked": 150,
+      "packaging_files_checked": 0,
+      "passed": true
+    },
+    {
+      "id": "rnql-language",
+      "source_files_checked": 127,
+      "packaging_files_checked": 0,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "scope": "SHA-256 comparison with preserved project provenance. This is a content-integrity check, not independent verification of original authorship or scientific conclusions."
+}

@@ -1,0 +1,34 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "prime-pair-memory",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python reproduce.py",
+      "result": "PASS odtwarzalności: nowe sito miliona komórek, sześć warstw, 20 shuffle i kontrole operatorowe; 0,720930 wobec 0,720488 w warstwie 5.",
+      "cwd": "projects/prime-pair-memory",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Ponownie odtworzono milion komórek: 00=625068, 01=168430, 10=168587, 11=37915. Na warstwie 5 udział 11 w aktywnych wynosi 0,720930, wobec średniej 0,720488 dla 20 przestawień; pozostaje 87 komórek. Bieg ponownie wykonuje root_controls.py, audit_twin_claims.py i audit_dna_sequence.py.",
+  "known_limits_pl": "Sito dostarcza pierwszość; reprezentacja jej nie przewiduje. Usunięcie 00 bez długości przerw i granic zakresu gubi informację. Wzbogacenie późnych warstw wynika głównie z selekcji. Odchylenie pierwszej warstwy nadal wymaga kontroli gęstości i sita. W 31L określenie twin może oznaczać symetryczne ±r. Brak potwierdzonego operatora fizycznej bramy i dowodu RH w tym projekcie; historyczny model AUROC nie został odzyskany.",
+  "not_rerun_pl": "Pełnej siatki 500 000 i pełnej kampanii 31L nie wykonano ponownie. Nie odzyskano ani nie odtworzono historycznego modelu AUROC.",
+  "artifacts": [
+    {
+      "path": "runs/audit/dna_sequence_results.json",
+      "bytes": 93749,
+      "sha256": "8c561b760f1ec687c908602ae97db17af917a3fa52adfa60692e804c8cfd81de"
+    },
+    {
+      "path": "runs/audit/independent_results.json",
+      "bytes": 4203,
+      "sha256": "ce95e9abec676bb71f69a1809fd98050b08abd654a386c766b2b666c74169a21"
+    },
+    {
+      "path": "runs/quick_check.json",
+      "bytes": 323,
+      "sha256": "20e674701ee84cea1cfcb3090cdde0d9292fe46098762bfe7eb1431dcaf61ba4"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{'minimum_first_seal': 1280, 'median_first_seal': 1792.0, 'maximum_first_seal': 3072, 'never_sealed': 0}
+{'budget_per_session': 128, 'full_code_sealed': 0, 'replicates': 24, 'seal_rate': 0.0, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 24}}
+{'budget_per_session': 192, 'full_code_sealed': 0, 'replicates': 24, 'seal_rate': 0.0, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 24}}
+{'budget_per_session': 256, 'full_code_sealed': 0, 'replicates': 24, 'seal_rate': 0.0, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 24}}
+{'budget_per_session': 384, 'full_code_sealed': 0, 'replicates': 24, 'seal_rate': 0.0, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 24}}
+{'budget_per_session': 512, 'full_code_sealed': 0, 'replicates': 24, 'seal_rate': 0.0, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 24}}
+{'budget_per_session': 768, 'full_code_sealed': 0, 'replicates': 24, 'seal_rate': 0.0, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 24}}
+{'budget_per_session': 1024, 'full_code_sealed': 0, 'replicates': 24, 'seal_rate': 0.0, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 24}}
+{'budget_per_session': 1280, 'full_code_sealed': 1, 'replicates': 24, 'seal_rate': 0.041666666666666664, 'outcomes': {'INSUFFICIENT_RELATIONAL_BED': 23, 'HOLONOMY_EXTEND_Z2': 1}}
+{'budget_per_session': 1536, 'full_code_sealed': 12, 'replicates': 24, 'seal_rate': 0.5, 'outcomes': {'HOLONOMY_EXTEND_Z2': 12, 'INCONCLUSIVE_FIBER': 11, 'STABLE_NONCODE_RELATION': 1}}
+{'budget_per_session': 2048, 'full_code_sealed': 21, 'replicates': 24, 'seal_rate': 0.875, 'outcomes': {'HOLONOMY_EXTEND_Z2': 21, 'INCONCLUSIVE_FIBER': 3}}
+{'budget_per_session': 3072, 'full_code_sealed': 24, 'replicates': 24, 'seal_rate': 1.0, 'outcomes': {'HOLONOMY_EXTEND_Z2': 24}}
+{'budget_per_session': 5000, 'full_code_sealed': 24, 'replicates': 24, 'seal_rate': 1.0, 'outcomes': {'HOLONOMY_EXTEND_Z2': 24}}

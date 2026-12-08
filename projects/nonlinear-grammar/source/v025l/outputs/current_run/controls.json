@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "ambiguous_support_is_refused": true,
+    "arrival_order_changes_birth_time_not_final_grammar": true,
+    "holdout_corruption_refused": true,
+    "missing_overlap_stays_provisional": true,
+    "multi_target_residual_refused": true,
+    "noncomposable_law_births_new_primitive": true,
+    "overlap_corruption_refused": true,
+    "stale_prefix_digest_prevents_illegal_seal": true,
+    "synchronous_only_control_has_no_pairs": true
+  },
+  "failed_checks": [],
+  "pass": true
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "cwd": "sources/native_v026a",
+  "exit_code": 0,
+  "seconds": 0.7577557709996654,
+  "log": "results/native_tests.log"
+}

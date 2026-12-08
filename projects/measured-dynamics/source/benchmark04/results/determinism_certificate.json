@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "prediction_replay": {
+    "silverbox__silverbox_test_multisine__mrk_final.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "fb3a12c8cd08c6c24cb9a02649135f2cd43d6e8133fe7db06307675ff2e93985"
+    },
+    "silverbox__silverbox_test_arrow_full__mrk_final.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "f0432e2777eb95415bc51a1d6cd5f2d1c64637e4d8aa60d31455af167ce94dd8"
+    },
+    "silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "f95be795414a4b50dce32d3d74090f91efdfd9c0a7ca70f6f940ef31a65586a8"
+    },
+    "silverbox__silverbox_test_multisine__port_only.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "481223f74a504192ee5b8a531432b6473545f39244b86acaa8d2757c21adc1c8"
+    },
+    "silverbox__silverbox_test_arrow_full__port_only.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "5456ec3dde5fc916687f8090a1bb82f7370554457f54a6f318d85d360f0b7c43"
+    },
+    "silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "d792a793a93246fe78ac00771708e1b317b9e7cbb144b0b2741cc10c99f8aa71"
+    },
+    "silverbox__silverbox_test_multisine__mechanism_ablation.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "481223f74a504192ee5b8a531432b6473545f39244b86acaa8d2757c21adc1c8"
+    },
+    "silverbox__silverbox_test_arrow_full__mechanism_ablation.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "5456ec3dde5fc916687f8090a1bb82f7370554457f54a6f318d85d360f0b7c43"
+    },
+    "silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "d792a793a93246fe78ac00771708e1b317b9e7cbb144b0b2741cc10c99f8aa71"
+    },
+    "cascaded_tanks__test__mrk_final.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "2f00e258703d0d5923e401c0aa65a08c2e0d0b36afe7516d55b612e69e6661eb"
+    },
+    "cascaded_tanks__test__port_only.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "942ee18f29cc69dde9bc793e032aef73a7b6f4152ac81ba8de05fc06add813bc"
+    },
+    "cascaded_tanks__test__mechanism_ablation.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "6ab63c2bf9f45ab77ac9d706f734347914bc8a21736658384fb6492ccde26cb1"
+    },
+    "bouc_wen_control__test__mrk_final.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "ed3f7d56a5592304bfba94587178b4074d42ee816425ddd8b2c1042b57e24302"
+    },
+    "bouc_wen_control__test__port_only.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "ff2c88427ff272feb51f00354a587aa738e92107c1a5731f49b0b8e4fd9b7876"
+    },
+    "bouc_wen_control__test__mechanism_ablation.npz": {
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "canonical_array_sha256": "0fb9731643c9a8e2a50f54494f03c89c8c2512860b33106485047e8026dd9c19"
+    }
+  },
+  "final_model_refit": {
+    "silverbox": {
+      "max_parameter_abs_difference": 0.0,
+      "exact_within_1e-15": true
+    },
+    "cascaded_tanks": {
+      "max_parameter_abs_difference": 0.0,
+      "exact_within_1e-15": true
+    },
+    "bouc_wen_control": {
+      "max_parameter_abs_difference": 0.0,
+      "exact_within_1e-15": true
+    }
+  }
+}

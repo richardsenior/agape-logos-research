@@ -1,0 +1,166 @@
+{
+  "package": "MRK_GENESIS_3PLUS1_ARITHMETIC_META_KERNEL_PRIME_SPECTRUM_COMPILER_v0_26A",
+  "version": "v0.26A",
+  "frozen_at_utc": "2026-08-23T17:51:33.782746+00:00",
+  "gate_summary": {
+    "mandatory_gates": 32,
+    "passed": 32,
+    "failed": 0,
+    "unit_tests": 19,
+    "core_status": "PASS_GENESIS_3PLUS1_ARITHMETIC_META_KERNEL",
+    "physics_status": "KINEMATIC_SEEDS_ONLY",
+    "rh_status": "OPEN_POSITIVITY_AND_SPECTRAL_COMPLETENESS"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 752,
+      "sha256": "cb7f7188d0fcd0f6f722379d2ee2329e907cbda21e19f39a48cc946ee548e455"
+    },
+    {
+      "path": "docs/CURRENT_RESEARCH_ALIGNMENT.md",
+      "bytes": 5520,
+      "sha256": "8a9085aaf832d00cba7e03f475764e47ab36619ae80cd67e536780eb19c0d042"
+    },
+    {
+      "path": "docs/FORMAL_MODEL.md",
+      "bytes": 8254,
+      "sha256": "3f13f3a761adbdf184d82b068ba4e4a530fa39a374110b8343403e8eccdc1dd2"
+    },
+    {
+      "path": "docs/LINEAGE_AUDIT_GENESIS_PI_E_PHI.md",
+      "bytes": 7828,
+      "sha256": "52006436cb710fbc3b4d6fa762e87be49c111e98e1d59dd65dbd89260982943c"
+    },
+    {
+      "path": "docs/MRK_GENESIS_3PLUS1_ARITHMETIC_META_KERNEL_AND_PRIME_SPECTRUM_COMPILER_v0.26A.md",
+      "bytes": 15229,
+      "sha256": "d9587b9033c72ae6bc647fbfd0a627e69f55f0bcdffa4d0ee3831dc0b423768d"
+    },
+    {
+      "path": "figures/01_genesis_3plus1_convergence.png",
+      "bytes": 127120,
+      "sha256": "dd4493b7a9352eb7fc33734c795c8c8903c2bb4e2323fb0cf3c59b37a1ec9c6a"
+    },
+    {
+      "path": "figures/02_compiled_four_port_cell.png",
+      "bytes": 35833,
+      "sha256": "f6cb21b6d5567eba268df106e2a6315b6d598ac32ced4c7e71743f6d47745228"
+    },
+    {
+      "path": "figures/03_theta_mirror_controls.png",
+      "bytes": 80958,
+      "sha256": "b394d0dfafe18f869253711b9cac128e39f0ffd37e9873d0511e7c6fee22b62b"
+    },
+    {
+      "path": "figures/04_arithmetic_compiler_stack.png",
+      "bytes": 85040,
+      "sha256": "97a178a29606e4931eda5ef1dad96d223e3baf18afb2d5df522d3b9a825b8bbc"
+    },
+    {
+      "path": "figures/05_order_through_structure.png",
+      "bytes": 230681,
+      "sha256": "e5288fa3afc64b87ff8034015a70d1bc8b9a3885deb8a4979f247036a3c42f72"
+    },
+    {
+      "path": "results/claim_status_map.csv",
+      "bytes": 925,
+      "sha256": "d33766cf0c74cddc869f1bd2bc029b9551c780487fb5e12ff97715427653ab1c"
+    },
+    {
+      "path": "results/compiler_summary.json",
+      "bytes": 2468,
+      "sha256": "afa72de274b880da60b4e78f29223c74e1b3c3ee86de01d33ee2fb2d0ab5dfcd"
+    },
+    {
+      "path": "results/constant_emergence.csv",
+      "bytes": 627,
+      "sha256": "278688e60ff6bffa3839697dd1d8a89ebeb0cdc644d0931173f106f25c8720e8"
+    },
+    {
+      "path": "results/euler_fold.csv",
+      "bytes": 400,
+      "sha256": "ada083eb214306bfcbe73b7de9131b3633638956525d1e2103cec5b8dfde7157"
+    },
+    {
+      "path": "results/gate_results.csv",
+      "bytes": 3486,
+      "sha256": "3733dc2fc958d936f74e3710d7c90724b137881ac1122da10cc6ab87bc7289b0"
+    },
+    {
+      "path": "results/gate_summary.json",
+      "bytes": 245,
+      "sha256": "c74d4c10cb6091b74b79281355945f177fea28cf6e6dbfcd4946c09660850578"
+    },
+    {
+      "path": "results/hardcoding_audit.csv",
+      "bytes": 1068,
+      "sha256": "933ed33b8ab33640c7a4cf23af106a2bc3876027b28d006ddbff33790685b3cb"
+    },
+    {
+      "path": "results/theta_mirror_controls.csv",
+      "bytes": 330,
+      "sha256": "a70744b1c9eabc20b0ad12030b896819586921899feaaac57dbd897a9f7bfb55"
+    },
+    {
+      "path": "results/unit_test_output.txt",
+      "bytes": 2008,
+      "sha256": "ae05feb416c7a117df12c38d2d39d4b8d16e054e896a2d969346a6a1705e9b6c"
+    },
+    {
+      "path": "sources/SOURCE_LINEAGE_MANIFEST.json",
+      "bytes": 2237,
+      "sha256": "6566004f3f42738bafa63e7cfc4440a4b77a44d1cea7a0cae82d8bd757350b3f"
+    },
+    {
+      "path": "sources/exact_euler_previous_report.md",
+      "bytes": 6878,
+      "sha256": "ea6dec0f61302ac7442fc670180581c555e6768135afc5aecf5660612d5222bd"
+    },
+    {
+      "path": "sources/golden_binary_kordon_report_v1.md",
+      "bytes": 4788,
+      "sha256": "37582d1f7257afbaa450fbf71c4dd84b98692a0db46bf7cae6b395b087e6842c"
+    },
+    {
+      "path": "sources/mrk_dna_hardcoded_phi_excerpt.txt",
+      "bytes": 1721,
+      "sha256": "10d746b51d6e4b20b0323859c4fe2ca51f265568005920b5d7556c48f0f1373b"
+    },
+    {
+      "path": "sources/previous_thread_genesis_contexts.md",
+      "bytes": 26374,
+      "sha256": "858e297fb19a4dde1c06f5a10600949930ea5cb5d3cd8e42854a238b15409a0d"
+    },
+    {
+      "path": "sources/rhd_current_core_pi_phi_v0_01.md",
+      "bytes": 11910,
+      "sha256": "4be81d52adfc4901b42cd0ea1de2ad9c137b10efd9b332703181765efaa26648"
+    },
+    {
+      "path": "sources/v0_6_pi_phi_claim_boundary.md",
+      "bytes": 2760,
+      "sha256": "d64e0698ca45634370a2a227b0b551251116f9d7307d9092f08ad575ef629924"
+    },
+    {
+      "path": "src/mrk_v026a.py",
+      "bytes": 22056,
+      "sha256": "30d406666f58a8c439e5be7e22c30428e1dd1795c68316e531f242e10a8baeae"
+    },
+    {
+      "path": "src/run_v026a.py",
+      "bytes": 18402,
+      "sha256": "a1ed1e6958b5ef9d25f59799ef4142f62e7a1e6eb196863e9b6ba7a0809ad51c"
+    },
+    {
+      "path": "src/verify_manifest.py",
+      "bytes": 1031,
+      "sha256": "2619f9f88f6ad6a20f0afc952f3ffb900d6c883161b318975df30beb27d2d4dd"
+    },
+    {
+      "path": "tests/test_v026a.py",
+      "bytes": 5146,
+      "sha256": "d71c741f7e7b58dbf55a1f56c01fede17363fbd564f6ab3cab9fff7c77a651ee"
+    }
+  ]
+}

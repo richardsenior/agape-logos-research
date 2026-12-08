@@ -1,0 +1,9 @@
+{
+  "sampled_common_parameters": 19,
+  "states_per_parameter": 16,
+  "steps": 256,
+  "invariant_metric_relative_error_max": 4.5326772454556076e-14,
+  "common_parameter_does_not_mean_autonomous_repair": true,
+  "exact_bounded_region": "q=r and -2<q<2; endpoints have nontrivial Jordan blocks",
+  "mismatch_always_has_expanding_mode": true
+}

@@ -1,0 +1,292 @@
+{
+  "audit_date": "2026-11-15",
+  "scope": "Targeted mathematical controls, no full gate replay.",
+  "orbit_vs_order_memory": {
+    "v026a_certificate_passes_for_state_only_cycle": true,
+    "distinct_orbit_states": 4,
+    "state_before": [
+      1,
+      0
+    ],
+    "state_after_full_cycle": [
+      1,
+      0
+    ],
+    "max_future_readout_difference_32_continuations": 0,
+    "commutator_J_and_inverse": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "genuine_finite_order_memory_example": {
+      "group": "UT(3,F2)",
+      "A": [
+        1,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0
+      ],
+      "AB": [
+        1,
+        1,
+        1
+      ],
+      "BA": [
+        1,
+        1,
+        0
+      ],
+      "commutator": [
+        0,
+        0,
+        1
+      ],
+      "coarse_projection_of_commutator": [
+        0,
+        0
+      ],
+      "commutator_squared": [
+        0,
+        0,
+        0
+      ],
+      "interpretation": "Nontrivial hidden bit and trivial coarse readout, with no chosen real flow or clock."
+    }
+  },
+  "clock_and_normalization": {
+    "v025b_clock_intervention": [
+      {
+        "speed": 0.5,
+        "step_in_reported_time": 0.015625,
+        "closure_count": 8,
+        "average_period": 12.566434530240565,
+        "half_period": 6.283217265120283,
+        "speed_times_half_period": 3.1416086325601413,
+        "scale_ratio_after_same_event_count": 1.6176470588235294,
+        "scale_pair": [
+          55,
+          34
+        ],
+        "steps": 6435
+      },
+      {
+        "speed": 1.0,
+        "step_in_reported_time": 0.015625,
+        "closure_count": 8,
+        "average_period": 6.2833131405797005,
+        "half_period": 3.1416565702898502,
+        "speed_times_half_period": 3.1416565702898502,
+        "scale_ratio_after_same_event_count": 1.6176470588235294,
+        "scale_pair": [
+          55,
+          34
+        ],
+        "steps": 3218
+      },
+      {
+        "speed": 2.0,
+        "step_in_reported_time": 0.015625,
+        "closure_count": 8,
+        "average_period": 3.1418482816166837,
+        "half_period": 1.5709241408083419,
+        "speed_times_half_period": 3.1418482816166837,
+        "scale_ratio_after_same_event_count": 1.6176470588235294,
+        "scale_pair": [
+          55,
+          34
+        ],
+        "steps": 1609
+      }
+    ],
+    "scalar_flows_with_same_composition_law": [
+      {
+        "rate": 0.5,
+        "finite_compound_n": 200000,
+        "value": 1.648720240220165,
+        "analytic_limit": 1.6487212707001282
+      },
+      {
+        "rate": 1.0,
+        "finite_compound_n": 200000,
+        "value": 2.7182750328034286,
+        "analytic_limit": 2.718281828459045
+      },
+      {
+        "rate": 2.0,
+        "finite_compound_n": 200000,
+        "value": 7.38898220932852,
+        "analytic_limit": 7.38905609893065
+      }
+    ],
+    "interpretation": "Timing changes the duration; the event-count-driven LIFT is identical at the same number of events."
+  },
+  "lift_axioms_and_readback": {
+    "candidate_count": 81,
+    "legal_with_unimodular_readback": 8,
+    "legal_without_unimodularity": 64,
+    "selected_original": [
+      1,
+      1
+    ],
+    "selected_without_unimodularity_same_minimum_cost": [
+      1,
+      1
+    ],
+    "det_minus_two_example": {
+      "law": [
+        1,
+        2
+      ],
+      "input": [
+        5,
+        3
+      ],
+      "forward": [
+        11,
+        5
+      ],
+      "inverse_of_forward": [
+        "5",
+        "3"
+      ],
+      "reachable_inputs_checked": 25,
+      "exact_recoveries": 25,
+      "unreachable_integer_target": [
+        10,
+        5
+      ],
+      "inverse_of_unreachable_target": [
+        "5",
+        "5/2"
+      ],
+      "interpretation": "Injective and exactly invertible on its image; not an automorphism of the entire integer lattice."
+    },
+    "legal_growth_factors_without_minimality": [
+      {
+        "a": 1,
+        "b": 1,
+        "rho": 1.618033988749895
+      },
+      {
+        "a": 2,
+        "b": 1,
+        "rho": 2.414213562373095
+      },
+      {
+        "a": 3,
+        "b": 1,
+        "rho": 3.302775637731995
+      },
+      {
+        "a": 4,
+        "b": 1,
+        "rho": 4.23606797749979
+      }
+    ]
+  },
+  "geometry_assumptions": {
+    "orientation_candidates_v026a": [
+      [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    ],
+    "order_three_integer_map": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "positive_metric": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "third_power": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "metric_invariance_error": 0,
+    "euclidean_metric_error": 1,
+    "genesis_certificate_passes": true,
+    "determinant_of_exp_A3_at_time_1": 0.3678794411714429,
+    "analytic_determinant_exp_minus_1": 0.36787944117144233,
+    "interpretation": "A finite discrete return need not yield a periodic flow when the same matrix is used as an infinitesimal generator."
+  },
+  "v025b_ring_is_commutative": {
+    "pairs_checked": 16,
+    "max_commutator_norm": 0.0,
+    "algebraic_reason": "(x+yJ)(u+vJ)=(xu-yv)+(xv+yu)J; real coefficients commute."
+  },
+  "v026a_constant_function_direct_calls": {
+    "emerge_e_compound": [
+      "ValueError"
+    ],
+    "emerge_e_series": [
+      "ValueError",
+      "range"
+    ],
+    "emerge_pi_from_closure": [
+      "first_positive_matrix_return",
+      "search_minimal_orientation_generators",
+      "sorted",
+      "tuple"
+    ],
+    "search_minimal_projective_memory": [
+      "RuntimeError",
+      "_primitive_nonnegative_matrix",
+      "abs",
+      "float",
+      "int",
+      "max",
+      "min",
+      "product",
+      "round",
+      "sorted",
+      "tuple"
+    ],
+    "emerge_phi_ratio": [
+      "range"
+    ]
+  }
+}

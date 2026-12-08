@@ -1,0 +1,31 @@
+{
+  "gate_name": "MRK_POINTED_3PLUS1_FLOW_RETURN_MINIMAL_LIFT_AND_ENDOGENOUS_GOLDEN_SPECTRUM_v0_25B",
+  "frozen_at": "2026-08-20",
+  "candidate_search_max": 8,
+  "candidate_holdout_max": 64,
+  "resolution_levels": [5, 6, 7, 8, 9, 10, 11, 12, 13],
+  "training_resolution_levels": [5, 6, 7, 8, 9],
+  "holdout_resolution_levels": [10, 11, 12, 13],
+  "scale_depth": 32,
+  "return_gate_level": 8,
+  "return_gate_closures": 4,
+  "selection_order": [
+    "atomic_nonnegative_integer",
+    "both_sources_present",
+    "exact_integer_readback",
+    "strict_growth",
+    "minimum_excess_copies",
+    "minimum_synthesis_mass",
+    "minimum_description_bits"
+  ],
+  "kernel_forbidden": [
+    "named constants",
+    "trigonometric functions",
+    "exponential functions",
+    "square-root target construction",
+    "named recursive sequences",
+    "digit streams",
+    "target-derived thresholds"
+  ],
+  "claim_boundary": "structural selection under frozen minimality axioms; no physical claim"
+}

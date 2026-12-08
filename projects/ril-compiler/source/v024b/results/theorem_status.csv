@@ -1,0 +1,9 @@
+id,status,claim,result
+T24B-01,EXHAUSTIVE,Opaque D4 relabelling is exactly rooted-bisimilar to the reference.,PROVED_BY_ENUMERATION
+T24B-02,EXHAUSTIVE,A single mutated transition can destroy rooted bisimulation without changing minimal state count.,PROVED_BY_COUNTEREXAMPLE
+T24B-03,FORMAL,Compiler-induced equality of schemas is not evidence of physical mechanism identity.,CLAIM_BOUNDARY
+T24B-04,MEASURED,Frozen EEG operator transfers to EEG development under the frozen test.,SUPPORTED
+T24B-05,MEASURED,Frozen EEG operator transfers to the chronological EEG holdout.,NOT_SUPPORTED
+T24B-06,MEASURED,Frozen EEG operator transfers to held-out protein backbone trajectories.,REJECTED_STABLE_MISMATCH
+T24B-07,PROJECT_DERIVED,Frozen EEG operator transfers to water rotor trajectories beyond calibration R_OO.,NOT_SUPPORTED
+T24B-08,OPEN,"A domain-independent physical MRK operator exists across EEG, protein and water.",NOT_CERTIFIED

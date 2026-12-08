@@ -1,0 +1,22 @@
+{
+  "source_name": "S66x8 2022 sterling-silver reference table, selected molecules",
+  "source_url": "https://pubs.rsc.org/en/content/articlehtml/2022/cp/d2cp03938a",
+  "doi": "10.1039/D2CP03938A",
+  "note": "Selected rows copied from Table 1 for zero-CSV benchmark acquisition. Values are dissociation energies in kcal/mol at r_e scaling factors.",
+  "r_factors": [0.90, 0.95, 1.00, 1.05, 1.10, 1.25, 1.50, 2.00],
+  "systems": [
+    {"id": "01", "name": "Water-Water", "subset": "hydrogen_bond", "training_status": "frozen_anchor", "energies": [4.666, 4.954, 4.946, 4.762, 4.480, 3.470, 2.117, 0.874]},
+    {"id": "02", "name": "Water-MeOH", "subset": "hydrogen_bond", "training_status": "new_molecule_holdout", "energies": [5.298, 5.629, 5.627, 5.423, 5.106, 3.956, 2.391, 0.954]},
+    {"id": "03", "name": "Water-MeNH2", "subset": "hydrogen_bond", "training_status": "new_molecule_holdout", "energies": [6.606, 6.957, 6.941, 6.695, 6.318, 4.928, 2.980, 1.142]},
+    {"id": "05", "name": "MeOH-MeOH", "subset": "hydrogen_bond", "training_status": "new_molecule_holdout", "energies": [5.387, 5.771, 5.804, 5.620, 5.312, 4.151, 2.528, 1.011]},
+    {"id": "10", "name": "MeNH2-MeNH2", "subset": "hydrogen_bond", "training_status": "new_molecule_holdout", "energies": [3.722, 4.104, 4.153, 4.002, 3.742, 2.781, 1.302, 0.385]},
+    {"id": "12", "name": "MeNH2-Water", "subset": "hydrogen_bond", "training_status": "new_molecule_holdout", "energies": [6.861, 7.291, 7.312, 7.077, 6.691, 5.231, 3.155, 1.196]},
+    {"id": "24", "name": "Benzene-Benzene_pi", "subset": "pi_stack", "training_status": "stress_holdout", "energies": [-0.138, 1.791, 2.521, 2.633, 2.450, 1.479, 0.468, 0.059]},
+    {"id": "30", "name": "Benzene-Ethene", "subset": "pi_stack", "training_status": "stress_holdout", "energies": [0.021, 0.939, 1.269, 1.292, 1.172, 0.651, 0.159, -0.013]},
+    {"id": "34", "name": "Pentane-Pentane", "subset": "london_dispersion", "training_status": "stress_holdout", "energies": [2.796, 3.564, 3.723, 3.567, 3.265, 2.211, 1.039, 0.263]},
+    {"id": "39", "name": "Benzene-Cyclopentane", "subset": "london_dispersion", "training_status": "stress_holdout", "energies": [1.969, 3.081, 3.438, 3.364, 3.083, 2.026, 0.884, 0.189]},
+    {"id": "54", "name": "Benzene-Water", "subset": "mixed_influence", "training_status": "new_molecule_holdout", "energies": [2.745, 3.161, 3.224, 3.094, 2.870, 2.089, 1.154, 0.417]},
+    {"id": "59", "name": "Ethyne-Water", "subset": "mixed_influence", "training_status": "new_molecule_holdout", "energies": [2.604, 2.865, 2.899, 2.799, 2.628, 1.999, 1.178, 0.461]},
+    {"id": "66", "name": "MeNH2-Pyridine", "subset": "mixed_influence", "training_status": "new_molecule_holdout", "energies": [3.360, 3.796, 3.893, 3.784, 3.560, 2.677, 1.488, 0.490]}
+  ]
+}

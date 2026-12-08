@@ -1,0 +1,154 @@
+[
+  {
+    "control_id": "UNSEEN_TIME_WARP_PRESERVES_GESTURE_CLASS",
+    "observed": {
+      "holdout_signature_count": 4,
+      "training_signature_count": 5,
+      "unknown_holdout_signatures": 0
+    },
+    "reason": "HOLDOUT_USES_SCALE_THREE_AND_NEW_DWELL_PATTERNS_BUT_THE_TANGENT_WORD_IS_UNCHANGED",
+    "status": "PASS"
+  },
+  {
+    "control_id": "FORCED_COMMUTATIVITY",
+    "observed": {
+      "AB_BA_DIFFERENT_STATES": 625
+    },
+    "reason": "A_COMMUTATIVE_MODEL_CANNOT_REPRESENT_THE_OBSERVED_ENDPOINTS",
+    "status": "BLOCK"
+  },
+  {
+    "control_id": "COLLAPSE_P5_AND_P7",
+    "observed": {
+      "P5_fingerprint": "543c6a2166cea4d998091af5026f5942c5bd399f0a3bce16a6267783edcdca58",
+      "P7_fingerprint": "f746032478aa6b0707c46235056bc4cabd9d754e6e378d1d826c90497f3ff7cd"
+    },
+    "reason": "THE_FIRST_AND_NESTED_COMMUTATORS_ARE_DISTINCT_ACTIONS",
+    "status": "BLOCK"
+  },
+  {
+    "control_id": "LOWER_CENTRAL_SERIES_CLOSURE",
+    "observed": {
+      "P5_nontrivial": true,
+      "P7_nontrivial": true,
+      "next_commutators_identity": true
+    },
+    "reason": "THE_INTERNAL_GENERATOR_TOWER_CLOSES_AT_DEPTH_THREE_IN_THIS_WORLD",
+    "status": "PASS"
+  },
+  {
+    "control_id": "ONE_GENERATOR_ALONE",
+    "observed": {
+      "independent_new_generator_found": false
+    },
+    "reason": "POWERS_OF_ONE_CYCLIC_GENERATOR_COMMUTE_AND_DO_NOT_CREATE_A_NEW_DIRECTION",
+    "status": "PASS"
+  },
+  {
+    "control_id": "PRIME_ADDRESS_RELABELING_GAUGE",
+    "observed": {
+      "alternate_addresses": [
+        101,
+        103,
+        107,
+        109
+      ],
+      "original_addresses": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "structural_fingerprint": "0d713884492975d7a868c30250853986aa9cdd038de4c92d7085c253f93378cc",
+      "twin_prime_gap_used_by_learner": false
+    },
+    "reason": "PRIME_LABELS_DO_NOT_ENTER_ACTION_PREDICTIONS_OR_CLOSURE_TESTS",
+    "status": "PASS"
+  },
+  {
+    "control_id": "REMOVE_CONTINUOUS_MOTOR_TRACE",
+    "observed": {
+      "episode_count": 0,
+      "segmentation_status": "ROUTE"
+    },
+    "reason": "WITHOUT_THE_SELF_MOTION_PATH_THE_WORLD_TRANSITIONS_HAVE_NO_ACTION_CLASSIFICATION",
+    "status": "ROUTE"
+  },
+  {
+    "control_id": "DESTROY_TANGENT_ORDER",
+    "observed": {
+      "matches_known_gesture": false,
+      "original_signature": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "sorted_tangent_bag": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "reason": "THE_BAG_OF_DIRECTIONS_DOES_NOT_REPLACE_THE_ORDERED_MOTOR_PATH",
+    "status": "BLOCK"
+  },
+  {
+    "control_id": "TRACE_REVERSAL_SELECTS_INVERSE",
+    "observed": {
+      "all_nonidentity_traces_have_distinct_inverses": true
+    },
+    "reason": "ORIENTATION_IS_PART_OF_THE_ACTION_TOKEN",
+    "status": "PASS"
+  },
+  {
+    "control_id": "HOLDOUT_ORDER_SENSITIVITY",
+    "observed": {
+      "AB_BA_pairs": 9,
+      "different_observed_endpoints": 9
+    },
+    "reason": "THE_SAME_TWO_PRIMITIVES_IN_OPPOSITE_ORDER_PRODUCE_DIFFERENT_WORLD_STATES",
+    "status": "PASS"
+  }
+]

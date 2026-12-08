@@ -1,0 +1,2805 @@
+{
+  "adaptive_schedule": {
+    "active_memory_extra_maintenance_energy_per_scalar_return": "1/16",
+    "base_network": "symmetric_star_aggregate",
+    "base_strength": "1/4",
+    "campaigns": [
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p",
+          "diff_q",
+          "diff_p"
+        ],
+        "energy_inflow": "16",
+        "epochs": 8,
+        "initial_allocation_state": "SEALED",
+        "initial_energy": "0",
+        "name": "joint_drifting_scaffold",
+        "noise_seed": 101,
+        "noise_sequence": [
+          "adversarial_nearest",
+          "checkerboard",
+          "adversarial_nearest",
+          "zero"
+        ],
+        "prior": {},
+        "storage_capacity": "256",
+        "true_state": {
+          "common_index": 0,
+          "common_velocity_index": 1,
+          "difference_index": 0,
+          "difference_velocity_index": 1
+        }
+      },
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p",
+          "diff_q",
+          "diff_p"
+        ],
+        "energy_inflow": "1",
+        "epochs": 28,
+        "initial_allocation_state": "SEALED",
+        "initial_energy": "0",
+        "name": "resource_replenishment_delay",
+        "noise_seed": 202,
+        "noise_sequence": "adversarial_nearest",
+        "prior": {
+          "common_indices": [
+            0
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        },
+        "storage_capacity": "64",
+        "true_state": {
+          "common_index": 0,
+          "common_velocity_index": 0,
+          "difference_index": 2,
+          "difference_velocity_index": 0
+        }
+      },
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p"
+        ],
+        "energy_inflow": "32",
+        "epochs": 6,
+        "initial_allocation_state": "SEALED",
+        "initial_energy": "32",
+        "name": "sum_only_structural_blindness",
+        "noise_seed": 303,
+        "noise_sequence": "zero",
+        "prior": {
+          "common_indices": [
+            -2,
+            0,
+            2
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            0
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        },
+        "storage_capacity": "128",
+        "true_state": {
+          "common_index": 2,
+          "common_velocity_index": 0,
+          "difference_index": 0,
+          "difference_velocity_index": 0
+        }
+      },
+      {
+        "allowed_ports": [
+          "diff_q",
+          "diff_p"
+        ],
+        "energy_inflow": "32",
+        "epochs": 6,
+        "initial_allocation_state": "SEALED",
+        "initial_energy": "32",
+        "name": "difference_only_provenance_blindness",
+        "noise_seed": 404,
+        "noise_sequence": "zero",
+        "prior": {
+          "common_indices": [
+            0
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        },
+        "storage_capacity": "128",
+        "true_state": {
+          "common_index": 0,
+          "common_velocity_index": 0,
+          "difference_index": 2,
+          "difference_velocity_index": 0
+        }
+      },
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p",
+          "diff_q",
+          "diff_p"
+        ],
+        "energy_inflow": "16",
+        "epochs": 8,
+        "initial_allocation_state": "SEALED",
+        "initial_energy": "0",
+        "name": "joint_static_provenance_resolution",
+        "noise_seed": 505,
+        "noise_sequence": [
+          "checkerboard",
+          "adversarial_nearest",
+          "zero"
+        ],
+        "prior": {
+          "common_indices": [
+            -2,
+            0,
+            2
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        },
+        "storage_capacity": "128",
+        "true_state": {
+          "common_index": 2,
+          "common_velocity_index": 0,
+          "difference_index": 2,
+          "difference_velocity_index": 0
+        }
+      },
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p",
+          "diff_q",
+          "diff_p"
+        ],
+        "energy_inflow": "64",
+        "epochs": 4,
+        "initial_allocation_state": "SEALED",
+        "initial_energy": "64",
+        "name": "invalid_measurement_bound_control",
+        "noise_seed": 606,
+        "noise_sequence": "invalid_overbound",
+        "prior": {
+          "common_indices": [
+            0
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        },
+        "storage_capacity": "128",
+        "true_state": {
+          "common_index": 0,
+          "common_velocity_index": 0,
+          "difference_index": 2,
+          "difference_velocity_index": 0
+        }
+      },
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p",
+          "diff_q",
+          "diff_p"
+        ],
+        "energy_inflow": "64",
+        "epochs": 6,
+        "initial_allocation_state": "SEALED",
+        "initial_energy": "64",
+        "name": "out_of_model_drift_control",
+        "noise_seed": 707,
+        "noise_sequence": "zero",
+        "prior": {},
+        "storage_capacity": "128",
+        "true_state": {
+          "common_index": 0,
+          "common_velocity_index": 2,
+          "difference_index": 0,
+          "difference_velocity_index": 2
+        }
+      }
+    ],
+    "claim_boundary": "finite rational trajectory ensemble with constant velocity during each campaign; local linear drift inside each full return; deterministic bounded measurement set; declared port and energy contract; no claim of universal cognition or physics",
+    "control_campaign_name": "joint_drifting_scaffold",
+    "critical_amplitude_safety_factor": "17/16",
+    "difference_read_count": 2,
+    "frozen_schedule_control": [
+      {
+        "amplitude": "1",
+        "port_name": "sum_q"
+      },
+      {
+        "amplitude": "2",
+        "port_name": "sum_p"
+      },
+      {
+        "amplitude": "4",
+        "port_name": "diff_q"
+      },
+      {
+        "amplitude": "8",
+        "port_name": "diff_p"
+      }
+    ],
+    "hypothesis_grid": {
+      "common_indices": [
+        -2,
+        0,
+        2
+      ],
+      "common_velocity_indices": [
+        -1,
+        0,
+        1
+      ],
+      "difference_indices": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "difference_velocity_indices": [
+        -1,
+        0,
+        1
+      ],
+      "position_quantum": "1/1024",
+      "velocity_quantum": "1/4096"
+    },
+    "identifiability_ablations": [
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p"
+        ],
+        "name": "sum_family_cannot_see_common_deformation",
+        "prior": {
+          "common_indices": [
+            -2,
+            0,
+            2
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            0
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        }
+      },
+      {
+        "allowed_ports": [
+          "diff_q",
+          "diff_p"
+        ],
+        "name": "difference_family_cannot_assign_differential_sign",
+        "prior": {
+          "common_indices": [
+            0
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        }
+      },
+      {
+        "allowed_ports": [
+          "sum_q",
+          "sum_p",
+          "diff_q",
+          "diff_p"
+        ],
+        "name": "joint_families_identify_full_declared_relation",
+        "prior": {
+          "common_indices": [
+            -2,
+            0,
+            2
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        }
+      }
+    ],
+    "initial_energy": "0",
+    "live_escrow_maintenance_energy_per_scalar_return": "1/32",
+    "maximum_critical_amplitudes_per_port": 20,
+    "maximum_probe_amplitude": "32",
+    "memory_activation_energy_per_scalar": "1",
+    "memory_maintenance_reserve_returns": 4,
+    "non_geometric_ratio_tolerance": "1/20",
+    "perspective_ports": [
+      {
+        "conjugate_direction": "q",
+        "family": "sum",
+        "name": "sum_q",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "q_difference",
+            "left": 0,
+            "right": 1
+          },
+          {
+            "coefficient": "1",
+            "kind": "q_difference",
+            "left": 0,
+            "right": 2
+          }
+        ]
+      },
+      {
+        "conjugate_direction": "p",
+        "family": "sum",
+        "name": "sum_p",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "p_difference",
+            "left": 0,
+            "right": 1
+          },
+          {
+            "coefficient": "1",
+            "kind": "p_difference",
+            "left": 0,
+            "right": 2
+          }
+        ]
+      },
+      {
+        "conjugate_direction": "q",
+        "family": "difference",
+        "name": "diff_q",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "q_difference",
+            "left": 0,
+            "right": 1
+          },
+          {
+            "coefficient": "-1",
+            "kind": "q_difference",
+            "left": 0,
+            "right": 2
+          }
+        ]
+      },
+      {
+        "conjugate_direction": "p",
+        "family": "difference",
+        "name": "diff_p",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "p_difference",
+            "left": 0,
+            "right": 1
+          },
+          {
+            "coefficient": "-1",
+            "kind": "p_difference",
+            "left": 0,
+            "right": 2
+          }
+        ]
+      }
+    ],
+    "port_access_energy": {
+      "diff_p": "1",
+      "diff_q": "1",
+      "sum_p": "1/4",
+      "sum_q": "1/4"
+    },
+    "port_noise_scale": {
+      "diff_p": "1",
+      "diff_q": "1",
+      "sum_p": "1",
+      "sum_q": "1"
+    },
+    "quantization_step": "1/256",
+    "refinement": 1,
+    "required_scaffold_ports": [
+      "sum_q",
+      "sum_p",
+      "diff_q",
+      "diff_p"
+    ],
+    "scaffold_common_state": {
+      "common_index": 2,
+      "common_velocity_index": 0,
+      "difference_index": 0,
+      "difference_velocity_index": 0
+    },
+    "scaffold_differential_state": {
+      "common_index": 0,
+      "common_velocity_index": 0,
+      "difference_index": 2,
+      "difference_velocity_index": 0
+    },
+    "sensor_noise_bound": "1/512",
+    "static_monodromy_control_state": {
+      "common_index": 1,
+      "common_velocity_index": 0,
+      "difference_index": 2,
+      "difference_velocity_index": 0
+    },
+    "storage_capacity": "256",
+    "storage_leak_fraction": "1/64",
+    "validation_error_fraction_of_target_radius": "1/2"
+  },
+  "architecture_horizon": 8,
+  "claim_boundary": "Finite exact 3D rational event witnesses; one-coordinate triangular sparse-polynomial meta-grammar of bounded arity, degree and term count; pairwise chain cover with persistent asynchronous evidence. No claim of universal grammar induction, arbitrary nonlinear dynamics, semantics, physics, psychology, or consciousness.",
+  "decision_horizon": 8,
+  "decoder_negotiation": {
+    "audit_only_true_links": [
+      {
+        "left": "CENTER_A",
+        "matrix_left_to_right": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "offset_left_to_right": [
+          "1/2",
+          "-1/4"
+        ],
+        "right": "CENTER_B"
+      },
+      {
+        "left": "CENTER_B",
+        "matrix_left_to_right": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "offset_left_to_right": [
+          "1/4",
+          "1/2"
+        ],
+        "right": "CENTER_C"
+      },
+      {
+        "left": "CENTER_C",
+        "matrix_left_to_right": [
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "2",
+            "-1"
+          ]
+        ],
+        "offset_left_to_right": [
+          "-1",
+          "1"
+        ],
+        "right": "CENTER_A"
+      }
+    ],
+    "birth_contract": [
+      "three affinely independent shared-return anchors in each direction",
+      "independently fitted forward and reverse decoders",
+      "exact reciprocal roundtrip",
+      "independent holdout success in both directions",
+      "nonzero determinant with orientation parity recorded",
+      "zero affine holonomy for global atlas seal"
+    ],
+    "centers": [
+      "CENTER_A",
+      "CENTER_B",
+      "CENTER_C"
+    ],
+    "claim_boundary": "exact rational 2D affine decoder grammar with matched shared-return identities; no physical, psychological, semantic-universality or cryptographic claim",
+    "controls": {
+      "collinear_source_points": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "2",
+          "0"
+        ],
+        [
+          "3",
+          "0"
+        ]
+      ],
+      "drift_new_ab_map": {
+        "matrix": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "offset": [
+          "5/8",
+          "-1/4"
+        ]
+      },
+      "holonomy_offset_perturbation": [
+        "1/16",
+        "0"
+      ],
+      "nonlinear_holdout_delta": [
+        "1/8",
+        "0"
+      ],
+      "one_way_only": true,
+      "singular_target_map": {
+        "matrix": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "offset": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "decoder_grammar": "invertible affine maps over Q learned from paired shared-return anchors",
+    "dimension": 2,
+    "gauge_recharts": {
+      "CENTER_A": {
+        "matrix": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "offset": [
+          "1/3",
+          "-1/5"
+        ]
+      },
+      "CENTER_B": {
+        "matrix": [
+          [
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "offset": [
+          "-1/4",
+          "1/6"
+        ]
+      },
+      "CENTER_C": {
+        "matrix": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "offset": [
+          "2/5",
+          "-1/7"
+        ]
+      }
+    },
+    "kernel_forbidden": [
+      "runtime matrix_left_to_right decoder input",
+      "global latent coordinates visible to centers",
+      "one-way decoder imposition",
+      "reciprocity without affine identifiability",
+      "training fit used as holdout",
+      "forced gluing after nonzero holonomy",
+      "private posterior copy during calibration"
+    ],
+    "link_campaigns": [
+      {
+        "forward_holdout": [
+          [
+            "3/2",
+            "-1"
+          ],
+          [
+            "-1",
+            "2"
+          ],
+          [
+            "2",
+            "3/2"
+          ]
+        ],
+        "forward_train_pool": [
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "0"
+            ],
+            "probe_id": "AB-F-00"
+          },
+          {
+            "cost": "1",
+            "point": [
+              "1",
+              "0"
+            ],
+            "probe_id": "AB-F-01"
+          },
+          {
+            "cost": "3/4",
+            "point": [
+              "2",
+              "0"
+            ],
+            "probe_id": "AB-F-02"
+          },
+          {
+            "cost": "2",
+            "point": [
+              "0",
+              "1"
+            ],
+            "probe_id": "AB-F-03"
+          },
+          {
+            "cost": "5/2",
+            "point": [
+              "1",
+              "1"
+            ],
+            "probe_id": "AB-F-04"
+          }
+        ],
+        "left": "CENTER_A",
+        "reverse_holdout": [
+          [
+            "3/2",
+            "1/2"
+          ],
+          [
+            "-1",
+            "2"
+          ],
+          [
+            "2",
+            "-3/2"
+          ]
+        ],
+        "reverse_train_pool": [
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "0"
+            ],
+            "probe_id": "AB-R-00"
+          },
+          {
+            "cost": "3/4",
+            "point": [
+              "0",
+              "2"
+            ],
+            "probe_id": "AB-R-01"
+          },
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "1"
+            ],
+            "probe_id": "AB-R-02"
+          },
+          {
+            "cost": "2",
+            "point": [
+              "1",
+              "0"
+            ],
+            "probe_id": "AB-R-03"
+          },
+          {
+            "cost": "5/2",
+            "point": [
+              "1",
+              "1"
+            ],
+            "probe_id": "AB-R-04"
+          }
+        ],
+        "right": "CENTER_B"
+      },
+      {
+        "forward_holdout": [
+          [
+            "3/2",
+            "-1"
+          ],
+          [
+            "-1",
+            "2"
+          ],
+          [
+            "2",
+            "3/2"
+          ]
+        ],
+        "forward_train_pool": [
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "0"
+            ],
+            "probe_id": "BC-F-00"
+          },
+          {
+            "cost": "3/4",
+            "point": [
+              "2",
+              "0"
+            ],
+            "probe_id": "BC-F-01"
+          },
+          {
+            "cost": "1",
+            "point": [
+              "1",
+              "0"
+            ],
+            "probe_id": "BC-F-02"
+          },
+          {
+            "cost": "2",
+            "point": [
+              "0",
+              "1"
+            ],
+            "probe_id": "BC-F-03"
+          },
+          {
+            "cost": "5/2",
+            "point": [
+              "1",
+              "1"
+            ],
+            "probe_id": "BC-F-04"
+          }
+        ],
+        "left": "CENTER_B",
+        "reverse_holdout": [
+          [
+            "3/2",
+            "1/2"
+          ],
+          [
+            "-1",
+            "2"
+          ],
+          [
+            "2",
+            "-3/2"
+          ]
+        ],
+        "reverse_train_pool": [
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "0"
+            ],
+            "probe_id": "BC-R-00"
+          },
+          {
+            "cost": "3/4",
+            "point": [
+              "0",
+              "2"
+            ],
+            "probe_id": "BC-R-01"
+          },
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "1"
+            ],
+            "probe_id": "BC-R-02"
+          },
+          {
+            "cost": "2",
+            "point": [
+              "1",
+              "0"
+            ],
+            "probe_id": "BC-R-03"
+          },
+          {
+            "cost": "5/2",
+            "point": [
+              "1",
+              "1"
+            ],
+            "probe_id": "BC-R-04"
+          }
+        ],
+        "right": "CENTER_C"
+      },
+      {
+        "forward_holdout": [
+          [
+            "3/2",
+            "-1"
+          ],
+          [
+            "-1",
+            "2"
+          ],
+          [
+            "2",
+            "3/2"
+          ]
+        ],
+        "forward_train_pool": [
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "0"
+            ],
+            "probe_id": "CA-F-00"
+          },
+          {
+            "cost": "3/4",
+            "point": [
+              "2",
+              "0"
+            ],
+            "probe_id": "CA-F-01"
+          },
+          {
+            "cost": "1",
+            "point": [
+              "1",
+              "0"
+            ],
+            "probe_id": "CA-F-02"
+          },
+          {
+            "cost": "2",
+            "point": [
+              "0",
+              "1"
+            ],
+            "probe_id": "CA-F-03"
+          },
+          {
+            "cost": "5/2",
+            "point": [
+              "1",
+              "1"
+            ],
+            "probe_id": "CA-F-04"
+          }
+        ],
+        "left": "CENTER_C",
+        "reverse_holdout": [
+          [
+            "3/2",
+            "1/2"
+          ],
+          [
+            "-1",
+            "2"
+          ],
+          [
+            "2",
+            "-3/2"
+          ]
+        ],
+        "reverse_train_pool": [
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "0"
+            ],
+            "probe_id": "CA-R-00"
+          },
+          {
+            "cost": "3/4",
+            "point": [
+              "0",
+              "2"
+            ],
+            "probe_id": "CA-R-01"
+          },
+          {
+            "cost": "1",
+            "point": [
+              "0",
+              "1"
+            ],
+            "probe_id": "CA-R-02"
+          },
+          {
+            "cost": "2",
+            "point": [
+              "1",
+              "0"
+            ],
+            "probe_id": "CA-R-03"
+          },
+          {
+            "cost": "5/2",
+            "point": [
+              "1",
+              "1"
+            ],
+            "probe_id": "CA-R-04"
+          }
+        ],
+        "right": "CENTER_A"
+      }
+    ],
+    "minimum_augmented_rank": 3,
+    "post_birth_witness": {
+      "lower": "1/4",
+      "row": [
+        "1",
+        "0"
+      ],
+      "source": "CENTER_A",
+      "target": "CENTER_C",
+      "upper": "3/4"
+    },
+    "scheduler_order": [
+      "maximize affine rank gain",
+      "maximize affine simplex volume",
+      "minimize physical cost",
+      "lexicographic probe id"
+    ]
+  },
+  "diagnostic_controls": [
+    {
+      "edges": [],
+      "meaning": "a stable scalar trace without its oriented partner must not be certified as a complete carry",
+      "name": "uncoupled_pair_scalar_port",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        }
+      ],
+      "ring_count": 2,
+      "role": "orientation_incomplete_control"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 1,
+          "name": "r12",
+          "right": 2,
+          "strength": "1/4"
+        },
+        {
+          "left": 2,
+          "name": "r23",
+          "right": 3,
+          "strength": "1/4"
+        }
+      ],
+      "meaning": "the training horizon is too short and must not freeze the relational fiber",
+      "name": "late_reveal_chain_four",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        }
+      ],
+      "ring_count": 4,
+      "role": "holdout_refusal_control"
+    }
+  ],
+  "finite_resolution": {
+    "base_quotient_network": "symmetric_star_aggregate",
+    "claim_boundary": "bounded deterministic sensor and quantization envelope; quadratic probe action in an orthonormal escrow bank; declared memory-resource quanta; synthetic linear return grammar; no physical universality claim",
+    "default_horizon": 8,
+    "default_memory_budget": "4",
+    "default_refinement": 1,
+    "difference_read_count": 2,
+    "energy_budget_sweep": [
+      2,
+      8,
+      32,
+      128,
+      512,
+      2048,
+      8192,
+      32768,
+      131072
+    ],
+    "epsilon_sweep": [
+      "0",
+      "1/65536",
+      "1/32768",
+      "1/16384",
+      "1/8192",
+      "1/4096",
+      "1/2048",
+      "1/1536",
+      "1/1024",
+      "1/768",
+      "1/512",
+      "1/384",
+      "1/256"
+    ],
+    "flicker_epsilon": "1/1024",
+    "flicker_noise_sequence": [
+      "adversarial_low",
+      "adversarial_raise_min",
+      "adversarial_low",
+      "adversarial_raise_min",
+      "adversarial_low",
+      "adversarial_raise_min",
+      "adversarial_low",
+      "adversarial_raise_min"
+    ],
+    "flicker_probe_amplitude": 64,
+    "hidden_residual_radius": "1",
+    "horizon_sweep": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "hysteresis_probe_amplitude": 8,
+    "hysteresis_trajectory_epsilons": [
+      "0",
+      "1/8192",
+      "1/4096",
+      "1/2048",
+      "1/1024",
+      "1/768",
+      "1/512",
+      "1/768",
+      "1/1024",
+      "1/2048",
+      "1/4096",
+      "1/8192",
+      "0"
+    ],
+    "live_escrow_epsilon": "1/512",
+    "live_escrow_steps": 6,
+    "memory_activation_energy_per_scalar": "1",
+    "memory_maintenance_energy_per_scalar_return": "1/16",
+    "memory_maintenance_reserve_returns": 8,
+    "probe_amplitudes": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "quantization_step": "1/256",
+    "refinement_sweep": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "sensor_noise_bound": "1/512",
+    "static_scenarios": [
+      {
+        "epsilon": "0",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "exact_symmetry_robust_seal",
+        "noise_kind": "adversarial_high",
+        "probe_budget": 170
+      },
+      {
+        "epsilon": "1/8192",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "subresolution_break_robust_seal",
+        "noise_kind": "adversarial_high",
+        "probe_budget": 170
+      },
+      {
+        "epsilon": "1/512",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "strong_break_robust_reopen",
+        "noise_kind": "adversarial_low",
+        "probe_budget": 170
+      },
+      {
+        "epsilon": "1/768",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "medium_break_high_energy_reopen",
+        "noise_kind": "adversarial_low",
+        "probe_budget": 682
+      },
+      {
+        "epsilon": "1/768",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "medium_break_low_energy_hold",
+        "noise_kind": "adversarial_low",
+        "probe_budget": 170
+      },
+      {
+        "epsilon": "1/1024",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "near_boundary_energy_limited",
+        "noise_kind": "adversarial_low",
+        "probe_budget": 43690
+      },
+      {
+        "epsilon": "1/512",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "2",
+        "name": "detected_memory_limited",
+        "noise_kind": "adversarial_low",
+        "probe_budget": 170
+      },
+      {
+        "epsilon": "1/2048",
+        "horizon": 8,
+        "initial_state": "OPEN",
+        "memory_budget": "4",
+        "name": "open_ambiguous_holds",
+        "noise_kind": "zero",
+        "probe_budget": 170
+      },
+      {
+        "epsilon": "1/8192",
+        "horizon": 8,
+        "initial_state": "OPEN",
+        "memory_budget": "4",
+        "name": "open_subresolution_reseal",
+        "noise_kind": "adversarial_high",
+        "probe_budget": 170
+      },
+      {
+        "epsilon": "1/256",
+        "horizon": 1,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "short_horizon_orientation_refusal",
+        "noise_kind": "zero",
+        "probe_budget": 43690
+      },
+      {
+        "epsilon": "1/512",
+        "horizon": 8,
+        "initial_state": "SEALED",
+        "memory_budget": "4",
+        "name": "invalid_noise_bound_control",
+        "noise_kind": "invalid_overbound",
+        "probe_budget": 2
+      }
+    ]
+  },
+  "frozen_at": "2026-08-20T00:00:00Z",
+  "gate_name": "MRK_ENDOGENOUS_LAYER_GRAMMAR_BIRTH_AND_RELATIONAL_MODIFIER_OPERAD_WITH_PARTIAL_ASYNCHRONOUS_OVERLAPS_v0.25L",
+  "hard_constraints": [
+    "exact_v0_25E_quotient_and_escrow_contract_preserved",
+    "finite_resolution_radius_derived_from_declared_sensor_and_quantization_bounds",
+    "complete_oriented_escrow_probe_bank",
+    "measurement_noise_inside_declared_spectral_bound",
+    "true_singular_values_inside_certified_interval",
+    "reopen_only_when_lower_future_loss_bound_exceeds_resolution_ball",
+    "reseal_only_when_upper_future_loss_bound_lies_inside_resolution_ball",
+    "ambiguous_zone_retains_previous_state",
+    "probe_energy_ledger_closes",
+    "active_memory_energy_reserve_is_feasible_before_reopen",
+    "escrow_remains_live_and_exactly_updateable_while_sealed",
+    "reopen_reseal_preserves_provenance_and_lower_layer_readback",
+    "No shared event identifier or physical event token is supplied to the v0.25K runtime.",
+    "No single global compiler or global coordinate is supplied or required.",
+    "Local nonlinear sections must glue exactly on observed overlaps.",
+    "Layer order and version provenance must be preserved."
+  ],
+  "holdout_horizons": [
+    6,
+    7,
+    8
+  ],
+  "inherited_anchor": "v0.25J retained as exact regression anchor; v0.25K runtime receives no matched shared-event identifiers, no decoder catalogue, no global coordinate and no patch labels.",
+  "kernel_forbidden": [
+    "global hypothesis catalogue",
+    "shared catalogue prior",
+    "central posterior",
+    "declared trust authorization graph",
+    "scalar reputation average",
+    "weighted truth by message frequency",
+    "private posterior copy",
+    "trust transitivity by relay alone",
+    "forced nonempty gluing after contradiction",
+    "hidden truth passed to witness scheduler",
+    "shared_event_id",
+    "true_correspondence",
+    "global_compiler",
+    "predeclared_patch_id"
+  ],
+  "layer_grammar_operad": {
+    "audit_only_patch_indices": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    ],
+    "audit_only_world": {
+      "base_affine": {
+        "matrix": [
+          [
+            "2",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1"
+          ]
+        ],
+        "offset": [
+          "1/2",
+          "-1/3",
+          "1/4"
+        ]
+      },
+      "hidden_layers": [
+        {
+          "arity": 1,
+          "insertion_slot": 1,
+          "support_axes": [
+            1
+          ],
+          "target_axis": 0,
+          "terms": [
+            {
+              "coefficient": "1/2",
+              "exponents": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "arity": 2,
+          "insertion_slot": 1,
+          "support_axes": [
+            0,
+            1
+          ],
+          "target_axis": 2,
+          "terms": [
+            {
+              "coefficient": "1/3",
+              "exponents": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "arity": 2,
+          "insertion_slot": 3,
+          "support_axes": [
+            0,
+            2
+          ],
+          "target_axis": 1,
+          "terms": [
+            {
+              "coefficient": "1/6",
+              "exponents": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "third_layer_relation": "the third law equals operadic substitution of the first unary law into one slot of the second binary law",
+      "true_patch_indices_and_coefficients_are_generation_and_external_audit_only": true
+    },
+    "birth_contract": [
+      "base affine prefix identified exactly on local calibration and holdout",
+      "new modifier type, target, support, arity, degree, terms and stack slot are residual-derived",
+      "existing operadic closure is reused before adding a primitive symbol",
+      "lower compiler prefix digest is preserved",
+      "adjacent local restrictions agree on remembered pairwise overlaps",
+      "no global intersection or shared clock is required",
+      "forward and reverse stacks are learned independently and roundtrip exactly",
+      "missing or contradictory overlap remains provisional or is refused",
+      "stale prefix cannot seal a delayed layer"
+    ],
+    "dimension": 3,
+    "event_count": 30,
+    "holdout_physical_indices": [
+      4,
+      12,
+      19,
+      27
+    ],
+    "maximum_arity": 2,
+    "maximum_degree": 3,
+    "maximum_terms": 2,
+    "meta_grammar": {
+      "asynchrony": "no equal local epochs required; evidence persists until reciprocal holdout and overlap contracts are complete",
+      "basis_birth": "enumerate support subsets and sparse monomials by increasing arity, degree and term count; solve coefficients exactly from residual witnesses",
+      "operad": "typed nonsymmetric scalar residual laws with partial substitution; coordinate-update layers carry local scope and prefix provenance",
+      "residual_constructor": "one exact target-coordinate update; support excludes target so inverse is exact subtraction",
+      "selection_order": [
+        "reuse an already sealed law or exact operadic composition before birthing a primitive",
+        "minimum support arity",
+        "minimum total degree",
+        "minimum nonzero term count",
+        "exact holdout",
+        "exact overlap restriction",
+        "independent reciprocal compiler and eventwise roundtrip"
+      ]
+    },
+    "minimum_patch_size": 8,
+    "runtime_forbidden": [
+      "named modifier type catalog",
+      "predeclared target axis",
+      "predeclared support axes",
+      "predeclared arity",
+      "predeclared polynomial degree",
+      "predeclared coefficient",
+      "predeclared insertion slot",
+      "predeclared patch label",
+      "global clock",
+      "global compiler",
+      "audit_only_world"
+    ],
+    "runtime_public_inputs": [
+      "matured pair-witness roots from v0.25K correspondence",
+      "local source and target points",
+      "local causal epochs",
+      "asynchronous arrival ticks",
+      "locality and next relations",
+      "calibration or holdout role"
+    ],
+    "target_local_id_permutation": [
+      0,
+      11,
+      22,
+      3,
+      14,
+      25,
+      6,
+      17,
+      28,
+      9,
+      20,
+      1,
+      12,
+      23,
+      4,
+      15,
+      26,
+      7,
+      18,
+      29,
+      10,
+      21,
+      2,
+      13,
+      24,
+      5,
+      16,
+      27,
+      8,
+      19
+    ]
+  },
+  "lift_iteration_depth": 64,
+  "linear_networks": [
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        }
+      ],
+      "meaning": "one active conservative relation, observed through one scalar closure port",
+      "name": "single_coupled_relation_q_port",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        }
+      ],
+      "ring_count": 2,
+      "role": "single_active_relation"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        }
+      ],
+      "meaning": "two raw readouts of the same relation must not create another carry",
+      "name": "single_relation_duplicated_port",
+      "ports": [
+        {
+          "name": "q01_a",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        },
+        {
+          "name": "q01_b",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        }
+      ],
+      "ring_count": 2,
+      "role": "duplicate_port_control"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 2,
+          "name": "r23",
+          "right": 3,
+          "strength": "1/3"
+        }
+      ],
+      "meaning": "two resolved relations with no future dependency between their sources",
+      "name": "parallel_disjoint_relations",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        },
+        {
+          "name": "q23",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 2,
+              "right": 3
+            }
+          ]
+        }
+      ],
+      "ring_count": 4,
+      "role": "parallel_resolved"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 1,
+          "name": "r12",
+          "right": 2,
+          "strength": "1/3"
+        }
+      ],
+      "meaning": "two source relations become one future-connected relational component",
+      "name": "connected_chain_resolved",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        },
+        {
+          "name": "q12",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 1,
+              "right": 2
+            }
+          ]
+        }
+      ],
+      "ring_count": 3,
+      "role": "fused_resolved"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 1,
+          "name": "r12",
+          "right": 2,
+          "strength": "1/4"
+        }
+      ],
+      "meaning": "one local port reveals the full connected relation only over several returns",
+      "name": "connected_chain_single_port",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        }
+      ],
+      "ring_count": 3,
+      "role": "horizon_reveal"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 1,
+          "name": "r12",
+          "right": 2,
+          "strength": "1/3"
+        },
+        {
+          "left": 2,
+          "name": "r20",
+          "right": 0,
+          "strength": "1/5"
+        }
+      ],
+      "meaning": "three raw edges contain only two independent oriented relation modes because the cycle closes",
+      "name": "triangle_cycle_resolved",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        },
+        {
+          "name": "q12",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 1,
+              "right": 2
+            }
+          ]
+        },
+        {
+          "name": "q20",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 2,
+              "right": 0
+            }
+          ]
+        }
+      ],
+      "ring_count": 3,
+      "role": "cycle_redundancy"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 0,
+          "name": "r02",
+          "right": 2,
+          "strength": "1/4"
+        }
+      ],
+      "meaning": "equal couplings retain two relation modes when the observer resolves both ports",
+      "name": "symmetric_star_resolved",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        },
+        {
+          "name": "q02",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 2
+            }
+          ]
+        }
+      ],
+      "ring_count": 3,
+      "role": "symmetry_resolved"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 0,
+          "name": "r02",
+          "right": 2,
+          "strength": "1/4"
+        }
+      ],
+      "meaning": "a symmetric aggregate perspective identifies two sources as one oriented carry",
+      "name": "symmetric_star_aggregate",
+      "ports": [
+        {
+          "name": "q01_plus_q02",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            },
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 2
+            }
+          ]
+        }
+      ],
+      "ring_count": 3,
+      "role": "symmetry_quotient"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "left": 0,
+          "name": "r02",
+          "right": 2,
+          "strength": "1/3"
+        }
+      ],
+      "meaning": "the same aggregate port can distinguish both relation modes after symmetry is broken",
+      "name": "perturbed_star_aggregate",
+      "ports": [
+        {
+          "name": "q01_plus_q02",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            },
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 2
+            }
+          ]
+        }
+      ],
+      "ring_count": 3,
+      "role": "symmetry_broken_reveal"
+    },
+    {
+      "edges": [
+        {
+          "left": 0,
+          "name": "r01",
+          "right": 1,
+          "strength": "1/5"
+        },
+        {
+          "left": 2,
+          "name": "r23",
+          "right": 3,
+          "strength": "1/4"
+        },
+        {
+          "left": 2,
+          "name": "r24",
+          "right": 4,
+          "strength": "1/4"
+        }
+      ],
+      "meaning": "one autonomous relation is fully resolved while an independent symmetric two-edge component is seen only through its aggregate quotient",
+      "name": "mixed_parallel_resolved_and_quotient",
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1
+            }
+          ]
+        },
+        {
+          "name": "q23_plus_q24",
+          "terms": [
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 2,
+              "right": 3
+            },
+            {
+              "coefficient": "1",
+              "kind": "q_difference",
+              "left": 2,
+              "right": 4
+            }
+          ]
+        }
+      ],
+      "ring_count": 5,
+      "role": "mixed_parallel_quotient"
+    }
+  ],
+  "main_refinement": 1,
+  "multi_center": {
+    "active_memory_extra_maintenance_energy_per_scalar_return": "1/16",
+    "base_network": "symmetric_star_aggregate",
+    "centers": [
+      {
+        "allowed_ports": [
+          "left_q",
+          "left_p"
+        ],
+        "authorized_sources": [
+          "CENTER_DIFF"
+        ],
+        "center_id": "CENTER_LEFT",
+        "energy_inflow": "2",
+        "initial_energy": "12",
+        "maximum_probe_amplitude": "3/2",
+        "private_prior": {
+          "common_indices": [
+            -2,
+            0,
+            2
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        },
+        "required_for_shared_center": true,
+        "required_ports": [
+          "left_q",
+          "left_p"
+        ],
+        "storage_capacity": "32"
+      },
+      {
+        "allowed_ports": [
+          "diff_q",
+          "diff_p"
+        ],
+        "authorized_sources": [
+          "CENTER_LEFT"
+        ],
+        "center_id": "CENTER_DIFF",
+        "energy_inflow": "2",
+        "initial_energy": "12",
+        "maximum_probe_amplitude": "3/2",
+        "private_prior": {
+          "common_indices": [
+            -2,
+            0,
+            2
+          ],
+          "common_velocity_indices": [
+            0
+          ],
+          "difference_indices": [
+            -2,
+            0,
+            2
+          ],
+          "difference_velocity_indices": [
+            0
+          ]
+        },
+        "required_for_shared_center": true,
+        "required_ports": [
+          "diff_q",
+          "diff_p"
+        ],
+        "storage_capacity": "32"
+      }
+    ],
+    "claim_boundary": "finite public relation catalogue with static main state and optional zero-velocity drift; two required autonomous centers plus one redundant control; bounded deterministic witnesses; declared authorization graph and energy ledgers; no claim that human trust or social cooperation obeys this exact rule",
+    "contract_write_energy_per_witness": "1/16",
+    "controls": [
+      "isolated centers cannot certify the full declared relation",
+      "duplicated physical probes reproduce the witnesses at higher actuation energy",
+      "serial cost shares are budget balanced and individually rational",
+      "shared witness schema contains no private posterior or energy state",
+      "forged digest is refused",
+      "duplicate witness is not counted twice",
+      "unauthorized source-port pair is refused",
+      "unpaid participant is refused",
+      "empty shared intersection is quarantined",
+      "asymmetric authorization prevents mutual seal",
+      "redundant non-required center is excluded when it adds no guaranteed contraction"
+    ],
+    "cost_sharing_rule": "serial layers of the quadratic maximum-amplitude actuation cost; each layer is divided only among centers requiring that layer",
+    "epochs": 5,
+    "kernel_forbidden": [
+      "private posterior copy in shared memory",
+      "weighted information-energy utility",
+      "charging physical actuation more than once for one probe id",
+      "accepting witness without bounded error and provenance digest",
+      "accepting duplicate witness id",
+      "forcing nonempty intersection after contract violation",
+      "negative center energy",
+      "unbounded probe amplitude"
+    ],
+    "live_private_residual_maintenance_energy_per_scalar_return": "1/32",
+    "memory_activation_energy_per_scalar": "1",
+    "memory_maintenance_reserve_returns": 4,
+    "noise_seed": 1701,
+    "noise_sequences": {
+      "CENTER_DIFF": "zero",
+      "CENTER_LEFT": "zero"
+    },
+    "perspective_ports": [
+      {
+        "conjugate_direction": "q",
+        "family": "left_edge",
+        "name": "left_q",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "q_difference",
+            "left": 0,
+            "right": 1
+          }
+        ]
+      },
+      {
+        "conjugate_direction": "p",
+        "family": "left_edge",
+        "name": "left_p",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "p_difference",
+            "left": 0,
+            "right": 1
+          }
+        ]
+      },
+      {
+        "conjugate_direction": "q",
+        "family": "right_edge",
+        "name": "right_q",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "q_difference",
+            "left": 0,
+            "right": 2
+          }
+        ]
+      },
+      {
+        "conjugate_direction": "p",
+        "family": "right_edge",
+        "name": "right_p",
+        "terms": [
+          {
+            "coefficient": "1",
+            "kind": "p_difference",
+            "left": 0,
+            "right": 2
+          }
+        ]
+      }
+    ],
+    "port_access_energy": {
+      "left_p": "1/2",
+      "left_q": "1/2",
+      "right_p": "1/2",
+      "right_q": "1/2"
+    },
+    "port_noise_scale": {
+      "left_p": "1",
+      "left_q": "1",
+      "right_p": "1",
+      "right_q": "1"
+    },
+    "redundant_center": {
+      "allowed_ports": [
+        "left_q",
+        "left_p"
+      ],
+      "authorized_sources": [
+        "CENTER_LEFT",
+        "CENTER_DIFF"
+      ],
+      "center_id": "CENTER_LEFT_MIRROR",
+      "energy_inflow": "2",
+      "initial_energy": "12",
+      "maximum_probe_amplitude": "3/2",
+      "private_prior": {
+        "common_indices": [
+          -2,
+          0,
+          2
+        ],
+        "common_velocity_indices": [
+          0
+        ],
+        "difference_indices": [
+          -2,
+          0,
+          2
+        ],
+        "difference_velocity_indices": [
+          0
+        ]
+      },
+      "required_for_shared_center": false,
+      "required_ports": [
+        "left_q",
+        "left_p"
+      ],
+      "storage_capacity": "32"
+    },
+    "refinement": 1,
+    "required_center_ids": [
+      "CENTER_LEFT",
+      "CENTER_DIFF"
+    ],
+    "resource_scenario": {
+      "center_overrides": {
+        "CENTER_DIFF": {
+          "energy_inflow": "1",
+          "initial_energy": "4",
+          "storage_capacity": "16"
+        },
+        "CENTER_LEFT": {
+          "energy_inflow": "1",
+          "initial_energy": "1/2",
+          "storage_capacity": "8"
+        }
+      },
+      "epochs": 16,
+      "name": "shared_affordability_after_replenishment"
+    },
+    "shared_catalog_prior": {
+      "common_indices": [
+        -2,
+        0,
+        2
+      ],
+      "common_velocity_indices": [
+        0
+      ],
+      "difference_indices": [
+        -2,
+        0,
+        2
+      ],
+      "difference_velocity_indices": [
+        0
+      ]
+    },
+    "shared_contract_storage_energy_per_witness_return": "1/128",
+    "shared_scheduler_order": [
+      "guaranteed shared future-class reduction",
+      "guaranteed shared future-width reduction",
+      "number of centers whose private future set contracts",
+      "minimum guaranteed private contraction across required centers",
+      "completion of conjugate orientation pairs",
+      "new provenance-bearing scaffold ports",
+      "number of co-beneficiaries",
+      "minimum total energy only after informational ties"
+    ],
+    "true_state": {
+      "common_index": -2,
+      "common_velocity_index": 0,
+      "difference_index": -2,
+      "difference_velocity_index": 0
+    }
+  },
+  "peer_to_peer": {
+    "audit_world": {
+      "local_initials": {
+        "CENTER_A": [
+          "0",
+          "0"
+        ],
+        "CENTER_B": [
+          "1/2",
+          "-1/4"
+        ],
+        "CENTER_C": [
+          "1/2",
+          "1"
+        ]
+      },
+      "note": "audit-only local trajectories used to emit direct returns; no global candidate catalogue is exposed to any center"
+    },
+    "claim_boundary": "local exact affine atlas and bounded convex strips; no global state catalogue, no central posterior and no empirical claim about human trust",
+    "common_blindness_control": {
+      "interval_radius": "1/32",
+      "repetitions": 8,
+      "shared_bias": "3/8"
+    },
+    "controls": [
+      "exact multi-hop affine constraint composition",
+      "unknown to provisional to certified predictive trust",
+      "orientation-complete relation center birth",
+      "common-blind frequent agreement remains uncertified before independent direction",
+      "contradiction reopens soft seal exactly",
+      "relation drift preserves source trust only under independent q-p drift certificate",
+      "duplicate forged tampered replay loop and unknown decoder refusals",
+      "nonzero chart holonomy refuses center birth"
+    ],
+    "kernel_forbidden": [
+      "global catalogue of candidate worlds",
+      "central posterior object",
+      "predeclared source authorization graph",
+      "trust by message count alone",
+      "trust inherited by relay",
+      "irreversible deletion after provisional witness",
+      "forced consensus after empty overlap"
+    ],
+    "local_charts": [
+      {
+        "center_id": "CENTER_A",
+        "local_velocity": [
+          "1/4",
+          "1/8"
+        ],
+        "model_radius": "1/128",
+        "ports": [
+          {
+            "direction": "q",
+            "name": "q",
+            "row": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "direction": "p",
+            "name": "p",
+            "row": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "prior": {
+          "xmax": "4",
+          "xmin": "-4",
+          "ymax": "4",
+          "ymin": "-4"
+        },
+        "sensor_radius": "1/64"
+      },
+      {
+        "center_id": "CENTER_B",
+        "local_velocity": [
+          "3/8",
+          "1/8"
+        ],
+        "model_radius": "1/128",
+        "ports": [
+          {
+            "direction": "q",
+            "name": "q",
+            "row": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "direction": "p",
+            "name": "p",
+            "row": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "prior": {
+          "xmax": "4",
+          "xmin": "-4",
+          "ymax": "4",
+          "ymin": "-4"
+        },
+        "sensor_radius": "1/64"
+      },
+      {
+        "center_id": "CENTER_C",
+        "local_velocity": [
+          "-1/8",
+          "3/8"
+        ],
+        "model_radius": "1/128",
+        "ports": [
+          {
+            "direction": "q",
+            "name": "q",
+            "row": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "direction": "p",
+            "name": "p",
+            "row": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "prior": {
+          "xmax": "4",
+          "xmin": "-4",
+          "ymax": "4",
+          "ymin": "-4"
+        },
+        "sensor_radius": "1/64"
+      }
+    ],
+    "main_campaign": {
+      "left_endpoint": "CENTER_A",
+      "origin_ports": [
+        "q",
+        "p"
+      ],
+      "prediction_horizon": 1,
+      "prediction_rounds": 3,
+      "relay_center": "CENTER_B",
+      "right_endpoint": "CENTER_C"
+    },
+    "peer_links": [
+      {
+        "left": "CENTER_A",
+        "matrix_left_to_right": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "offset_left_to_right": [
+          "1/2",
+          "-1/4"
+        ],
+        "right": "CENTER_B"
+      },
+      {
+        "left": "CENTER_B",
+        "matrix_left_to_right": [
+          [
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "offset_left_to_right": [
+          "1/4",
+          "1/2"
+        ],
+        "right": "CENTER_C"
+      }
+    ],
+    "trust_birth_contract": {
+      "confirmation_directions": [
+        "q",
+        "p"
+      ],
+      "minimum_independent_probe_ids": 2,
+      "minimum_novel_confirmations": 1,
+      "relay_inherits_no_origin_trust": true,
+      "trust_is_receiver_origin_scoped": true
+    }
+  },
+  "refinement_levels": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "refinement_networks": [
+    "single_coupled_relation_q_port",
+    "connected_chain_resolved"
+  ],
+  "reopen_pairs": [
+    {
+      "base": "symmetric_star_aggregate",
+      "kind": "perspective_reveal",
+      "reveal": "symmetric_star_resolved"
+    },
+    {
+      "base": "symmetric_star_aggregate",
+      "kind": "symmetry_break",
+      "reveal": "perturbed_star_aggregate"
+    },
+    {
+      "base": "mixed_parallel_resolved_and_quotient",
+      "kind": "mixed_component_reveal",
+      "reveal": "canonical"
+    }
+  ],
+  "research_question": "Can a relation grow its own layered modifier grammar from exact residual structure, reuse prior laws through operadic composition, and seal local compiler sections through partial asynchronous overlaps without a global compiler, global clock, named modifier catalog, or rewritten lower prefix?",
+  "return_stride_factors": [
+    1,
+    2,
+    3
+  ],
+  "reveal_horizon": 8,
+  "selection_order": [
+    "inherit_exact_quotient_and_orientation_complete_escrow_from_v0_25E",
+    "generate_broken_symmetry_return_from_local_shears_and_edge_kicks",
+    "derive_future_and_probe_uncertainty_balls_from_sensor_bound_and_quantization",
+    "construct_physical_orthonormal_probe_bank_from_exact_escrow_decoder",
+    "measure_the_complete_oriented_hidden_response_under_bounded_noise",
+    "bound_singular_values_by_Weyl_interval",
+    "compare_lower_and_upper_hidden_future_loss_to_one_derived_resolution_ball",
+    "hold_previous_state_inside_the_undecidable_interval",
+    "enforce_probe_and_active_memory_energy_feasibility_as_hard_constraints",
+    "keep_exact_live_escrow_and_reversible_readback",
+    "test_holdout_noise_recharts_unit_scaling_horizon_and_refinement_controls"
+  ],
+  "shared_event_sheaf": {
+    "audit_only_world": {
+      "base_affine": {
+        "matrix": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "offset": [
+          "1/2",
+          "-1/4"
+        ]
+      },
+      "first_modifier_coefficient": "1/2",
+      "second_modifier_coefficient": "-1/3",
+      "true_correspondence_storage": "generation_and_external_audit_only"
+    },
+    "birth_contract": [
+      "unique correspondence after structural and compiler constraints",
+      "independent reciprocal correspondence is the inverse bijection",
+      "all local sections fit calibration and holdout exactly",
+      "adjacent restrictions agree exactly on overlaps",
+      "compiler prefix digests survive each added modifier",
+      "all events are covered or explicitly retained as untranslated relational escrow",
+      "eventwise reciprocal roundtrip is exact"
+    ],
+    "claim_boundary": "Finite exact discrete-event cover with rational affine and quadratic shear grammar; no claim that arbitrary nonlinear manifolds, semantic events, or physical observers satisfy this grammar.",
+    "controls": {
+      "drifted_second_modifier_coefficient": "-1/4",
+      "gauge_source_diagonal": [
+        "2",
+        "3"
+      ],
+      "gauge_target_diagonal": [
+        "3",
+        "2"
+      ],
+      "holdout_perturbation": "1/32",
+      "overlap_perturbation": "1/16"
+    },
+    "correspondence_selection_order": [
+      "graph_isomorphism",
+      "base_section_identifiability",
+      "minimal_local_modifier_stack",
+      "holdout",
+      "overlap_restriction",
+      "reciprocity"
+    ],
+    "dimension": 2,
+    "event_count": 20,
+    "global_polynomial_audit_degrees": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "holdout_physical_indices": [
+      3,
+      10,
+      17
+    ],
+    "layered_compiler_grammar": {
+      "base": "one exact invertible affine section on the first locally discovered patch",
+      "composition": "ordered prefix; each new layer is prepended or appended, never rewriting the stored prefix",
+      "gluing": "new modifier acts as identity on the overlap with the previous patch",
+      "modifier_types": [
+        "PRE_SHEAR_X_QUADRATIC",
+        "PRE_SHEAR_Y_QUADRATIC",
+        "POST_SHEAR_X_QUADRATIC",
+        "POST_SHEAR_Y_QUADRATIC"
+      ],
+      "support": "local maximal-clique patch discovered from event locality edges"
+    },
+    "maximum_correspondence_candidates": 16,
+    "minimum_patch_size": 6,
+    "patches": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "runtime_forbidden": [
+      "shared_event_id",
+      "physical_event_id",
+      "true_correspondence",
+      "patch_id",
+      "predeclared_decoder",
+      "global_coordinate",
+      "global_compiler",
+      "audit_only_world"
+    ],
+    "runtime_public_inputs": [
+      "local_event_points",
+      "local_event_graph",
+      "local_calibration_or_holdout_role",
+      "local_epoch"
+    ],
+    "target_local_id_permutation": [
+      0,
+      7,
+      14,
+      3,
+      10,
+      17,
+      6,
+      13,
+      2,
+      9,
+      16,
+      5,
+      12,
+      1,
+      8,
+      15,
+      4,
+      11,
+      18,
+      19
+    ]
+  },
+  "stability_window": 2,
+  "state_sweep_epsilons": [
+    "-1/32",
+    "-1/128",
+    "-1/512",
+    "-1/2048",
+    "0",
+    "1/2048",
+    "1/512",
+    "1/128",
+    "1/32"
+  ],
+  "state_sweep_horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "training_horizons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "trust_grammar": {
+    "certified_requirement": "confirmed q and p directions from at least two probe ids, no unexplained contradiction, at least one novel contraction",
+    "drift_excusal_requirement": "orientation-complete innovations from at least two independent centers",
+    "initial_tier": "UNKNOWN",
+    "provisional_requirement": "at least one matured bounded prediction",
+    "quarantined_requirement": "integrity or provenance breach",
+    "suspended_requirement": "at least one unexplained contradiction"
+  },
+  "v0_25J_top_level_anchor": {
+    "claim_boundary": "Bramka strukturalna: dokładna, wymierna gramatyka afiniczna 2D, dopasowane identyfikatory wspólnych returnów i zamrożony kontrakt walidacji; brak twierdzenia fizycznego, psychologicznego, semantyczno-uniwersalnego lub kryptograficznego. No claim of physical, psychological, semantic-universal or cryptographic validity.",
+    "gate_name": "MRK_ENDOGENOUS_DECODER_ATLAS_BIRTH_AND_RECIPROCAL_CHART_NEGOTIATION_v0.25J",
+    "hard_constraints": [
+      "exact_v0_25E_quotient_and_escrow_contract_preserved",
+      "finite_resolution_radius_derived_from_declared_sensor_and_quantization_bounds",
+      "complete_oriented_escrow_probe_bank",
+      "measurement_noise_inside_declared_spectral_bound",
+      "true_singular_values_inside_certified_interval",
+      "reopen_only_when_lower_future_loss_bound_exceeds_resolution_ball",
+      "reseal_only_when_upper_future_loss_bound_lies_inside_resolution_ball",
+      "ambiguous_zone_retains_previous_state",
+      "probe_energy_ledger_closes",
+      "active_memory_energy_reserve_is_feasible_before_reopen",
+      "escrow_remains_live_and_exactly_updateable_while_sealed",
+      "reopen_reseal_preserves_provenance_and_lower_layer_readback"
+    ],
+    "inherited_anchor": "v0.25H configuration retained solely for regression; v0.25I peer runtime does not read multi_center.shared_catalog_prior or authorization fields.",
+    "kernel_forbidden": [
+      "global hypothesis catalogue",
+      "shared catalogue prior",
+      "central posterior",
+      "declared trust authorization graph",
+      "scalar reputation average",
+      "weighted truth by message frequency",
+      "private posterior copy",
+      "trust transitivity by relay alone",
+      "forced nonempty gluing after contradiction",
+      "hidden truth passed to witness scheduler"
+    ],
+    "research_question": "Can autonomous centers discover exact reciprocal affine chart decoders from shared returns, birth a coherent atlas without any runtime decoder catalogue, and refuse underdetermined, nonreciprocal, holdout-failing or holonomy-bearing negotiations?"
+  },
+  "v0_25K_anchor_gate_name": "MRK_ENDOGENOUS_SHARED_EVENT_CORRESPONDENCE_AND_LOCAL_NONLINEAR_DECODER_SHEAF_BIRTH_v0.25K",
+  "v0_25K_anchor_top_level": {
+    "claim_boundary": "Bramka strukturalna: skończony graf zdarzeń, dokładna arytmetyka wymierna, lokalna gramatyka afiniczna z kwadratowymi ścinaniami, dyskretny łańcuch pokrycia i zamrożony kontrakt walidacji; brak twierdzenia fizycznego, psychologicznego, semantyczno-uniwersalnego lub kryptograficznego. No claim of physical, psychological, semantic-universal or cryptographic validity.",
+    "gate_name": "MRK_ENDOGENOUS_SHARED_EVENT_CORRESPONDENCE_AND_LOCAL_NONLINEAR_DECODER_SHEAF_BIRTH_v0.25K",
+    "hard_constraints": [
+      "exact_v0_25E_quotient_and_escrow_contract_preserved",
+      "finite_resolution_radius_derived_from_declared_sensor_and_quantization_bounds",
+      "complete_oriented_escrow_probe_bank",
+      "measurement_noise_inside_declared_spectral_bound",
+      "true_singular_values_inside_certified_interval",
+      "reopen_only_when_lower_future_loss_bound_exceeds_resolution_ball",
+      "reseal_only_when_upper_future_loss_bound_lies_inside_resolution_ball",
+      "ambiguous_zone_retains_previous_state",
+      "probe_energy_ledger_closes",
+      "active_memory_energy_reserve_is_feasible_before_reopen",
+      "escrow_remains_live_and_exactly_updateable_while_sealed",
+      "reopen_reseal_preserves_provenance_and_lower_layer_readback",
+      "No shared event identifier or physical event token is supplied to the v0.25K runtime.",
+      "No single global compiler or global coordinate is supplied or required.",
+      "Local nonlinear sections must glue exactly on observed overlaps.",
+      "Layer order and version provenance must be preserved."
+    ],
+    "kernel_forbidden": [
+      "global hypothesis catalogue",
+      "shared catalogue prior",
+      "central posterior",
+      "declared trust authorization graph",
+      "scalar reputation average",
+      "weighted truth by message frequency",
+      "private posterior copy",
+      "trust transitivity by relay alone",
+      "forced nonempty gluing after contradiction",
+      "hidden truth passed to witness scheduler",
+      "shared_event_id",
+      "true_correspondence",
+      "global_compiler",
+      "predeclared_patch_id"
+    ],
+    "research_question": "Can autonomous centers infer shared-event correspondence without shared identifiers, build reciprocal local nonlinear decoder sections on partial overlaps, and retain a layered modifier compiler without assuming one global decoder?"
+  }
+}

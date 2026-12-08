@@ -1,0 +1,41 @@
+
+def frac(x: float) -> float:
+    """Ułamek (x mod 1)."""
+    return float(x - math.floor(x))
+
+def alpha_from_mode(alpha_mode: str, alpha_custom: Optional[float] = None, genes: Optional[Sequence['Gene']] = None) -> float:
+    """Krok w log-wrap (obrót po kącie φ). Bez ręcznych gałek w trybach domyślnych.
+
+    - phi_inv2: 1/φ^2 (złoty podział), bardzo naturalny "irracjonalny" obrót na torusie
+    - sqrt2: sqrt(2)-1 (drugi klasyk)
+    - gene_avg: średni krok z genów (SU(2) z kodonów): mean( frac(theta/(2π)) )
+      (opcjonalnie ze znakiem chirality)
+    - custom: użyj alpha_custom
+    """
+    mode = str(alpha_mode).strip().lower()
+    if mode == "phi_inv2":
+        phi = 0.5 * (1.0 + math.sqrt(5.0))
+        return float(1.0 / (phi * phi))
+    if mode == "sqrt2":
+        return float(math.sqrt(2.0) - 1.0)
+    if mode == "gene_avg":
+        if genes is None or len(genes) == 0:
+            raise ValueError("genes required for alpha_mode=gene_avg")
+        vals: List[float] = []
+        for g in genes:
+            th = float(getattr(g, "theta", 0.0))
+            sgn = 1.0 if float(getattr(g, "chirality", 1.0)) >= 0 else -1.0
+            vals.append(frac((sgn * th) / (2.0 * math.pi)))
+        a = float(np.mean(vals)) if vals else 0.0
+        # upewnij się, że nie jest 0 (bo wtedy log_wrap zamiera)
+        return float(frac(a) if a != 0.0 else 0.6180339887)  # fallback: golden frac
+    if mode == "custom":
+        if alpha_custom is None:
+            raise ValueError("alpha_custom required for alpha_mode=custom")
+        return float(alpha_custom)
+    raise ValueError(f"Unknown alpha_mode: {alpha_mode}")
+
+@dataclass(frozen=True)
+class StackBuild:
+    A: np.ndarray
+    H: np.ndarray

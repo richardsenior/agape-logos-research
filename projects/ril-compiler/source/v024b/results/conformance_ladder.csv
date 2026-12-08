@@ -1,0 +1,7 @@
+level,name,status,basis
+S0,kodowalność,PASS,all four principal adapters compile
+S1,round-trip obserwabli,PASS,19722 cases
+S2,typy i kolejność,PASS,19631 routes; reverse/cross-sequence blocked
+S3_STRUCTURAL,WRITE/RECHART/runtime obligations,PASS,3072 writes; 78816 recharts
+S4_SCHEMA,wspólny skompilowany szkielet,PASS,compiler-induced XOR skeleton; schema only
+S4_MECHANISM,ten sam zamrożony operator bez refitu,NOT_CERTIFIED,"EEG holdout, protein and water fail preregistered all-required test"

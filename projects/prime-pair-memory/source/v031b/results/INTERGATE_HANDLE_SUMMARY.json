@@ -1,0 +1,13 @@
+{
+  "intervals": 58979,
+  "handle_identity_max_error": 3.574719594770168e-15,
+  "max_abs_residual": 0.08357752562134435,
+  "median_abs_residual": 5.4244601200570465e-06,
+  "sum_abs_residual": 2.039360819718725,
+  "sum_brun_weighted_abs_residual": 0.054849739684810474,
+  "max_mass_to_brun_weight_gain": 789.3502339171429,
+  "max_unweighted_residual_to_brun_weight_gain": 147.62067899189202,
+  "inverse_centre_derivative_sum": 0.24999989999972003,
+  "inverse_centre_exact_telescoping": 0.24999989999972,
+  "interpretation": "The scalar mass mismatch is exactly a discrete derivative of a boundary handle. It is not support-faithful: different interior event locations can share the same scalar mass."
+}

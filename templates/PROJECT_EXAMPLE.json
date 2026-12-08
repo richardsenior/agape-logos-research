@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "nazwa-projektu",
+  "title": "Nazwa projektu",
+  "summary": "Krótki opis rzeczywistego wkładu.",
+  "category": "research_prototype",
+  "versions": ["0.1.0"],
+  "strengths": ["Co potwierdza wartość pracy."],
+  "limitations": ["Założenia i zakres, którego nie sprawdzono."],
+  "next_step": "Jeden następny test rozstrzygający.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "quick-check",
+      "command": ["python", "reproduce.py"],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-11-16",
+    "status": "not_run",
+    "details": "Przykład schematu, bez wykonanej próby.",
+    "report": "verification/NOT_RUN.md"
+  },
+  "license": "Opis istniejącej licencji albo jawny brak deklaracji.",
+  "sources": [
+    {"kind": "original", "path": "src", "version": "0.1.0"}
+  ],
+  "claims": [
+    {
+      "statement": "Właściwe twierdzenie z ograniczonym zakresem.",
+      "status": "HIPOTEZA",
+      "evidence": "README.md",
+      "limits": "Nie wykazano jeszcze działania poza zakresem przykładu."
+    }
+  ]
+}

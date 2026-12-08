@@ -1,0 +1,30 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+
+# Machine-specific files and credentials
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*.pfx
+*.p12
+
+# Regenerable distribution and local orchestration logs
+/dist/
+/verification/local-runs/
+
+# Scientific reference results are deliberately versioned.
+# Do not ignore every results/ or data/ folder.

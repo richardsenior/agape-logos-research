@@ -1,0 +1,92 @@
+{
+  "title": "RNQL Developmental - uczenie działania w kontekście",
+  "summary": "Rozszczepianie pozornie tej samej relacji, gdy obserwowane działania prowadzą do różnych przyszłości.",
+  "category": "research_prototype",
+  "versions": [
+    "0.8",
+    "0.9"
+  ],
+  "strengths": [
+    "Świeżo odtworzony pełny witness 0.9",
+    "71/71 przejść i 6/6 brakujących centrów",
+    "Jawna granica danych rzeczywistych"
+  ],
+  "limitations": [
+    "Ustalona klasa rzędów, kierunków i algebry",
+    "Brak pomiaru MIT-BIH w 0.9",
+    "Wersje 0.8 i 0.9 badają różne zadania"
+  ],
+  "next_step": "Nowa rodzina stanów i działań poza szablonem oraz porównanie z modelem stanowym.",
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/12zKVd8c5pKBvPmr3wKt5VJvObQSyfkIf/view",
+      "version": "0.9"
+    },
+    {
+      "url": "https://drive.google.com/file/d/11_b85lYIB1mST8ZRwhP2woSnfhMQ4lP1/view",
+      "version": "0.8"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Pełny wynik syntetyczny 0.9 odtworzony jako identyczny JSON: 71/71 przejść i 6/6 centrów.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/release_full_v009_comparison.json",
+      "limits": "Ta sama zamrożona rodzina; rzeczywisty sygnał BLOCK."
+    }
+  ],
+  "id": "rnql-developmental",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "quick",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    },
+    {
+      "name": "full-v009",
+      "command": [
+        "python",
+        "reproduce.py",
+        "--full",
+        "--version",
+        "0.9"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 1800
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponownie wykonano szybki świadek algebraiczny 625 stanów i okresy 3/12. Pełny bieg 0.9 ma PASS syntetyczny, BLOCK rzeczywistego sygnału oraz cały JSON identyczny z archiwum. Zachowuje 71/71 przejść, 142/142 końców i 6/6 przypadków braku wspólnego centrum. Zakres niewykonany ponownie: Gałąź 0.8 ma zachowane pełne źródła i rezultaty, lecz jej pełnej indukcji nie odtwarzano. Brak zmierzonych danych potwierdzających transfer.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "title_en": "RNQL Developmental - learning actions in context",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "RNQL Developmental bada, jak rozpoznawać działania na podstawie śladów ruchu i zmian stanu. Szczególne znaczenie ma kontekst: podobnie wyglądająca relacja może prowadzić do innych skutków zależnie od miejsca rozpoczęcia lub wcześniejszych działań. Projekt obejmuje dwie gałęzie eksperymentów: rozpoznawanie gestów w syntetycznym świecie o 625 stanach oraz budowanie częściowego atlasu, w którym nie zawsze istnieje jeden wspólny punkt odniesienia. Pozwala to pytać, kiedy potrzebna jest dodatkowa informacja o stanie.\n\nPełne powtórzenie zapisanego eksperymentu wersji 0.9 odtworzyło cały obiekt wynikowy: 71 przejść, 142 stany końcowe i sześć przypadków braku wspólnego centrum. To potwierdzenie odtwarzalności konkretnego świata i protokołu. Metoda pracuje jednak w ustalonej rodzinie konstrukcji: dopuszczalne pierwotne okresy ograniczono do 3, 4 i 5, a schemat rozdzielania relacji jest z góry określony. Wyniki dotyczą więc rozpoznawania struktury w przygotowanej klasie modeli.\n\nWartość projektu polega na sprawdzaniu, czy uwzględnienie kontekstu zmienia przewidywanie skutków działania i pozwala poprawnie rozdzielić pozornie identyczne przypadki. Transfer do rzeczywistych danych pomiarowych pozostaje otwarty. Przygotowany zapis dźwiękowy pochodzi z modelu; potwierdzenie metody na niezależnych pomiarach wymaga osobnego eksperymentu. Kolejne badania powinny wprowadzić generator o innych okresach i geometrii, porównanie z klasycznym modelem stanowym oraz testy nowych przyszłych przebiegów. Dzięki temu można ocenić, czy dodatkowa struktura służy przewidywaniu, czy przede wszystkim odtwarza założenia konstrukcji.",
+  "description_en": "RNQL Developmental studies how actions can be identified from movement traces and state changes. Context is central: an apparently similar relation may produce different consequences depending on the starting point or preceding actions. The project contains two experimental branches. One recognises gestures in a synthetic world with 625 states; the other constructs a partial atlas in which a common reference point need not exist. Both examine when an additional description of state becomes necessary.\n\nRe-running the complete frozen version 0.9 experiment reproduces its entire result object, including 71 transitions, 142 endpoint states, and six cases without a common centre. This establishes reproducibility for that world and protocol. The construction nevertheless assumes a restricted model family: primitive periods are drawn from 3, 4, and 5, and the relation-splitting scheme is predefined.\n\nThe scientific question is whether adding context improves prediction of action outcomes and separates cases that otherwise appear identical. Transfer to measured data remains unverified. The accompanying sound recording is generated from the model, not an independent physiological measurement. Further work should introduce different periods and geometry, compare classical state models, and test unseen future trajectories. Such experiments would distinguish useful predictive memory from a representation that mainly recovers the assumptions built into its generator.",
+  "summary_en": "RNQL Developmental studies how actions can be identified from movement traces and state changes.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Krótki test obu rdzeni oraz świeży pełny witness 0.9: dokładna zgodność całego JSON z archiwum, 71/71 przejść i 6/6 centrów. Pełnego 0.8 nie powtarzano; sygnał mierzony pozostaje BLOCK.",
+    "report": "results/release_validation.json"
+  }
+}

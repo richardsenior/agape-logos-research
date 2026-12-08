@@ -1,0 +1,130 @@
+{
+  "certificate_witness": "3e7919b8aef0e39b272987a53c69ee08bd1befa0a406feb6a327d9e75e6c9581",
+  "claim_boundary": {
+    "all_eight_transverse_tensor_coefficients_at_generic_gauge": true,
+    "dimensional_regularization_continuum": false,
+    "direct_numerical_one_loop_integral": true,
+    "massive_photon_ir_regulated": true,
+    "pauli_villars_uv_regulated": true,
+    "two_loop_qed": false
+  },
+  "convergence": {
+    "pv_last_step_relative": 0.0014566020954416212,
+    "quadrature_last_step_relative": 3.840298029026735e-06
+  },
+  "form_factors": {
+    "A_incoming": 0.9983209795485368,
+    "A_outgoing": 0.9983422075383773,
+    "B_incoming": 0.9878201682883214,
+    "B_outgoing": 0.9880896691823962
+  },
+  "gauge_specific_check": {
+    "feynman_gauge_max_abs_tau4_tau5_tau7": 2.9400484818672406e-19,
+    "feynman_gauge_min_abs_other_five": 1.479390809413454e-06
+  },
+  "kinematics": {
+    "alpha": 0.0072973525692838015,
+    "incoming": [
+      0.21,
+      -0.33,
+      0.47,
+      0.59
+    ],
+    "mass": 1.0,
+    "outgoing": [
+      -0.44,
+      0.38,
+      0.17,
+      0.92
+    ]
+  },
+  "metrics": {
+    "basis_condition_number_normalized": 5.967132222833384,
+    "basis_rank": 8,
+    "basis_transversality_residual": 2.7230185981536845e-16,
+    "coefficient_absolute_values": [
+      4.4980773847868726e-05,
+      8.31000759297564e-06,
+      0.00024867892250230285,
+      5.897460005839909e-06,
+      1.7528244010491783e-05,
+      4.079743014936e-06,
+      2.656889656800271e-05,
+      0.0003246179124624071
+    ],
+    "correction_ward_residual": 1.83419422569946e-16,
+    "euclidean_clifford_residual": 0.0,
+    "full_ward_residual": 2.8620910736067704e-16,
+    "quadrature_points": 38016,
+    "self_energy_decomposition_residual_incoming": 8.660038530497726e-12,
+    "self_energy_decomposition_residual_outgoing": 3.527099674535537e-11,
+    "tensor_reconstruction_absolute": 2.5842810173286074e-10,
+    "tensor_reconstruction_relative": 2.065177292507219e-07,
+    "transverse_norm": 0.0012513603682864306,
+    "transverse_residual": 3.931571859899267e-11
+  },
+  "momentum_subtraction": {
+    "A_at_subtraction_point": 0.9983237552369597,
+    "B_at_subtraction_point": 0.9878560643339659,
+    "Z1_minus_Z2": 0.0,
+    "delta_Z1": 0.001676244763040291,
+    "delta_Z2": 0.001676244763040291,
+    "delta_mass": 0.012143935666034111,
+    "renormalized_ward_residual": 3.2534474262925743e-16
+  },
+  "quadrature": {
+    "chi": 12,
+    "phi": 16,
+    "point_count": 38016,
+    "radial": 22,
+    "theta": 9
+  },
+  "regulator": {
+    "gauge_xi": 0.25,
+    "pauli_villars_mass": 30.0,
+    "photon_mass": 0.15
+  },
+  "schema": "RELATIONAL_FULL_ONE_LOOP_TRANSVERSE_VERTEX_CERTIFICATE_V0_6",
+  "transverse_coefficients": [
+    {
+      "abs": 4.4980773847868726e-05,
+      "imag": 4.5416213857675e-20,
+      "real": -4.4980773847868726e-05
+    },
+    {
+      "abs": 8.31000759297564e-06,
+      "imag": 8.31000759297564e-06,
+      "real": -2.192915152037382e-19
+    },
+    {
+      "abs": 0.00024867892250230285,
+      "imag": 0.00024867892250230285,
+      "real": 9.732898518399336e-20
+    },
+    {
+      "abs": 5.897460005839909e-06,
+      "imag": -3.0050148181782146e-19,
+      "real": 5.897460005839909e-06
+    },
+    {
+      "abs": 1.7528244010491783e-05,
+      "imag": 5.070603030518134e-21,
+      "real": -1.7528244010491783e-05
+    },
+    {
+      "abs": 4.079743014936e-06,
+      "imag": 4.079743014936e-06,
+      "real": 1.0755580358190184e-19
+    },
+    {
+      "abs": 2.656889656800271e-05,
+      "imag": 1.6878277091441517e-19,
+      "real": 2.656889656800271e-05
+    },
+    {
+      "abs": 0.0003246179124624071,
+      "imag": -0.0003246179124624071,
+      "real": -2.271315261425225e-20
+    }
+  ]
+}

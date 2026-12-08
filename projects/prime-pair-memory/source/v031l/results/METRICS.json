@@ -1,0 +1,110 @@
+{
+  "gate_id": "MRK_RH_TWIN_CYCLOIDAL_BALANCING_CONTRACTION_BOUNDARY_FILLING_DIRECT_LIMIT_v0_31L",
+  "version": "v0.31L",
+  "date": "2026-09-04",
+  "RH_PROVED": false,
+  "topology": {
+    "edge_boundary": {
+      "formula": "boundary([A,B]) = B-A"
+    },
+    "disk": {
+      "d1d2_zero": true,
+      "cycle_closed": true,
+      "cycle_fillable": true,
+      "betti_1": 0
+    },
+    "circle": {
+      "cycle_closed": true,
+      "cycle_fillable": false,
+      "betti_1": 1
+    },
+    "annulus": {
+      "d1d2_zero": true,
+      "outer_closed": true,
+      "inner_closed": true,
+      "outer_fillable": false,
+      "inner_fillable": false,
+      "outer_minus_inner_fillable": true,
+      "band_boundary_equals_outer_minus_inner": true,
+      "betti_1": 1
+    }
+  },
+  "nested_filling": {
+    "N": 48,
+    "min_eigenvalue": 0.01149772919309204,
+    "max_eigenvalue": 2.2458034485729685,
+    "condition_number": 195.3258257223758,
+    "min_schur_residual": 0.024702167034512498,
+    "max_schur_residual": 0.10246699256466707,
+    "max_cholesky_compatibility_error": 1.8648277366750676e-16,
+    "max_logdet_telescoping_error": 2.842170943040401e-14
+  },
+  "feature_gauge": {
+    "max_raw_mismatch": 0.18188323610861817,
+    "max_aligned_mismatch": 3.2769625520011483e-15
+  },
+  "twin_annulus": {
+    "radii_count": 16,
+    "min_common_residual": 0.02490283328612563,
+    "min_difference_residual": 0.024759472681076505,
+    "max_hadamard_offdiag": 1.7095879477849736e-17,
+    "max_normalized_cross_coupling": 0.573022987331935,
+    "logdet_shell_spread_between_orders": 0.0
+  },
+  "jordan_nonlocality": {
+    "exact_positive_part_compression_defect": 0.5,
+    "actual_Qplus_defect_min": 0.06037700734406432,
+    "actual_Qplus_defect_max": 0.12985439733440188,
+    "actual_C_defect_min": 0.14142868072217882,
+    "actual_C_defect_max": 0.3441505775654343
+  },
+  "julia_compatibility": {
+    "C2_norm": 0.670820393249937,
+    "C_extension_error": 0.0,
+    "D1_embedded": [
+      0.8660254037844386,
+      0.0
+    ],
+    "D2_on_old_vector": [
+      0.8581496415952311,
+      -0.11652979288566499
+    ],
+    "defect_port_mismatch": 0.11679563459323695,
+    "old_subspace_reducing_failure": 0.2
+  },
+  "hyperbolic_pair": {
+    "matrix": [
+      [
+        1.0,
+        1.05
+      ],
+      [
+        1.05,
+        1.0
+      ]
+    ],
+    "eigenvalues": [
+      -0.04999999999999999,
+      2.05
+    ],
+    "normalized_coupling": 1.05,
+    "hyperbolic_excess_a": 0.314924756603848,
+    "hilbert_fillable": false,
+    "negative_mode": "difference"
+  },
+  "delayed_negative_cell": {
+    "injected_at_point_index_zero_based": 36,
+    "first_indefinite_prefix_size": 37,
+    "unmodified_prefix_size": 36,
+    "original_schur_residual": 0.026400857196586375,
+    "diagonal_subtraction": 0.03300107149573297,
+    "new_schur_residual": -0.0066002142991465895,
+    "expected_residual": -0.006600214299146593,
+    "prefixes_before_injection_unchanged": true
+  },
+  "order_shells": {
+    "logdet_spread": 8.526512829121202e-14,
+    "pivot_logstd_natural": 0.291813043205118,
+    "pivot_logstd_reverse": 0.28349287935049633
+  }
+}

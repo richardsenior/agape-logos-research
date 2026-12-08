@@ -1,0 +1,19 @@
+{
+  "coordinate": "s=1/2-iz",
+  "common_A": "A(z)=xi(s)",
+  "flow_B": "B(z)=xi'(s)=i dA/dz",
+  "forward_port": "E_+(z)=A+B=xi(s)+xi'(s)",
+  "reflected_port": "E_-(z)=A-B=xi(s)-xi'(s)=E_+^#(z)",
+  "reflection": "Theta_xi(z)=E_-(z)/E_+(z)",
+  "cayley_bridge": "(1-Theta_xi)/(1+Theta_xi)=xi'/xi",
+  "max_common_error": 3.1861838222649046e-58,
+  "max_difference_error": 9.558551466794714e-58,
+  "max_sharp_error": 5.159749012640165e-57,
+  "max_cayley_error": 3.2626522339992623e-55,
+  "flux_identity": "|E_+|^2-|E_-|^2 = 4 Re(xi conjugate(xi')) = 4|xi|^2 Re(xi'/xi)",
+  "normalized_flux": "1-|Theta_xi|^2 = (|E_+|^2-|E_-|^2)/|E_+|^2",
+  "max_flux_error": 1.2744735289059618e-57,
+  "max_normalized_flux_error": 1.6568155875777504e-56,
+  "known_equivalence": "RH iff E_+ is Hermite-Biehler iff Theta_xi is meromorphic inner in the upper half-plane (Suzuki, Proposition 3.1, citing the underlying de Branges/Lagarias result).",
+  "new_interpretation": "The derivative is the exact signed difference port around the common xi bed; RH is the passivity/innerness of this reflection, not compactness alone."
+}

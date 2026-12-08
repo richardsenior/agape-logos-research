@@ -1,0 +1,8 @@
+{
+  "FORMAL": "twierdzenie wyprowadzone z definicji",
+  "EXHAUSTIVE": "pełna enumeracja skończonego nośnika",
+  "SYNTHETIC": "dane lub interwencja syntetyczna",
+  "MEASURED": "dane pochodzące z pomiaru lub eksperymentalnych współrzędnych",
+  "PROJECT_DERIVED": "wynik wcześniejszego modelu projektu",
+  "OPEN": "hipoteza niecertyfikowana"
+}

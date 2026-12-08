@@ -1,0 +1,93 @@
+{
+  "actual_protocol_seal": "4fdf9617c6c4fdf8053abbcb461c8cecf1ff93e908b049d6fceb9a6605fc381c",
+  "expected_protocol_seal": "4fdf9617c6c4fdf8053abbcb461c8cecf1ff93e908b049d6fceb9a6605fc381c",
+  "pass": true,
+  "rows": [
+    {
+      "actual_sha256": "b6a449e1eae4ef22f7db7cf2492015e39fc77e921be688c6fac7f6f3b74f8f0f",
+      "exists": true,
+      "expected_sha256": "b6a449e1eae4ef22f7db7cf2492015e39fc77e921be688c6fac7f6f3b74f8f0f",
+      "pass": true,
+      "path": "adapters/eeg_source.json"
+    },
+    {
+      "actual_sha256": "a8a0aed2cefaacf044b5e1a4cd31af01fa80e88f428712e064b1a57eca103444",
+      "exists": true,
+      "expected_sha256": "a8a0aed2cefaacf044b5e1a4cd31af01fa80e88f428712e064b1a57eca103444",
+      "pass": true,
+      "path": "adapters/formal_reference_d4.json"
+    },
+    {
+      "actual_sha256": "33ecacf2f593a6506333c977891225ec86dada8c3d85c49985327b373bc2b716",
+      "exists": true,
+      "expected_sha256": "33ecacf2f593a6506333c977891225ec86dada8c3d85c49985327b373bc2b716",
+      "pass": true,
+      "path": "adapters/protein_target.json"
+    },
+    {
+      "actual_sha256": "6c2236bbeac973882560bd6fdc9a46de856277c9e328e2b0fc15683c0f397996",
+      "exists": true,
+      "expected_sha256": "6c2236bbeac973882560bd6fdc9a46de856277c9e328e2b0fc15683c0f397996",
+      "pass": true,
+      "path": "adapters/water_target.json"
+    },
+    {
+      "actual_sha256": "3a89e05381cfe57ef5513efe86c2550b32eb84855f109c6c5cb7ac1aecc6192e",
+      "exists": true,
+      "expected_sha256": "3a89e05381cfe57ef5513efe86c2550b32eb84855f109c6c5cb7ac1aecc6192e",
+      "pass": true,
+      "path": "config/frozen_protocol.json"
+    },
+    {
+      "actual_sha256": "98952b0014271d0762c1218d833afbac218a536fe10f90f7330ad3834d5f0797",
+      "exists": true,
+      "expected_sha256": "98952b0014271d0762c1218d833afbac218a536fe10f90f7330ad3834d5f0797",
+      "pass": true,
+      "path": "config/upstream_v0_24A.json"
+    },
+    {
+      "actual_sha256": "3e682132471c38c3f356586dfda2d488be3dff11ff3ba208384c6be0f468ce5e",
+      "exists": true,
+      "expected_sha256": "3e682132471c38c3f356586dfda2d488be3dff11ff3ba208384c6be0f468ce5e",
+      "pass": true,
+      "path": "sealed/formal_opaque_exact.json"
+    },
+    {
+      "actual_sha256": "2e6403a29b3fa583cc4af344542a48f7e6540996d8a527c3abc3e0ffaa021edc",
+      "exists": true,
+      "expected_sha256": "2e6403a29b3fa583cc4af344542a48f7e6540996d8a527c3abc3e0ffaa021edc",
+      "pass": true,
+      "path": "sealed/formal_opaque_near_miss.json"
+    },
+    {
+      "actual_sha256": "9bf4c4193a8709b404a8da6e3849286c95167ebc3a8171545dfc4bc98dcc333d",
+      "exists": true,
+      "expected_sha256": "9bf4c4193a8709b404a8da6e3849286c95167ebc3a8171545dfc4bc98dcc333d",
+      "pass": true,
+      "path": "spec/MRK_RIL_1_0_SPEC_PL.md"
+    },
+    {
+      "actual_sha256": "ff6d5c027639680388e568ea00e72c703f270c3f79ad3c76369e9e8e4803c1ee",
+      "exists": true,
+      "expected_sha256": "ff6d5c027639680388e568ea00e72c703f270c3f79ad3c76369e9e8e4803c1ee",
+      "pass": true,
+      "path": "spec/adapter_source.schema.json"
+    },
+    {
+      "actual_sha256": "18bf184c69888dc6e2c8512938798bc7832a6994a86f218e544be44851d01672",
+      "exists": true,
+      "expected_sha256": "18bf184c69888dc6e2c8512938798bc7832a6994a86f218e544be44851d01672",
+      "pass": true,
+      "path": "src/adapter_compiler.py"
+    },
+    {
+      "actual_sha256": "75856bf184745768a2cd35f57e5b491c9639e29fcdf95fe7f2e30a62798825b8",
+      "exists": true,
+      "expected_sha256": "75856bf184745768a2cd35f57e5b491c9639e29fcdf95fe7f2e30a62798825b8",
+      "pass": true,
+      "path": "src/bisimulation.py"
+    }
+  ],
+  "sealed_file_count": 12,
+  "unblind_key_excluded": true
+}

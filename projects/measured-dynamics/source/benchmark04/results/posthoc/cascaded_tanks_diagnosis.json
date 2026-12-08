@@ -1,0 +1,98 @@
+{
+  "summary": {
+    "status": "post-unsealing exploratory diagnosis; cannot alter sealed verdict",
+    "raw_branch_thresholds": {
+      "y_lo": 3.161394674601358,
+      "y_hi": 9.335133897917146,
+      "u_lo": 1.7213541094893818,
+      "u_hi": 4.073045161423764
+    },
+    "ks_development_validation_vs_official_test": {
+      "u": {
+        "statistic": 0.11694653003246754,
+        "pvalue": 0.0027771319218716528
+      },
+      "y": {
+        "statistic": 0.1357929180194805,
+        "pvalue": 0.0002835308815633293
+      },
+      "dy": {
+        "statistic": 0.07471337256493507,
+        "pvalue": 0.133969423744913
+      }
+    },
+    "interpretation_rule": "Large activation-rate and distribution differences indicate that a branch accepted on one contiguous validation tail may not identify a stable physical mechanism."
+  },
+  "error_regions": [
+    {
+      "region": "y_quintile_1",
+      "n": 195,
+      "final_rmse": 0.6243904187967354,
+      "ablation_rmse": 0.43712432200611767,
+      "gain_final_vs_ablation": -0.428404660557864
+    },
+    {
+      "region": "y_quintile_2",
+      "n": 195,
+      "final_rmse": 0.5954284389189365,
+      "ablation_rmse": 0.49149013032954797,
+      "gain_final_vs_ablation": -0.21147588155981253
+    },
+    {
+      "region": "y_quintile_3",
+      "n": 194,
+      "final_rmse": 0.9671849465402765,
+      "ablation_rmse": 0.7791067994846819,
+      "gain_final_vs_ablation": -0.24140226626181852
+    },
+    {
+      "region": "y_quintile_4",
+      "n": 195,
+      "final_rmse": 0.6690753923280536,
+      "ablation_rmse": 0.5383608114522368,
+      "gain_final_vs_ablation": -0.24280106964548903
+    },
+    {
+      "region": "y_quintile_5",
+      "n": 195,
+      "final_rmse": 0.8680952537564042,
+      "ablation_rmse": 0.7734150155425783,
+      "gain_final_vs_ablation": -0.12241841225102693
+    },
+    {
+      "region": "branch_y_high",
+      "n": 83,
+      "final_rmse": 0.971539824256499,
+      "ablation_rmse": 0.9320262721868284,
+      "gain_final_vs_ablation": -0.04239532001277091
+    },
+    {
+      "region": "branch_y_low",
+      "n": 37,
+      "final_rmse": 0.32420202213528687,
+      "ablation_rmse": 0.45533037705630114,
+      "gain_final_vs_ablation": 0.2879850796881933
+    },
+    {
+      "region": "branch_u_high",
+      "n": 63,
+      "final_rmse": 0.6269099180168,
+      "ablation_rmse": 0.6333796177790022,
+      "gain_final_vs_ablation": 0.010214568926118536
+    },
+    {
+      "region": "branch_u_low",
+      "n": 112,
+      "final_rmse": 0.6264479795536858,
+      "ablation_rmse": 0.6603737714409612,
+      "gain_final_vs_ablation": 0.05137362105288942
+    },
+    {
+      "region": "branch_inactive",
+      "n": 710,
+      "final_rmse": 0.7697885814341049,
+      "ablation_rmse": 0.5849240325255609,
+      "gain_final_vs_ablation": -0.3160488176735415
+    }
+  ]
+}

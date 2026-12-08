@@ -1,0 +1,13 @@
+{
+  "gram_reconstruction_error": 2.7755575615628914e-17,
+  "min_eigenvalue": 0.01149772919309204,
+  "min_schur_residual": 0.0247021670345124,
+  "max_cholesky_compatibility_error": 1.8648277366750679e-16,
+  "min_pair_common": 0.0249028332861256,
+  "min_pair_difference": 0.0247594726810765,
+  "max_pair_hadamard_offdiag": 1.7095879477849736e-17,
+  "positive_part_exact_defect": 0.4999999999999999,
+  "julia_defect_mismatch": 0.11679563459323695,
+  "hyperbolic_a": 0.314924756603848,
+  "RH_PROVED": false
+}

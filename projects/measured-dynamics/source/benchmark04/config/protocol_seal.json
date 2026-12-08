@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "9a461db4972f0227e101186bf23d7f3881ac2090baaee327ebb0d998f0e327ca",
+  "canonicalization": "json sort_keys compact UTF-8",
+  "created": "2026-08-04",
+  "supersedes": "44c7b64ed9a5653f0afa416deed89f889b1b50d5cdcfc1a9ea63d79773cf61e9",
+  "note": "final local cryptographic commitment made before official test scoring; not externally preregistered; descriptive ranges had been inspected"
+}

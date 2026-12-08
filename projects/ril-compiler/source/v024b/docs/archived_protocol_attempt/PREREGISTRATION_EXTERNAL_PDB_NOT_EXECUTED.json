@@ -1,0 +1,101 @@
+{
+  "blind_target": {
+    "duplicate_chain_rule": "retain deposited chains as separate sequences",
+    "entries": [
+      "4HHB",
+      "1AKE"
+    ],
+    "id": "PROTEIN_BACKBONE_EXTERNAL_COORDINATE_HOLDOUT",
+    "port_rule": "sign(phi) x sign(psi) with zero pivot fixed before download",
+    "sequence_rule": "within each peptide, chain and model; no transitions across boundaries"
+  },
+  "blindness": "COORDINATE_SEQUESTERED_AFTER_OPERATOR_FREEZE; not externally administered double blind",
+  "claim_boundary": "A pass is a finite-state transfer candidate, not proof of shared physical ontology. A fail preserves schema conformance but rejects this particular frozen mechanism.",
+  "compiler": {
+    "descriptor_schema": "MRK-RIL-ADAPTER-1.1",
+    "generated_artifacts": [
+      "normalized contract",
+      "Python adapter wrapper",
+      "contract fingerprint",
+      "generated contract tests"
+    ],
+    "required_validations": [
+      "json_schema",
+      "ports",
+      "observers",
+      "units",
+      "write_witness",
+      "rechart_invertibility",
+      "no_new_core_primitive"
+    ]
+  },
+  "development_pillars": [
+    {
+      "data_sha256": "cccc9580fae60f2d207453e4a5d0c3d372aa02964a2c88b475b7c6259bad942b",
+      "id": "WATER_ROTOR_RELATIONAL_QUADRANT_COMPILED_v1",
+      "role": "chemistry schema and visible development transfer audit"
+    },
+    {
+      "directory": "data/protein_structures",
+      "id": "PROTEIN_BACKBONE_ARCHIVE_DEVELOPMENT",
+      "role": "adapter/compiler validation only; not blind holdout"
+    }
+  ],
+  "extend_rule": "CLOSED AND FUTURE_DISTINGUISHABLE AND NONEXACT_IN_FROZEN_LANGUAGE",
+  "frozen_operator": {
+    "allowed_chart_group": "GL(2,2), exactly six linear bijections fixing action 0",
+    "closure": "a_i == a_(i+1)",
+    "kernel": "P(a_(i+1)|a_i)",
+    "name": "V4_PATH_ACTION_KERNEL",
+    "path_action": "a_i = p_i XOR p_(i+1)",
+    "ports": {
+      "Q00": 0,
+      "Q01": 1,
+      "Q10": 2,
+      "Q11": 3
+    },
+    "smoothing_alpha": 0.5,
+    "state_space": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "target_refit": false
+  },
+  "gate": "MRK_RELATIONAL_PILLAR_ADAPTER_COMPILER_AND_BLIND_BISIMULATION_v0_24B",
+  "language": "MRK-RIL 1.0 FROZEN_v0.24A",
+  "mechanism_pass_rule": "EEG development source-stability pass AND holdout aggregate_max <= source-only q99 AND every aligned row with raw count >=5 is within its source-only q99; no holdout tuning.",
+  "metrics": {
+    "alignment": "minimum aggregate_max over six frozen charts",
+    "bootstrap_replicates": 4096,
+    "bootstrap_seed": 2402301,
+    "minimum_raw_action_count": 5,
+    "names": [
+      "max_row_total_variation",
+      "occupancy_sqrt_jensen_shannon",
+      "closure_rate_gap",
+      "aggregate_max"
+    ],
+    "threshold": "0.99 source-only parametric Markov bootstrap at target transition count"
+  },
+  "source_pillar": {
+    "calibration_rows": [
+      0,
+      8988
+    ],
+    "data_sha256": "e6eccba033d8ce56d38d2f0cca2087356705425a5a2ddbb1012ef3b892bd5a4b",
+    "development_rows": [
+      8988,
+      11984
+    ],
+    "id": "EEG_EYE_STATE_RELATIONAL_QUADRANT_COMPILED_v1",
+    "port_rule": "sign(robust-z(O1-O2)) x sign(robust-z(T7-T8))"
+  },
+  "verdicts": [
+    "MECHANISM_TRANSFER_CANDIDATE",
+    "SCHEMA_ONLY",
+    "ADAPTER_FAILURE",
+    "EXTEND_REQUIRED"
+  ]
+}

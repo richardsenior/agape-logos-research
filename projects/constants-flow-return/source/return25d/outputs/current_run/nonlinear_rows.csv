@@ -1,0 +1,7 @@
+probe,anchor,state,horizon,scalar_rank,rank_across_tolerances,orientation_augmented_rank_across_tolerances,singular_values,orientation_closed,oriented_module_rank,numeric_diagnostic_only
+cubic_pair_local_probe,symmetric_zero,"[0.0, 0.0, 0.0, 0.0]",1,1,"[1, 1, 1]","[2, 2, 2]",[1.4142135623730951],False,,True
+cubic_pair_local_probe,symmetric_zero,"[0.0, 0.0, 0.0, 0.0]",2,1,"[1, 1, 1]","[2, 2, 2]","[2.0, 1.434936932798653e-17]",False,,True
+cubic_pair_local_probe,off_center_q,"[0.0, 0.0, 1.0, 0.0]",1,1,"[1, 1, 1]","[2, 2, 2]",[1.3823387129059994],False,,True
+cubic_pair_local_probe,off_center_q,"[0.0, 0.0, 1.0, 0.0]",2,2,"[2, 2, 2]","[2, 2, 2]","[1.869564352481938, 0.26052180419331494]",True,1,True
+cubic_pair_local_probe,off_center_p,"[0.0, 1.0, 0.0, 0.0]",1,1,"[1, 1, 1]","[2, 2, 2]",[1.4779419728197303],False,,True
+cubic_pair_local_probe,off_center_p,"[0.0, 1.0, 0.0, 0.0]",2,2,"[2, 2, 2]","[2, 2, 2]","[2.189055384341298, 0.3078523049032739]",True,1,True

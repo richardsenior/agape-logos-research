@@ -1,0 +1,161 @@
+{
+  "audit_date_warsaw": "2026-11-16",
+  "scope": "REANALYSIS_OF_SAVED_ARCHIVAL_RESULTS__NOT_A_FULL_UD_RERUN",
+  "source_result_sha256": "3188fb9605d4df81cf0ee82ebd57ec0a1efc1979d97955af4b56f677a8df83c7",
+  "corpora_archival": {
+    "pdb_test": {
+      "malformed_sentences": 0,
+      "roots": 2215,
+      "sentences": 2215,
+      "syntactic_words": 33616,
+      "unique_lexeme_keys": 8124
+    },
+    "pud_holdout": {
+      "malformed_sentences": 0,
+      "roots": 1000,
+      "sentences": 1000,
+      "syntactic_words": 18384,
+      "unique_lexeme_keys": 5332
+    },
+    "train": {
+      "malformed_sentences": 0,
+      "roots": 19937,
+      "sentences": 19937,
+      "syntactic_words": 316362,
+      "unique_lexeme_keys": 29660
+    }
+  },
+  "metrics_archival_reformatted": {
+    "pdb_test": {
+      "adjacency": {
+        "unique_top1": 452,
+        "evaluated_query_keys": 6463,
+        "unique_top1_percent": 6.993656196812625,
+        "tied_top1": 748,
+        "key_coverage": 0.7955440669620877,
+        "occurrence_coverage": 0.9483281770585436,
+        "mrr_lower": 0.10199922458190618,
+        "mrr_upper": 0.16578162679688477
+      },
+      "lexical_roles": {
+        "unique_top1": 582,
+        "evaluated_query_keys": 6463,
+        "unique_top1_percent": 9.005105987931302,
+        "tied_top1": 1317,
+        "key_coverage": 0.7955440669620877,
+        "occurrence_coverage": 0.9483281770585436,
+        "mrr_lower": 0.126506810822049,
+        "mrr_upper": 0.28565142779733116
+      },
+      "morphology": {
+        "unique_top1": 179,
+        "evaluated_query_keys": 6463,
+        "unique_top1_percent": 2.769611635463407,
+        "tied_top1": 909,
+        "key_coverage": 0.7955440669620877,
+        "occurrence_coverage": 0.9483281770585436,
+        "mrr_lower": 0.0636629954742534,
+        "mrr_upper": 0.1720762216249873
+      },
+      "structural": {
+        "unique_top1": 403,
+        "evaluated_query_keys": 6463,
+        "unique_top1_percent": 6.235494352467894,
+        "tied_top1": 475,
+        "key_coverage": 0.7955440669620877,
+        "occurrence_coverage": 0.9483281770585436,
+        "mrr_lower": 0.10000974750001426,
+        "mrr_upper": 0.11336978077384059
+      }
+    },
+    "pud_holdout": {
+      "adjacency": {
+        "unique_top1": 195,
+        "evaluated_query_keys": 3942,
+        "unique_top1_percent": 4.946727549467275,
+        "tied_top1": 390,
+        "key_coverage": 0.7393098274568642,
+        "occurrence_coverage": 0.910574412532637,
+        "mrr_lower": 0.08444149127365227,
+        "mrr_upper": 0.15841495794850316
+      },
+      "lexical_roles": {
+        "unique_top1": 262,
+        "evaluated_query_keys": 3942,
+        "unique_top1_percent": 6.646372399797057,
+        "tied_top1": 777,
+        "key_coverage": 0.7393098274568642,
+        "occurrence_coverage": 0.910574412532637,
+        "mrr_lower": 0.09986979352228115,
+        "mrr_upper": 0.28163243658780956
+      },
+      "morphology": {
+        "unique_top1": 123,
+        "evaluated_query_keys": 3942,
+        "unique_top1_percent": 3.1202435312024352,
+        "tied_top1": 472,
+        "key_coverage": 0.7393098274568642,
+        "occurrence_coverage": 0.910574412532637,
+        "mrr_lower": 0.07124533802499904,
+        "mrr_upper": 0.1578426251363291
+      },
+      "structural": {
+        "unique_top1": 200,
+        "evaluated_query_keys": 3942,
+        "unique_top1_percent": 5.073566717402334,
+        "tied_top1": 232,
+        "key_coverage": 0.7393098274568642,
+        "occurrence_coverage": 0.910574412532637,
+        "mrr_lower": 0.09192144580065544,
+        "mrr_upper": 0.10321233649304194
+      }
+    }
+  },
+  "new_arithmetic_comparisons": {
+    "pdb_test": {
+      "structural_minus_adjacency_count": -49,
+      "structural_minus_adjacency_percentage_points": -0.7581618443447313,
+      "lexical_roles_minus_adjacency_count": 130
+    },
+    "pud_holdout": {
+      "structural_minus_adjacency_count": 5,
+      "structural_minus_adjacency_percentage_points": 0.12683916793505823,
+      "lexical_roles_minus_adjacency_count": 67
+    }
+  },
+  "controls_archival": {
+    "dependency_label_erasure": {
+      "unique_top1": 144,
+      "evaluated_query_keys": 3942,
+      "unique_top1_percent": 3.65296803652968,
+      "tied_top1": 192,
+      "key_coverage": 0.7393098274568642,
+      "occurrence_coverage": 0.910574412532637,
+      "mrr_lower": 0.07394920056667588,
+      "mrr_upper": 0.08739679348004288
+    },
+    "direction_erasure": {
+      "unique_top1": 179,
+      "evaluated_query_keys": 3942,
+      "unique_top1_percent": 4.540842212075089,
+      "tied_top1": 208,
+      "key_coverage": 0.7393098274568642,
+      "occurrence_coverage": 0.910574412532637,
+      "mrr_lower": 0.08746592413747578,
+      "mrr_upper": 0.09797897935486503
+    }
+  },
+  "direct_leakage_findings_archival": [],
+  "promotion_counts_archival_recounted": {
+    "BLOCK": 5,
+    "ROUTE": 7
+  },
+  "promoted_rules_archival_recounted": 0,
+  "full_ud_experiment_rerun_in_this_audit": false,
+  "notes": [
+    "The query is an aggregate (lemma, UPOS) profile, not an individual word token.",
+    "Candidates are present in both splits and filtered to the query UPOS.",
+    "Top1 recovery of identity is not recovery of lexical meaning.",
+    "The source table does not contain paired per-query records; no significance claim is made."
+  ]
+}

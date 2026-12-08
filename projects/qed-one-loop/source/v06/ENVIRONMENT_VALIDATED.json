@@ -1,0 +1,9 @@
+{
+  "schema": "RELATIONAL_QED_V0_6_VALIDATED_ENVIRONMENT",
+  "platform": "Linux x86_64",
+  "python": "3.13.5",
+  "notes": [
+    "Finalne przeliczenie wykonano w środowisku kontenera.",
+    "Skrypty Windows są dołączone, lecz nie zostały wykonane na komputerze użytkownika."
+  ]
+}

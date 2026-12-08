@@ -1,0 +1,10 @@
+control,passed
+arrival_order_changes_birth_time_not_final_grammar,True
+missing_overlap_stays_provisional,True
+overlap_corruption_refused,True
+holdout_corruption_refused,True
+multi_target_residual_refused,True
+noncomposable_law_births_new_primitive,True
+stale_prefix_digest_prevents_illegal_seal,True
+synchronous_only_control_has_no_pairs,True
+ambiguous_support_is_refused,True

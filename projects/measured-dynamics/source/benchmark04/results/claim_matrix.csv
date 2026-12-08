@@ -1,0 +1,10 @@
+claim_id,claim,evidence,status,boundary
+C1,Predykcja testowa nie korzysta z ogona y po inicjalizacji,causal_tail_invariance_max_abs = 0.0 dla 15 trajektorii/modeli,CERTIFIED_IN_IMPLEMENTATION,nie jest to zewnętrzna prerejestracja
+C2,Aktywna gramatyka wybiera różne łańcuchy dla różnych układów,Silverbox P-R-E; Tanks P-B-R; Bouc P-C-E,EMPIRICAL_PASS_DEVELOPMENT,"trzy układy, skończona biblioteka"
+C3,REFINE+EXTEND przenosi się na measured Silverbox,0.379/0.654/0.387 mV; gains 94.1-95.4% vs PORT,MEASURED_EXTERNAL_PASS,wybrany model = standardowy polyNARX12
+C4,BRANCH przenosi się na measured Cascaded Tanks,0.759 V vs 0.621 V bez BRANCH; -22.25%,MEASURED_EXTERNAL_FAIL,"falsyfikuje certyfikat lokalny v0.4, nie całą ideę BRANCH"
+C5,CYCLE przenosi się na niezależny Bouc-Wen,0.579 vs 1.557 RMSE; +62.80%,SYNTHETIC_POSITIVE_CONTROL_PASS,"lokalna symulacja, nie pomiar fizyczny"
+C6,Matched control eliminuje wyjaśnienie samą liczbą cech na development,każda przyjęta specjalizowana operacja przewyższyła kontrolę >=5% w >=2/3 okien,CONDITIONAL_PASS,"względem konkretnych kontroli, nie wszystkich alternatyw"
+C7,Lokalny typ residualu jest niezmienniczym typem układu,kontrprzykład Cascaded Tanks,REFUTED_FOR_V04_PROTOCOL,wymaga certyfikacji między środowiskami
+C8,MRK v0.4 odkrywa unikalną ontologię fizyczną residualu,brak,NOT_ESTABLISHED,typ operacyjny względem biblioteki i straty
+C9,DNA działa jako adres przekroju,formalna rola REFINE oddzielona od PORT/EXTEND/CYCLE,FORMAL_INTERPRETATION,nie test biologicznego DNA

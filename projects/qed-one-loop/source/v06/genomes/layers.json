@@ -1,0 +1,37 @@
+{
+  "schema": "RELATIONAL_QED_LOCAL_DNA_V0_6",
+  "layers": [
+    {
+      "layer_id": "QED_FULL_ONE_LOOP_TRANSVERSE_VERTEX",
+      "components": ["DIRAC_CHARGE_CRYSTAL", "DYNAMIC_U1_FIELD"],
+      "energy_genotype": [
+        ["MOTION", "admitted_modes", "UNARY", "SELF"],
+        ["PAIR_GAUGE", "fermion_photon_pairs", "BINARY", "SIGNED"],
+        ["BOUND", "ward_consistent_sector", "DOMAIN", "INWARD"],
+        ["READBACK", "longitudinal_transverse_vertex", "QUERY", "RECIPROCAL"]
+      ],
+      "trajectory": [
+        ["BOUND", "FERMION_PROPAGATOR", "PHOTON_FIELD"],
+        ["TRANSFER", "VIRTUAL_MODE", "PROPAGATOR", "VERTEX"],
+        ["READBACK", "WARD_AND_EIGHT_TRANSVERSE_TENSORS"],
+        ["EMIT", "ONE_LOOP_VERTEX_CRYSTAL"]
+      ]
+    },
+    {
+      "layer_id": "QED_EXTERNAL_ZETA_LAYER_HOLDOUT",
+      "components": ["TWELVE_CHANNEL_TRACE", "EXTERNAL_ZERO_BLOCKS", "MATCHED_CONTROLS"],
+      "trajectory": [
+        ["BOUND", "LAYER_SCALE", "TRACE"],
+        ["TRANSFER", "COORDINATE_CODE", "TRAINING_LAYERS", "HOLDOUT_LAYERS"],
+        ["READBACK", "CONTROLLED_EXTERNAL_PREDICTION"],
+        ["EMIT", "ZETA_LAYER_CLAIM_BOUNDARY"]
+      ],
+      "forbidden_target_content": [
+        "holdout traces",
+        "winning coordinate family",
+        "preferred zero ordering",
+        "target error thresholds fitted after unblind"
+      ]
+    }
+  ]
+}

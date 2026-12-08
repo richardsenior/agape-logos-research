@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "release_date": "2026-12-08",
+  "project": "molecular-shape-transfer",
+  "public_attribution": "Agape Logos",
+  "homepage": "https://www.agapelogos.pl",
+  "input_collection_sha256": "d1b666438eb703ebd19180fb6c72bc3685d907d368bcc6a523f19c015156a241",
+  "license_scope": "AGPL-3.0-or-later for original code and new release material; retained historical and third-party grants as specified in LICENSE_SCOPE.md and THIRD_PARTY_NOTICES.md.",
+  "historical_import": {
+    "note": "Verbatim provenance record from the 2026-11-16 curated input. Its hashes and unchanged-source statements refer to that earlier snapshot, not the current publication.",
+    "record": {
+      "date": "2026-11-16",
+      "sources": [
+        {
+          "version": "c9",
+          "url": "https://drive.google.com/file/d/1rbra74CvpMZTzIf63E2fHHDu2YelLXjV/view",
+          "source_folder": "k124_c9_zero_csv_chemistry_new_molecule_holdout",
+          "copied_prefix": "source/c9"
+        }
+      ],
+      "source_files": [
+        {
+          "path": "source/c9/README.md",
+          "sha256": "47fdb32a1a0afd5700e9314b107fffc03d76f5e8fc3ea536159ba3d897398800",
+          "bytes": 698
+        },
+        {
+          "path": "source/c9/configs/k124_c9_s66x8_holdout.json",
+          "sha256": "933b180f4d2ab5ca8a11c40bb189a4c45c862954250ffd9c92baa91715686952",
+          "bytes": 763
+        },
+        {
+          "path": "source/c9/data/sources/s66x8_2022_selected_new_molecules.json",
+          "sha256": "4aa7c423b3580a9b7bff1c4271f9ca1aeb5282f01e0ec636ce9606798ec53f13",
+          "bytes": 2789
+        },
+        {
+          "path": "source/c9/reports/K124_C9_TRUE_NEW_MOLECULE_BENCHMARK_FROZEN_ATLAS_TEST.md",
+          "sha256": "f14c4842653731013d6297d7deddf2a80a6dc00a96600a44d552c040bd83e17d",
+          "bytes": 3865
+        },
+        {
+          "path": "source/c9/reports/NEXT_STEP_TWO_PILLARS_RELEASE_PLAN.md",
+          "sha256": "8721f445d3786c3a69e9ddafc504f1831aa6d4695c0f4ab814734de31bd3a5f5",
+          "bytes": 3392
+        },
+        {
+          "path": "source/c9/scripts/audit_no_csv_sources.py",
+          "sha256": "08f3563624baaa1be5b1f722029a0b23b9d65c6cd63b0c954b3dd3cebb39d066",
+          "bytes": 737
+        },
+        {
+          "path": "source/c9/scripts/run_k124_c9.py",
+          "sha256": "665d70eb11452af33265b3819625073209b0de1ff9a51f77bebfd2efa975674f",
+          "bytes": 886
+        },
+        {
+          "path": "source/c9/src/agape_chemistry_c9/__init__.py",
+          "sha256": "57aed5745f5117ea15a056e7bd7eb9b0e842abb6b4c4c99d8efcd8feda39c2b4",
+          "bytes": 143
+        },
+        {
+          "path": "source/c9/src/agape_chemistry_c9/frozen_atlas.py",
+          "sha256": "41196065d5e893f59eb57c74964d3f3b774deeca289a31dadb77f3cee98eb3b1",
+          "bytes": 4536
+        },
+        {
+          "path": "source/c9/src/agape_chemistry_c9/metrics.py",
+          "sha256": "d4270ea58ef9aa18f571647c1d075a006d340629abf60aee5e9e2e2b5e8fd843",
+          "bytes": 1586
+        },
+        {
+          "path": "source/c9/src/agape_chemistry_c9/s66x8_source.py",
+          "sha256": "d176f00d3ae9409a73abebdfc91ef838bedbf81a4297c3b0e45cad7b4f112773",
+          "bytes": 521
+        },
+        {
+          "path": "source/c9/tests/test_k124_c9.py",
+          "sha256": "1e47a24f65f978a25f02ccc0d3edb090ec42a6a431cf84b57ee886196390c3fb",
+          "bytes": 679
+        }
+      ],
+      "exclusions": [],
+      "packaging_changes": [
+        "Dodano opisy, manifesty i przenośne kontrolne entrypointy.",
+        "Oryginalny rdzeń naukowy zachowany bajtowo; audyty opierają się na nim bez poprawiania hipotez.",
+        "Dodano run_checks.py i _verification.py. Kontrole nie nadpisują historycznych wyników źródłowych.",
+        "Audyty przeniesiono na ścieżki względne i zapis do verification; rdzenie modeli niezmienione."
+      ],
+      "license_files": [],
+      "packaging_files": [
+        {
+          "path": "PROJECT.json",
+          "sha256": "20aeea5bb30bfe99d26cc718eb29d2f4ebf8e735f5c4059f028ca2a02fdebc9d"
+        },
+        {
+          "path": "_verification.py",
+          "sha256": "6b79497b78fcbb3e8418fcd31c02e6dce433b89c4048641542e317c6f779064c"
+        },
+        {
+          "path": "README.md",
+          "sha256": "aadcb8e2b856ede412384deef945536111f425dbb15a1f61e7060a4981fed064"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "40f5160a1cc23f992a7d0a48c67e2fec33c5750a57e5108f6e61c65b0ba32dbe"
+        },
+        {
+          "path": "run_checks.py",
+          "sha256": "2938196c0397c6c77b528917da45b321e3bd6c03da8ec62d1a068232af4f3dee"
+        },
+        {
+          "path": "__pycache__/_verification.cpython-312.pyc",
+          "sha256": "78d7c56ca9c6c6c1b818ef5f3b124e723b7c21b1ef8c50ae8bd63626b4d54f5b"
+        },
+        {
+          "path": "audit/ASSESSMENT_PL.md",
+          "sha256": "0b2715ee80f5c807391ea64b34fddc660f0dc5c797604fdde07ee5b32bdb6c09"
+        }
+      ]
+    }
+  },
+  "release_changes": {
+    "modified": [
+      {
+        "path": "PROJECT.json",
+        "original_sha256": "20aeea5bb30bfe99d26cc718eb29d2f4ebf8e735f5c4059f028ca2a02fdebc9d",
+        "release_sha256": "244f6483880d728161862dbdcfa61de0808095f6f50da51d2dc602e6887b84e3"
+      },
+      {
+        "path": "README.md",
+        "original_sha256": "aadcb8e2b856ede412384deef945536111f425dbb15a1f61e7060a4981fed064",
+        "release_sha256": "f9a5a3e69c96e43a48523b025b5d9afe61e2f178c03f67d6883a99dc75ea7ca9"
+      }
+    ],
+    "added": [
+      ".gitignore",
+      "CITATION.cff",
+      "DESCRIPTION_EN.md",
+      "DESCRIPTION_PL.md",
+      "LICENSE",
+      "LICENSE_SCOPE.md",
+      "NOTICE",
+      "README_EN.md",
+      "README_PL.md",
+      "SCIENTIFIC_VALUE_PL.md",
+      "THIRD_PARTY_NOTICES.md",
+      "verification/release-2026-12-08/INDEX.json",
+      "verification/release-2026-12-08/holdout/k124_c9_new_molecule_holdout_metrics.csv",
+      "verification/release-2026-12-08/holdout/k124_c9_new_molecule_holdout_records.json",
+      "verification/release-2026-12-08/holdout/k124_c9_new_molecule_holdout_summary.json",
+      "verification/release-2026-12-08/latest.json"
+    ],
+    "omitted_from_publication": [],
+    "scientific_source_code_unchanged": true,
+    "note": "Attribution, licenses, metadata, documentation and wrappers changed. Current hashes are listed below. Historical manifests inside source/history remain evidence of their own versions."
+  },
+  "current_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 474,
+      "sha256": "33149c6efae6f8630f2fc8810cc5ac9113cc0d0d300cd521d60f92a6da37e02e"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 648,
+      "sha256": "0e7c761905910e16b6ece7347ee54593fe0adec13780f0ffaacba43125868b93"
+    },
+    {
+      "path": "DESCRIPTION_EN.md",
+      "bytes": 1625,
+      "sha256": "ffb672da9cca164f37feaba7efeb8790e1aef7395eae012775bfe203479ffbd4"
+    },
+    {
+      "path": "DESCRIPTION_PL.md",
+      "bytes": 1826,
+      "sha256": "e71900dbbd57582f150a0d4c5881a181347b2713190a8dace536ce0ec5aa4d1f"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "bytes": 2376,
+      "sha256": "eabf4b1dbca5d3dcf70d83c3cc0181981ae0d94ba0c388d7a702b5d30c2b858d"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 661,
+      "sha256": "7c4232ef67492806bbe828d48791401a8833073528565479c454761c7ddd48b8"
+    },
+    {
+      "path": "PROJECT.json",
+      "bytes": 6684,
+      "sha256": "244f6483880d728161862dbdcfa61de0808095f6f50da51d2dc602e6887b84e3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4049,
+      "sha256": "f9a5a3e69c96e43a48523b025b5d9afe61e2f178c03f67d6883a99dc75ea7ca9"
+    },
+    {
+      "path": "README_EN.md",
+      "bytes": 3104,
+      "sha256": "61d72acd0ae1c7afaf498a612d666fc29712f6efc7adedeab83e20dc3766046b"
+    },
+    {
+      "path": "README_PL.md",
+      "bytes": 4049,
+      "sha256": "f9a5a3e69c96e43a48523b025b5d9afe61e2f178c03f67d6883a99dc75ea7ca9"
+    },
+    {
+      "path": "SCIENTIFIC_VALUE_PL.md",
+      "bytes": 3150,
+      "sha256": "3ec410d8b2b2e79afd6df794aa3946dc7c2307f33d1100e45ce4a95e0246aa92"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 3529,
+      "sha256": "ff35d35e03775cf25f449a50e4479bd978bd08b5d3e88dad2ed5dad65ff50a68"
+    },
+    {
+      "path": "_verification.py",
+      "bytes": 2587,
+      "sha256": "6b79497b78fcbb3e8418fcd31c02e6dce433b89c4048641542e317c6f779064c"
+    },
+    {
+      "path": "audit/ASSESSMENT_PL.md",
+      "bytes": 1683,
+      "sha256": "0b2715ee80f5c807391ea64b34fddc660f0dc5c797604fdde07ee5b32bdb6c09"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 67,
+      "sha256": "40f5160a1cc23f992a7d0a48c67e2fec33c5750a57e5108f6e61c65b0ba32dbe"
+    },
+    {
+      "path": "run_checks.py",
+      "bytes": 1056,
+      "sha256": "2938196c0397c6c77b528917da45b321e3bd6c03da8ec62d1a068232af4f3dee"
+    },
+    {
+      "path": "source/c9/README.md",
+      "bytes": 698,
+      "sha256": "47fdb32a1a0afd5700e9314b107fffc03d76f5e8fc3ea536159ba3d897398800"
+    },
+    {
+      "path": "source/c9/configs/k124_c9_s66x8_holdout.json",
+      "bytes": 763,
+      "sha256": "933b180f4d2ab5ca8a11c40bb189a4c45c862954250ffd9c92baa91715686952"
+    },
+    {
+      "path": "source/c9/data/sources/s66x8_2022_selected_new_molecules.json",
+      "bytes": 2789,
+      "sha256": "4aa7c423b3580a9b7bff1c4271f9ca1aeb5282f01e0ec636ce9606798ec53f13"
+    },
+    {
+      "path": "source/c9/reports/K124_C9_TRUE_NEW_MOLECULE_BENCHMARK_FROZEN_ATLAS_TEST.md",
+      "bytes": 3865,
+      "sha256": "f14c4842653731013d6297d7deddf2a80a6dc00a96600a44d552c040bd83e17d"
+    },
+    {
+      "path": "source/c9/reports/NEXT_STEP_TWO_PILLARS_RELEASE_PLAN.md",
+      "bytes": 3392,
+      "sha256": "8721f445d3786c3a69e9ddafc504f1831aa6d4695c0f4ab814734de31bd3a5f5"
+    },
+    {
+      "path": "source/c9/scripts/audit_no_csv_sources.py",
+      "bytes": 737,
+      "sha256": "08f3563624baaa1be5b1f722029a0b23b9d65c6cd63b0c954b3dd3cebb39d066"
+    },
+    {
+      "path": "source/c9/scripts/run_k124_c9.py",
+      "bytes": 886,
+      "sha256": "665d70eb11452af33265b3819625073209b0de1ff9a51f77bebfd2efa975674f"
+    },
+    {
+      "path": "source/c9/src/agape_chemistry_c9/__init__.py",
+      "bytes": 143,
+      "sha256": "57aed5745f5117ea15a056e7bd7eb9b0e842abb6b4c4c99d8efcd8feda39c2b4"
+    },
+    {
+      "path": "source/c9/src/agape_chemistry_c9/frozen_atlas.py",
+      "bytes": 4536,
+      "sha256": "41196065d5e893f59eb57c74964d3f3b774deeca289a31dadb77f3cee98eb3b1"
+    },
+    {
+      "path": "source/c9/src/agape_chemistry_c9/metrics.py",
+      "bytes": 1586,
+      "sha256": "d4270ea58ef9aa18f571647c1d075a006d340629abf60aee5e9e2e2b5e8fd843"
+    },
+    {
+      "path": "source/c9/src/agape_chemistry_c9/s66x8_source.py",
+      "bytes": 521,
+      "sha256": "d176f00d3ae9409a73abebdfc91ef838bedbf81a4297c3b0e45cad7b4f112773"
+    },
+    {
+      "path": "source/c9/tests/test_k124_c9.py",
+      "bytes": 679,
+      "sha256": "1e47a24f65f978a25f02ccc0d3edb090ec42a6a431cf84b57ee886196390c3fb"
+    },
+    {
+      "path": "verification/holdout/k124_c9_new_molecule_holdout_metrics.csv",
+      "bytes": 2504,
+      "sha256": "cfa21a8beef96fed4d16bff6e3f60b73fb2d40f77b8e05da1d851414b0550f44"
+    },
+    {
+      "path": "verification/holdout/k124_c9_new_molecule_holdout_records.json",
+      "bytes": 10265,
+      "sha256": "3a047f43e012b6543f236a2a634289e4a55095f083db38feb44c9982416571f5"
+    },
+    {
+      "path": "verification/holdout/k124_c9_new_molecule_holdout_summary.json",
+      "bytes": 667,
+      "sha256": "376982b4d9281fb298f00f253f0e174133fb4b802fe4b757958c88cefeb62833"
+    },
+    {
+      "path": "verification/latest.json",
+      "bytes": 1371,
+      "sha256": "1bdacfa570b9f872f8dcf3999c95abe9af36ff0cf865aeea057413b0676172b0"
+    },
+    {
+      "path": "verification/release-2026-12-08/INDEX.json",
+      "bytes": 2277,
+      "sha256": "b32e4696482351502dccc8750aed1726a3c99c0ccce4d2047ef98f1c52ef533a"
+    },
+    {
+      "path": "verification/release-2026-12-08/holdout/k124_c9_new_molecule_holdout_metrics.csv",
+      "bytes": 2504,
+      "sha256": "cfa21a8beef96fed4d16bff6e3f60b73fb2d40f77b8e05da1d851414b0550f44"
+    },
+    {
+      "path": "verification/release-2026-12-08/holdout/k124_c9_new_molecule_holdout_records.json",
+      "bytes": 10265,
+      "sha256": "3a047f43e012b6543f236a2a634289e4a55095f083db38feb44c9982416571f5"
+    },
+    {
+      "path": "verification/release-2026-12-08/holdout/k124_c9_new_molecule_holdout_summary.json",
+      "bytes": 667,
+      "sha256": "376982b4d9281fb298f00f253f0e174133fb4b802fe4b757958c88cefeb62833"
+    },
+    {
+      "path": "verification/release-2026-12-08/latest.json",
+      "bytes": 1371,
+      "sha256": "d73bfa0cf13dd3ad5b30488bfc4759f287f3465b9faa8cdda8490e46f53328ac"
+    }
+  ],
+  "inventory_excludes": [
+    "PROVENANCE.json",
+    "CHECKSUMS.sha256"
+  ]
+}

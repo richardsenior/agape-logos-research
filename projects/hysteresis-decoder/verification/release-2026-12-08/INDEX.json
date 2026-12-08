@@ -1,0 +1,45 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "hysteresis-decoder",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/hysteresis-decoder",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "Ponowne uczenie na pięciu syntetycznych zbiorach oraz wszystkie 60 prognoz i korekta wyrazu wolnego uczona wyłącznie na treningu; pełny model niezmieniony."
+    }
+  ],
+  "evidence_pl": "Ponownie nauczono pięć modeli i odtworzono 60 prognoz, z zerową różnicą względem zapisanych predykcji. Mediana NRMSE: pełny model 0,05031; wariant bez historii po korekcie wyrazu wolnego 0,08164; pierwotny błędny wariant 0,95631. Pełny model wygrywa 52/60. Historyczna ablacja DNA ma medianę około 0,05049, czyli jego własny wkład to około 0,35% poprawy względnej mediany.",
+  "known_limits_pl": "Pięć syntetycznych światów ma osobne treningi; to nie transfer bez uczenia do nieznanego układu. Przyszłe wymuszenie jest znane. Duża część pierwotnie raportowanej przewagi wynikała z pominiętego wyrazu wolnego w baseline. Wynik pełnego modelu nie może być przypisany automatycznie pojedynczemu składnikowi DNA.",
+  "not_rerun_pl": "Szczegółowe ablacją rozdzielone wyniki DNA oraz inne historyczne kampanie pozostają w źródłach. Obecne uruchomienie nie dodaje nowej domeny ani pomiarów.",
+  "artifacts": [
+    {
+      "path": "audit_direct_intercept.csv",
+      "bytes": 4784,
+      "sha256": "9457ff84737569d3bf1942d3c4bd8a6f68209225c415e915e23fc54fa2938f72"
+    },
+    {
+      "path": "audit_direct_intercept.json",
+      "bytes": 1299,
+      "sha256": "4734226dc9760fe376fe81a72ab4144397b254f42a25ab47b6808c92d3786657"
+    },
+    {
+      "path": "intercept_control_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "intercept_control_stdout.txt",
+      "bytes": 1355,
+      "sha256": "d4bf48f788507cf00d4ed21cf0a115abddd7527503f74fff22952bf79e62b79a"
+    },
+    {
+      "path": "latest.json",
+      "bytes": 2086,
+      "sha256": "0d3d0bc3c937e9e7f018d78ce1c3a174f87f013c0709d183307785a5d3553a51"
+    }
+  ]
+}

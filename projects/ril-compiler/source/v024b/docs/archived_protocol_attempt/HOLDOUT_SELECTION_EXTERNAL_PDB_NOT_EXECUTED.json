@@ -1,0 +1,26 @@
+{
+  "allowed_before_unblind": [
+    "entry identifiers",
+    "public experimental-method metadata",
+    "expected parser format"
+  ],
+  "coordinate_urls": [
+    "https://files.rcsb.org/download/4HHB.cif",
+    "https://files.rcsb.org/download/1AKE.cif"
+  ],
+  "created_utc": "2026-08-11T13:37:58.874454+00:00",
+  "forbidden_before_unblind": [
+    "download coordinates",
+    "parse atom_site",
+    "compute phi/psi",
+    "compute port/action kernel",
+    "alter operator or threshold after coordinate access"
+  ],
+  "holdout_entries": [
+    "4HHB",
+    "1AKE"
+  ],
+  "protocol_id": "MRK_v0_24B_COORDINATE_SEQUESTER_v2",
+  "selection_status": "IDENTIFIERS_AND_PUBLIC_METADATA_VISIBLE__COORDINATES_NOT_PARSED_BEFORE_FREEZE",
+  "source": "RCSB PDB official coordinate archive"
+}

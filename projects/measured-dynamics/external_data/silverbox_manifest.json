@@ -1,0 +1,1019 @@
+{
+  "schema_version": 1,
+  "release_date": "2026-12-08",
+  "website": "https://www.agapelogos.pl",
+  "dataset": "Silverbox",
+  "official_landing_page": "https://www.nonlinearbenchmark.org/benchmarks/silverbox",
+  "archive_filename": "SilverboxFiles.zip",
+  "archive_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+  "archive_size_bytes": 5793999,
+  "rights_note": "No explicit permission for redistribution was established in the inspected source; obtain the original archive yourself. This manifest does not relicense third-party measurements.",
+  "prediction_reference_file": "external_data/silverbox_prediction_reference.npz",
+  "prediction_reference_sha256": "9f1ed51014c1f64d270ba1a5bb3bdafba7773c5477f2cb2eb07f4b5207bf6925",
+  "prediction_reference_scope": "Historical outputs of the frozen project models only, with the first initialization samples omitted. No measured u or y_true arrays are bundled in this reference. The importer does not train a model or simulate future outputs.",
+  "prediction_records": [
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+      "reference_key": "silverbox__silverbox_test_arrow_full__mechanism_ablation",
+      "split": "silverbox_test_arrow_full",
+      "variant": "mechanism_ablation",
+      "initialization": 50,
+      "samples": 40475,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          40425
+        ],
+        "sha256": "118bfa46becc32a3bfcd8378dd3647a4628dc1326b090217f534bab5fd5cedd2"
+      },
+      "model_path": "source/benchmark04/models/silverbox_mechanism_ablation.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+      "reference_key": "silverbox__silverbox_test_arrow_full__mrk_final",
+      "split": "silverbox_test_arrow_full",
+      "variant": "mrk_final",
+      "initialization": 50,
+      "samples": 40475,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          40425
+        ],
+        "sha256": "12e6f4067ebac10fc2841dbebdcd110a4f222191932919535007e7424ad16f1a"
+      },
+      "model_path": "source/benchmark04/models/silverbox_mrk_final.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+      "reference_key": "silverbox__silverbox_test_arrow_full__port_only",
+      "split": "silverbox_test_arrow_full",
+      "variant": "port_only",
+      "initialization": 50,
+      "samples": 40475,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          40425
+        ],
+        "sha256": "118bfa46becc32a3bfcd8378dd3647a4628dc1326b090217f534bab5fd5cedd2"
+      },
+      "model_path": "source/benchmark04/models/silverbox_port_only.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+      "reference_key": "silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation",
+      "split": "silverbox_test_arrow_no_extrapolation",
+      "variant": "mechanism_ablation",
+      "initialization": 50,
+      "samples": 32000,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          31950
+        ],
+        "sha256": "06c7f14f8cc2ee3e697dc4c235beb1a8f00559a105d05883197e84dbb4c12dc0"
+      },
+      "model_path": "source/benchmark04/models/silverbox_mechanism_ablation.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+      "reference_key": "silverbox__silverbox_test_arrow_no_extrapolation__mrk_final",
+      "split": "silverbox_test_arrow_no_extrapolation",
+      "variant": "mrk_final",
+      "initialization": 50,
+      "samples": 32000,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          31950
+        ],
+        "sha256": "797075b97c9042644be36ce6d341072fb5cef0648756a0f95c29d69b882055af"
+      },
+      "model_path": "source/benchmark04/models/silverbox_mrk_final.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+      "reference_key": "silverbox__silverbox_test_arrow_no_extrapolation__port_only",
+      "split": "silverbox_test_arrow_no_extrapolation",
+      "variant": "port_only",
+      "initialization": 50,
+      "samples": 32000,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          31950
+        ],
+        "sha256": "06c7f14f8cc2ee3e697dc4c235beb1a8f00559a105d05883197e84dbb4c12dc0"
+      },
+      "model_path": "source/benchmark04/models/silverbox_port_only.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+      "reference_key": "silverbox__silverbox_test_multisine__mechanism_ablation",
+      "split": "silverbox_test_multisine",
+      "variant": "mechanism_ablation",
+      "initialization": 50,
+      "samples": 21688,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          21638
+        ],
+        "sha256": "97979ccd52aac841f0b0d1f0234cf83c1a3294cb0d6ece063a6076a8057d5ed0"
+      },
+      "model_path": "source/benchmark04/models/silverbox_mechanism_ablation.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+      "reference_key": "silverbox__silverbox_test_multisine__mrk_final",
+      "split": "silverbox_test_multisine",
+      "variant": "mrk_final",
+      "initialization": 50,
+      "samples": 21688,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          21638
+        ],
+        "sha256": "0699d660f116544a695627e73d48cd1a14c36e56844e40ac252af1ad56b8d955"
+      },
+      "model_path": "source/benchmark04/models/silverbox_mrk_final.json"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+      "reference_key": "silverbox__silverbox_test_multisine__port_only",
+      "split": "silverbox_test_multisine",
+      "variant": "port_only",
+      "initialization": 50,
+      "samples": 21688,
+      "reference_array": {
+        "dtype": "float64",
+        "shape": [
+          21638
+        ],
+        "sha256": "97979ccd52aac841f0b0d1f0234cf83c1a3294cb0d6ece063a6076a8057d5ed0"
+      },
+      "model_path": "source/benchmark04/models/silverbox_port_only.json"
+    }
+  ],
+  "required_local_files": [
+    {
+      "path": "source/benchmark04/data/raw/SilverboxFiles.zip",
+      "original_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+      "original_size_bytes": 5793999
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+      "original_sha256": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+      "original_size_bytes": 906799,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "22c8e993428d450f93f78698e14b6233ca2d9779ed92fcaec36dc57c53687790"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "13b8c7b26badd1a2fe6d669088fa3909596d4fe2c4b4fee46544de2a263d71f8"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "bb67e2e618cd6ea858418efe8b493927062f42fde9c25ecc71236cb456d9a347"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+      "original_sha256": "e56e0cec3219225e1ff6e4502e94cc8ca90513b778912d56140f0e34608fef3e",
+      "original_size_bytes": 906788,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "22c8e993428d450f93f78698e14b6233ca2d9779ed92fcaec36dc57c53687790"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "13b8c7b26badd1a2fe6d669088fa3909596d4fe2c4b4fee46544de2a263d71f8"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "73a01e996d7dd85b3ce06af13bd0e25d28095fa6dcf317a018d23386ccc4aa96"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+      "original_sha256": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+      "original_size_bytes": 906799,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "22c8e993428d450f93f78698e14b6233ca2d9779ed92fcaec36dc57c53687790"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "13b8c7b26badd1a2fe6d669088fa3909596d4fe2c4b4fee46544de2a263d71f8"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            40475
+          ],
+          "sha256": "bb67e2e618cd6ea858418efe8b493927062f42fde9c25ecc71236cb456d9a347"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+      "original_sha256": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+      "original_size_bytes": 715203,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "6e8e7a952509b3fd28cdfb8aa02485aea7b4c27a3a509168eddd5a9eb6b83ec4"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "3c01553c582b29319a03e8e2d96ecb2da50045a953cec479a29be5b052d695d0"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "d125ff1b0099c838b05de1193b1d677b28bf0c0ff7d519bd7d0a2016072c2ae4"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+      "original_sha256": "5312508209b53285bbe4dd898a886dacb3017b3e8c65934e8e015bcda221e252",
+      "original_size_bytes": 715179,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "6e8e7a952509b3fd28cdfb8aa02485aea7b4c27a3a509168eddd5a9eb6b83ec4"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "3c01553c582b29319a03e8e2d96ecb2da50045a953cec479a29be5b052d695d0"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "27fc5422041e8a70de5177510cc14074802745f47fb30dc0ea33b4ad26530a18"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+      "original_sha256": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+      "original_size_bytes": 715203,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "6e8e7a952509b3fd28cdfb8aa02485aea7b4c27a3a509168eddd5a9eb6b83ec4"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "3c01553c582b29319a03e8e2d96ecb2da50045a953cec479a29be5b052d695d0"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            32000
+          ],
+          "sha256": "d125ff1b0099c838b05de1193b1d677b28bf0c0ff7d519bd7d0a2016072c2ae4"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+      "original_sha256": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+      "original_size_bytes": 490098,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "07382c6cb8940b3e238359803a7e4f3b7f40c5fdb95272469294f70a97cb2465"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "200ca09dbea5a2be311b865110c749b018d83281fd45bc005fd3945c4145cb5e"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "602ec938499cc437e06b1e10bdb77cc5c89f028d932d9884a299df09ec79e621"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+      "original_sha256": "08c3cae86afe7eadc07065b1e6ddb55f9cfc806fb4119bdd74c3727033f5e36f",
+      "original_size_bytes": 490111,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "07382c6cb8940b3e238359803a7e4f3b7f40c5fdb95272469294f70a97cb2465"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "200ca09dbea5a2be311b865110c749b018d83281fd45bc005fd3945c4145cb5e"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "c2d66b5c25dd3d291ccddefa9e8a94f06177666787afedb4a9fe90a07cd48e6f"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+      "original_sha256": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+      "original_size_bytes": 490098,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "07382c6cb8940b3e238359803a7e4f3b7f40c5fdb95272469294f70a97cb2465"
+        },
+        "y_true": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "200ca09dbea5a2be311b865110c749b018d83281fd45bc005fd3945c4145cb5e"
+        },
+        "y_pred": {
+          "dtype": "float64",
+          "shape": [
+            21688
+          ],
+          "sha256": "602ec938499cc437e06b1e10bdb77cc5c89f028d932d9884a299df09ec79e621"
+        },
+        "initialization": {
+          "dtype": "int64",
+          "shape": [],
+          "sha256": "0cbbab9d99fb661a1686f17ccaaf8a9d069aa8cb755925045a1d049c060b9e67"
+        }
+      }
+    },
+    {
+      "path": "source/floor08a/data/raw/SilverboxFiles.zip",
+      "original_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+      "original_size_bytes": 5793999
+    },
+    {
+      "path": "source/floor08a/data/splits/silverbox_arrow_blocks.npz",
+      "original_sha256": "d9baeea934721f0151db602c8071a346a874ea768f2e7ded6adc624ce6ead83c",
+      "original_size_bytes": 616948,
+      "arrays": {
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            39,
+            1024
+          ],
+          "sha256": "c79c2641a9077952dbf11f68d487457a76e5de870a12a230be81b64dad70161d"
+        },
+        "y": {
+          "dtype": "float64",
+          "shape": [
+            39,
+            1024
+          ],
+          "sha256": "62e6df72f4874026eedc30f6633579617fc5834bddf7a1167e1cb005afb91266"
+        },
+        "u_offset": {
+          "dtype": "float64",
+          "shape": [
+            1
+          ],
+          "sha256": "c6f1322511ae010fab1e9b5747317f2b099133b10f709036737fc03867bb89e0"
+        },
+        "y_offset": {
+          "dtype": "float64",
+          "shape": [
+            1
+          ],
+          "sha256": "221aef88439e562b9eff25e267657fc2832383e399814fbc47378f3982034b0a"
+        },
+        "u_scale": {
+          "dtype": "float64",
+          "shape": [
+            1
+          ],
+          "sha256": "b301c0a12af320266bb763a20e750d4f458dcb43cdbfaa8da69f9a8f9c0c37b6"
+        },
+        "y_scale": {
+          "dtype": "float64",
+          "shape": [
+            1
+          ],
+          "sha256": "9817d627bd77ba9444b056488fd0dd4a3dd02da5a4da523311e35d13361eef8a"
+        },
+        "source_start": {
+          "dtype": "int64",
+          "shape": [
+            1
+          ],
+          "sha256": "26ab39150b6330152576e4c7fa7e0caa804b5e9db0476a3e48e6b53f1cda8279"
+        },
+        "period": {
+          "dtype": "int64",
+          "shape": [
+            1
+          ],
+          "sha256": "fef02424157f106b48d04276276c15ebba9c516e6024d4f82ea2f648af3e09c8"
+        }
+      }
+    },
+    {
+      "path": "source/floor08a/data/splits/silverbox_development_windows.npz",
+      "original_sha256": "06b6b5bdc07532d075c9c6614a015c25b140808d83e4f9401e9e5151da557e93",
+      "original_size_bytes": 7584658,
+      "arrays": {
+        "e0_name": {
+          "dtype": "<U15",
+          "shape": [
+            1
+          ],
+          "sha256": "15ccbf7b9c9ebb17cdb1c1f9b02b56c5e2d849a3703b3566e8616626973ac89a"
+        },
+        "e0_base": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            36
+          ],
+          "sha256": "dcb03c859587c4389f781bbb1b9d63ef1dc203b6ac6e37497615e41b19da080d"
+        },
+        "e0_target": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "fb1c9baf42875cb187862a1b41bcc95d67b2d16881c3f7a0e02c1bde96190e5f"
+        },
+        "e0_group_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "7b69aa4865730a2af29d9d0c107e6b2382ac491571d19e01a45d3a87a60cdd82"
+        },
+        "e0_phase_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "16110f7cd428b62eedea5acf776d69e9bd7d6d5d2da09f3e94fc2ad5ce814f2e"
+        },
+        "e0_time_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "7924199b03269e20d5cd5a38235b7305e9589efb9e42bfb4ae44f68a938a68fe"
+        },
+        "e0_floor_0": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "2c29bf4ab631947ec6909136538c8823733247114afe99deb7f375ccb6884771"
+        },
+        "e0_floor_1": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "77fab0e36e5be550fab8f7bff48ea2bc09310031f12ed22d2a00942de41c29f4"
+        },
+        "e0_floor_2": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "485c8e09a503d78cf2b4a27747705925fdc4288cb887abeb96447f39c35a7ada"
+        },
+        "e0_floor_3": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "371f4332c15523e2b32435ae89c9c97847ebf47eeb42ed29fafc781839b81935"
+        },
+        "e1_name": {
+          "dtype": "<U15",
+          "shape": [
+            1
+          ],
+          "sha256": "8c621f7cdb7fa44f59864c9167c8bdedf1285b5fd53de147468121f3297aee42"
+        },
+        "e1_base": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            36
+          ],
+          "sha256": "30a4c9369bea59db56cb77c79ad7bf5ac7cffeae9a84b208a2be91575244c1a3"
+        },
+        "e1_target": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "7f1b0fe3d4398271f4d0a37e86707e4ca285d1ad1ed91e6839f4eb66c90c04f5"
+        },
+        "e1_group_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "dfe06d1fe5dcabaa0bf415abfcb2dfc007c07afa421a5ce3d193413e904d344e"
+        },
+        "e1_phase_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "16110f7cd428b62eedea5acf776d69e9bd7d6d5d2da09f3e94fc2ad5ce814f2e"
+        },
+        "e1_time_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "9491002d4ebcb7fdfcd1ccc32d3408a9ca2521d270a63ffabab7111db7027acf"
+        },
+        "e1_floor_0": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "ff32ec8939aad781299383f7eaf15ffeaff19f84243f93444662cde45a0e0eb0"
+        },
+        "e1_floor_1": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "c48409bfeeff3f2d39dfc9a4e23cd17a1c9fab78a61dee3dbcee99fbd8a46cc4"
+        },
+        "e1_floor_2": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "416c5473379939c93fc5cc132180bae1d9b6e4fd271907bc5c0bc9d838747edf"
+        },
+        "e1_floor_3": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "5c519928c7d79680cf74091c069ea1c53a75daf4f3539c9df890553b86a1320c"
+        },
+        "e2_name": {
+          "dtype": "<U15",
+          "shape": [
+            1
+          ],
+          "sha256": "b95446ab13fe7eae7e53fe5913045e26e6e7c67903443cb85dbd36405d7748bb"
+        },
+        "e2_base": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            36
+          ],
+          "sha256": "86eae845cc6a50387384cabcd69114374ae34546988110349f03a3256000b286"
+        },
+        "e2_target": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "acc645b90e1316711a30aa145e406980b05d2caa7dc93b36e93632c212c9d6f7"
+        },
+        "e2_group_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "324b49e62bea54364275bb4d92755b932cf1f7ed62432210746cecb199aa3369"
+        },
+        "e2_phase_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "16110f7cd428b62eedea5acf776d69e9bd7d6d5d2da09f3e94fc2ad5ce814f2e"
+        },
+        "e2_time_ids": {
+          "dtype": "int64",
+          "shape": [
+            8008
+          ],
+          "sha256": "95478bc1088c5bdd77735c50b8ddbfc75d7ffcdc30811a1ba3101cf300fd2866"
+        },
+        "e2_floor_0": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "241119186dbce77c72d7b570bae5a36e8c8478c9ce6afd48bb9445a0543cdd02"
+        },
+        "e2_floor_1": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "6dea156435faba0b088f60bcef020321aa7347a866b72d607b25e0238209685b"
+        },
+        "e2_floor_2": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "b3b9d9652ee60ff871253fe9765d90ea764ff9205a277a687a7a40472dc6220b"
+        },
+        "e2_floor_3": {
+          "dtype": "float64",
+          "shape": [
+            8008,
+            12
+          ],
+          "sha256": "af846a6e19dc736a4f07a3554f32ec5e8e8048c8401bbce1b5f26ef4fd3e1176"
+        }
+      }
+    },
+    {
+      "path": "source/floor08a/data/splits/silverbox_schroeder_sequence.npz",
+      "original_sha256": "74f5bbd8693c89370fe015266d2cd2c790c14d83a0f70e55a5fe71bf16cc9a68",
+      "original_size_bytes": 174784,
+      "arrays": {
+        "name": {
+          "dtype": "<U19",
+          "shape": [
+            1
+          ],
+          "sha256": "c8b4d1a566a956fcf3172e5d9b5c76891a3775b5e2106db97df37ca851dae89a"
+        },
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            11264
+          ],
+          "sha256": "bc754731f23deff319956278c8b2e1fcec6a2f53504b52be90ac4371cf876b2e"
+        },
+        "y": {
+          "dtype": "float64",
+          "shape": [
+            11264
+          ],
+          "sha256": "ad93bc8671d4f070b851d35fb010bb5fbb1172062145f75fbc51d7f8647bf471"
+        },
+        "source_group_size": {
+          "dtype": "int64",
+          "shape": [
+            1
+          ],
+          "sha256": "fef02424157f106b48d04276276c15ebba9c516e6024d4f82ea2f648af3e09c8"
+        },
+        "sampling_time": {
+          "dtype": "float64",
+          "shape": [
+            1
+          ],
+          "sha256": "1d13c7b9e06f878e2e77ab5bb022b0d916252a14b9b9e05487ed5d01c536083f"
+        }
+      }
+    },
+    {
+      "path": "source/floor08a/data/splits/silverbox_schroeder_windows.npz",
+      "original_sha256": "12f9dfc7ab3ef03e9ee685dbf3a22bad49d57ed319069cfe07ac583299b79cb7",
+      "original_size_bytes": 1129060,
+      "arrays": {
+        "name": {
+          "dtype": "<U19",
+          "shape": [
+            1
+          ],
+          "sha256": "c8b4d1a566a956fcf3172e5d9b5c76891a3775b5e2106db97df37ca851dae89a"
+        },
+        "base": {
+          "dtype": "float64",
+          "shape": [
+            2761,
+            36
+          ],
+          "sha256": "aed6abafabdcb9d5bc55abd9b3e8aa236197c5a01a288047a681486b0f003959"
+        },
+        "target": {
+          "dtype": "float64",
+          "shape": [
+            2761,
+            12
+          ],
+          "sha256": "7dbcbd4d514c52f92cd48d907e3008f8fa4c2914e4633bd06d3c3b1f3f3bb521"
+        },
+        "group_ids": {
+          "dtype": "int64",
+          "shape": [
+            2761
+          ],
+          "sha256": "25695a257d45fa405bc3336914e9939343d31a1141fb7b16ca3936a3658c6742"
+        },
+        "phase_ids": {
+          "dtype": "int64",
+          "shape": [
+            2761
+          ],
+          "sha256": "f3416dbfbe970acc9ccd14433d2fc512f8dc353b76d5fa05119b142c9b0b6b6d"
+        },
+        "time_ids": {
+          "dtype": "int64",
+          "shape": [
+            2761
+          ],
+          "sha256": "fe073c9ce1deaa75529607741fe323b2a1cfdee7acbdfefc4081d8b59b9bb4e3"
+        },
+        "floor_0": {
+          "dtype": "float64",
+          "shape": [
+            2761,
+            12
+          ],
+          "sha256": "acd69ef31f81287a8cf2b2bdd99cc7e49ef9a25178035bcd0ba55b565c142afe"
+        },
+        "floor_1": {
+          "dtype": "float64",
+          "shape": [
+            2761,
+            12
+          ],
+          "sha256": "243b14604720c6d11b7e41f6969c20ad5632af5dbf280bcfc066d492280531ac"
+        },
+        "floor_2": {
+          "dtype": "float64",
+          "shape": [
+            2761,
+            12
+          ],
+          "sha256": "64b736038acb4bf7c0fe0dad6251b8f7cd0fe640467124ea82349be1b7dcc378"
+        },
+        "floor_3": {
+          "dtype": "float64",
+          "shape": [
+            2761,
+            12
+          ],
+          "sha256": "0affb0b281d8c4254a40cb97655f54dd645b2f20343e93cd2a273872962ba917"
+        }
+      }
+    },
+    {
+      "path": "source/floor08a/data/splits/silverbox_snls_sequence.npz",
+      "original_sha256": "d1360d099e70c4334de87d153474c7792fa03a6be2656c263e9ced7160a5929f",
+      "original_size_bytes": 1264923,
+      "arrays": {
+        "name": {
+          "dtype": "<U21",
+          "shape": [
+            1
+          ],
+          "sha256": "bfbd243d57b2de63034ff27cf693201749bfbc454bbc5a32e36da8f71dbbbca6"
+        },
+        "u": {
+          "dtype": "float64",
+          "shape": [
+            81920
+          ],
+          "sha256": "22300aabbe38384c60eba2f9c46d08d72dffdb399c257011271b3a20ad0227a5"
+        },
+        "y": {
+          "dtype": "float64",
+          "shape": [
+            81920
+          ],
+          "sha256": "c0b9dac0dfce4cf1ca34584465270ae2234a79dc84136db3821b3bac69c8314f"
+        },
+        "source_group_size": {
+          "dtype": "int64",
+          "shape": [
+            1
+          ],
+          "sha256": "fef02424157f106b48d04276276c15ebba9c516e6024d4f82ea2f648af3e09c8"
+        },
+        "sampling_time": {
+          "dtype": "float64",
+          "shape": [
+            1
+          ],
+          "sha256": "1d13c7b9e06f878e2e77ab5bb022b0d916252a14b9b9e05487ed5d01c536083f"
+        }
+      }
+    },
+    {
+      "path": "source/floor08a/data/splits/silverbox_snls_windows.npz",
+      "original_sha256": "ff6c5c4551ba2a2e36b575330575a08873b9c4db2f2e004228860af62d21b6a2",
+      "original_size_bytes": 5373414,
+      "arrays": {
+        "name": {
+          "dtype": "<U21",
+          "shape": [
+            1
+          ],
+          "sha256": "bfbd243d57b2de63034ff27cf693201749bfbc454bbc5a32e36da8f71dbbbca6"
+        },
+        "base": {
+          "dtype": "float64",
+          "shape": [
+            10080,
+            36
+          ],
+          "sha256": "32eedc505c6757dcfee7de36982c0e39e1642ed93fec23c807cabf3b60c8c875"
+        },
+        "target": {
+          "dtype": "float64",
+          "shape": [
+            10080,
+            12
+          ],
+          "sha256": "1b0756783b828420b4eb0fa15c47a7f7f0d67fce78c255b07d296fdf8b65d59a"
+        },
+        "group_ids": {
+          "dtype": "int64",
+          "shape": [
+            10080
+          ],
+          "sha256": "6027ef6c316272c6e38dfd70e0163a2b232f7f29c2f2a1ed96149a00e5b727dc"
+        },
+        "phase_ids": {
+          "dtype": "int64",
+          "shape": [
+            10080
+          ],
+          "sha256": "dff4427ada9c980c428a7c8c2ae4f5bd8bfa82893590720b5f8abdbc475d00d2"
+        },
+        "time_ids": {
+          "dtype": "int64",
+          "shape": [
+            10080
+          ],
+          "sha256": "36f6ff0a0c1c4867ee4d1c1792c2a6eb53da8ade5e083e01d7c0eb2b68730830"
+        },
+        "floor_0": {
+          "dtype": "float64",
+          "shape": [
+            10080,
+            12
+          ],
+          "sha256": "91478d5d55abd973657cd8a56866fcaf07f23bf1f01f56e7d475602bd6c995ea"
+        },
+        "floor_1": {
+          "dtype": "float64",
+          "shape": [
+            10080,
+            12
+          ],
+          "sha256": "2b1e432514721dcdfc7f3a794a596020068d3b358a30f6d9646a59b573256047"
+        },
+        "floor_2": {
+          "dtype": "float64",
+          "shape": [
+            10080,
+            12
+          ],
+          "sha256": "f52586be720dd0fad1e91ab82e7d50eed032c143ecc3349702dec0967dcc230f"
+        },
+        "floor_3": {
+          "dtype": "float64",
+          "shape": [
+            10080,
+            12
+          ],
+          "sha256": "bba833deefb5db4e1086b41adeb13663b8d4f4026226d063e2bcb9fc8b5d9081"
+        }
+      }
+    }
+  ]
+}

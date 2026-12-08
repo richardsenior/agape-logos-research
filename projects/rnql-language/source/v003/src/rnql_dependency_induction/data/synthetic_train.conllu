@@ -1,0 +1,53 @@
+# sent_id = syn-train-1
+# text = Badacz porównuje próbki.
+1	Badacz	badacz	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	porównuje	porównywać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	próbki	próbka	NOUN	_	Case=Acc|Number=Plur	2	obj	_	_
+
+# sent_id = syn-train-2
+# text = Uczeń porównuje wyniki.
+1	Uczeń	uczeń	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	porównuje	porównywać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	wyniki	wynik	NOUN	_	Case=Acc|Number=Plur	2	obj	_	_
+
+# sent_id = syn-train-3
+# text = Model porównuje stany.
+1	Model	model	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	porównuje	porównywać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	stany	stan	NOUN	_	Case=Acc|Number=Plur	2	obj	_	_
+
+# sent_id = syn-train-4
+# text = Badacz ufa zespołowi.
+1	Badacz	badacz	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	ufa	ufać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	zespołowi	zespół	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+
+# sent_id = syn-train-5
+# text = Uczeń ufa nauczycielowi.
+1	Uczeń	uczeń	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	ufa	ufać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	nauczycielowi	nauczyciel	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+
+# sent_id = syn-train-6
+# text = System ufa operatorowi.
+1	System	system	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	ufa	ufać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	operatorowi	operator	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+
+# sent_id = syn-train-7
+# text = Badacz pozostaje ekspertem.
+1	Badacz	badacz	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	pozostaje	pozostawać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	ekspertem	ekspert	NOUN	_	Case=Ins|Number=Sing	2	xcomp:pred	_	_
+
+# sent_id = syn-train-8
+# text = Uczeń pozostaje obserwatorem.
+1	Uczeń	uczeń	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	pozostaje	pozostawać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	obserwatorem	obserwator	NOUN	_	Case=Ins|Number=Sing	2	xcomp:pred	_	_
+
+# sent_id = syn-train-9
+# text = Token pozostaje uchwytem.
+1	Token	token	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	pozostaje	pozostawać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	uchwytem	uchwyt	NOUN	_	Case=Ins|Number=Sing	2	xcomp:pred	_	_

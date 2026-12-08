@@ -1,0 +1,483 @@
+{
+  "row_count": 26,
+  "rows": [
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "state_observation_noise",
+      "repetitions": 12,
+      "sweep": "state_observation_noise",
+      "value": 0
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "state_observation_noise",
+      "repetitions": 12,
+      "sweep": "state_observation_noise",
+      "value": 0.01
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "state_observation_noise",
+      "repetitions": 12,
+      "sweep": "state_observation_noise",
+      "value": 0.03
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "state_observation_noise",
+      "repetitions": 12,
+      "sweep": "state_observation_noise",
+      "value": 0.05
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "state_observation_noise",
+      "repetitions": 12,
+      "sweep": "state_observation_noise",
+      "value": 0.08
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "state_observation_noise",
+      "repetitions": 12,
+      "sweep": "state_observation_noise",
+      "value": 0.1
+    },
+    {
+      "accuracy": 0.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 0,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "NO_STABLE_LOOP": 12
+      },
+      "outcomes": {
+        "NO_STABLE_LOOP": 9,
+        "STABLE_NONCODE_RELATION": 3
+      },
+      "parameter": "state_observation_noise",
+      "repetitions": 12,
+      "sweep": "state_observation_noise",
+      "value": 0.12
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "local_jump_probability",
+      "repetitions": 12,
+      "sweep": "background_jump_noise",
+      "value": 0
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "local_jump_probability",
+      "repetitions": 12,
+      "sweep": "background_jump_noise",
+      "value": 0.05
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "local_jump_probability",
+      "repetitions": 12,
+      "sweep": "background_jump_noise",
+      "value": 0.1
+    },
+    {
+      "accuracy": 0.9166666666666666,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 11,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 11,
+        "STABLE_TRANSFORM_NOT_RELATION_AUTOMORPHISM": 1
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 11,
+        "STABLE_NONCODE_RELATION": 1
+      },
+      "parameter": "local_jump_probability",
+      "repetitions": 12,
+      "sweep": "background_jump_noise",
+      "value": 0.18
+    },
+    {
+      "accuracy": 0.9166666666666666,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 11,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 11,
+        "STABLE_TRANSFORM_NOT_RELATION_AUTOMORPHISM": 1
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 11,
+        "STABLE_NONCODE_RELATION": 1
+      },
+      "parameter": "local_jump_probability",
+      "repetitions": 12,
+      "sweep": "background_jump_noise",
+      "value": 0.25
+    },
+    {
+      "accuracy": 0.4166666666666667,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 5,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 5,
+        "STABLE_TRANSFORM_NOT_RELATION_AUTOMORPHISM": 7
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 5,
+        "STABLE_NONCODE_RELATION": 7
+      },
+      "parameter": "local_jump_probability",
+      "repetitions": 12,
+      "sweep": "background_jump_noise",
+      "value": 0.35
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "fiber_noise",
+      "repetitions": 12,
+      "sweep": "fiber_observation_noise",
+      "value": 0
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "fiber_noise",
+      "repetitions": 12,
+      "sweep": "fiber_observation_noise",
+      "value": 0.05
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "fiber_noise",
+      "repetitions": 12,
+      "sweep": "fiber_observation_noise",
+      "value": 0.1
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "fiber_noise",
+      "repetitions": 12,
+      "sweep": "fiber_observation_noise",
+      "value": 0.15
+    },
+    {
+      "accuracy": 0.75,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 9,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 9,
+        "NO_STABLE_COCYCLE": 3
+      },
+      "parameter": "fiber_noise",
+      "repetitions": 12,
+      "sweep": "fiber_observation_noise",
+      "value": 0.2
+    },
+    {
+      "accuracy": 0.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 0,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "NO_STABLE_COCYCLE": 12
+      },
+      "parameter": "fiber_noise",
+      "repetitions": 12,
+      "sweep": "fiber_observation_noise",
+      "value": 0.25
+    },
+    {
+      "accuracy": 0.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 0,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "NO_LOOP_EVIDENCE": 12
+      },
+      "outcomes": {
+        "NO_LOOP_EVIDENCE": 12
+      },
+      "parameter": "loop_restart_probability",
+      "repetitions": 12,
+      "sweep": "loop_restart_context",
+      "value": 0
+    },
+    {
+      "accuracy": 0.16666666666666666,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 2,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 2,
+        "INCONCLUSIVE_FIBER": 10
+      },
+      "parameter": "loop_restart_probability",
+      "repetitions": 12,
+      "sweep": "loop_restart_context",
+      "value": 0.01
+    },
+    {
+      "accuracy": 0.8333333333333334,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 10,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 10,
+        "INCONCLUSIVE_FIBER": 2
+      },
+      "parameter": "loop_restart_probability",
+      "repetitions": 12,
+      "sweep": "loop_restart_context",
+      "value": 0.02
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "loop_restart_probability",
+      "repetitions": 12,
+      "sweep": "loop_restart_context",
+      "value": 0.05
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "loop_restart_probability",
+      "repetitions": 12,
+      "sweep": "loop_restart_context",
+      "value": 0.1
+    },
+    {
+      "accuracy": 1.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 12,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "SELF_DECOMPOSED_DUAL_HELIX_LOOP": 12
+      },
+      "outcomes": {
+        "HOLONOMY_EXTEND_Z2": 12
+      },
+      "parameter": "loop_restart_probability",
+      "repetitions": 12,
+      "sweep": "loop_restart_context",
+      "value": 0.18
+    },
+    {
+      "accuracy": 0.0,
+      "bed_outcomes": {
+        "STABLE_RELATIONAL_BED": 12
+      },
+      "correct": 0,
+      "expected": "HOLONOMY_EXTEND_Z2",
+      "loop_outcomes": {
+        "NO_LOOP_EVIDENCE": 12
+      },
+      "outcomes": {
+        "NO_LOOP_EVIDENCE": 12
+      },
+      "parameter": "loop_restart_probability",
+      "repetitions": 12,
+      "sweep": "loop_restart_context",
+      "value": 0.3
+    }
+  ]
+}

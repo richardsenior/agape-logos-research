@@ -1,0 +1,42 @@
+{
+  "all_pass": true,
+  "causal_schema": {
+    "base_columns": 36,
+    "future_output_columns_in_base": 0,
+    "known_future_input_columns": 12,
+    "past_input_columns": 12,
+    "past_output_columns": 12,
+    "target_horizon": 12,
+    "verdict": "PASS"
+  },
+  "core_integrity": {
+    "expected_sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+    "observed_sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+    "verdict": "PASS"
+  },
+  "cyclic_lift": {
+    "maximum_row_mean": 1.2027416100105862e-16,
+    "shift_equivariance_max_error": 2.7755575615628914e-16,
+    "verdict": "PASS"
+  },
+  "dimension_necessity_sanity": {
+    "base_nrmse": 0.4879792821841456,
+    "base_rank": 6,
+    "rank_increment": 2,
+    "redundant_rank": 6,
+    "two_axis_nrmse": 5.353244281149918e-12,
+    "two_axis_rank": 8,
+    "verdict": "PASS"
+  },
+  "measured_quotient": {
+    "normalized_old_span_cross_norm": 3.6169933012283246e-10,
+    "ridge": 1e-07,
+    "verdict": "PASS"
+  },
+  "relational_lift_integrity": {
+    "expected_sha256": "8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da",
+    "observed_sha256": "8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da",
+    "verdict": "PASS"
+  },
+  "version": "MRK v0.8A \u2014 measured autonomous floor crystallization"
+}

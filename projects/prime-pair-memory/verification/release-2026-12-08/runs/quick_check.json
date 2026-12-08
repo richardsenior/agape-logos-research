@@ -1,0 +1,13 @@
+{
+  "scope": "Reconstruct declared DNA rule and new controls; NOT the unavailable original historical model or an RH proof.",
+  "layer5_true": 0.7209302325581395,
+  "layer5_shuffle_mean": 0.7204882703064768,
+  "layer5_n": 87,
+  "shuffle_count": 20,
+  "counts_million": [
+    625068,
+    168430,
+    168587,
+    37915
+  ]
+}

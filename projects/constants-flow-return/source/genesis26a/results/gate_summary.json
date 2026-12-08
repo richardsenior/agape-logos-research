@@ -1,0 +1,9 @@
+{
+  "mandatory_gates": 32,
+  "passed": 32,
+  "failed": 0,
+  "unit_tests": 19,
+  "core_status": "PASS_GENESIS_3PLUS1_ARITHMETIC_META_KERNEL",
+  "physics_status": "KINEMATIC_SEEDS_ONLY",
+  "rh_status": "OPEN_POSITIVITY_AND_SPECTRAL_COMPLETENESS"
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-16",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "status": "passed",
+  "checks": {
+    "original_criteria_pass": true,
+    "training_only_q_is_common": true,
+    "training_only_q_equals_generator_q": true,
+    "training_only_forecast_has_zero_holdout_errors": true,
+    "independent_integer_matrix_product_matches_all_counts": true
+  },
+  "original_gate": {
+    "passed": 21,
+    "total": 21,
+    "verdict": "PASS_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION_WITH_CLASSICAL_RH_NO_GO"
+  },
+  "training_only_forecast": {
+    "training_degrees": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "holdout_degrees": [
+      5,
+      6,
+      7
+    ],
+    "training_field_size_inference": {
+      "CELL_7F2A": 5,
+      "CELL_31C9": 5,
+      "CELL_A084": 5
+    },
+    "training_cells_receive_holdout_counts": false,
+    "predicted_global_counts": [
+      180,
+      30240,
+      2237760,
+      257040000,
+      28259658900,
+      3753421701120,
+      483025265347140
+    ],
+    "enumerated_cartesian_counts": [
+      180,
+      30240,
+      2237760,
+      257040000,
+      28259658900,
+      3753421701120,
+      483025265347140
+    ],
+    "holdout_integer_errors": [
+      0,
+      0,
+      0
+    ],
+    "local_integer_matrix_predictions": {
+      "CELL_7F2A": [
+        9,
+        27,
+        108,
+        675,
+        3069,
+        15552,
+        78633
+      ],
+      "CELL_31C9": [
+        5,
+        35,
+        140,
+        595,
+        3025,
+        15680,
+        78685
+      ],
+      "CELL_A084": [
+        4,
+        32,
+        148,
+        640,
+        3044,
+        15392,
+        78068
+      ]
+    },
+    "independent_product": [
+      180,
+      30240,
+      2237760,
+      257040000,
+      28259658900,
+      3753421701120,
+      483025265347140
+    ]
+  },
+  "interpretation": {
+    "original_q_inference": "Uses all seven observations; not an untouched holdout for this preprocessing step.",
+    "added_forecast": "Infers q and recurrence from degrees 1-4 only; forecasts degrees 5-7 without their local counts.",
+    "conditional_reconstruction": "Original local/pair/full-layer ablations use observed local counts at each degree, including the holdout; their zero final error is an algebraic reconstruction identity.",
+    "global_generator": "Cartesian product cardinality is imposed by multiplying directly enumerated local cardinalities.",
+    "scope": "Three elliptic curves over extensions of F_5; finite synthetic benchmark, not evidence for a general Riemann-hypothesis proof or universal emergence of a product rule."
+  },
+  "runtime_seconds": 5.766250702999969
+}

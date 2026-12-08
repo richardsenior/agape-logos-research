@@ -1,0 +1,20 @@
+test_report_mutation_breaks_integrity (test_dimension_birth_atlas.DimensionBirthIntegrationTests.test_report_mutation_breaks_integrity) ... ok
+test_short_quasiperiodic_signal_births_one_dimension (test_dimension_birth_atlas.DimensionBirthIntegrationTests.test_short_quasiperiodic_signal_births_one_dimension) ... ok
+test_short_sine_requires_no_birth (test_dimension_birth_atlas.DimensionBirthIntegrationTests.test_short_sine_requires_no_birth) ... ok
+test_canonical_json_is_order_independent (test_dimension_birth_atlas.DimensionBirthMathTests.test_canonical_json_is_order_independent) ... ok
+test_config_is_frozen_and_valid (test_dimension_birth_atlas.DimensionBirthMathTests.test_config_is_frozen_and_valid) ... ok
+test_delay_completion_creates_two_faces_from_scalar_rotation (test_dimension_birth_atlas.DimensionBirthMathTests.test_delay_completion_creates_two_faces_from_scalar_rotation) ... ok
+test_direct_frequency_fit_recovers_known_rotation (test_dimension_birth_atlas.DimensionBirthMathTests.test_direct_frequency_fit_recovers_known_rotation) ... ok
+test_invalid_frequency_range_is_rejected (test_dimension_birth_atlas.DimensionBirthMathTests.test_invalid_frequency_range_is_rejected) ... ok
+test_lattice_preserves_independent_module (test_dimension_birth_atlas.DimensionBirthMathTests.test_lattice_preserves_independent_module) ... ok
+test_lattice_recognizes_mixed_child (test_dimension_birth_atlas.DimensionBirthMathTests.test_lattice_recognizes_mixed_child) ... ok
+test_lattice_recognizes_second_harmonic (test_dimension_birth_atlas.DimensionBirthMathTests.test_lattice_recognizes_second_harmonic) ... ok
+test_orderless_rows_do_not_have_automatic_holdout_pass (test_dimension_birth_atlas.DimensionBirthMathTests.test_orderless_rows_do_not_have_automatic_holdout_pass) ... ok
+test_rotation_transport_exact_for_clean_circle (test_dimension_birth_atlas.DimensionBirthMathTests.test_rotation_transport_exact_for_clean_circle) ... ok
+test_parent_file_exists (test_source_genealogy.SourceGenealogyTests.test_parent_file_exists) ... ok
+test_source_genealogy_hashes (test_source_genealogy.SourceGenealogyTests.test_source_genealogy_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 11.072s
+
+OK

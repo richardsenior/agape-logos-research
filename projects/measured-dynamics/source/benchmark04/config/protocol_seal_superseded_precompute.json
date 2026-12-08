@@ -1,0 +1,6 @@
+{
+  "protocol_sha256": "44c7b64ed9a5653f0afa416deed89f889b1b50d5cdcfc1a9ea63d79773cf61e9",
+  "canonicalization": "json sort_keys compact UTF-8",
+  "created": "2026-08-04",
+  "note": "local cryptographic commitment; test trajectories were not used for fitting or selection, but the run is not externally preregistered and descriptive ranges had been inspected"
+}

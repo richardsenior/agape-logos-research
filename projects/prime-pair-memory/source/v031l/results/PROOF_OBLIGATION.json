@@ -1,0 +1,15 @@
+{
+  "objective": "Construct reflection-symmetric pair shells R_N from source-defined prime/archimedean features and prove R_N >= 0 causally.",
+  "must_not_use": [
+    "zeros of zeta as an oracle",
+    "assumed positivity of the full screw kernel",
+    "spectral positive parts recomputed independently at each aperture as the proof step"
+  ],
+  "required_properties": [
+    "common ambient Krein space",
+    "compatible defect-bundle transport",
+    "nonnegative common and difference shell channels",
+    "tight and observable direct limit",
+    "global characteristic equal to xi or Theta_xi up to a nonvanishing factor"
+  ]
+}

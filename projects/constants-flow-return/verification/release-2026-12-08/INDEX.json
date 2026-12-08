@@ -1,0 +1,55 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "constants-flow-return",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/constants-flow-return",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "Kontrole POINTED25B i Genesis26A: odłączenie FLOW, trygonometria, zegar, enumeracja macierzy i sprawdzenia algebraiczne."
+    }
+  ],
+  "evidence_pl": "Świeżo odtworzono: niezmienność RETURN i LIFT po odłączeniu skalarnego odczytu FLOW; 257 punktów trygonometrycznych dla czterech rozdzielczości, z najdrobniejszym błędem około 9,83×10⁻⁹; kontrolę zmiany zegara; enumerację 6561 macierzy 2×2 z elementami 0–8, której minima w zadanej klasie mają promień Perrona równy φ. Odtworzono także kontrole algebry Genesis26A.",
+  "known_limits_pl": "Algebra J²=−I, metryka, klasa rekurencji i normalizacja zegara są wejściem. Przemienny pierścień zespolony sam nie stanowi nieprzemiennej pamięci kolejności. Rozłączenie FLOW osłabia tezę o jednej koniecznej genezie trzech stałych. Skończona enumeracja macierzy nie zastępuje dowodu dla wszystkich całkowitych współczynników.",
+  "not_rerun_pl": "Pełne bramki RAW_CARRY25C, COUPLED_RETURN25D i FINITE_RESOLUTION25F pozostają wynikami historycznymi; domyślny runner ich nie ponawia.",
+  "artifacts": [
+    {
+      "path": "constants_mathematical_controls.json",
+      "bytes": 6061,
+      "sha256": "0d2a07f173e48a489afff50c4472469d8c05b3c922975ff4b8afd455d130ad95"
+    },
+    {
+      "path": "latest.json",
+      "bytes": 11745,
+      "sha256": "9eec931d4ed221a1bafef31cf71f82a812132ba4d1dfb55fa373cb0ac406b6be"
+    },
+    {
+      "path": "mathematical_controls_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mathematical_controls_stdout.txt",
+      "bytes": 6061,
+      "sha256": "0d2a07f173e48a489afff50c4472469d8c05b3c922975ff4b8afd455d130ad95"
+    },
+    {
+      "path": "pointed_controls.json",
+      "bytes": 3289,
+      "sha256": "17deb2d09e8895ce18ff8b5c3afc046497c237f6296d68e9c8032ee3ed94f6fc"
+    },
+    {
+      "path": "pointed_controls_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pointed_controls_stdout.txt",
+      "bytes": 3289,
+      "sha256": "17deb2d09e8895ce18ff8b5c3afc046497c237f6296d68e9c8032ee3ed94f6fc"
+    }
+  ]
+}

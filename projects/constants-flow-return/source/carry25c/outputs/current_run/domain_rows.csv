@@ -1,0 +1,10 @@
+name,suite,meaning,raw_dimension,output_dimension,selected_rank,holdout_rank,certified,plateau,exact_holdout_factorization,all_charts_rank_invariant,refusal_reason
+sealed_single_channel,main,observed residual is future-silent,1,1,0,0,True,True,True,True,
+single_predictive_channel,main,one future-distinguishing residual,1,1,1,1,True,True,True,True,
+duplicated_view_of_one_relation,main,two raw coordinates but only their sum affects the future,2,1,1,1,True,True,True,True,
+delayed_dual_relation,main,second residual becomes visible only after another full return,2,1,2,2,True,True,True,True,
+direct_dual_relation,main,two independent future directions are visible immediately,2,2,2,2,True,True,True,True,
+three_raw_two_predictive,main,three raw coordinates compress exactly to predictive rank two,3,2,2,2,True,True,True,True,
+delayed_triad_relation,main,three independent directions are revealed over three returns,3,1,3,3,True,True,True,True,
+delayed_quad_relation,main,four independent directions are revealed over four returns,4,1,4,4,True,True,True,True,
+late_reveal_six_channel_control,negative_control,training horizon is deliberately too short; a new predictive direction appears only on holdout,6,1,5,6,False,False,False,True,training_rank_not_stable;new_future_direction_on_holdout;training_statistic_cannot_reconstruct_holdout;state_reconstruction_failed

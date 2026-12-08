@@ -1,0 +1,15 @@
+{
+  "all_exact": true,
+  "scope": "exact full replay for Cascaded Tanks plus exact frozen rank-1 holdout replay for Silverbox depth 1",
+  "silverbox_holdout_field_differences": {
+    "base_loss": 0.0,
+    "floor_gain": 0.0,
+    "full_loss": 0.0,
+    "topology_gain": 0.0,
+    "topology_loss": 0.0
+  },
+  "silverbox_holdout_max_abs_difference": 0.0,
+  "tanks_exact_json_match": true,
+  "tanks_original_sha256": "997e0966b4953db2fd185eba24b7c4737ebdd956310948f30cdcb26a5f0e1006",
+  "tanks_rerun_sha256": "997e0966b4953db2fd185eba24b7c4737ebdd956310948f30cdcb26a5f0e1006"
+}

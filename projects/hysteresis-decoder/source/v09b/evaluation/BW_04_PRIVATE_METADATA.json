@@ -1,0 +1,27 @@
+{
+  "hidden_contract": "hysteretic state and cumulative damage withheld from blind runtime",
+  "input_contract": "commanded displacement u(t)",
+  "output_contract": "measured restoring force y(t)",
+  "parameters": {
+    "asymmetry": 0.043000000000000003,
+    "beta": 0.59,
+    "damage_energy_scale": 141.0,
+    "elastic_fraction": 0.13,
+    "evolution_damage": 0.095,
+    "evolution_gain": 1.0,
+    "exponent": 2.0,
+    "gamma": 0.462,
+    "measurement_noise_fraction": 0.012,
+    "stiffness": 8.76,
+    "stiffness_damage": 0.182,
+    "viscous": 0.089
+  },
+  "program": {
+    "dt": 0.01,
+    "duration": 160.0,
+    "seed": 704,
+    "train_fraction": 0.58,
+    "variant": 4
+  },
+  "sample_count": 16000
+}

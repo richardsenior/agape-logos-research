@@ -1,0 +1,35 @@
+# sent_id = syn-holdout-1
+# text = Algorytm porównuje sygnały.
+1	Algorytm	algorytm	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	porównuje	porównywać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	sygnały	sygnał	NOUN	_	Case=Acc|Number=Plur	2	obj	_	_
+
+# sent_id = syn-holdout-2
+# text = Dziecko porównuje obrazy.
+1	Dziecko	dziecko	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	porównuje	porównywać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	obrazy	obraz	NOUN	_	Case=Acc|Number=Plur	2	obj	_	_
+
+# sent_id = syn-holdout-3
+# text = Proces ufa pamięci.
+1	Proces	proces	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	ufa	ufać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	pamięci	pamięć	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+
+# sent_id = syn-holdout-4
+# text = Człowiek ufa doświadczeniu.
+1	Człowiek	człowiek	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	ufa	ufać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	doświadczeniu	doświadczenie	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+
+# sent_id = syn-holdout-5
+# text = Wzorzec pozostaje relacją.
+1	Wzorzec	wzorzec	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	pozostaje	pozostawać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	relacją	relacja	NOUN	_	Case=Ins|Number=Sing	2	xcomp:pred	_	_
+
+# sent_id = syn-holdout-6
+# text = Model pozostaje pytaniem.
+1	Model	model	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	pozostaje	pozostawać	VERB	_	Aspect=Imp|VerbForm=Fin	0	root	_	_
+3	pytaniem	pytanie	NOUN	_	Case=Ins|Number=Sing	2	xcomp:pred	_	_

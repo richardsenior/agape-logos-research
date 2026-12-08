@@ -1,0 +1,8 @@
+{
+  "parent_gate": "MRK_RH_TWIN_CYCLOIDAL_ARCHIMEDEAN_BALANCE_CANONICAL_MONODROMY_v0_31K",
+  "parent_version": "v0.31K",
+  "child_gate": "MRK_RH_TWIN_CYCLOIDAL_BALANCING_CONTRACTION_BOUNDARY_FILLING_DIRECT_LIMIT_v0_31L",
+  "inherited_question": "Can the balancing contractions and Julia defect ports form a coherent direct limit interpreted as compatible interiors of nested boundary cycles?",
+  "answer": "Positive kernel fillings do form a canonical direct limit, but only after positivity is known. Aperture-wise spectral balancing contractions are not compression-compatible, and even compatible contractions need not preserve Julia defect ports. The exact RH-equivalent filtration is the positivity of common/difference Schur shells for a dense symmetric boundary atlas.",
+  "RH_PROVED": false
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rnql-developmental-motor-trace-learner"
+version = "0.8.0"
+description = "Exact induction of a non-commutative action algebra from an unlabeled continuous motor trace"
+readme = "README_PL.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Model relacyjny project"}]
+dependencies = []
+
+[project.scripts]
+rnql-dev-motor-trace = "rnql_developmental_motor_trace_learner.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

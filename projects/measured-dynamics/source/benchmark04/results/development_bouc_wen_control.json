@@ -1,0 +1,346 @@
+{
+  "version": "MRK measured external benchmark and residual-chain certification v0.4",
+  "protocol_sha256": "9a461db4972f0227e101186bf23d7f3881ac2090baaee327ebb0d998f0e327ca",
+  "official_test_used_for_selection": false,
+  "dataset": {
+    "dataset": "bouc_wen_control",
+    "selected_chain": [
+      "PORT",
+      "CYCLE",
+      "EXTEND"
+    ],
+    "validation_median_nrmse": 0.28505023769686944,
+    "selected_model": {
+      "ops": [
+        "PORT",
+        "CYCLE",
+        "EXTEND"
+      ],
+      "delay": 0,
+      "ridge_alpha": 0.001,
+      "cycle_alpha": 0.98,
+      "p_short": 4,
+      "p_long": 12,
+      "feature_variant": {},
+      "seed": 20260804
+    },
+    "validation_windows": [
+      {
+        "start": 0,
+        "end": 1200,
+        "nrmse": 0.15150999726966413,
+        "rmse": 0.17128985602742341,
+        "r2": 0.9770447207273057,
+        "clip_rate": 0.0
+      },
+      {
+        "start": 3400,
+        "end": 4600,
+        "nrmse": 0.3685543494220046,
+        "rmse": 0.3079668212265263,
+        "r2": 0.864167691521798,
+        "clip_rate": 0.0
+      },
+      {
+        "start": 6800,
+        "end": 8000,
+        "nrmse": 0.28505023769686944,
+        "rmse": 0.5564619384067142,
+        "r2": 0.918746361988875,
+        "clip_rate": 0.0
+      }
+    ],
+    "trace": [
+      {
+        "step": 0,
+        "current_ops": [],
+        "current_score": 1.306297973122215,
+        "candidates": [
+          {
+            "dataset": "bouc_wen_control",
+            "step": 0,
+            "current_ops": "RETURN",
+            "operation": "PORT",
+            "proper_score": 0.4424337530745992,
+            "control_score": 1.2795383928353192,
+            "relative_gain": 0.6613071732647731,
+            "control_gain": 0.6542239329803399,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 0,
+            "current_ops": "RETURN",
+            "operation": "REFINE",
+            "proper_score": 1.3416858156142673,
+            "control_score": 1.4038424340607203,
+            "relative_gain": -0.027090176376408003,
+            "control_gain": 0.04427606470522197,
+            "window_win_rate": 0.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.001,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 0,
+            "current_ops": "RETURN",
+            "operation": "EXTEND",
+            "proper_score": 1.312711643224414,
+            "control_score": null,
+            "relative_gain": -0.004909806364366057,
+            "control_gain": NaN,
+            "window_win_rate": 0.6666666666666666,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.001,
+            "cycle_alpha": 0.98
+          }
+        ]
+      },
+      {
+        "step": 1,
+        "current_ops": [
+          "PORT"
+        ],
+        "current_score": 0.4424337530745992,
+        "candidates": [
+          {
+            "dataset": "bouc_wen_control",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "REFINE",
+            "proper_score": 0.40242974682987964,
+            "control_score": 0.41366614931487894,
+            "relative_gain": 0.09041807042665669,
+            "control_gain": 0.027162973096981853,
+            "window_win_rate": 0.6666666666666666,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "EXTEND",
+            "proper_score": 0.555347565122553,
+            "control_score": null,
+            "relative_gain": -0.2552106643379446,
+            "control_gain": NaN,
+            "window_win_rate": 0.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.001,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "BRANCH",
+            "proper_score": 0.3900027882309069,
+            "control_score": 0.41089375924385035,
+            "relative_gain": 0.11850579771370509,
+            "control_gain": 0.050842755682971065,
+            "window_win_rate": 1.0,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 1,
+            "current_ops": "PORT",
+            "operation": "CYCLE",
+            "proper_score": 0.3150280384861404,
+            "control_score": 0.5772962116404133,
+            "relative_gain": 0.2879656303407955,
+            "control_gain": 0.45430433781744683,
+            "window_win_rate": 0.6666666666666666,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.001,
+            "cycle_alpha": 0.98
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "current_ops": [
+          "PORT",
+          "CYCLE"
+        ],
+        "current_score": 0.3150280384861404,
+        "candidates": [
+          {
+            "dataset": "bouc_wen_control",
+            "step": 2,
+            "current_ops": "PORT+CYCLE",
+            "operation": "REFINE",
+            "proper_score": 0.40139246969126235,
+            "control_score": 0.594490526877031,
+            "relative_gain": -0.2741483952345003,
+            "control_gain": 0.3248126731300896,
+            "window_win_rate": 0.0,
+            "control_win_rate": 0.6666666666666666,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 2,
+            "current_ops": "PORT+CYCLE",
+            "operation": "EXTEND",
+            "proper_score": 0.28505023769686944,
+            "control_score": null,
+            "relative_gain": 0.09515915133533326,
+            "control_gain": NaN,
+            "window_win_rate": 0.6666666666666666,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": true,
+            "delay": 0,
+            "ridge_alpha": 0.001,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 2,
+            "current_ops": "PORT+CYCLE",
+            "operation": "BRANCH",
+            "proper_score": 0.36387443387206025,
+            "control_score": 0.3859418680903125,
+            "relative_gain": -0.15505412032686028,
+            "control_gain": 0.05717812977220489,
+            "window_win_rate": 0.3333333333333333,
+            "control_win_rate": 1.0,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.001,
+            "cycle_alpha": 0.98
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "current_ops": [
+          "PORT",
+          "CYCLE",
+          "EXTEND"
+        ],
+        "current_score": 0.28505023769686944,
+        "candidates": [
+          {
+            "dataset": "bouc_wen_control",
+            "step": 3,
+            "current_ops": "PORT+CYCLE+EXTEND",
+            "operation": "REFINE",
+            "proper_score": 0.2904136343187296,
+            "control_score": 0.3146511827243747,
+            "relative_gain": -0.018815618836792246,
+            "control_gain": 0.07702989766543954,
+            "window_win_rate": 0.3333333333333333,
+            "control_win_rate": 0.3333333333333333,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.001,
+            "cycle_alpha": 0.98
+          },
+          {
+            "dataset": "bouc_wen_control",
+            "step": 3,
+            "current_ops": "PORT+CYCLE+EXTEND",
+            "operation": "BRANCH",
+            "proper_score": 0.3190977456091768,
+            "control_score": 0.29976498093066445,
+            "relative_gain": -0.11944388535607897,
+            "control_gain": -0.06449307260116395,
+            "window_win_rate": 0.3333333333333333,
+            "control_win_rate": 0.3333333333333333,
+            "max_clip_rate": 0.0,
+            "passes": false,
+            "delay": 0,
+            "ridge_alpha": 0.01,
+            "cycle_alpha": 0.98
+          }
+        ]
+      }
+    ],
+    "port_only_baseline": {
+      "validation_median_nrmse": 0.4424337530745992,
+      "model": {
+        "ops": [
+          "PORT"
+        ],
+        "delay": 0,
+        "ridge_alpha": 0.01,
+        "cycle_alpha": 0.98,
+        "p_short": 4,
+        "p_long": 12,
+        "feature_variant": {},
+        "seed": 20260804
+      }
+    },
+    "mechanism_ablation": {
+      "ops": [
+        "PORT",
+        "EXTEND"
+      ],
+      "validation_median_nrmse": 0.555347565122553,
+      "model": {
+        "ops": [
+          "PORT",
+          "EXTEND"
+        ],
+        "delay": 0,
+        "ridge_alpha": 0.001,
+        "cycle_alpha": 0.98,
+        "p_short": 4,
+        "p_long": 12,
+        "feature_variant": {},
+        "seed": 20260804
+      }
+    },
+    "windows": [
+      [
+        0,
+        1200
+      ],
+      [
+        3400,
+        4600
+      ],
+      [
+        6800,
+        8000
+      ]
+    ]
+  }
+}

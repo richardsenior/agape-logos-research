@@ -1,0 +1,59 @@
+{
+  "leakage": [
+    "b::PROPN:NEXT:PROPN:bogusław",
+    "by::AUX:NEXT:AUX:być",
+    "by::AUX:PREV:AUX:być",
+    "c::NOUN:PREV:NOUN:cytochrom",
+    "d::PROPN:PREV:PROPN:dariusz",
+    "k::PROPN:PREV:PROPN:krzysztof",
+    "kp::PROPN:NEXT:PROPN:kpn",
+    "kto::PRON:PREV:PRON:ktoś",
+    "nie::PART:PREV:PART:niestety",
+    "światło::NOUN:PREV:NOUN:światłość",
+    "by::AUX:NEXT:AUX:być",
+    "by::AUX:PREV:AUX:być",
+    "by::AUX:NEXT:AUX:być",
+    "by::AUX:PREV:AUX:być"
+  ],
+  "reason": "TARGET_LEMMA_LEAKAGE_DETECTED",
+  "scientific_metrics": null,
+  "source_checks": [
+    {
+      "path": "data\\external\\ud-2.18\\pl_pdb-ud-train.conllu",
+      "reason": "LOCATOR_TAG_AND_STRUCTURAL_COUNTS_MATCH",
+      "sentences": 17722,
+      "sha256": "077206c840aa7898d22e3a4cc09cde64dd46e7abc8f6daac1e002c87285115f3",
+      "source_id": "PDB_TRAIN",
+      "status": "PASS",
+      "syntactic_words": 281685
+    },
+    {
+      "path": "data\\external\\ud-2.18\\pl_pdb-ud-dev.conllu",
+      "reason": "LOCATOR_TAG_AND_STRUCTURAL_COUNTS_MATCH",
+      "sentences": 2215,
+      "sha256": "6cefae9603315282aca4d70f394d965040e67b462993cc7b8903e543a18046b4",
+      "source_id": "PDB_DEV",
+      "status": "PASS",
+      "syntactic_words": 34677
+    },
+    {
+      "path": "data\\external\\ud-2.18\\pl_pdb-ud-test.conllu",
+      "reason": "LOCATOR_TAG_AND_STRUCTURAL_COUNTS_MATCH",
+      "sentences": 2215,
+      "sha256": "867d178cd4194fff00894dd40098932f5e970a55229b1f9ea2b5620df06c7139",
+      "source_id": "PDB_TEST",
+      "status": "PASS",
+      "syntactic_words": 33616
+    },
+    {
+      "path": "data\\external\\ud-2.18\\pl_pud-ud-test.conllu",
+      "reason": "LOCATOR_TAG_AND_STRUCTURAL_COUNTS_MATCH",
+      "sentences": 1000,
+      "sha256": "1af733133fa641380144c65a0292f5e8b46a077e90085f21cedbf416f2907287",
+      "source_id": "PUD_TEST",
+      "status": "PASS",
+      "syntactic_words": 18384
+    }
+  ],
+  "status": "BLOCK"
+}

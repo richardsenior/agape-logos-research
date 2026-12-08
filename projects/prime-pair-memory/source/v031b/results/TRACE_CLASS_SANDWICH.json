@@ -1,0 +1,13 @@
+{
+  "dimension": 256,
+  "J_hilbert_schmidt_sq": 1.625673921776344,
+  "bounded_W_operator_norm": 0.7500000000000001,
+  "K_trace_norm": 0.014014569031280802,
+  "ideal_bound_HS2_times_Wnorm": 1.2192554413322583,
+  "bound_margin": 1.2052408723009775,
+  "unbounded_control_W_diagonal_max": 6878.9999636575085,
+  "unbounded_control_K_identity_error": 1.926164957854745e-15,
+  "unbounded_control_K_trace_norm": 256.0,
+  "theorem": "If J is Hilbert-Schmidt and W bounded, J W J is trace-class with ||J W J||_1 <= ||J||_2^2 ||W||.",
+  "countermodel": "W=diag(1/b_j) is unbounded as b_j->0 and gives J W J=I, hence no compact infinite limit."
+}

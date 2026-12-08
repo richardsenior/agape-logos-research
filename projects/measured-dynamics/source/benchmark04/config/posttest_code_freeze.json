@@ -1,0 +1,24 @@
+{
+  "status": "POSTTEST_REPRODUCIBILITY_FREEZE_NOT_A_PRETEST_COMMITMENT",
+  "created": "2026-08-04",
+  "scope": "current code and configuration after the sealed test; protocol config itself had a pretest local seal",
+  "files": {
+    "CHECK_DETERMINISM.py": "6267fad975bd3735ae2ab305e63849c4821343653754feda440504c01662040a",
+    "COMBINE_DEVELOPMENT.py": "64348254d79bd511f75bbe8e80ea5e7c95ecd1b08394c7393bfeb51d1bc504b4",
+    "CREATE_REPORT_ASSETS.py": "7aad3c6e02017a780788692567ae6996e74df1d6a01d9e2249161635fe4831a5",
+    "RECOMPUTE_ALL.py": "dd8ef2e0dbbfc1d2129a86a87068d601be60f180023e292e274b9f043583c714",
+    "RUN_DEVELOPMENT_DISCOVERY.py": "85b9db493fd448898592d5508f8fbd828090ccc1288a58e141f8fa815e3efe41",
+    "RUN_GATE.py": "fa7f704d4efdf69f9e7f6ff0ea0748f8356f4cdf18068ce8a70407e3b2d9933d",
+    "RUN_ONE_DEVELOPMENT.py": "a2372f896854371295d196e0634710ee2e9b106873ef2156e051873d0fd8b617",
+    "RUN_POSTHOC_AUDIT.py": "cd48531920389563f0a435b3c4d29c9d93f43aab1629c437b1bd41fd8a88f2f7",
+    "RUN_SEALED_TEST.py": "302cb602a25b9302424ec0ddbd372b5ef1e97f79f26e07a36e2039900c106503",
+    "config/frozen_protocol.json": "571442747e977eed159955193f65f702b6deea3c44311fd0312d2521f7f2b3d2",
+    "config/protocol_seal.json": "815f23e7b03057fae5a76a2f6bbd9cf61124a6ddc32983837211e0465d09ee3a",
+    "config/protocol_seal_superseded_precompute.json": "ae8069add6617ca712a44aeae053dde53146a4cc1c7dffef284a5793c3106e93",
+    "src/__init__.py": "cd7b711e15fc85250c6c5c73022eae2391c6ed269fcc0d23405e55e27069159c",
+    "src/benchmark_data.py": "682260b52ad1c9c64d612e9733689ed85fb520ae7000c15df640294d19b35e61",
+    "src/bouc_wen_control.py": "858bd768e37272f94ba96605c1c5d91fecb17a8d9ec52ee6af94a40d7a792333",
+    "src/mrk_v04.py": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+    "tests/test_v04.py": "fe38666b9bc74bb1c8090ca2d0be4b43856930595bbbba318b7d58cf9ebdbaf9"
+  }
+}

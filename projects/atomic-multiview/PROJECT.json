@@ -1,0 +1,73 @@
+{
+  "id": "atomic-multiview",
+  "title": "Atomic Multiview — rozpoznawanie tego samego pierwiastka z różnych perspektyw",
+  "summary": "Wzajemne dekodery nieliniowe i dopasowanie jeden-do-jednego dla anonimowych rekordów pierwiastków.",
+  "category": "method",
+  "versions": [
+    "0.26D"
+  ],
+  "strengths": [
+    "93 rekordy fizykochemiczne i jawny podział55/18/20.",
+    "Odtworzone dopasowania holdout:65%,70%,55% dla par widoków, średnio63,33%."
+  ],
+  "limitations": [
+    "Konfiguracja elektronowa jest wejściem; nie wyprowadzono atomu z abstrakcyjnej relacji.",
+    "Tylko20 rekordów końcowego holdoutu; część widoków współdzieli cechy.",
+    "Nowość względem istniejącego multi-view matching nie została ustalona."
+  ],
+  "next_step": "Powtarzane zamrożone podziały i leave-period-out; szum/braki danych oraz CCA/PLS/Ridge jako porównania.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Przy zachowanym protokole 55/18/20 ponownie dopasowano dekodery na 73 rekordach rozwojowych i walidacyjnych, bez użycia 20 końcowych. Dla trzech par uzyskano 65%, 70%, 55% trafnych przypisań wzajemnych wobec 65%, 45%, 45% jednokierunkowych. Średnia wzajemna wynosi 63,33%. Zakres niewykonany ponownie: Selekcja hiperparametrów, pełne kontrole shuffle i shell oraz wcześniejszy liniowy baseline nie zostały ponowione.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1uCLb_aBqc0pkEC9RNsMjnKs8oo4omkwN/view",
+      "version": "v026d"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Końcowe dopasowanie wzajemne osiąga 65%, 70%, 55% dla trzech par widoków.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "verification/holdout_pairwise_identity.csv",
+      "limits": "20 rekordów holdoutu; hiperparametry odziedziczone ze źródłowego zamrożenia."
+    }
+  ],
+  "title_en": "Atomic Multiview - recognizing the same element across representations",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Atomic Multiview bada, czy ten sam obiekt można rozpoznać w różnych zestawach jego własności. Materiałem eksperymentalnym są dane dotyczące 93 pierwiastków, przedstawione poprzez odmienne opisy fizykochemiczne. Model otrzymuje anonimowe rekordy i próbuje ustalić, które z nich odnoszą się do tego samego pierwiastka. Pozwala to sprawdzić ideę tożsamości zachowanej pomimo zmiany sposobu opisu. Praktyczne pytanie brzmi: jak łączyć informacje z różnych źródeł, kiedy ich wspólna etykieta została usunięta?\n\nAlgorytm uczy się przekształceń między reprezentacjami i ocenia zgodność przejścia w obu kierunkach. Następnie dopasowuje rekordy jeden do jednego. W odtworzonym eksperymencie na końcowej próbie 20 pierwiastków uzyskano odpowiednio 65%, 70% i 55% poprawnych przypisań dla trzech par opisów. W dwóch przypadkach uwzględnienie wzajemności poprawiło wynik względem samego przejścia jednokierunkowego. Oddzielono dane służące rozwojowi, doborowi ustawień i końcowemu sprawdzianowi, co umożliwia kontrolę sposobu oceny.\n\nKonfiguracja elektronowa oraz znane własności pierwiastków stanowią dane wejściowe. Wynik dotyczy więc jakości rozpoznawania i łączenia reprezentacji. Obiecującym kierunkiem zastosowania jest integracja zbiorów opisujących te same obiekty za pomocą różnych pomiarów. Obecna próba końcowa jest mała, a część opisów współdzieli cechy. Dalsza ocena powinna obejmować kolejne podziały danych, brakujące pomiary, szum oraz porównanie z dobrze dostrojonymi metodami referencyjnymi. Dopiero wtedy będzie można oszacować zakres przewagi tego podejścia.",
+  "description_en": "Atomic Multiview investigates whether the same object can be recognized through different sets of properties. Its experimental material comprises records for 93 chemical elements, organized into distinct physicochemical representations. Given anonymous records, the model attempts to match entries that refer to the same element. This tests identity across descriptions and addresses a practical integration problem: how can datasets be connected after their shared labels have been removed?\n\nThe algorithm learns transformations between representations and evaluates agreement in both directions. It then assigns records one to one. In the reproduced experiment, a final holdout of 20 elements yields matching accuracies of 65%, 70% and 55% for three pairs of views. Reciprocal matching improves two results compared with a directional cost alone. Development, validation and final test records are separated, allowing the evaluation procedure to be inspected.\n\nElectronic configurations and known elemental properties are supplied as inputs. The result therefore concerns recognition and representation matching, rather than deriving atomic structure. A possible application is integrating datasets that describe the same objects through different measurements. Current evidence is limited by the small final holdout and features shared between some views. Repeated splits, missing data, noise and equally tuned reference methods are needed before the size and scope of any practical advantage can be established.",
+  "summary_en": "Atomic Multiview investigates whether the same object can be recognized through different sets of properties.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Ponowny fit dekoderów przy zamrożonych hiperparametrach i końcowy holdout. Selekcja hiperparametrów, shuffle i shell audit nie były ponawiane.",
+    "report": "verification/latest.json"
+  }
+}

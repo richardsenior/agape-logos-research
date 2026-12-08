@@ -1,0 +1,25 @@
+{
+  "protocol_sha256": "52e46bf06e8ee3af38c93cc760c7dde799d4057dd4d3210b397d80f100359dfc",
+  "scope": "local integrity freeze; not independent preregistration",
+  "seal_sha256": "d57f2147774a069ec97d4513258b81b70ee068b64377555d8ae8b182bda6b0e0",
+  "tracked_code": {
+    "BUILD_MANIFEST.py": "7399f0e1af1c660b763d567dba9c9f281669c1920de314f716cf92bfd1bcc125",
+    "CHECK_DETERMINISM.py": "ffd4fab749a4f0c59c8c4fa021e0f8573558f7adfccdbdeb0011bcc2f7cc2220",
+    "CREATE_REPORT_ASSETS.py": "5e85187fc1ca66ed5beeb5167a254608795a15339f8751090a80e1cf901da942",
+    "FREEZE_PROTOCOL.py": "db78adaf25b928857497ff807afa84b96c1b3dbcca598993d2f194a836af292a",
+    "PREPARE_DATA.py": "ce495e832f145ee4690972407ca5c326c9549fa936e76ba60f8ad42eeff6b1e7",
+    "RECOMPUTE_ALL.py": "1cb89c516fdafd70851dec840905ebfb309099301bbcd13cb8b1fd860222c9a6",
+    "RUN_CONTROLS.py": "bd4bec09cf8064a16ab3875a62667760ff822ca841328cd67bd6cbfdd79d43ce",
+    "RUN_FORMAL_CERTIFICATES.py": "37163768413ce153739a2946f6cf24196cd55913403baf451d3f10976b9cc277",
+    "RUN_GATE.py": "0c091052795e3537cf81e6afd1c92700ee43b1ca884666b568062a0520494e31",
+    "RUN_MEASURED_AUDIT.py": "898bebf1b1ca8f04a688bf5a7160731a87588ef6e4a5f34758901dc69006f912",
+    "VERSION.txt": "d5ef6d48797f8c75ad639140d26f3e782bbbb076d6368d9d21353a1ca54d4804",
+    "config/frozen_protocol.json": "b87475ba4ffee5abc94cbdbf20da51617afbe79d174b1f8b9e405230185733a0",
+    "src/measured_crystallizer.py": "d4b54429fee54302b2279d51f2cff16b535b34ad6c47d00e753ca519656321d8",
+    "src/measured_data.py": "2e54b23a3a517fdf482909f34547fefd84b6432dd10a0b9ed8fd15d92feff8f0",
+    "src/mrk_core.py": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+    "src/protocol.py": "fcdda48eb4cce2c554054433f041874d633a3fe8e69a15abc918c99e117bb781",
+    "src/ring_foliation.py": "8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da",
+    "tests/test_v08a.py": "bba2c2a02d818eeb2c25c00bdf591a837a02fc4b993d7284ffa189599560c101"
+  }
+}

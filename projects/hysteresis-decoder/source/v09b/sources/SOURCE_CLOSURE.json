@@ -1,0 +1,14 @@
+{
+  "schema": "rnql-hysteretic-source-closure/v0.9B",
+  "representation": {
+    "trajectory_dna": "A/C/G/T face changes only",
+    "continuous_state": "explicit JSON and CSV",
+    "binary_payload_in_dna": false
+  },
+  "benchmark": "controlled synthetic Bouc-Wen-like worlds generated locally",
+  "external_public_benchmark": "OPEN",
+  "upstream_archives": [
+    "upstream/RELATIONAL_PURE_DNA_FUNCTION_ATLAS_LAB_GUI_v1_0.zip",
+    "upstream/RELATIONAL_PURE_DNA_DELAY_EMBEDDED_OBSERVER_AND_NATURAL_SCALAR_HOLDOUT_v0_7.zip"
+  ]
+}

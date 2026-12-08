@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "name": "integer_harmonics_repeat_without_vertical_dimension",
+      "pass": true,
+      "relative_error": 7.8763971406355295e-16
+    },
+    {
+      "expected": 0.41421356237309515,
+      "name": "sqrt2_cell_rotation_frequency",
+      "observed": 0.41421356237309515,
+      "pass": true
+    },
+    {
+      "maximum_relative_error": 4.372568281567265e-15,
+      "name": "one_hidden_phase_generates_two_shape_faces",
+      "pass": true
+    },
+    {
+      "name": "integer_ratio_is_locked_to_base_cell",
+      "pass": true,
+      "relative_error": 2.7837631352844983e-15
+    },
+    {
+      "coefficients": [
+        -2
+      ],
+      "distance": 0.0,
+      "name": "second_harmonic_is_in_frequency_lattice",
+      "pass": true
+    },
+    {
+      "closest_coefficients": [
+        -3
+      ],
+      "distance": 0.02530850531183737,
+      "name": "sqrt2_and_sqrt3_modules_are_independent_at_low_order",
+      "pass": true
+    },
+    {
+      "coefficients": [
+        -1,
+        1
+      ],
+      "distance": 0.0,
+      "name": "difference_frequency_is_mixed_child",
+      "pass": true
+    },
+    {
+      "name": "rotation_cocycle",
+      "pass": true,
+      "residual": 7.850462293418876e-17
+    },
+    {
+      "commutator_residual": 0.0,
+      "name": "independent_torus_rotations_commute",
+      "pass": true
+    },
+    {
+      "child_rank_increment": 0,
+      "name": "lattice_child_does_not_increase_intrinsic_rank",
+      "parent_rank": 2,
+      "pass": true
+    }
+  ],
+  "claim_boundary": "MATHEMATICAL IDENTITIES ONLY — NO EMPIRICAL OR PHYSICAL CLAIM",
+  "passed": 10,
+  "schema": "rnql-relational-dimension-birth-independent-audit/v0.4.5-dev",
+  "status": "PASS",
+  "total": 10
+}

@@ -1,0 +1,11 @@
+{
+  "gate_id": "MRK_RH_TWIN_CYCLOIDAL_BALANCING_CONTRACTION_BOUNDARY_FILLING_DIRECT_LIMIT_v0_31L",
+  "version": "v0.31L",
+  "date": "2026-09-04",
+  "parent_version": "v0.31K",
+  "parent_gate": "MRK_RH_TWIN_CYCLOIDAL_ARCHIMEDEAN_BALANCE_CANONICAL_MONODROMY_v0_31K",
+  "next_gate": "MRK_RH_TWIN_CYCLOIDAL_DEFECT_BUNDLE_CONNECTION_CAUSAL_KOLMOGOROV_v0.31M",
+  "RH_PROVED": false,
+  "artifact_language": "pl",
+  "claim_policy": "theorems, diagnostics, analogies, no-go results and open obligations are separated"
+}

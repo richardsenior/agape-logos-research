@@ -1,0 +1,22 @@
+program          = header, { declaration }, { trace } ;
+header           = "MRK-RIL", version ;
+version          = "1.0" ;
+declaration      = type_decl | port_decl | generator_decl | observer_decl
+                 | write_decl | rechart_decl | adapter_decl ;
+type_decl        = "TYPE", identifier ;
+port_decl        = "PORT", identifier, ":", identifier ;
+generator_decl   = "GEN", identifier, ":", identifier, "->", identifier ;
+observer_decl    = "OBSERVER", identifier ;
+write_decl       = "WRITE-SYMBOL", identifier ;
+rechart_decl     = "RECHART-SYMBOL", identifier ;
+adapter_decl     = "ADAPTER", identifier, "PILLAR", identifier ;
+trace            = "TRACE", identifier, "{", { instruction }, "}" ;
+instruction      = route | write | rechart | extend ;
+route            = "ROUTE", identifier, [ payload ] ;
+write            = "WRITE", identifier, [ payload ] ;
+rechart          = "RECHART", identifier, [ payload ] ;
+extend           = "EXTEND", identifier, certificate ;
+certificate      = "[", "CLOSED", ",", "FUTURE_DISTINGUISHABLE", ",",
+                   "NONEXACT_IN_FROZEN_LANGUAGE", "]" ;
+payload          = json_object ;
+identifier       = letter, { letter | digit | "_" | "-" } ;

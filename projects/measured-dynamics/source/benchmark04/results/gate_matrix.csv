@@ -1,0 +1,27 @@
+gate,category,passed,status,required_for_full_pass,evidence
+protocol_hash,integrity,True,PASS,True,9a461db4972f0227e101186bf23d7f3881ac2090baaee327ebb0d998f0e327ca
+silverbox_source_hash,integrity,True,PASS,True,2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c
+tanks_source_hash,integrity,True,PASS,True,eb0fa05851e8a7136846c2e3b61fbef87def78d0852c86ab91b02ac5db541b51
+official_split_reproduction,integrity,True,PASS,True,"{""silverbox"":{""full_samples"":131072,""train_val_samples"":65062,""test_multisine_samples"":21688,""test_arrow_full_samples"":40475,""test_arrow_no_extrapolation_samples"":32000,""state_initialization"":50,""sampling_time"":0.0016384041943147375},""cascaded_tanks"":{""train_val_samples"":1024,""test_samples"":1024,""state_initialization"":50,""sampling_time"":4.0}}"
+development_test_isolation_flag,integrity,True,PASS,True,False
+causal_tail_invariance,integrity,True,PASS,True,0.0
+final_numerical_stability,integrity,True,PASS,True,0.0
+deterministic_prediction_and_refit,reproducibility,True,PASS,True,PASS
+v03_dependency_recompute,reproducibility,True,PASS,True,exit 0; 22/22 in log
+python_compilation,reproducibility,True,PASS,True,all modules compiled
+unit_tests,reproducibility,True,PASS,True,11 tests; see logs/unit_tests.log
+silverbox_chain_pretest,development,True,PASS,True,"['PORT', 'REFINE', 'EXTEND']"
+tanks_chain_pretest,development,True,PASS,True,"['PORT', 'BRANCH', 'REFINE']"
+bouc_wen_chain_pretest,development,True,PASS,True,"['PORT', 'CYCLE', 'EXTEND']"
+matched_control_requirement_on_development,development,True,PASS,True,"[True, True, True]"
+external_gain_silverbox_test_multisine,external_measured,True,PASS,True,94.5573%
+external_gain_silverbox_test_arrow_full,external_measured,True,PASS,True,95.4032%
+external_gain_silverbox_test_arrow_no_extrapolation,external_measured,True,PASS,True,94.1313%
+external_gain_cascaded_tanks_BRANCH,external_measured,False,FAIL,True,-22.2514%
+external_gain_bouc_wen_CYCLE,positive_control,True,PASS,True,62.8004%
+bootstrap_sign_silverbox,posthoc_diagnostic,True,PASS,False,CI rows=3
+bootstrap_sign_cascaded_tanks,posthoc_diagnostic,True,PASS,False,CI rows=1
+bootstrap_sign_bouc_wen_control,posthoc_diagnostic,True,PASS,False,CI rows=1
+posthoc_separation,integrity,True,PASS,True,explicit status flag
+documentation_complete,reproducibility,True,PASS,True,9 documents
+figures_complete,reproducibility,True,PASS,True,8 figures

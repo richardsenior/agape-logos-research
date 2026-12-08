@@ -1,0 +1,56 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "measured-dynamics",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/measured-dynamics",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "Replay 15 zapisanych modeli, interwencja w niedostępny ogon odpowiedzi oraz formalne certyfikaty FLOOR0.8A; bez ponownego dopasowania i pełnego discovery. Wykonano na pełnym oryginalnym archiwum, przed wydzieleniem Silverbox z publicznej dystrybucji."
+    }
+  ],
+  "evidence_pl": "Świeżo odtworzono 15 trajektorii zamrożonych modeli i potwierdzono brak użycia niedostępnego ogona odpowiedzi. Silverbox: RMSE około 0,379 mV na multisine i 0,654 mV na pełnym arrowhead. Cascaded Tanks: pełny wariant około 0,759 V, ablacja 0,621 V. Ponowione certyfikaty FLOOR0.8A przeszły kontrole liftu, ilorazu względem widocznej przestrzeni i przyrostu rangi.",
+  "known_limits_pl": "Nie powtórzono wyboru ani uczenia modeli MEASURED0.4. Część runnerów FLOOR0.8A odczytuje historyczne wyniki discovery; ich start nie jest niezależnym odkryciem. Negatywny rezultat zbiorników ogranicza ogólność metody. Różnych jednostek i skal błędu zbiorów nie należy bezpośrednio porównywać. Publiczna paczka wymaga osobnego pobrania oryginalnego zbioru Silverbox i uruchomienia dołączonego importera; brak tych danych w dystrybucji nie jest negatywnym wynikiem metody. Świeże kontrole wykonano na dostarczonym archiwum zawierającym dane.",
+  "not_rerun_pl": "Wybór modeli MEASURED0.4 i pełne wyniki discovery FLOOR0.8A pozostają archiwalne. Konserwatywna odmowa nowej osi w surowych pomiarach to wynik zachowanej kampanii.",
+  "artifacts": [
+    {
+      "path": "floor_formal_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "floor_formal_stdout.txt",
+      "bytes": 1334,
+      "sha256": "9deccfeb2b402775d795af792f952fd7813d730bb0ef7e8a0056cfa1c5fec284"
+    },
+    {
+      "path": "import_adapter/integration_report.json",
+      "bytes": 8573,
+      "sha256": "8ad9da20d033da297a658d8baba059606e320bbd2ab9cf2388c34bb6d0e6ae0b"
+    },
+    {
+      "path": "import_adapter/replay_after_import.json",
+      "bytes": 7080,
+      "sha256": "8c20ff34e4d1708601647a0e6252fa850afbe976db946b4478d0db834c9b2718"
+    },
+    {
+      "path": "latest.json",
+      "bytes": 6916,
+      "sha256": "065abfad55b5fbf1ac20abaeb47ae503ba29c575f6c29b77b88339b4b159887c"
+    },
+    {
+      "path": "measured_frozen_replay.json",
+      "bytes": 3899,
+      "sha256": "a3337f9c460996e1bb29a98b5752563beb8ce267e4872202ba734010a0aa341e"
+    }
+  ],
+  "publication_adapter_check": {
+    "report": "import_adapter/integration_report.json",
+    "restored_files_identical": 17,
+    "arrays_identical": 104,
+    "scope": "Same raw archive; exact local data reconstruction and frozen replay, no new model training."
+  }
+}

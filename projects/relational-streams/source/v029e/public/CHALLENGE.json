@@ -1,0 +1,129 @@
+{
+  "evaluator_sha256": "98df9eca919963813511b259ab0a28eb129d2d6ff16639990effa9ff18602f86",
+  "name": "MRK opaque raw transition stream blind challenge",
+  "schema": "opaque-raw-transition-stream-v1",
+  "truth_commitment_sha256": "cad7eaa9b05e285b8e34073f9fe267614853a99ee0c35d726e333d13b785bba5",
+  "world_count": 24,
+  "worlds": [
+    {
+      "file": "worlds/W000.json",
+      "sha256": "0a59e296bc37325ec568ed7d88d978145b014c0953a34370c8c965e5082d942b",
+      "world_id": "W000"
+    },
+    {
+      "file": "worlds/W001.json",
+      "sha256": "edd1d03d55e30bd8d4f936973eb91763130ccdf6569f993e0a1819f863ac2015",
+      "world_id": "W001"
+    },
+    {
+      "file": "worlds/W002.json",
+      "sha256": "2d35aa9d542ff07551572c5ec9d4f643e735d21802ef1e0a4ac63d1c8a11fcbc",
+      "world_id": "W002"
+    },
+    {
+      "file": "worlds/W003.json",
+      "sha256": "bda5648fd25f40a5265fe0cd385c337ce54b4da616ab0200ed0c3a6f47d4a965",
+      "world_id": "W003"
+    },
+    {
+      "file": "worlds/W004.json",
+      "sha256": "bef13794f66194752b0f3ebbbc8c53ccd4e9b8b8e2774bdc26d01f8bcf423671",
+      "world_id": "W004"
+    },
+    {
+      "file": "worlds/W005.json",
+      "sha256": "a97771f6a86cf434eaf0c52805effd0388f9afad10d4a8c0296cff2530cfb10a",
+      "world_id": "W005"
+    },
+    {
+      "file": "worlds/W006.json",
+      "sha256": "4bf5d695e9154f2da77797b5bf539572f7d587026ede573a59edc5c0f2542b43",
+      "world_id": "W006"
+    },
+    {
+      "file": "worlds/W007.json",
+      "sha256": "2e6bbaf074f5aa09fd127d4cbe9cbe045613232bd7a90aec28dd8a9c7d9d2be6",
+      "world_id": "W007"
+    },
+    {
+      "file": "worlds/W008.json",
+      "sha256": "f99e4f4290def87b7c955b4f7f0e6d07a4faccc5d94f699da1d349b9cb062990",
+      "world_id": "W008"
+    },
+    {
+      "file": "worlds/W009.json",
+      "sha256": "934a19f4d9986e8c0d4a2226e31c373558d261b76306f882b3fac913d50e1320",
+      "world_id": "W009"
+    },
+    {
+      "file": "worlds/W010.json",
+      "sha256": "a1fe7e2f82b323255decf1b1f0b58b65c82706df334427a33b022c077839a4f7",
+      "world_id": "W010"
+    },
+    {
+      "file": "worlds/W011.json",
+      "sha256": "3a692b51aae30ceff6f45c77bacca0841599bac45ee203e89f355ec72217e0ed",
+      "world_id": "W011"
+    },
+    {
+      "file": "worlds/W012.json",
+      "sha256": "7165793872b0c11ba003acaa2150c0e3db7ea0aba234278d535f9ea1468ec15f",
+      "world_id": "W012"
+    },
+    {
+      "file": "worlds/W013.json",
+      "sha256": "2d227afb9d7d71dedb4eca5ea828abc051242338032095814c9343507ede34d5",
+      "world_id": "W013"
+    },
+    {
+      "file": "worlds/W014.json",
+      "sha256": "a384a4363e6604e6d6f20d0308a8dba504b521fb152dcba0aa16927d4fd5fcc1",
+      "world_id": "W014"
+    },
+    {
+      "file": "worlds/W015.json",
+      "sha256": "d1c595bfc60ff1f3f1cc19a3ce218a2d795cc79be506d3e3e54d8c1619042e3e",
+      "world_id": "W015"
+    },
+    {
+      "file": "worlds/W016.json",
+      "sha256": "8f4a3f26478f4829541d6f8c33a6e05da6c96979a9ff9695b258c68752a943cd",
+      "world_id": "W016"
+    },
+    {
+      "file": "worlds/W017.json",
+      "sha256": "3589b907af5d0cf16c64176ca32916ebad4d960ffdb6b73adfd0b9196a38bb27",
+      "world_id": "W017"
+    },
+    {
+      "file": "worlds/W018.json",
+      "sha256": "b96cd29a41b55d91d43501210f898a6c35e124a1d8dd583dad873c8437dc2bae",
+      "world_id": "W018"
+    },
+    {
+      "file": "worlds/W019.json",
+      "sha256": "da0b895e3626ca004cda7b89a02c50ae3c6859ab40897df31969645dfa26d39b",
+      "world_id": "W019"
+    },
+    {
+      "file": "worlds/W020.json",
+      "sha256": "0659ce073cd74fb64c26c81f4a5212c5005da5e2e327c3d67a518e62a7b2ddbd",
+      "world_id": "W020"
+    },
+    {
+      "file": "worlds/W021.json",
+      "sha256": "9efb5895576937de4b1da6e0116ea69ccfcb45696d6513049c3c9b98d38fbc7f",
+      "world_id": "W021"
+    },
+    {
+      "file": "worlds/W022.json",
+      "sha256": "f6a40d9724af613ab61dbf067f3f03265757fa6a698a106831681603ccc28de9",
+      "world_id": "W022"
+    },
+    {
+      "file": "worlds/W023.json",
+      "sha256": "a351eddd6a87d1dea1487a07d59527291d8a98935b07b03058f99b0722522691",
+      "world_id": "W023"
+    }
+  ]
+}

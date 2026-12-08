@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "checks": {
+    "v0_25E_negative_controls_remain_passed": true,
+    "exact_symmetry_false_reopen_control": true,
+    "short_horizon_orientation_control": true,
+    "finite_probe_budget_control": true,
+    "finite_memory_budget_control": true,
+    "declared_noise_envelope_control": true,
+    "point_estimate_flicker_control": true,
+    "frozen_escrow_control": true
+  },
+  "exact_birth_controls": {
+    "pass": true,
+    "checks": {
+      "duplicate_port_control": true,
+      "no_relational_source_control": true,
+      "holdout_refusal_control": true,
+      "edge_parallel_chain_control": true,
+      "global_fuse_parallel_control": true,
+      "drop_escrow_control": true,
+      "canonical_reopen_control": true,
+      "resolved_center_needs_no_reopen_control": true
+    }
+  }
+}

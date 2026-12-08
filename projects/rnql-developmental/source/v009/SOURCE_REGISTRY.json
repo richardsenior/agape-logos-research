@@ -1,0 +1,82 @@
+{
+  "byte_locked": {
+    "parent": {
+      "bytes": 2814625,
+      "path": "sources/parent/RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8.zip",
+      "sha256": "da3d9d18804428275f1f8661788a2f8f6e3bd20ab4d1a692d5d92bd2fbb007b9"
+    },
+    "project_audio": {
+      "bytes": 148220,
+      "path": "sources/signal_probe/project_growth_proto_zeta_relax.wav",
+      "sha256": "f43e69c8cff2bc37050403b09e5f678cb9678fde5de1550bbf6b62493fc37de8"
+    },
+    "rh_genealogy": [
+      {
+        "bytes": 11838,
+        "path": "sources/rh_genealogy/K12_ZERO_CELL_DESCRIPTOR.md",
+        "sha256": "0d11eefebc9909fb71def1725644099f622b51e64ce6a00e2a157b3eb42c07a7"
+      },
+      {
+        "bytes": 4009,
+        "path": "sources/rh_genealogy/K160_COMPLEMENT_RETURN.md",
+        "sha256": "6999d820f33b202c4f6952670e3938393661f5dba29b0cebe42e23ba52c6e4bd"
+      },
+      {
+        "bytes": 30485,
+        "path": "sources/rh_genealogy/K19_ZERO_SECTION_INTEGRATION_GATE.md",
+        "sha256": "cbb3763c55c3c117c470cfacc90900904b56d846ba8d680dc69effc5b007bde3"
+      },
+      {
+        "bytes": 7676,
+        "path": "sources/rh_genealogy/K43_DEBT_ZERO_FIBER.md",
+        "sha256": "9c2b08a3dc68c6ac29c0ce58c552d0e7ad8465bbb6586783cfb861667c0ad488"
+      },
+      {
+        "bytes": 7736,
+        "path": "sources/rh_genealogy/K44_ZERO_DEBT_CONFLUENCE.md",
+        "sha256": "8d29e18edfc4be572195754dc38535cf3f24825eefaa141d87e16d4aae1a882d"
+      },
+      {
+        "bytes": 6375,
+        "path": "sources/rh_genealogy/K50_ANTI_TAUTOLOGY_BRIDGE.md",
+        "sha256": "98ae0889834cae3ea7120747b151503dda0da3cdd498f6482bdae0f08a956abb"
+      },
+      {
+        "bytes": 12409,
+        "path": "sources/rh_genealogy/RH_CELL_STABILITY_MARGIN.md",
+        "sha256": "1e8d4695c1b6fa109f7aabde8cb3d7ea56ed3eab20f8432ca538cb8018a56a95"
+      },
+      {
+        "bytes": 9170,
+        "path": "sources/rh_genealogy/RH_LOCAL_GEOMETRY_MORSE_JET.md",
+        "sha256": "7d591ccc9e8cf26cdbc46b2448ffcdc1c3a15d0e07121f3123a445dd8b6b6e5e"
+      },
+      {
+        "bytes": 9007,
+        "path": "sources/rh_genealogy/hp_helix12x12_static_readout_v0_01.py",
+        "sha256": "d343d569e25cd04b5e2e22ef862274336fccd00b69bb95a703a569ec974777ea"
+      }
+    ]
+  },
+  "claim": "BYTE_LOCK_FOR_LOCAL_PROJECT_SOURCES__LOCATOR_ONLY_FOR_MEASURED_ECG",
+  "locator_locked_only": {
+    "base_locator": "https://physionet.org/content/mitdb/1.0.0/",
+    "bytes_present": false,
+    "dataset": "MIT-BIH Arrhythmia Database v1.0.0",
+    "expected_dataset_properties": {
+      "digitization": "11-bit over 10 mV range",
+      "recording_kind": "two-channel ambulatory ECG",
+      "sample_rate_hz": 360
+    },
+    "license": "Open Data Commons Attribution License v1.0",
+    "raw_file_locator": "https://physionet.org/files/mitdb/1.0.0/100.dat",
+    "record_files": [
+      "100.hea",
+      "100.dat",
+      "100.atr"
+    ],
+    "scientific_decision": "BLOCK",
+    "source_id": "PHYSIONET_MIT_BIH_V1_RECORD_100"
+  },
+  "schema": "rnql-local-zero-source-registry/v0.9"
+}

@@ -1,0 +1,585 @@
+{
+  "candidate_normalized_rules": 512,
+  "associative_rules": 16,
+  "rejected_nonassociative": 496,
+  "cocycle_triples_per_rule": 64,
+  "noncommutative_rules": 8,
+  "class_counts": {
+    "C2xC2xC2": 2,
+    "C4xC2": 6,
+    "D4_order_8": 6,
+    "Q8": 2
+  },
+  "minimum_memory_writes_per_16_ordered_visible_pairs": 4,
+  "minimum_rules": 6,
+  "unique_minimum_isomorphism_class": "D4_order_8 = UT(3,2)",
+  "assumptions": [
+    "two independent visible binary relations (V=C2xC2)",
+    "one central binary memory coordinate",
+    "normalized deterministic extension rule",
+    "associative composition",
+    "noncommutative order memory",
+    "minimize memory-write truth-table support"
+  ],
+  "candidates": [
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 0,
+      "order_profile": {
+        "1": 1,
+        "2": 7
+      },
+      "class": "C2xC2xC2",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 3,
+        "4": 4
+      },
+      "class": "C4xC2",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 5,
+        "4": 2
+      },
+      "class": "D4_order_8",
+      "isomorphism_to_original_Genesis": {
+        "visible_linear_map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "section_function_nonzero_inputs": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 5,
+        "4": 2
+      },
+      "class": "D4_order_8",
+      "isomorphism_to_original_Genesis": {
+        "visible_linear_map": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "section_function_nonzero_inputs": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 5,
+        "4": 2
+      },
+      "class": "D4_order_8",
+      "isomorphism_to_original_Genesis": {
+        "visible_linear_map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "section_function_nonzero_inputs": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 5,
+        "4": 2
+      },
+      "class": "D4_order_8",
+      "isomorphism_to_original_Genesis": {
+        "visible_linear_map": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "section_function_nonzero_inputs": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 6,
+      "order_profile": {
+        "1": 1,
+        "2": 7
+      },
+      "class": "C2xC2xC2",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 6,
+      "order_profile": {
+        "1": 1,
+        "2": 3,
+        "4": 4
+      },
+      "class": "C4xC2",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 3,
+        "4": 4
+      },
+      "class": "C4xC2",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 6,
+      "order_profile": {
+        "1": 1,
+        "2": 3,
+        "4": 4
+      },
+      "class": "C4xC2",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 5,
+        "4": 2
+      },
+      "class": "D4_order_8",
+      "isomorphism_to_original_Genesis": {
+        "visible_linear_map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "section_function_nonzero_inputs": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 6,
+      "order_profile": {
+        "1": 1,
+        "2": 1,
+        "4": 6
+      },
+      "class": "Q8",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 5,
+        "4": 2
+      },
+      "class": "D4_order_8",
+      "isomorphism_to_original_Genesis": {
+        "visible_linear_map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "section_function_nonzero_inputs": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "noncommutative": true,
+      "memory_write_pairs": 6,
+      "order_profile": {
+        "1": 1,
+        "2": 1,
+        "4": 6
+      },
+      "class": "Q8",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 6,
+      "order_profile": {
+        "1": 1,
+        "2": 3,
+        "4": 4
+      },
+      "class": "C4xC2",
+      "isomorphism_to_original_Genesis": null
+    },
+    {
+      "truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "noncommutative": false,
+      "memory_write_pairs": 4,
+      "order_profile": {
+        "1": 1,
+        "2": 3,
+        "4": 4
+      },
+      "class": "C4xC2",
+      "isomorphism_to_original_Genesis": null
+    }
+  ],
+  "status": "EXACT_CONDITIONAL_CLASSIFICATION_NOT_PHYSICAL_PROOF"
+}

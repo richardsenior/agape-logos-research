@@ -1,0 +1,227 @@
+[
+  {
+    "control_id": "NO_SHARED_MOTOR_REST_POINT",
+    "observed": {
+      "common_rest_point_found": false,
+      "episode_count": 181,
+      "unique_local_zero_positions": 181
+    },
+    "reason": "EACH_RELATION_IS_REFERENCED_TO_ITS_OWN_TRANSVERSE_ENERGY_CURRENT_REVERSAL",
+    "status": "PASS"
+  },
+  {
+    "control_id": "GLOBAL_MOTOR_TRANSLATION_IS_GAUGE",
+    "observed": {
+      "local_zero_positions_changed": true,
+      "original_signatures": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "translated_signatures": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "reason": "ABSOLUTE_MOTOR_POSITION_CHANGES_BUT_LOCAL_CURVATURE_AND_ENERGY_BALANCE_DO_NOT",
+    "status": "PASS"
+  },
+  {
+    "control_id": "REMOVE_LOOP_INTERIOR_SAME_STATE_WITNESS",
+    "observed": {
+      "quotient_status": "ROUTE"
+    },
+    "reason": "WITHOUT_A_RELATION_INTERNAL_RETURN_THE_NUISANCE_FIBER_CANNOT_BE_IDENTIFIED",
+    "status": "ROUTE"
+  },
+  {
+    "control_id": "FORCE_ADDITIVE_OBSERVER",
+    "observed": {
+      "chart_status": "ROUTE",
+      "selected_order": -1
+    },
+    "reason": "PAIRWISE_CONTEXT_CURVATURE_IS_REQUIRED_TO_PREDICT_THE_MISSING_CELLS",
+    "status": "ROUTE"
+  },
+  {
+    "control_id": "ONE_OBSERVER_VIEW",
+    "observed": {
+      "full_state_count": 60,
+      "view0_distinct": 12,
+      "view1_distinct": 20
+    },
+    "reason": "ONE_PROJECTION_DOES_NOT_SEPARATE_THE_FULL_RELATIONAL_ATLAS",
+    "status": "ROUTE"
+  },
+  {
+    "control_id": "FORCE_ONE_UNSPLIT_RELATION_FIBER",
+    "observed": {
+      "coarse_parent": "ACT_A573A1A902BB",
+      "predictive_returns": [
+        3,
+        12
+      ]
+    },
+    "reason": "ONE_GEOMETRIC_TRACE_CLASS_HAS_TWO_INCOMPATIBLE_PREDICTIVE_RETURNS",
+    "status": "BLOCK"
+  },
+  {
+    "control_id": "RECORD_ORDER_GAUGE",
+    "observed": {
+      "atlas_fingerprint": "e8ee3ef526d6c468afd2d40d79901a6a181e0c752d3448acad397b7be99dcbf2",
+      "reversed_atlas_fingerprint": "e8ee3ef526d6c468afd2d40d79901a6a181e0c752d3448acad397b7be99dcbf2",
+      "reversed_split_fingerprint": "ddcb396ef5eaae2e6212ea1061a51449dbde871e6320578d351e13de38a17172",
+      "split_fingerprint": "ddcb396ef5eaae2e6212ea1061a51449dbde871e6320578d351e13de38a17172"
+    },
+    "reason": "INGEST_ORDER_DOES_NOT_CHANGE_THE_RELATIONAL_MODEL_BUT_REMAINS_IN_PROVENANCE",
+    "status": "PASS"
+  },
+  {
+    "control_id": "TIME_REVERSAL_PRESERVES_NEITHER_ORIENTATION_NOR_ACTION_TOKEN",
+    "observed": {
+      "known_signatures": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "reversed_signatures": [
+        [
+          -2,
+          -2,
+          -1,
+          -2,
+          -1
+        ],
+        [
+          -2,
+          -1,
+          -2,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "reason": "THE_SIGNED_CURVATURE_WORD_RETAINS_MOTOR_ORIENTATION",
+    "status": "PASS"
+  },
+  {
+    "control_id": "UNLICENSED_HIGHER_ORDER_OBSERVER",
+    "observed": {
+      "chart_status": "ROUTE",
+      "perturbed_cluster": 28,
+      "perturbed_coordinate": [
+        1,
+        1,
+        1
+      ]
+    },
+    "reason": "THE_MODEL_MUST_ROUTE_INSTEAD_OF_ADDING_A_NEW_INTERACTION_ORDER_AFTER_UNBLIND",
+    "status": "ROUTE"
+  },
+  {
+    "control_id": "PARTIAL_MAP_REMAINS_PARTIAL_BEFORE_CHART_COMPLETION",
+    "observed": {
+      "full_states": 60,
+      "missing_states": 6,
+      "observed_states": 54
+    },
+    "reason": "THE_GATE_DOES_NOT_HIDE_FULL_MAP_COVERAGE_INSIDE_TRAINING",
+    "status": "PASS"
+  },
+  {
+    "control_id": "RH_TARGET_NOT_EMBEDDED_IN_LOCAL_ZERO_DEFINITION",
+    "observed": {
+      "local_zero_fields": [
+        "anchor_position",
+        "anchor_tick",
+        "energy_margin",
+        "incoming_energy_current",
+        "local_frame_id",
+        "outgoing_energy_current",
+        "reason",
+        "status",
+        "tangent_direction"
+      ]
+    },
+    "reason": "THE_ZERO_CELL_IS_DEFINED_ONLY_BY_VISIBLE_LOCAL_MOTOR_ENERGY_CURRENT_AND_FRAME_DATA",
+    "status": "PASS"
+  }
+]

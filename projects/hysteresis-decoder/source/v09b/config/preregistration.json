@@ -1,0 +1,28 @@
+{
+  "schema": "rnql-hysteretic-preregistration/v0.9B",
+  "representation_correction": "A/C/G/T is restricted to face-change trajectory codons; all continuous state is explicit",
+  "frozen_before_v0_9B_recompute": true,
+  "prediction_horizon_seconds": 3.0,
+  "future_input_is_known_environment_port": true,
+  "trajectory_dna_update_rule": "recompile the face-change route after every completed trajectory",
+  "explicit_state_update_rule": "update Fourier loop imprint, descriptors, soft ports and latent history as ordinary numeric state",
+  "required_gates": {
+    "median_nrmse_3s_max": 0.18,
+    "p90_nrmse_3s_max": 0.34,
+    "median_energy_relative_error_max": 0.22,
+    "median_port_cosine_min": 0.93,
+    "median_trajectory_dna_edit_max": 0.25,
+    "history_improvement_fraction_min": 0.25,
+    "finite_prediction_fraction_min": 1.0,
+    "uncertainty_2sigma_coverage_min": 0.80,
+    "median_trajectory_count_min": 2.0
+  },
+  "negative_controls": [
+    "no_history",
+    "frozen_state",
+    "shuffled_history",
+    "no_trajectory_dna",
+    "ridge_narx"
+  ],
+  "claim_boundary": "synthetic continuous Bouc-Wen-like benchmark; trajectory DNA is not a universal self-steering code"
+}

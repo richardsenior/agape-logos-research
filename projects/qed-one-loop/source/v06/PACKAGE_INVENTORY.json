@@ -1,0 +1,60 @@
+{
+  "artifact_type": "executable_research_package",
+  "created_on": "2026-07-28",
+  "file_count_excluding_manifest": 99,
+  "major_sections": {
+    "configuration": "config/",
+    "documentation": "docs/",
+    "evaluation_targets": "evaluation/",
+    "genomes": "genomes/",
+    "holdout_inputs_predictions": "holdout/",
+    "results": "results/",
+    "runtime_source": "src/",
+    "source_locks": "sources/",
+    "tests": "tests/"
+  },
+  "manifest_policy": "MANIFEST_SHA256.txt hashes every package file except itself",
+  "module": "RELATIONAL_QED_FULL_ONE_LOOP_TRANSVERSE_VERTEX_AND_EXTERNAL_ZETA_LAYER_HOLDOUT_v0_6",
+  "schema": "RELATIONAL_PACKAGE_INVENTORY_V1",
+  "top_level_file_counts_excluding_manifest": {
+    "BLIND_WINDOWS.ps1": 1,
+    "ENVIRONMENT_VALIDATED.json": 1,
+    "LICENSE": 1,
+    "MINIMAL_CAUSAL_PROOF.py": 1,
+    "PACKAGE_INVENTORY.json": 1,
+    "README_PL.md": 1,
+    "RECOMPUTE_ALL.py": 1,
+    "RECOMPUTE_WINDOWS.ps1": 1,
+    "RUN_PROOF.py": 1,
+    "START_LINUX.sh": 1,
+    "START_WINDOWS.ps1": 1,
+    "TEST_WINDOWS.ps1": 1,
+    "VALIDATION_LOG.txt": 1,
+    "VERIFY_MANIFEST.py": 1,
+    "VERSION": 1,
+    "config": 3,
+    "docs": 10,
+    "evaluation": 8,
+    "genomes": 1,
+    "holdout": 17,
+    "pytest.ini": 1,
+    "requirements.txt": 1,
+    "results": 26,
+    "sources": 3,
+    "src": 11,
+    "tests": 2,
+    "upstream": 1
+  },
+  "upstream": [
+    "upstream/RELATIONAL_QED_LOOP_VERTEX_TRACE_RENORMALIZATION_AND_ZETA_CONTROL_v0_5.zip"
+  ],
+  "validation": {
+    "blind_runtime_only": "PASS_RUNTIME_ONLY__EXTERNAL_TARGETS_NOT_OPENED",
+    "fresh_workspace_recompute": "PASS_RECOMPUTE_MATCH",
+    "minimal_causal_proof": "30/30 PASS",
+    "runtime_gates": "24/24 PASS",
+    "scientific_hypotheses": "0 PASS, 4 FAIL, 2 OPEN",
+    "unit_contract_tests": "227/227 PASS"
+  },
+  "version": "0.6.0"
+}

@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-08T20:17:13.491969+00:00",
+  "python": "3.12.16",
+  "status": "passed",
+  "scope": "Ukierunkowane odtworzenie z tej paczki. Status nie oznacza prawdziwości wszystkich hipotez źródłowych.",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "checks": {
+    "unit_tests": {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "outputs": {}
+    },
+    "mathematical_audit": {
+      "command": [
+        "python",
+        "independent_audit.py",
+        "--output",
+        "packaging_math.json"
+      ],
+      "exit_code": 0,
+      "outputs": {
+        "packaging_math.json": {
+          "checks": [
+            {
+              "name": "integer_harmonics_repeat_without_vertical_dimension",
+              "pass": true,
+              "relative_error": 7.8763971406355295e-16
+            },
+            {
+              "expected": 0.41421356237309515,
+              "name": "sqrt2_cell_rotation_frequency",
+              "observed": 0.41421356237309515,
+              "pass": true
+            },
+            {
+              "maximum_relative_error": 4.372568281567265e-15,
+              "name": "one_hidden_phase_generates_two_shape_faces",
+              "pass": true
+            },
+            {
+              "name": "integer_ratio_is_locked_to_base_cell",
+              "pass": true,
+              "relative_error": 2.7837631352844983e-15
+            },
+            {
+              "coefficients": [
+                -2
+              ],
+              "distance": 0.0,
+              "name": "second_harmonic_is_in_frequency_lattice",
+              "pass": true
+            },
+            {
+              "closest_coefficients": [
+                -3
+              ],
+              "distance": 0.02530850531183737,
+              "name": "sqrt2_and_sqrt3_modules_are_independent_at_low_order",
+              "pass": true
+            },
+            {
+              "coefficients": [
+                -1,
+                1
+              ],
+              "distance": 0.0,
+              "name": "difference_frequency_is_mixed_child",
+              "pass": true
+            },
+            {
+              "name": "rotation_cocycle",
+              "pass": true,
+              "residual": 7.850462293418876e-17
+            },
+            {
+              "commutator_residual": 0.0,
+              "name": "independent_torus_rotations_commute",
+              "pass": true
+            },
+            {
+              "child_rank_increment": 0,
+              "name": "lattice_child_does_not_increase_intrinsic_rank",
+              "parent_rank": 2,
+              "pass": true
+            }
+          ],
+          "claim_boundary": "MATHEMATICAL IDENTITIES ONLY — NO EMPIRICAL OR PHYSICAL CLAIM",
+          "passed": 10,
+          "schema": "rnql-relational-dimension-birth-independent-audit/v0.4.5-dev",
+          "status": "PASS",
+          "total": 10
+        }
+      }
+    },
+    "fresh_worlds": {
+      "harmonics": {
+        "base_family_route_reasons": [],
+        "base_family_status": "PASS_ZERO_RELATIVE_SELF_DECODING_STEREO_CORDON_FAMILY",
+        "cell_count": 78,
+        "discovery_cell_count": 50,
+        "family_residual_fraction": 0.0,
+        "generated_child_count": 0,
+        "holdout_cell_count": 28,
+        "independent_birth_count": 0,
+        "integrity_address_sha256": "df315498399772f344f8b8152e104c1f829909031cbceb96c2307b3edadc0b97",
+        "integrity_verified": true,
+        "intrinsic_atlas_dimension": 1,
+        "observable_count": 1,
+        "route_reasons": [],
+        "selected_phase_fraction": 0.25,
+        "source_alias": "SAME_PHASE_HARMONICS",
+        "status": "PASS_ONE_CORDON_ATLAS_NO_DIMENSION_BIRTH_REQUIRED",
+        "unresolved_residual_fraction": 0.0,
+        "vertical_cordons": [],
+        "zero_port_count": 160
+      },
+      "quasi": {
+        "base_family_route_reasons": [],
+        "base_family_status": "PASS_ZERO_RELATIVE_SELF_DECODING_STEREO_CORDON_FAMILY",
+        "cell_count": 88,
+        "discovery_cell_count": 57,
+        "family_residual_fraction": 0.000155799210882,
+        "generated_child_count": 1,
+        "holdout_cell_count": 31,
+        "independent_birth_count": 1,
+        "integrity_address_sha256": "a5f5645a68853332c96ab6c6b3c821ff941fcf3f45cbc1803c058410b8dae70e",
+        "integrity_verified": true,
+        "intrinsic_atlas_dimension": 2,
+        "observable_count": 1,
+        "route_reasons": [],
+        "selected_phase_fraction": 0.25,
+        "source_alias": "QUASIPERIODIC_PAIR_a0.1_r1.414213562",
+        "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+        "unresolved_residual_fraction": 0.002085554433995,
+        "vertical_cordons": [
+          {
+            "cocycle_residual": 0.193982889063552,
+            "completion_mode": "DIRECT_TWO_FACE_RESIDUAL_CORDON",
+            "component_fraction": 0.952277840777895,
+            "direct_balance": 0.837230798469,
+            "frequency": 0.414194444444444,
+            "holdout_explained": 0.953234659061125,
+            "integrity_address_sha256": "d17f39a8031dacce543dc6bd96c0399d252656d2fa936bfec2fa3375d6dea2ad",
+            "lattice_coefficients": [],
+            "lattice_residual": 0.0,
+            "order_excess": 0.981007250942454,
+            "rank_increment": 1,
+            "role": "INDEPENDENT_VERTICAL_CORDON",
+            "stereo_balance": 0.99985759307825,
+            "train_explained": 0.951742700007277,
+            "transition_residual": 0.268493741540631
+          },
+          {
+            "cocycle_residual": 0.177286588220689,
+            "completion_mode": "DIRECT_TWO_FACE_RESIDUAL_CORDON",
+            "component_fraction": 0.04563660478811,
+            "direct_balance": 0.978506261909845,
+            "frequency": 0.171544444444444,
+            "holdout_explained": 0.95614940255572,
+            "integrity_address_sha256": "b57038b86cec8a71d66bcd813fee052e4ff7f79029c0a57e58c145e763dbdcf4",
+            "lattice_coefficients": [
+              -2
+            ],
+            "lattice_residual": 6.6666666667e-05,
+            "order_excess": 0.921606161708578,
+            "rank_increment": 0,
+            "role": "LATTICE_GENERATED_HARMONIC_OR_MIXED_CHILD",
+            "stereo_balance": 0.999777606734445,
+            "train_explained": 0.956378519473469,
+            "transition_residual": 0.308315409108155
+          }
+        ],
+        "zero_port_count": 180
+      }
+    },
+    "scope": "Świeże 15 testów jednostkowych, audyt matematyczny i dwa świadki harmoniczny/quasiokresowy. Pozostałe światy i stress są historycznymi wynikami w source."
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema": "rnql-grounded-operator-protocol/v0.3",
+  "study_class": "RETROSPECTIVE_GROUNDED_REPLAY__NOT_BLIND_TO_V0_2_1_SUMMARY",
+  "claim_boundary": [
+    "a lemma is never promoted globally; only a typed lexical sense rule can be promoted",
+    "dependency evidence proposes a sense rule but cannot define mathematical prime semantics",
+    "PASS requires dependency, type, contrast and operational witness lanes",
+    "the formal operator registry and prime assignments remain inherited and unchanged",
+    "the English micro-book bridge is a mechanism witness, not evidence from 5000 books"
+  ],
+  "dependency_rule": {
+    "channels_required": ["structural", "lexical_roles"],
+    "splits_required": ["pdb_test", "pud_holdout"],
+    "pass": "candidate exists in both splits, has positive overlap, and strictly dominates every declared contrast in every required channel and split",
+    "route": "evidence is positive but incomplete, sparse, tied, or not contrast-dominant",
+    "block": "source integrity fails or the candidate has no positive overlap in every available required channel"
+  },
+  "promotion_rule": {
+    "pass": "D,T,C,W are all PASS",
+    "route": "no hard lane is BLOCK and at least one lane is ROUTE",
+    "block": "T or C is BLOCK, source integrity fails, or the witness contradicts the operator"
+  },
+  "sense_rules": [
+    {
+      "sense_id": "PL_DIFFERENCE_INNY_PREDICATIVE",
+      "language": "pl",
+      "lemma": "inny",
+      "upos": "ADJ",
+      "operator_id": "DIFFERENCE",
+      "frame_id": "PREDICATIVE_COMPARISON",
+      "input_type": "PAIR_OF_NODE_STATES",
+      "output_type": "COMPARISON_PREDICATE",
+      "anchors": [["różnica", "NOUN"], ["różnić", "VERB"], ["różnić", "ADJ"]],
+      "contrasts": [["podobny", "ADJ"]],
+      "contrast_contract": "context may express non-identity, but adjective does not implement C0_NODE_STATE->C1_EDGE_RELATION"
+    },
+    {
+      "sense_id": "PL_DIFFERENCE_ODROZNIAC_ACTION",
+      "language": "pl",
+      "lemma": "odróżniać",
+      "upos": "VERB",
+      "operator_id": "DIFFERENCE",
+      "frame_id": "DISTINGUISH_STATES",
+      "input_type": "C0_NODE_STATE",
+      "output_type": "C1_EDGE_RELATION",
+      "anchors": [["różnica", "NOUN"], ["różnić", "VERB"]],
+      "contrasts": [["łączyć", "VERB"]],
+      "contrast_contract": "state-field input and oriented relation output are required"
+    },
+    {
+      "sense_id": "PL_MEDIATION_POSREDNI_MODIFIER",
+      "language": "pl",
+      "lemma": "pośredni",
+      "upos": "ADJ",
+      "operator_id": "MEDIATION",
+      "frame_id": "MEDIATED_MODIFIER",
+      "input_type": "RELATION_DESCRIPTION",
+      "output_type": "PROPERTY_PREDICATE",
+      "anchors": [["między", "ADP"], ["pomiędzy", "ADP"]],
+      "contrasts": [["bezpośredni", "ADJ"]],
+      "contrast_contract": "modifier is not the typed return C1_EDGE_RELATION->C0_NODE_STATE"
+    },
+    {
+      "sense_id": "PL_MEDIATION_POSREDNICZYC_ACTION",
+      "language": "pl",
+      "lemma": "pośredniczyć",
+      "upos": "VERB",
+      "operator_id": "MEDIATION",
+      "frame_id": "MEDIATE_EDGE_FIELD",
+      "input_type": "C1_EDGE_RELATION",
+      "output_type": "C0_NODE_STATE",
+      "anchors": [["między", "ADP"], ["pomiędzy", "ADP"]],
+      "contrasts": [["bezpośredni", "ADJ"]],
+      "contrast_contract": "mediator must consume an edge relation and return a node-state contribution"
+    },
+    {
+      "sense_id": "PL_REFINE_ROZWIJAC_TOKEN",
+      "language": "pl",
+      "lemma": "rozwijać",
+      "upos": "VERB",
+      "operator_id": "REFINE",
+      "frame_id": "CONTEXTUAL_TOKEN_REFINEMENT",
+      "input_type": "COARSE_TOKEN",
+      "output_type": "REFINED_TOKEN",
+      "anchors": [["rozwijać", "VERB"], ["pogłębiać", "VERB"]],
+      "contrasts": [["upraszczać", "VERB"], ["spłaszczać", "VERB"]],
+      "contrast_contract": "city or industry development must not be parsed as token refinement"
+    },
+    {
+      "sense_id": "PL_ORDER_NASTEPSTWO_STATE",
+      "language": "pl",
+      "lemma": "następstwo",
+      "upos": "NOUN",
+      "operator_id": "ORDER",
+      "frame_id": "ORDER_RESULT_NOUN",
+      "input_type": "ORDERED_HISTORY",
+      "output_type": "ORDER_PREDICATE",
+      "anchors": [["kolejność", "NOUN"], ["porządek", "NOUN"]],
+      "contrasts": [["przypadek", "NOUN"], ["chaos", "NOUN"]],
+      "contrast_contract": "a noun naming succession is not the operation ITEM_STREAM->ORDERED_HISTORY"
+    },
+    {
+      "sense_id": "PL_ORDER_UPORZADKOWAC_ACTION",
+      "language": "pl",
+      "lemma": "uporządkować",
+      "upos": "VERB",
+      "operator_id": "ORDER",
+      "frame_id": "ORDER_ITEM_STREAM",
+      "input_type": "ITEM_STREAM",
+      "output_type": "ORDERED_HISTORY",
+      "anchors": [["kolejność", "NOUN"], ["porządek", "NOUN"]],
+      "contrasts": [["mieszać", "VERB"]],
+      "contrast_contract": "the item stream and explicit order criterion must be typed"
+    },
+    {
+      "sense_id": "PL_OBSERVE_MIERZYC_INSTRUMENT",
+      "language": "pl",
+      "lemma": "mierzyć",
+      "upos": "VERB",
+      "operator_id": "OBSERVE",
+      "frame_id": "INSTRUMENTAL_MEASUREMENT",
+      "input_type": "SYSTEM_STATE",
+      "output_type": "READBACK",
+      "anchors": [["obserwować", "VERB"], ["pomiar", "NOUN"]],
+      "contrasts": [["wiedzieć", "VERB"], ["myśleć", "VERB"]],
+      "contrast_contract": "observer and instrument context are required; extent sense is excluded"
+    },
+    {
+      "sense_id": "PL_OBSERVE_WIDZIEC_PERCEPTUAL",
+      "language": "pl",
+      "lemma": "widzieć",
+      "upos": "VERB",
+      "operator_id": "OBSERVE",
+      "frame_id": "PERCEPTUAL_READBACK",
+      "input_type": "SYSTEM_STATE",
+      "output_type": "READBACK",
+      "anchors": [["obserwować", "VERB"], ["pomiar", "NOUN"]],
+      "contrasts": [["wiedzieć", "VERB"], ["myśleć", "VERB"]],
+      "contrast_contract": "literal readback must be distinguished from understanding and evidential uses"
+    },
+    {
+      "sense_id": "PL_MEMORY_WSPOMNIENIE_STATE",
+      "language": "pl",
+      "lemma": "wspomnienie",
+      "upos": "NOUN",
+      "operator_id": "MEMORY_APPEND",
+      "frame_id": "MEMORY_CONTENT_NOUN",
+      "input_type": "MEMORY_STATE",
+      "output_type": "MEMORY_CONTENT",
+      "anchors": [["pamięć", "NOUN"], ["pamiętać", "VERB"]],
+      "contrasts": [["brak", "NOUN"], ["zapomnienie", "NOUN"]],
+      "contrast_contract": "memory content is not the append operation EXPERIENCE->MEMORY_STATE"
+    },
+    {
+      "sense_id": "PL_MEMORY_SLAD_STATE",
+      "language": "pl",
+      "lemma": "ślad",
+      "upos": "NOUN",
+      "operator_id": "MEMORY_APPEND",
+      "frame_id": "IMPRINT_RESULT_NOUN",
+      "input_type": "MEMORY_STATE",
+      "output_type": "IMPRINT",
+      "anchors": [["pamięć", "NOUN"], ["pamiętać", "VERB"]],
+      "contrasts": [["brak", "NOUN"]],
+      "contrast_contract": "an imprint result is not the append operation"
+    },
+    {
+      "sense_id": "PL_MEMORY_ZAPISYWAC_ACTION",
+      "language": "pl",
+      "lemma": "zapisywać",
+      "upos": "VERB",
+      "operator_id": "MEMORY_APPEND",
+      "frame_id": "APPEND_EXPERIENCE_TO_MEMORY",
+      "input_type": "EXPERIENCE",
+      "output_type": "MEMORY_STATE",
+      "anchors": [["pamięć", "NOUN"], ["pamiętać", "VERB"]],
+      "contrasts": [["usuwać", "VERB"], ["zapominać", "VERB"]],
+      "contrast_contract": "append-only persistence and retained prefix are required"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "archive": "part 1 - 2026.08.14-2026.08.25.zip",
+    "member": "part 1 - 2026.08.14-2026.08.25/MRK_SINGLE_PORT_DUAL_MEMORY_SELF_SPLIT_AND_ZERO_COUPLING_ASSAY_BIRTH_v0_21.zip",
+    "sha256_zip": "7a251d8d851a7141c4c2ab3932811aa2746dcf5ba2a8012875b81d623e9ba632",
+    "directory": "native/MRK_SINGLE_PORT_DUAL_MEMORY_SELF_SPLIT_AND_ZERO_COUPLING_ASSAY_BIRTH_v0_21"
+  },
+  {
+    "archive": "part 2 - 2026.08.06-2026.08.14.zip",
+    "member": "part 2 - 2026.08.06-2026.08.14/MRK_SHARED_NODE_DUAL_CYCLE_RELATIONAL_TIME_v0_22D.zip",
+    "sha256_zip": "d31cd0ef5f132c4dba3bdf8db77e1980dd5e1a266a2b9a464d35ac88de3b8b72",
+    "directory": "native/MRK_SHARED_NODE_DUAL_CYCLE_RELATIONAL_TIME_v0_22D"
+  },
+  {
+    "archive": "part 2 - 2026.08.06-2026.08.14.zip",
+    "member": "part 2 - 2026.08.06-2026.08.14/MRK_DUAL_CYCLE_LEDGER_WRITE_AND_TIME_ARROW_CAUSAL_LOCKBOX_v0_22E.zip",
+    "sha256_zip": "ef737ee1de873d9f28059a2bbc3cf43bb19fb93fc8cf40b691c75712b82c0216",
+    "directory": "native/MRK_DUAL_CYCLE_LEDGER_WRITE_AND_TIME_ARROW_CAUSAL_LOCKBOX_v0_22E"
+  },
+  {
+    "archive": "part 2 - 2026.08.06-2026.08.14.zip",
+    "member": "part 2 - 2026.08.06-2026.08.14/MRK_SECTIONAL_HANDOFF_CAUSAL_PORT_CUT_AND_ATLAS_COCYCLE_LOCKBOX_v0_22H.zip",
+    "sha256_zip": "8222832a24f577503ea9ae79d01e8e624571e9debed2ff01cad0c3ffdc7410c8",
+    "directory": "native/MRK_SECTIONAL_HANDOFF_CAUSAL_PORT_CUT_AND_ATLAS_COCYCLE_LOCKBOX_v0_22H"
+  },
+  {
+    "archive": "part 2 - 2026.08.06-2026.08.14.zip",
+    "member": "part 2 - 2026.08.06-2026.08.14/MRK_PHYSICAL_SAME_STATE_PORT_CUT_RESET_ENERGY_AND_CARRIER_NECESSITY_v0_22J.zip",
+    "sha256_zip": "7ea189b6bf2e4442a305b68fca54b7374de126a638edc6f3c5fda95ab2c6f287",
+    "directory": "native/MRK_PHYSICAL_SAME_STATE_PORT_CUT_RESET_ENERGY_AND_CARRIER_NECESSITY_v0_22J"
+  }
+]

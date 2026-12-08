@@ -1,0 +1,12 @@
+{
+  "claim_boundary": "finite-field layered zeta glue and positive invariant polarization PASS; classical RH remains NO_GLOBAL_POLARIZATION_CERTIFICATE",
+  "component_sha256": {
+    "PROTOCOL_LOCK.json": "6515f5ac39bd6c666470c0794e116029127a7f7bd0a631e7dd02d5acdea5650b",
+    "configs/default.json": "97145bd7c49961565834bd6785096b15a6d2120d514e03588786290c6fae2e75",
+    "outputs/default_run/summary.json": "2b84705ac70bdbe1f4d60a29195963f7b5b0f064aece776445c3d7a8c3cfac8b"
+  },
+  "criteria_passed": 21,
+  "criteria_total": 21,
+  "project": "MRK_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION_v0.22",
+  "verdict": "PASS_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION_WITH_CLASSICAL_RH_NO_GO"
+}

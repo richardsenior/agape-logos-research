@@ -1,0 +1,339 @@
+{
+  "claim_boundary": "Manifest proves only byte integrity of the listed local artifacts.",
+  "file_count": 66,
+  "files": [
+    {
+      "bytes": 1895,
+      "path": "CLAIM_LEDGER.md",
+      "sha256": "c363e2aa86a73285d5ea8e1b1309d9972dfa6d1e9f2e85e064064ad216409d52"
+    },
+    {
+      "bytes": 3546,
+      "path": "FINAL_VERIFICATION.json",
+      "sha256": "74b509d37a6b414cbdc746a11e87968334bcedbb49e0369b3e63ee36fab86a5d"
+    },
+    {
+      "bytes": 272,
+      "path": "FROZEN_INDEPENDENT_EXPECTATION.json",
+      "sha256": "608225a508f7990bfac650d2760c78db0f670796bbfe0402c2142312327779d3"
+    },
+    {
+      "bytes": 259,
+      "path": "FROZEN_STRESS_EXPECTATION.json",
+      "sha256": "f02fa93e74e185e7da03f0cffb2fc1d4bf968196fc7d1ff8f0851a61ff9f7ee3"
+    },
+    {
+      "bytes": 260,
+      "path": "FROZEN_WITNESS_EXPECTATION.json",
+      "sha256": "33ce376112918a4bcbc1bacba13dd9ef90f506b03fb60df7c37d96fe9c4e49e0"
+    },
+    {
+      "bytes": 2095,
+      "path": "PACKAGE_CONTENTS.json",
+      "sha256": "78fcf24db0511f96b81847f27018922c5d78efdfef7ab5b4c647abaf65b10a7e"
+    },
+    {
+      "bytes": 4145,
+      "path": "README_PL.md",
+      "sha256": "8285cdff215839186a09adb039394341dcca8b0fd7af093086138b63f37f3fd5"
+    },
+    {
+      "bytes": 15493,
+      "path": "RUN_ALL.py",
+      "sha256": "bb5c90c400c68aafd3c2dbe5b198c70d51c516d058c43ffe67a0a310a7509a6f"
+    },
+    {
+      "bytes": 3343,
+      "path": "SOURCE_GENEALOGY.json",
+      "sha256": "2f7e41663e30dd87fa98b191785e6ebdc8a58bbf04345e9463fde1f1a17710e8"
+    },
+    {
+      "bytes": 4210,
+      "path": "VALIDATION_REPORT_PL.md",
+      "sha256": "948bafd1997fab05aace9bed7895c8d04ab433c0b71b0490570d54375a2139fe"
+    },
+    {
+      "bytes": 3548,
+      "path": "docs/DIMENSION_BIRTH_I_MULTI_CORDON_ATLAS_PL.md",
+      "sha256": "99b71b8091f25bdb39bab481cc82ff8a1e43f5ab723b3ec18b3ca35105c140fc"
+    },
+    {
+      "bytes": 2431,
+      "path": "docs/GENEALOGIA_RH_MRK_ATLAS_PL.md",
+      "sha256": "e67496c06ef7a79905a9112d65bc986664ccde94d4da775ff23ca51e6fc180f4"
+    },
+    {
+      "bytes": 4334,
+      "path": "docs/MATEMATYCZNY_RDZEN_PL.md",
+      "sha256": "cd362f1be27f6073230e1a158f89ef0f762e1a10a65f0db57a51eee616157419"
+    },
+    {
+      "bytes": 3153,
+      "path": "docs/MINIMALNY_ALGORYTM_PL.md",
+      "sha256": "6ba25527eb3b8435a46163e89e149b2b58e087a454dd2e2a10c0494321d103bc"
+    },
+    {
+      "bytes": 4114,
+      "path": "docs/TESTY_I_GRANICE_PL.md",
+      "sha256": "f6a6e16c3b0d48c222bb9fa560c56ac6e96f4ecacea71af27e268cb5935ed385"
+    },
+    {
+      "bytes": 8307,
+      "path": "independent_audit.py",
+      "sha256": "4fb33a24bd16d1bfa6fb3d3ebccfb08a44b77b4e0063ba483ec50281c1822858"
+    },
+    {
+      "bytes": 46730,
+      "path": "parents/relational_stereo_cordon.py",
+      "sha256": "01489f4020dea926a40daf55e6167c35f9f3146d378f5f2097b8828e7e14d991"
+    },
+    {
+      "bytes": 41913,
+      "path": "relational_dimension_birth_atlas.py",
+      "sha256": "04749b268b1c76849188a86b2d26c101222d836a6cdd7dd50069f83c0122235d"
+    },
+    {
+      "bytes": 13069,
+      "path": "reports/EXTENDED_STRESS_AUDIT.json",
+      "sha256": "e40be41834e2cce58081c2c81cb4108db70f529162dcbe49d248ea226157c556"
+    },
+    {
+      "bytes": 1713,
+      "path": "reports/INDEPENDENT_MATHEMATICAL_AUDIT.json",
+      "sha256": "bf4e263df972b66de24ebd6cd9d7cc83ba8c96b03bec80b61479318ff2f11fd3"
+    },
+    {
+      "bytes": 52271,
+      "path": "reports/SYNTHETIC_EXPERIMENTS.json",
+      "sha256": "cd5a51aba9c6be67729bc8db8effa6bf76bddc4bc4ad5e946b79d8febf97bb50"
+    },
+    {
+      "bytes": 553,
+      "path": "reports/stress_cases/amp_002.json",
+      "sha256": "a490e3eb432b1261d01c21411051d24188c8642155467c853df0c88ab96a1787"
+    },
+    {
+      "bytes": 553,
+      "path": "reports/stress_cases/amp_004.json",
+      "sha256": "6a444b9287005e2c27a2803e63b67460675cf2d4dd1ec5855dde065a1b213a92"
+    },
+    {
+      "bytes": 554,
+      "path": "reports/stress_cases/amp_008.json",
+      "sha256": "763a8227b32d403114a0dd492ce4259ba6bcf443cd5c45fe247dc58905cc59c9"
+    },
+    {
+      "bytes": 594,
+      "path": "reports/stress_cases/amp_016.json",
+      "sha256": "ed8b7f6e8cdfe4351ca4a40e5aae8f022847a7e9f26e0bd0e20c04ac3baf727f"
+    },
+    {
+      "bytes": 639,
+      "path": "reports/stress_cases/amp_028.json",
+      "sha256": "16923a1c40880421b1765d26dc158cf6be5c77af1d3043de08d5e99ccfd4ab46"
+    },
+    {
+      "bytes": 567,
+      "path": "reports/stress_cases/fast_chirp.json",
+      "sha256": "7b6023d46b4a0e4c09bb912e2a1edddca5dff823e1f13ec9c197d5e710415b29"
+    },
+    {
+      "bytes": 610,
+      "path": "reports/stress_cases/four_phase.json",
+      "sha256": "a4471b2e0c5e7d70f178050ddf6db02f24eaf7694780b286c642d398071f4ad4"
+    },
+    {
+      "bytes": 487,
+      "path": "reports/stress_cases/integer_2.json",
+      "sha256": "59e318597de50d091fbbf34e74d0e3cd09e855996b9740d2916065197d1e8619"
+    },
+    {
+      "bytes": 487,
+      "path": "reports/stress_cases/integer_3.json",
+      "sha256": "b33f7f9ea9abf08f06e32e510e5b679f6c0aa8fc2e1c9be0faada573720b7e4b"
+    },
+    {
+      "bytes": 726,
+      "path": "reports/stress_cases/noise_seed_29.json",
+      "sha256": "053d0ae9f1a6993690b89019ba3cabae40b6fd1a60cc54f3d85058a5ab18ce59"
+    },
+    {
+      "bytes": 724,
+      "path": "reports/stress_cases/noise_seed_3.json",
+      "sha256": "bade91008aa045061b07d7b805c28169ab88995b48236b4f0edd5125cdd106bc"
+    },
+    {
+      "bytes": 493,
+      "path": "reports/stress_cases/phase_locked.json",
+      "sha256": "37cbfec4fdf4533d56df8cb28ae2a1c0094e2f76bee6097a21b5baa737446764"
+    },
+    {
+      "bytes": 594,
+      "path": "reports/stress_cases/ratio_e.json",
+      "sha256": "87d56422097e90ba9f8d9e5688af26d6129760d5d71286d8ef123e0866789227"
+    },
+    {
+      "bytes": 597,
+      "path": "reports/stress_cases/ratio_phi.json",
+      "sha256": "ce500da0bf59396d4a43a45d864a78459f6e65c4eb495b50e7e2cb458e9983a0"
+    },
+    {
+      "bytes": 564,
+      "path": "reports/stress_cases/ratio_sqrt3.json",
+      "sha256": "5ede7f41d6769ed196cde409f6a1c2d01f2de014052d8ac08ba6f9571b9da565"
+    },
+    {
+      "bytes": 728,
+      "path": "reports/stress_cases/rational_half.json",
+      "sha256": "d45d2dbf979f26b29253d0329e52a45837d3b1a1d7d9b985e0b93506460dc938"
+    },
+    {
+      "bytes": 519,
+      "path": "reports/stress_cases/short_quasi.json",
+      "sha256": "b2884101cfa05ff07e830c3dde4657bca51bfd2f6e2c39e3f1a0227642e3e6bc"
+    },
+    {
+      "bytes": 2089,
+      "path": "reports/worlds/amplitude.json",
+      "sha256": "c0c46f3953f87a17bd6a6cb93ce1da97d9f7c870d591ca9df7f1787c5ec7bccc"
+    },
+    {
+      "bytes": 809,
+      "path": "reports/worlds/chirp.json",
+      "sha256": "23f9a18e92429014095d72e3a3799483ebe9b3789b760b24886abf9753c151b7"
+    },
+    {
+      "bytes": 667,
+      "path": "reports/worlds/flat.json",
+      "sha256": "b08b59adc6af33bf46add9487c7afe1bbc26e6ce4f69d89d70a9de782704062f"
+    },
+    {
+      "bytes": 697,
+      "path": "reports/worlds/harmonics.json",
+      "sha256": "55236c4b27ff86d81cda2545a6e172db070f090d79ab09e2b9868ca0665f834c"
+    },
+    {
+      "bytes": 702,
+      "path": "reports/worlds/locked.json",
+      "sha256": "22ab4633df5c900caf951ae9cec5d39a76e89a7bd4cfd0e4b6e37b0a27c6ece8"
+    },
+    {
+      "bytes": 933,
+      "path": "reports/worlds/noise.json",
+      "sha256": "f5d949f7d14bfbc4e91b6b92474e111e37aa5eb9527668906bd31cdac9753717"
+    },
+    {
+      "bytes": 1979,
+      "path": "reports/worlds/quasi.json",
+      "sha256": "bda3baa81712ae5b4fdc8243406fb237713758b2f778d1026475695242223797"
+    },
+    {
+      "bytes": 1979,
+      "path": "reports/worlds/quasi_replay.json",
+      "sha256": "bda3baa81712ae5b4fdc8243406fb237713758b2f778d1026475695242223797"
+    },
+    {
+      "bytes": 694,
+      "path": "reports/worlds/sine.json",
+      "sha256": "e3ec1b74695008c5914f5dcebdca5b98eb43b78e8e0142afcca2b7516446c2b3"
+    },
+    {
+      "bytes": 2589,
+      "path": "reports/worlds/three_independent.json",
+      "sha256": "c1d2d1d9cf48524ae8c56609381c2f34369b2b7eab12071c919de5c219684a7c"
+    },
+    {
+      "bytes": 2590,
+      "path": "reports/worlds/three_scalar.json",
+      "sha256": "50947b36ad00c64d71f89d99de6bafbc230d2105213e1d0cdbdf3c0d1ac24226"
+    },
+    {
+      "bytes": 1969,
+      "path": "reports/worlds/two_independent.json",
+      "sha256": "f9514a90f534ec5cf6c7e25be4097084687f2b8930c2b8f78f0949a0878eb701"
+    },
+    {
+      "bytes": 701,
+      "path": "reports/worlds/two_same.json",
+      "sha256": "6eb30781801f048abce0a5462c849c205e60c323f3ea768cfaeffac6e67992ce"
+    },
+    {
+      "bytes": 4321,
+      "path": "sources/K121_ISLAND_LOCAL_CHART_ATLAS_PILOT.md",
+      "sha256": "c1ec78ec69a442db4636d8810fee9a63d80d082055ae2742569f1caeab7e7730"
+    },
+    {
+      "bytes": 27492,
+      "path": "sources/K_RUBIK_69_CST_CELL_ATLAS_PATCHING_AND_GLOBAL_ENROLLMENT.md",
+      "sha256": "24b849cad7a6e72b805a8262bc651499cc4b6b86389c14295dfe3882e4341eb4"
+    },
+    {
+      "bytes": 31689,
+      "path": "sources/K_RUBIK_70_ATLAS_SEQUENCE_COMPACTNESS_AND_WINDOW_EXHAUSTION_GUARD.md",
+      "sha256": "f5500d9467e1c8e77cad0737b9ad6d7f589389f140ee109ea7a261e0b0b9f327"
+    },
+    {
+      "bytes": 4601,
+      "path": "sources/PARENT_v0_4_4_MATEMATYCZNY_RDZEN_PL.md",
+      "sha256": "237904e549268d0059fa91de2e24496ea7ae9d847e52cd56ab64658d11cb6dd4"
+    },
+    {
+      "bytes": 2416,
+      "path": "sources/PARENT_v0_4_4_STEREOSKOPOWE_TWARZE_I_KORDON_PL.md",
+      "sha256": "ecd8d836267457e7c65464c98693ab8bd5492a310a90c6dce4eed7b34d8ce33a"
+    },
+    {
+      "bytes": 8966,
+      "path": "sources/RHD_DNA_ENCODING_SECTION-1.md",
+      "sha256": "e13b8cf8539499cdc416877558ff3215ac4a766b36120f4ef806798da84a84a5"
+    },
+    {
+      "bytes": 2651,
+      "path": "sources/RH_ATOM_06_MEMORY_AS_SCALE_REPORT.md",
+      "sha256": "867ebfb4123c9dd9aa1af5458a030077e8e8b7b324156b58a8bee77faca16d80"
+    },
+    {
+      "bytes": 12008,
+      "path": "sources/RH_ATOM_07_INTEGRAL_COMPOSITE_REPORT.md",
+      "sha256": "13c823b801fd4482e43fc3fa0cda32ae8db6dacb75d21ca546cbdb54acddb8a3"
+    },
+    {
+      "bytes": 2357,
+      "path": "sources/bbp_mrk_dna_bridge_v0_01.py",
+      "sha256": "c805f5b8662760c2270668fdedcccc6dbeb5248aa30fcf90d2f2526ae2ffe444"
+    },
+    {
+      "bytes": 12480,
+      "path": "sources/mrk_hp_field_v0_35_optimized.py",
+      "sha256": "a778e68c8b31e6eda55baf5dee8a4f2df6da39453bd4fd0db31d6ec0f3a3d33b"
+    },
+    {
+      "bytes": 9552,
+      "path": "stress_audit.py",
+      "sha256": "9e841fa25cd3f6072f5f7c0c848e3125b19fc8b75dd16b2eb34103e5146c99a2"
+    },
+    {
+      "bytes": 13955,
+      "path": "synthetic_experiments.py",
+      "sha256": "910ad670d4f6c64f76a28bbd2837af0fd573e96fcf532206ca07d7e1bbbfa7c1"
+    },
+    {
+      "bytes": 8077,
+      "path": "synthetic_worlds.py",
+      "sha256": "7f3db8186d75bcdf7b087fdfed5381b3c6cc2d453e36e15ec1e5ff77187ddcaa"
+    },
+    {
+      "bytes": 6630,
+      "path": "tests/test_dimension_birth_atlas.py",
+      "sha256": "1a98b6540c124cf8e4da296cb3793cc8ad39929f81f7d82b212f20a1a956b47b"
+    },
+    {
+      "bytes": 894,
+      "path": "tests/test_source_genealogy.py",
+      "sha256": "63aa7b8ee6046902ccc4c4b8d878666aa05a99c77a0df1dfcca5ab35668825d9"
+    }
+  ],
+  "project": "RelationalDimensionBirthAtlas",
+  "schema": "rnql-project-manifest/v0.4.5-dev",
+  "version": "0.4.5-dev"
+}

@@ -1,0 +1,9 @@
+[project]
+name = "mrk-global-cell-zeta-glue"
+version = "0.22.0"
+description = "MRK layered cell zeta glue and Weil memory polarization assay"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "sympy", "matplotlib", "mpmath"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

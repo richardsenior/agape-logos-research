@@ -1,0 +1,82 @@
+{
+  "blind_status": {
+    "disclosure": "Dataset identities and some exploratory summaries were visible before the official replay. No independent investigator-blind claim is made.",
+    "empirical": "POST_EXPLORATORY_PROTOCOL_SEALED_REPLAY_NOT_INVESTIGATOR_BLIND",
+    "formal": "COMPUTATIONALLY_BLIND_TO_HIDDEN_ISOMORPHISM_DURING_EVALUATION"
+  },
+  "blind_targets": [
+    "adapters/protein_target.json",
+    "adapters/water_target.json",
+    "EEG own chronological holdout replication"
+  ],
+  "claim_boundary": {
+    "formal_positive": "Validates compiler/evaluator only.",
+    "measured_transfer": "May certify a frozen operator only if all preregistered criteria pass without refit.",
+    "schema_bisimulation": "The quadrant XOR skeleton is compiler-induced and never counts as a physical mechanism.",
+    "water": "Project-derived output; cannot independently certify physics."
+  },
+  "compiler": {
+    "additional_properties": "forbidden",
+    "compile_phase": "calibration segment only",
+    "determinism": "canonical JSON plus SHA-256 receipt",
+    "expression_whitelist": [
+      "column",
+      "const",
+      "add",
+      "sub",
+      "mul",
+      "div",
+      "neg",
+      "abs",
+      "log",
+      "log1p",
+      "sin",
+      "cos",
+      "wrap_pi"
+    ],
+    "forbidden_target_columns": "hard error",
+    "source_schema": "spec/adapter_source.schema.json"
+  },
+  "formal_blind_challenge": {
+    "evaluator_visibility": "opaque state/action labels and transition/output tables; hidden isomorphism withheld until unblind",
+    "exact_sha256": "06499ae3b8aeb6af22930200c477a18edcb526983a5ee5ae07d42af9809697e8",
+    "near_miss_sha256": "7a7b4c25e9f5416dff2440d0dac7f5520c97d925cd440e8dfadd3a885b60b503",
+    "reference_sha256": "51b1d8893f444b336c6697eab501642ed46c266f10426f79bbc1c31641b43aff",
+    "required_negative": "single-edge near miss rejected",
+    "required_positive": "exact opaque target accepted",
+    "seed": 2402,
+    "unblind_key_sha256": "da3a5d1f796ea8967c70cecb5785297e0697a22c6688c53b76572c1d4a670a70"
+  },
+  "frozen_source_operator": {
+    "adapter": "adapters/eeg_source.json",
+    "development_use": "freeze mean-row-JSD tolerance as source development JSD plus 0.01",
+    "holdout_use": "evaluation only; no refit",
+    "operator": "Dirichlet-0.5 smoothed 4x4 transition kernel learned on EEG calibration only",
+    "state_space": [
+      "Q00",
+      "Q01",
+      "Q10",
+      "Q11"
+    ]
+  },
+  "language": "MRK-RIL 1.0 unchanged from v0.24A",
+  "locked_meta_operation": "EXTEND",
+  "operator_acceptance": {
+    "all_required": true,
+    "block_length": 64,
+    "bootstrap_replicates": 2000,
+    "kernel_distance": "target holdout mean row Jensen-Shannon divergence <= EEG development divergence + 0.01",
+    "near_oracle": "frozen EEG loss <= target-calibrated loss + 0.05 bits per transition",
+    "seed": 2402,
+    "smoothing": 0.5,
+    "specificity": "95% moving-block bootstrap lower confidence bound of gain over frozen EEG persistence-only null > 0"
+  },
+  "primitive_operations": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "seed": 2402,
+  "title": "MRK Relational Pillar Adapter Compiler and Blind Bisimulation",
+  "version": "v0.24B"
+}

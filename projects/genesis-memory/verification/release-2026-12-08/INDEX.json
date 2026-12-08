@@ -1,0 +1,50 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "genesis-memory",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/genesis-memory",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "Pełna enumeracja zadanych 512 reguł i dokładna walidacja wspólnego rejestru; nie pełna kampania run_shared_response.py."
+    }
+  ],
+  "evidence_pl": "Ponowna enumeracja: 512 znormalizowanych reguł, 16 łącznych, 8 nieprzemiennych, 6 minimów kosztu w klasie D4 rzędu 8. Ponowne obliczenia symboliczne potwierdziły mediację, cięcie, transplantację i opóźnienie; sprawdzono 625 stanów całkowitoliczbowych. Okres wspólnej mapy wynosi dokładnie 6.",
+  "known_limits_pl": "Binarność, centralny bit pamięci, normalizacja, łączność i koszt liczony liczbą zapisów są założeniami. Okresowa mapa nie dowodzi nieograniczonego gromadzenia pamięci. Nie wykazano fizycznego wyboru aksjomatów, statystyki wymiany cząstek ani samodostrajania stabilności.",
+  "not_rerun_pl": "Szersza kampania numeryczna run_shared_response.py pozostaje materiałem historycznym w source/shared/results; nie została ponowiona w tym wydaniu.",
+  "artifacts": [
+    {
+      "path": "binary_classification.json",
+      "bytes": 9181,
+      "sha256": "a16e2667c6c845495d75374b8beb8efca65603ae018871adcfab37bb436c60e0"
+    },
+    {
+      "path": "binary_classification_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "binary_classification_stdout.txt",
+      "bytes": 754,
+      "sha256": "109437f5a33cbaff09d18dfe4c819b1eddd7774130a98f7d10cdb128fa72af7c"
+    },
+    {
+      "path": "latest.json",
+      "bytes": 2113,
+      "sha256": "c13b6bfd33e72eba46a674918648f328073854afdbd0818f5443ae0998441cf2"
+    },
+    {
+      "path": "shared_exact_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "shared_exact_stdout.txt",
+      "bytes": 349,
+      "sha256": "e12ecfef77933671fa6346fda81b59e04f277d02860a5df0d4ff0fd37d628292"
+    }
+  ]
+}

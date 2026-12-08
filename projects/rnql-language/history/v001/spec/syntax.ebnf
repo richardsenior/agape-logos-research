@@ -1,0 +1,39 @@
+(* RELATIONAL_NATIVE_QUERY_LANGUAGE v0.1 — canonical concrete syntax *)
+
+query           = "(" , "ASK" , body , { clause } , ")" ;
+
+body            = meaning
+                | factor_text
+                | peptide_formula
+                | transition_difference
+                | protein_structure ;
+
+meaning         = "(" , "MEANING" , "(" , "NUMBER" , positive_int , ")" , ")" ;
+factor_text     = "(" , "FACTOR_TEXT" , string , ")" ;
+peptide_formula = "(" , "FORMULA" , "(" , "PEPTIDE" , identifier , ")" , ")" ;
+transition_difference
+                = "(" , "TRANSITION_DIFFERENCE" , identifier , identifier , ")" ;
+protein_structure
+                = "(" , "STRUCTURE" , "(" , "PROTEIN" , (identifier | string) , ")" , ")" ;
+
+clause          = using | as_clause | on_clause | under | in_clause
+                | through | given | return_clause ;
+using           = "(" , "USING" , namespace , ")" ;
+namespace       = "ALL" | "FORMAL_OPERATORS" | "CORPUS_CODEBOOK" ;
+as_clause       = "(" , "AS" , "(" , "COMPOSE" , prime_symbol , { prime_symbol } , ")" , ")" ;
+on_clause       = "(" , "ON" , identifier , ")" ;
+under           = "(" , "UNDER" , identifier , ")" ;
+in_clause       = "(" , "IN" , expression , ")" ;
+through         = "(" , "THROUGH" , expression , ")" ;
+given           = "(" , "GIVEN" , expression , ")" ;
+return_clause   = "(" , "RETURN" , identifier , { identifier } , ")" ;
+
+expression      = identifier | string | positive_int | "(" , identifier , { expression } , ")" ;
+prime_symbol    = "P" , positive_int ;
+positive_int    = digit - "0" , { digit } | digit , digit , { digit } ;
+identifier      = letter , { letter | digit | "_" | "." | "-" } ;
+string          = '"' , { character - '"' | "\\\"" } , '"' ;
+letter          = "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J"
+                | "K" | "L" | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T"
+                | "U" | "V" | "W" | "X" | "Y" | "Z" ;
+digit           = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;

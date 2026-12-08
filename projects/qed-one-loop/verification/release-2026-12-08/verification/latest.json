@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-08T20:17:07.160141+00:00",
+  "python": "3.12.16",
+  "status": "passed",
+  "scope": "Ukierunkowane odtworzenie z tej paczki. Status nie oznacza prawdziwości wszystkich hipotez źródłowych.",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "checks": {
+    "fresh_one_loop": {
+      "quadrature_points": 38016,
+      "euclidean_clifford_residual": 0.0,
+      "self_energy_decomposition_residual_incoming": 8.660038530497726e-12,
+      "self_energy_decomposition_residual_outgoing": 3.527099674535537e-11,
+      "correction_ward_residual": 1.83419422569946e-16,
+      "full_ward_residual": 2.8620910736067704e-16,
+      "transverse_residual": 3.931571859899267e-11,
+      "transverse_norm": 0.0012513603682864306,
+      "basis_rank": 8,
+      "basis_condition_number_normalized": 5.967132222833384,
+      "basis_transversality_residual": 2.7230185981536845e-16,
+      "tensor_reconstruction_absolute": 2.5842810173286074e-10,
+      "tensor_reconstruction_relative": 2.065177292507219e-07,
+      "coefficient_absolute_values": [
+        4.4980773847868726e-05,
+        8.31000759297564e-06,
+        0.00024867892250230285,
+        5.897460005839909e-06,
+        1.7528244010491783e-05,
+        4.079743014936e-06,
+        2.656889656800271e-05,
+        0.0003246179124624071
+      ]
+    },
+    "fresh_bridge": {
+      "schema": "RELATIONAL_TRANSVERSE_HODGE_BRIDGE_CERTIFICATE_V0_6",
+      "full_transverse_tensor_count": 8,
+      "full_lorentz_spinor_rank": 8,
+      "directed_anchor_transfer_rank": 7,
+      "hodge_residual_transfer_rank": 7,
+      "diagonal_anchor_response_rank": 7,
+      "combined_diagonal_and_transfer_rank": 8,
+      "offdiagonal_nullity": 1,
+      "offdiagonal_null_vector_abs": [
+        1.0,
+        1.224470839557647e-16,
+        1.952766515659965e-17,
+        9.80448862846244e-19,
+        1.1347408263567594e-19,
+        4.0556385329802614e-17,
+        8.145858799756664e-19,
+        1.3157741325008447e-18
+      ],
+      "offdiagonal_null_alignment_with_T1": 1.0,
+      "per_tensor_offdiagonal_norm": [
+        6.175978536281319e-16,
+        2.949334362792291,
+        3.648191963816243,
+        1.395753288492468,
+        3.1808616978391533,
+        3.3601569774032303,
+        2.897264008030482,
+        2.3823544502384038
+      ],
+      "per_tensor_diagonal_norm": [
+        1.7904434568508443,
+        0.318371355281712,
+        1.3753902701221168,
+        0.5783686304608812,
+        1.840684345350887,
+        1.731701708496124,
+        1.188423589998177,
+        0.14441604283899853
+      ],
+      "T1_offdiagonal_norm": 6.175978536281319e-16,
+      "T1_diagonal_norm": 1.7904434568508443,
+      "full_normalized_singular_values": [
+        1.0,
+        0.9433891855519307,
+        0.713551450885785,
+        0.49675336798164155,
+        0.4557690471950738,
+        0.38669865574719947,
+        0.3726478090171354,
+        0.10507302994130195
+      ],
+      "offdiagonal_normalized_singular_values": [
+        1.0,
+        0.9028888810094896,
+        0.6865261922362895,
+        0.5245030815402063,
+        0.4071555907457434,
+        0.3777565356402867,
+        0.10364785380436073,
+        1.1269300435562093e-16
+      ],
+      "hodge_residual_normalized_singular_values": [
+        1.0,
+        0.9143385645274119,
+        0.7359381944742742,
+        0.5100136983909465,
+        0.4260284239416215,
+        0.36642299427374947,
+        0.11126564523122451,
+        1.308341794338689e-16
+      ],
+      "representation_trials": 4,
+      "max_full_singular_value_shift_under_unitary_chart": 7.771561172376096e-16,
+      "max_offdiagonal_singular_value_shift_under_unitary_chart": 5.551115123125783e-16,
+      "max_residual_singular_value_shift_under_unitary_chart": 0.09543851708771833,
+      "transformed_offdiagonal_ranks": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "transformed_residual_ranks": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "offdiagonal_rank_invariant_under_unitary_chart": true,
+      "residual_rank_invariant_under_unitary_chart": true,
+      "interpretation": {
+        "accepted": "eight transverse tensors resolve as one anchor-diagonal bed response plus seven independent directed-transfer directions in this four-anchor chart",
+        "rejected": "the eight transverse tensors are not a one-to-one basis of the eight-dimensional Hodge residual memory"
+      }
+    },
+    "scope": "Jedna pełna kwadratura 38 016 punktów i cztery zmiany bazy. Nie powtórzono całej kampanii zbieżności/regulatorów ani holdoutu zeta. Warstwa zeta ma w archiwum wynik negatywny."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "rnql-developmental",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python reproduce.py",
+      "result": "PASS szybkiej algebry: 625 stanów i okresy [3,12].",
+      "cwd": "projects/rnql-developmental",
+      "date": "2026-12-08"
+    },
+    {
+      "command": "python reproduce.py --full --version 0.9",
+      "result": "PASS syntetyczny / BLOCK sygnału rzeczywistego; dodatkowe porównanie całego wynikowego JSON z archiwum daje równość.",
+      "cwd": "projects/rnql-developmental",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Ponownie wykonano szybki świadek algebraiczny 625 stanów i okresy 3/12. Pełny bieg 0.9 ma PASS syntetyczny, BLOCK rzeczywistego sygnału oraz cały JSON identyczny z archiwum. Zachowuje 71/71 przejść, 142/142 końców i 6/6 przypadków braku wspólnego centrum.",
+  "known_limits_pl": "Pierwotne okresy 3,4,5, osiem kierunków i schemat rozszczepienia są zadane. Gałęzie 0.8 i 0.9 wykonują różne zadania. Brak próbek MIT-BIH w 0.9; WAV jest sonifikacją modelu. Pełnego 0.8 nie powtórzono. Nie jest to dowód odkrywania dowolnej algebry ani naturalnej semantyki.",
+  "not_rerun_pl": "Gałąź 0.8 ma zachowane pełne źródła i rezultaty, lecz jej pełnej indukcji nie odtwarzano. Brak zmierzonych danych potwierdzających transfer.",
+  "artifacts": [
+    {
+      "path": "runs/full_comparison_2026-12-08.json",
+      "bytes": 197,
+      "sha256": "ffbfb32c1e018fef7d7c6f8446c385fdc25883c095428db3ac569569795d9080"
+    },
+    {
+      "path": "runs/quick_check.json",
+      "bytes": 468,
+      "sha256": "09d01b47d7bc2d6ee7620e24b0eaf10ed22c185dcc0fd4c1b44895422cc13294"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "F2": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "F3": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "G3": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ],
+  "F2_radius": 1.618033988749895,
+  "F3_radius": 1.3247179572447454,
+  "binary_3x3_candidates": 512,
+  "admissible": 78,
+  "minimum_ones": 4,
+  "winning_labelled_matrices": 6,
+  "topology_status": "The 4-state shared register and its update schedule are explicit NEW assumptions, not discovered by native v0.26A."
+}

@@ -1,0 +1,6 @@
+{
+  "observed_mean_accuracy": 0.6333333333333334,
+  "null_mean_accuracy": 0.05591666666666667,
+  "null_max_accuracy": 0.15000000000000002,
+  "permutation_p": 0.004975124378109453
+}

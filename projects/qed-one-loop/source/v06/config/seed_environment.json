@@ -1,0 +1,27 @@
+{
+  "schema": "RELATIONAL_QED_SEED_ENVIRONMENT_V0_6",
+  "omega0_status": "KNOWN_EFFECTIVE_QED_SEMANTICS_SEEDED_ONCE__NOT_DERIVED_FROM_NUMBERS",
+  "alphabet": [
+    "DIRAC_FERMION",
+    "U1_GAUGE_FIELD",
+    "BOUND",
+    "TRANSFER",
+    "READBACK",
+    "EMIT"
+  ],
+  "seeded_semantics": {
+    "euclidean_dirac_operator": true,
+    "covariant_gauge_photon_kernel": true,
+    "pauli_villars_uv_subtraction": true,
+    "massive_photon_ir_regulator": true,
+    "ward_takahashi_readback": true,
+    "ball_chiu_longitudinal_completion": true,
+    "physical_alpha_inverse": 137.035999084
+  },
+  "claim_boundary": {
+    "full_continuum_qed": false,
+    "dimensional_regularization": false,
+    "two_loop_qed": false,
+    "numbers_alone_determine_physics": false
+  }
+}

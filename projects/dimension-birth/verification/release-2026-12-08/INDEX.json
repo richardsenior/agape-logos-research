@@ -1,0 +1,75 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "dimension-birth",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/dimension-birth",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "15 testów jednostkowych, niezależny audyt matematyczny i dwa świeżo obliczone światy: harmonics oraz quasi."
+    }
+  ],
+  "evidence_pl": "Ponownie przeszło 15 testów jednostkowych oraz audyt matematyczny. Obliczone od nowa przykłady dały wymiar 1 dla wspólnych harmonicznych i wymiar 2 dla pary quasiokresowej, z zachowaną integralnością obliczeń.",
+  "known_limits_pl": "Brak świeżego niezależnego pomiaru i równego porównania z Fourierem, SSA lub metodami Koopmana. Cztery niezależne fazy w jednym kanale pozostają nierozstrzygnięte. Wyniki pozostałych światów i kampanii stress są historyczne; nie ponowiono ich wszystkich.",
+  "not_rerun_pl": "Pełny zestaw światów, stress, chirp i eksperymenty szumowe pozostają historycznymi artefaktami źródłowymi; nie stanowią nowych uruchomień tego przeglądu.",
+  "artifacts": [
+    {
+      "path": "harmonics.json",
+      "bytes": 737,
+      "sha256": "78888ed859455fe5be26e657465efd3562ee156eec37b80a67c9bf6bf59e8fc6"
+    },
+    {
+      "path": "harmonics_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harmonics_stdout.txt",
+      "bytes": 697,
+      "sha256": "55236c4b27ff86d81cda2545a6e172db070f090d79ab09e2b9868ca0665f834c"
+    },
+    {
+      "path": "latest.json",
+      "bytes": 6835,
+      "sha256": "852b1437c50b10fcf54e3857e9bd4138e080fe7b9584af73bed3d4a4001ebcf4"
+    },
+    {
+      "path": "math_audit_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "math_audit_stdout.txt",
+      "bytes": 41,
+      "sha256": "0861c3755d79d11b0b65b2f155457c9e33070f886c3f1abe9b77d40891dca6bc"
+    },
+    {
+      "path": "quasi.json",
+      "bytes": 2239,
+      "sha256": "5e60df52557e5c8d1fded930e090f077413d6fed6222ceabf27be6b832d7f533"
+    },
+    {
+      "path": "quasi_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "quasi_stdout.txt",
+      "bytes": 1979,
+      "sha256": "bda3baa81712ae5b4fdc8243406fb237713758b2f778d1026475695242223797"
+    },
+    {
+      "path": "unit_tests_stderr.txt",
+      "bytes": 2250,
+      "sha256": "c364d8956ee728dbee84dbfc854406f247e94a508e34946856a127d1e1dd8aa7"
+    },
+    {
+      "path": "unit_tests_stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

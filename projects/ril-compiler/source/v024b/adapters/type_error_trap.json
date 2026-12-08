@@ -1,0 +1,35 @@
+{
+  "adapter_id": "FINITE_UNKNOWN_TARGET_TRAP",
+  "allow_action_permutation": false,
+  "claims_boundary": "Negative compiler control.",
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "FORMAL",
+  "kind": "finite_machine",
+  "machine": {
+    "actions": [
+      "x"
+    ],
+    "initial_state": "A",
+    "outputs": {
+      "A": 0,
+      "B": 1
+    },
+    "states": [
+      "A",
+      "B"
+    ],
+    "transitions": {
+      "x": {
+        "A": "B",
+        "B": "C"
+      }
+    }
+  },
+  "pillar": "formal_control",
+  "requests_extend": false,
+  "schema_version": "MRK-RIL-ADAPTER-SOURCE-1.0"
+}

@@ -1,0 +1,29 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "relational-streams",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python reproduce.py --full",
+      "result": "PASS: kontrolny świat z czterema interwencjami; 24/24 światy i bajtowa zgodność prognoz z archiwum. W pierwszej próbie brakowało deklarowanej zależności networkx; po jej instalacji test przeszedł.",
+      "cwd": "projects/relational-streams",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Po instalacji zadeklarowanego networkx ponownie wykonano pełne 24 światy; plik prognoz jest bajtowo identyczny z archiwum. Cztery interwencje na jednym świecie potwierdzają niezmienniczość na wspólne przemianowanie oraz utratę odpowiednich własności po tasowaniu kolejności, bitów i słowników między sesjami.",
+  "known_limits_pl": "Globalnie zgodne ID stanów, segmentacja sesji i obserwowane bity są wejściem. Wszystkie światy mają jeden generator. MEMORIZATION_REJECTED dotyczy zamrożonej ograniczonej klasy reguł orbity. Liczne źródłowe PASS obejmują też integralność plików, a nie niezależne doświadczenia.",
+  "not_rerun_pl": "Pełnej kampanii 312 prób szumowych oraz wszystkich wcześniejszych gate nie odtwarzano w tym audycie.",
+  "artifacts": [
+    {
+      "path": "runs/full_check.json",
+      "bytes": 142,
+      "sha256": "d823b31ee1e5f1935a92f5e992fa16c3ab2e25e30899b920cef9f5006e9a706b"
+    },
+    {
+      "path": "runs/quick_check.json",
+      "bytes": 2755,
+      "sha256": "0f08898f3fcac33f58010669191e7b1bab6241255a294003d21f3329adcdf93c"
+    }
+  ]
+}

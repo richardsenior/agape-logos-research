@@ -1,0 +1,35 @@
+{
+  "laws": [
+    {
+      "id": "P24B-01",
+      "law": "adapter compilation preserves frozen primitive alphabet",
+      "status": "TESTED"
+    },
+    {
+      "id": "P24B-02",
+      "law": "exact rooted bisimulation is invariant under hidden relabelling",
+      "status": "EXHAUSTIVE"
+    },
+    {
+      "id": "P24B-03",
+      "law": "equal minimal-state cardinality does not imply bisimulation",
+      "status": "COUNTEREXAMPLE"
+    },
+    {
+      "id": "P24B-04",
+      "law": "schema equality is not mechanism evidence",
+      "status": "CLAIM_BOUNDARY"
+    },
+    {
+      "id": "P24B-05",
+      "law": "empirical operator transfer must beat a persistence-only null",
+      "status": "FROZEN_CRITERION"
+    },
+    {
+      "id": "P24B-06",
+      "law": "stable target mismatch rejects the tested shared operator",
+      "status": "OBSERVED_PROTEIN"
+    }
+  ],
+  "version": "v0.24B"
+}

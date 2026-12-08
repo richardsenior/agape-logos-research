@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agapelogos.pl/mrk/v0.24b/adapter_source.schema.json",
+  "title": "MRK-RIL Adapter Source 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "adapter_id", "pillar", "kind", "evidence_level",
+    "claims_boundary", "core_primitives", "requests_extend"
+  ],
+  "properties": {
+    "schema_version": {"const": "MRK-RIL-ADAPTER-SOURCE-1.0"},
+    "adapter_id": {"type": "string", "minLength": 1},
+    "pillar": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["finite_machine", "relational_stream"]},
+    "evidence_level": {"enum": ["FORMAL", "EXHAUSTIVE", "SYNTHETIC", "MEASURED", "PROJECT_DERIVED", "OPEN"]},
+    "claims_boundary": {"type": "string", "minLength": 1},
+    "core_primitives": {
+      "type": "array", "prefixItems": [{"const": "ROUTE"}, {"const": "WRITE"}, {"const": "RECHART"}],
+      "items": false, "minItems": 3, "maxItems": 3
+    },
+    "requests_extend": {"type": "boolean"},
+    "allow_action_permutation": {"type": "boolean"},
+    "machine": {
+      "type": "object", "additionalProperties": false,
+      "required": ["states", "actions", "initial_state", "outputs", "transitions"],
+      "properties": {
+        "states": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "actions": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "initial_state": {"type": "string"},
+        "outputs": {"type": "object"},
+        "transitions": {"type": "object"}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "loader"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "loader": {"enum": ["csv", "arff"]},
+        "provenance_id": {"type": "string"}
+      }
+    },
+    "coordinates": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"$ref": "#/$defs/expression"}
+    },
+    "coordinate_names": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"type": "string"}
+    },
+    "calibration": {
+      "type": "object", "additionalProperties": false,
+      "required": ["center", "scale"],
+      "properties": {
+        "center": {"const": "median"},
+        "scale": {"enum": ["mad", "none"]}
+      }
+    },
+    "split": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["mode", "calibration", "development", "holdout"],
+          "properties": {
+            "mode": {"const": "rows"},
+            "calibration": {"$ref": "#/$defs/range"},
+            "development": {"$ref": "#/$defs/range"},
+            "holdout": {"$ref": "#/$defs/range"},
+            "split_status": {"type": "string"}
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["mode", "group_column", "calibration", "development", "holdout"],
+          "properties": {
+            "mode": {"const": "groups"},
+            "group_column": {"type": "string"},
+            "calibration": {"type": "array", "minItems": 1, "items": {"type": ["string", "number"]}},
+            "development": {"type": "array", "minItems": 1, "items": {"type": ["string", "number"]}},
+            "holdout": {"type": "array", "minItems": 1, "items": {"type": ["string", "number"]}},
+            "split_status": {"type": "string"}
+          }
+        }
+      ]
+    },
+    "sequence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["group_column", "order_column"],
+      "properties": {
+        "group_column": {"type": ["string", "null"]},
+        "order_column": {"type": ["string", "null"]}
+      }
+    },
+    "forbidden_columns": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"kind": {"const": "finite_machine"}}},
+      "then": {"required": ["machine", "allow_action_permutation"]}
+    },
+    {
+      "if": {"properties": {"kind": {"const": "relational_stream"}}},
+      "then": {"required": ["source", "coordinates", "coordinate_names", "calibration", "split", "sequence", "forbidden_columns"]}
+    }
+  ],
+  "$defs": {
+    "range": {
+      "type": "array", "prefixItems": [{"type": "integer", "minimum": 0}, {"type": "integer", "minimum": 0}],
+      "items": false, "minItems": 2, "maxItems": 2
+    },
+    "expression": {
+      "type": "object",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "required": ["op", "name"],
+          "properties": {"op": {"const": "column"}, "name": {"type": "string"}}
+        },
+        {
+          "additionalProperties": false,
+          "required": ["op", "value"],
+          "properties": {"op": {"const": "const"}, "value": {"type": "number"}}
+        },
+        {
+          "additionalProperties": false,
+          "required": ["op", "arg"],
+          "properties": {
+            "op": {"enum": ["neg", "abs", "log", "log1p", "sin", "cos", "wrap_pi"]},
+            "arg": {"$ref": "#/$defs/expression"}
+          }
+        },
+        {
+          "additionalProperties": false,
+          "required": ["op", "args"],
+          "properties": {
+            "op": {"enum": ["add", "sub", "mul", "div"]},
+            "args": {
+              "type": "array", "minItems": 2, "maxItems": 2,
+              "items": {"$ref": "#/$defs/expression"}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

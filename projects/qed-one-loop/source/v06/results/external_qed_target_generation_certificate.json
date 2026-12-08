@@ -1,0 +1,69 @@
+{
+  "certificate_witness": "644d3120dbc416d991251d1079b480344fe35166807d46dcbb6aeaffe00dd339",
+  "holdout_layers": 3,
+  "layer_count": 8,
+  "quadrature_points_per_target": 2400,
+  "records": [
+    {
+      "gauge_xi": 0.0,
+      "holdout_target_witness": "361e94c0b8c649614287db9cc5dc5ad056cbd67cbc968a6d2aca883d8460e0c9",
+      "track_id": "QED_EXT_00",
+      "training_trace_witness": "7c451ab6e016ac861a64045ec5e12e6b2ede7a3883d936d8364d6b0c3bb00a1c"
+    },
+    {
+      "gauge_xi": 0.21428571428571427,
+      "holdout_target_witness": "f7602dee8ac5f8deec48192d881c79105f0081cbf1338d8a48b14a4ebc339b9f",
+      "track_id": "QED_EXT_01",
+      "training_trace_witness": "8428be34d83319418535b10e218ea354e8b7283e762c2a2d1224f38c337f1a79"
+    },
+    {
+      "gauge_xi": 0.42857142857142855,
+      "holdout_target_witness": "75f02c9f8cfcda9ea5da9ef6d1e4216bd30342c62116c685198d506f715e073c",
+      "track_id": "QED_EXT_02",
+      "training_trace_witness": "88209d4650a7a56bc1b15691a7bfb28afb2c246615c4f5c1e9b6ece27270f0cf"
+    },
+    {
+      "gauge_xi": 0.6428571428571428,
+      "holdout_target_witness": "05085d8c4d04c8fca52f486a79a242f6fc127eba3ab593a453eb8f2352d5138f",
+      "track_id": "QED_EXT_03",
+      "training_trace_witness": "adea81f0cd0909a5ed869386c5b1661c15823246f9796cce82f640f80c70047c"
+    },
+    {
+      "gauge_xi": 0.8571428571428571,
+      "holdout_target_witness": "1d0aa64ce82128707da10943aa2191cc8334009246f446a434e4d074780cf787",
+      "track_id": "QED_EXT_04",
+      "training_trace_witness": "c8522b282fafeacde65dd03d31567e9461b23ce60a64dad9b895383e81bdf565"
+    },
+    {
+      "gauge_xi": 1.0714285714285714,
+      "holdout_target_witness": "b3f6707db674d88c8a76d460133045f23a9ba61fdb6f968e1086becdc902d405",
+      "track_id": "QED_EXT_05",
+      "training_trace_witness": "5bf8d52f1d1a8ea8df921589f99163a945e0d888e67354ae22b4bdca0589e1cd"
+    },
+    {
+      "gauge_xi": 1.2857142857142856,
+      "holdout_target_witness": "20c42ca7274b34147fddbd40e8a44e1511ec6ab7a6ec1f9a3349e2059ee33b13",
+      "track_id": "QED_EXT_06",
+      "training_trace_witness": "3fa11079d76ff66c928e13fff4d4d74908c721f5e25d532c739a0eae7de87f44"
+    },
+    {
+      "gauge_xi": 1.5,
+      "holdout_target_witness": "4c189846a445cbf340253c23ebd6074f906c948aa952dd398580272cc7b013b5",
+      "track_id": "QED_EXT_07",
+      "training_trace_witness": "d01b4899a412e4dfefc6b8354f61205745f9495e34bfe773b1575e1b446485ca"
+    }
+  ],
+  "scales": [
+    0.62,
+    0.7111819669462656,
+    0.8157738550154181,
+    0.9357478303116172,
+    1.0733661008495425,
+    1.2312235723477765,
+    1.412296777311128,
+    1.62
+  ],
+  "schema": "RELATIONAL_EXTERNAL_QED_TARGET_GENERATION_V0_6",
+  "track_count": 8,
+  "training_layers": 5
+}

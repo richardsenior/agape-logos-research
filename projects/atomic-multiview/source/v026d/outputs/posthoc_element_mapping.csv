@@ -1,0 +1,94 @@
+anonymous_id,role,AtomicNumber,Symbol,Name,AtomicMass,GroupBlock
+anon_009,development,1,H,Hydrogen,1.008,Nonmetal
+anon_067,validation,2,He,Helium,4.0026,Noble gas
+anon_087,validation,3,Li,Lithium,7.0,Alkali metal
+anon_076,development,4,Be,Beryllium,9.012183,Alkaline earth metal
+anon_084,development,5,B,Boron,10.81,Metalloid
+anon_079,development,6,C,Carbon,12.011,Nonmetal
+anon_058,validation,7,N,Nitrogen,14.007,Nonmetal
+anon_021,development,8,O,Oxygen,15.999,Nonmetal
+anon_023,development,9,F,Fluorine,18.99840316,Halogen
+anon_053,development,10,Ne,Neon,20.18,Noble gas
+anon_011,development,11,Na,Sodium,22.9897693,Alkali metal
+anon_061,development,12,Mg,Magnesium,24.305,Alkaline earth metal
+anon_001,development,13,Al,Aluminum,26.981538,Post-transition metal
+anon_002,development,14,Si,Silicon,28.085,Metalloid
+anon_033,development,15,P,Phosphorus,30.973762,Nonmetal
+anon_043,development,16,S,Sulfur,32.07,Nonmetal
+anon_036,final_holdout,17,Cl,Chlorine,35.45,Halogen
+anon_049,development,18,Ar,Argon,39.9,Noble gas
+anon_064,development,19,K,Potassium,39.0983,Alkali metal
+anon_015,development,20,Ca,Calcium,40.08,Alkaline earth metal
+anon_082,final_holdout,21,Sc,Scandium,44.95591,Transition metal
+anon_052,development,22,Ti,Titanium,47.867,Transition metal
+anon_074,validation,23,V,Vanadium,50.9415,Transition metal
+anon_020,development,24,Cr,Chromium,51.996,Transition metal
+anon_010,development,25,Mn,Manganese,54.93804,Transition metal
+anon_080,development,26,Fe,Iron,55.84,Transition metal
+anon_006,development,27,Co,Cobalt,58.93319,Transition metal
+anon_027,final_holdout,28,Ni,Nickel,58.693,Transition metal
+anon_072,development,29,Cu,Copper,63.55,Transition metal
+anon_007,development,30,Zn,Zinc,65.4,Transition metal
+anon_070,final_holdout,31,Ga,Gallium,69.723,Post-transition metal
+anon_075,development,32,Ge,Germanium,72.63,Metalloid
+anon_054,validation,33,As,Arsenic,74.92159,Metalloid
+anon_040,validation,34,Se,Selenium,78.97,Nonmetal
+anon_038,development,35,Br,Bromine,79.9,Halogen
+anon_066,validation,36,Kr,Krypton,83.8,Noble gas
+anon_028,development,37,Rb,Rubidium,85.468,Alkali metal
+anon_063,final_holdout,38,Sr,Strontium,87.62,Alkaline earth metal
+anon_088,final_holdout,39,Y,Yttrium,88.90584,Transition metal
+anon_003,final_holdout,40,Zr,Zirconium,91.22,Transition metal
+anon_008,development,41,Nb,Niobium,92.90637,Transition metal
+anon_041,final_holdout,42,Mo,Molybdenum,95.95,Transition metal
+anon_013,development,43,Tc,Technetium,96.90636,Transition metal
+anon_000,validation,44,Ru,Ruthenium,101.1,Transition metal
+anon_034,development,45,Rh,Rhodium,102.9055,Transition metal
+anon_077,development,46,Pd,Palladium,106.42,Transition metal
+anon_017,development,47,Ag,Silver,107.868,Transition metal
+anon_026,development,48,Cd,Cadmium,112.41,Transition metal
+anon_029,validation,49,In,Indium,114.818,Post-transition metal
+anon_031,final_holdout,50,Sn,Tin,118.71,Post-transition metal
+anon_089,development,51,Sb,Antimony,121.76,Metalloid
+anon_016,final_holdout,52,Te,Tellurium,127.6,Metalloid
+anon_092,final_holdout,53,I,Iodine,126.9045,Halogen
+anon_062,final_holdout,54,Xe,Xenon,131.29,Noble gas
+anon_004,final_holdout,55,Cs,Cesium,132.905452,Alkali metal
+anon_068,development,56,Ba,Barium,137.33,Alkaline earth metal
+anon_057,development,57,La,Lanthanum,138.9055,Lanthanide
+anon_037,development,58,Ce,Cerium,140.116,Lanthanide
+anon_018,development,59,Pr,Praseodymium,140.90766,Lanthanide
+anon_065,development,60,Nd,Neodymium,144.24,Lanthanide
+anon_048,development,61,Pm,Promethium,144.91276,Lanthanide
+anon_030,validation,62,Sm,Samarium,150.4,Lanthanide
+anon_086,development,63,Eu,Europium,151.964,Lanthanide
+anon_083,validation,64,Gd,Gadolinium,157.25,Lanthanide
+anon_056,final_holdout,65,Tb,Terbium,158.92535,Lanthanide
+anon_060,development,66,Dy,Dysprosium,162.5,Lanthanide
+anon_059,development,67,Ho,Holmium,164.93033,Lanthanide
+anon_091,development,68,Er,Erbium,167.26,Lanthanide
+anon_046,final_holdout,69,Tm,Thulium,168.93422,Lanthanide
+anon_044,development,70,Yb,Ytterbium,173.05,Lanthanide
+anon_039,development,71,Lu,Lutetium,174.9667,Lanthanide
+anon_014,development,72,Hf,Hafnium,178.49,Transition metal
+anon_047,final_holdout,73,Ta,Tantalum,180.9479,Transition metal
+anon_051,final_holdout,74,W,Tungsten,183.84,Transition metal
+anon_069,final_holdout,75,Re,Rhenium,186.207,Transition metal
+anon_081,development,76,Os,Osmium,190.2,Transition metal
+anon_022,development,77,Ir,Iridium,192.22,Transition metal
+anon_085,development,78,Pt,Platinum,195.08,Transition metal
+anon_045,development,79,Au,Gold,196.96657,Transition metal
+anon_042,development,80,Hg,Mercury,200.59,Transition metal
+anon_050,validation,81,Tl,Thallium,204.383,Post-transition metal
+anon_055,validation,82,Pb,Lead,207.0,Post-transition metal
+anon_090,development,83,Bi,Bismuth,208.9804,Post-transition metal
+anon_005,development,84,Po,Polonium,208.98243,Metalloid
+anon_019,validation,86,Rn,Radon,222.01758,Noble gas
+anon_024,final_holdout,88,Ra,Radium,226.02541,Alkaline earth metal
+anon_025,development,89,Ac,Actinium,227.02775,Actinide
+anon_035,validation,90,Th,Thorium,232.038,Actinide
+anon_073,validation,92,U,Uranium,238.0289,Actinide
+anon_032,final_holdout,93,Np,Neptunium,237.048172,Actinide
+anon_071,development,94,Pu,Plutonium,244.0642,Actinide
+anon_012,validation,95,Am,Americium,243.06138,Actinide
+anon_078,validation,96,Cm,Curium,247.07035,Actinide

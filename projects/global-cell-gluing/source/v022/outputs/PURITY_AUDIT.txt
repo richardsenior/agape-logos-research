@@ -1,0 +1,11 @@
+PURITY AUDIT v0.22
+violations: 0
+
+Checks:
+- direct generator separated from recurrence/compiler
+- compiler separated from hidden finite-field equations
+- no hidden-curve audit channel in observer
+- no RH-proof claim
+- explicit classical polarization NO-GO
+
+generator calls: PrimeExtensionField, append, asdict, count_short_weierstrass_points, int, list, range

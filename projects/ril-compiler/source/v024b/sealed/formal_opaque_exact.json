@@ -1,0 +1,64 @@
+{
+  "adapter_id": "FORMAL_OPAQUE_D4_BLIND_TARGET_v1",
+  "allow_action_permutation": true,
+  "claims_boundary": "Opaque state/action labels; evaluator is not given the hidden isomorphism.",
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "EXHAUSTIVE",
+  "kind": "finite_machine",
+  "machine": {
+    "actions": [
+      "G0_bd136d",
+      "G1_a5cb13"
+    ],
+    "initial_state": "X00_12f7a183",
+    "outputs": {
+      "X00_12f7a183": 1,
+      "X01_7f0a4376": 0,
+      "X02_4e8d0be0": 0,
+      "X03_9bb5dc92": 0,
+      "X04_fcb5ccc4": 0,
+      "X05_954afd01": 0,
+      "X06_44b0d25d": 0,
+      "X07_01ebdec1": 0
+    },
+    "states": [
+      "X00_12f7a183",
+      "X06_44b0d25d",
+      "X02_4e8d0be0",
+      "X05_954afd01",
+      "X03_9bb5dc92",
+      "X04_fcb5ccc4",
+      "X07_01ebdec1",
+      "X01_7f0a4376"
+    ],
+    "transitions": {
+      "G0_bd136d": {
+        "X00_12f7a183": "X06_44b0d25d",
+        "X01_7f0a4376": "X07_01ebdec1",
+        "X02_4e8d0be0": "X05_954afd01",
+        "X03_9bb5dc92": "X01_7f0a4376",
+        "X04_fcb5ccc4": "X03_9bb5dc92",
+        "X05_954afd01": "X00_12f7a183",
+        "X06_44b0d25d": "X02_4e8d0be0",
+        "X07_01ebdec1": "X04_fcb5ccc4"
+      },
+      "G1_a5cb13": {
+        "X00_12f7a183": "X03_9bb5dc92",
+        "X01_7f0a4376": "X05_954afd01",
+        "X02_4e8d0be0": "X07_01ebdec1",
+        "X03_9bb5dc92": "X00_12f7a183",
+        "X04_fcb5ccc4": "X06_44b0d25d",
+        "X05_954afd01": "X01_7f0a4376",
+        "X06_44b0d25d": "X04_fcb5ccc4",
+        "X07_01ebdec1": "X02_4e8d0be0"
+      }
+    }
+  },
+  "pillar": "sealed_formal_holdout",
+  "requests_extend": false,
+  "schema_version": "MRK-RIL-ADAPTER-SOURCE-1.0"
+}

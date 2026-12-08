@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: Cytuj konkretny projekt, wersję, źródła danych i zakres wyniku. / Cite the
+  specific project, version, data and supported scope.
+type: software
+title: Agape Logos - Research Collection
+authors:
+- name: Agape Logos
+  website: https://www.agapelogos.pl
+version: 2026.12.08
+date-released: '2026-12-08'
+url: https://www.agapelogos.pl
+license: AGPL-3.0-or-later
+abstract: 'Computational research collection: memory, hysteresis, relational models,
+  local-global reconstruction and reproducible benchmarks. Separate third-party license
+  terms apply.'
+keywords:
+- memory
+- hysteresis
+- relational models
+- reproducibility
+- local-global reconstruction

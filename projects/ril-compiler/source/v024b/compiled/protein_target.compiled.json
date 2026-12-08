@@ -1,0 +1,150 @@
+{
+  "actions": [
+    "KEEP",
+    "FLIP_B",
+    "FLIP_A",
+    "FLIP_AB"
+  ],
+  "adapter_id": "PROTEIN_BACKBONE_RAMACHANDRAN_QUADRANT_TARGET_v1",
+  "calibration": {
+    "center": [
+      -1.2175653557225865,
+      -0.3005614587887667
+    ],
+    "rule": "median+mad",
+    "scale": [
+      0.33802048000648,
+      0.8059649375575226
+    ]
+  },
+  "claims_boundary": "Project-archive copies of experimental structures; backbone torsions only. No claim that protein dynamics equal EEG.",
+  "compile_split_receipt": {
+    "calibration_index_sha256": "151ac5119b444f3b95bc85ff0a038e700cdce1a5b347e1bd4ebff05af032d86f",
+    "calibration_rows": 959,
+    "compile_phase_reads_only_calibration_values": true,
+    "development_declared": true,
+    "holdout_declared": true,
+    "mode": "groups"
+  },
+  "compiled_sha256": "1bdd5ebd32628015d6b5034c1cbbc33366dfddc0b81930592b6f8d87734536b4",
+  "coordinate_columns": [
+    "phi",
+    "psi"
+  ],
+  "coordinate_names": [
+    "backbone_phi",
+    "backbone_psi"
+  ],
+  "coordinates": [
+    {
+      "name": "phi",
+      "op": "column"
+    },
+    {
+      "name": "psi",
+      "op": "column"
+    }
+  ],
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "MEASURED",
+  "forbidden_columns": [
+    "fold_label",
+    "secondary_structure",
+    "target_class"
+  ],
+  "kind": "relational_stream",
+  "pillar": "protein_biophysics",
+  "ports": [
+    "Q00",
+    "Q01",
+    "Q10",
+    "Q11"
+  ],
+  "schema_version": "MRK-RIL-ADAPTER-COMPILED-1.0",
+  "sequence": {
+    "group_column": "sequence_id",
+    "order_column": "position"
+  },
+  "skeleton": {
+    "actions": [
+      "KEEP",
+      "FLIP_B",
+      "FLIP_A",
+      "FLIP_AB"
+    ],
+    "evidence_boundary": "Schema identity only; not physical mechanism evidence.",
+    "initial_state": "Q00",
+    "origin": "compiler_induced_quadrant_xor_skeleton",
+    "outputs": {
+      "Q00": "Q00",
+      "Q01": "Q01",
+      "Q10": "Q10",
+      "Q11": "Q11"
+    },
+    "states": [
+      "Q00",
+      "Q01",
+      "Q10",
+      "Q11"
+    ],
+    "transitions": {
+      "FLIP_A": {
+        "Q00": "Q10",
+        "Q01": "Q11",
+        "Q10": "Q00",
+        "Q11": "Q01"
+      },
+      "FLIP_AB": {
+        "Q00": "Q11",
+        "Q01": "Q10",
+        "Q10": "Q01",
+        "Q11": "Q00"
+      },
+      "FLIP_B": {
+        "Q00": "Q01",
+        "Q01": "Q00",
+        "Q10": "Q11",
+        "Q11": "Q10"
+      },
+      "KEEP": {
+        "Q00": "Q00",
+        "Q01": "Q01",
+        "Q10": "Q10",
+        "Q11": "Q11"
+      }
+    }
+  },
+  "source": {
+    "loader": "csv",
+    "path": "data/protein_backbone_torsions.csv",
+    "provenance_id": "11_PROJECT_ARCHIVE_PDB_MMCIF_STRUCTURES",
+    "sha256": "926f2cf1daf4dfdfbd6706c5ab27987c70b96bb379ba12afd92dc197e025dee8"
+  },
+  "source_spec_sha256": "33ecacf2f593a6506333c977891225ec86dada8c3d85c49985327b373bc2b716",
+  "split": {
+    "calibration": [
+      "1CRN",
+      "1FCB",
+      "1GHS",
+      "1ONR"
+    ],
+    "development": [
+      "1ENH",
+      "1PYM",
+      "1UBQ"
+    ],
+    "group_column": "sequence_id",
+    "holdout": [
+      "1L2Y",
+      "1PKL",
+      "1VII",
+      "2CI2"
+    ],
+    "mode": "groups",
+    "split_status": "POST_EXPLORATORY_SEALED_GROUP_REPLAY"
+  }
+}

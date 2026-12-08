@@ -1,0 +1,10 @@
+network,role,module_rank,topological_capacity,architecture,dependency_component_count,dependency_matrix,component_rows,cycle_redundancy
+single_coupled_relation_q_port,single_active_relation,1,1,single_resolved,1,[[true]],"[{""index"": 0, ""ports"": [0], ""sources"": [0], ""scalar_rank"": 2, ""oriented_module_rank"": 1}]",0
+single_relation_duplicated_port,duplicate_port_control,1,1,single_resolved,1,"[[true], [true]]","[{""index"": 0, ""ports"": [0, 1], ""sources"": [0], ""scalar_rank"": 2, ""oriented_module_rank"": 1}]",0
+parallel_disjoint_relations,parallel_resolved,2,2,parallel_resolved,2,"[[true, false], [false, true]]","[{""index"": 0, ""ports"": [0], ""sources"": [0], ""scalar_rank"": 2, ""oriented_module_rank"": 1}, {""index"": 1, ""ports"": [1], ""sources"": [1], ""scalar_rank"": 2, ""oriented_module_rank"": 1}]",0
+connected_chain_resolved,fused_resolved,2,2,fused_resolved,1,"[[true, true], [true, true]]","[{""index"": 0, ""ports"": [0, 1], ""sources"": [0, 1], ""scalar_rank"": 4, ""oriented_module_rank"": 2}]",0
+connected_chain_single_port,horizon_reveal,2,2,fused_resolved,1,"[[true, true]]","[{""index"": 0, ""ports"": [0], ""sources"": [0, 1], ""scalar_rank"": 4, ""oriented_module_rank"": 2}]",0
+triangle_cycle_resolved,cycle_redundancy,2,2,fused_resolved,1,"[[true, true, true], [true, true, true], [true, true, true]]","[{""index"": 0, ""ports"": [0, 1, 2], ""sources"": [0, 1, 2], ""scalar_rank"": 4, ""oriented_module_rank"": 2}]",1
+symmetric_star_resolved,symmetry_resolved,2,2,fused_resolved,1,"[[true, true], [true, true]]","[{""index"": 0, ""ports"": [0, 1], ""sources"": [0, 1], ""scalar_rank"": 4, ""oriented_module_rank"": 2}]",0
+symmetric_star_aggregate,symmetry_quotient,1,2,fused_quotient,1,"[[true, true]]","[{""index"": 0, ""ports"": [0], ""sources"": [0, 1], ""scalar_rank"": 2, ""oriented_module_rank"": 1}]",0
+perturbed_star_aggregate,symmetry_broken_reveal,2,2,fused_resolved,1,"[[true, true]]","[{""index"": 0, ""ports"": [0], ""sources"": [0, 1], ""scalar_rank"": 4, ""oriented_module_rank"": 2}]",0

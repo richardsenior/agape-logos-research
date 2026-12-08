@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rnql-book-relational-corpus/v0.1",
+  "title": "RNQL relational frame event",
+  "type": "object",
+  "required": ["book_id", "sentence_id", "text", "frame", "roles"],
+  "properties": {
+    "book_id": {"type": "string", "minLength": 1},
+    "sentence_id": {"type": "string", "minLength": 1},
+    "text": {"type": "string", "minLength": 1},
+    "frame": {"type": "string", "minLength": 1},
+    "roles": {
+      "type": "object",
+      "additionalProperties": {"type": "string"}
+    },
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "parser_contract": {"type": "string"}
+  },
+  "additionalProperties": false
+}

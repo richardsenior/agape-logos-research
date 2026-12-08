@@ -1,0 +1,85 @@
+{
+  "title": "Strumienie relacyjne - od zdarzeń do struktury",
+  "summary": "Rekonstrukcja grafu, geometrii i holonomii bitu z uporządkowanych sesji.",
+  "category": "benchmark",
+  "versions": [
+    "0.29E"
+  ],
+  "strengths": [
+    "Odtworzono 24/24 zapisane światy",
+    "Nowe interwencje kolejności i nazw",
+    "Jawne odmowy przy niewystarczającej relacji"
+  ],
+  "limitations": [
+    "Globalne ID stanów i segmentacja są wejściem",
+    "Jedna syntetyczna rodzina",
+    "Ograniczony język reguł orbity"
+  ],
+  "next_step": "Niezależna rodzina bez globalnych ID; porównanie z macierzą przejść.",
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1NYwXeyPcMpPAk5qaarZI9Z0ks_d2UbFo/view",
+      "version": "0.29E"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Globalna zmiana nazw zachowuje wynik; tasowanie czasu i bitów niszczy odpowiednie struktury.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/release_quick_check.json",
+      "limits": "Jeden nowy świat i cztery interwencje; nie kampania statystyczna."
+    }
+  ],
+  "id": "relational-streams",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "quick",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    },
+    {
+      "name": "full",
+      "command": [
+        "python",
+        "reproduce.py",
+        "--full"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 1800
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Po instalacji zadeklarowanego networkx ponownie wykonano pełne 24 światy; plik prognoz jest bajtowo identyczny z archiwum. Cztery interwencje na jednym świecie potwierdzają niezmienniczość na wspólne przemianowanie oraz utratę odpowiednich własności po tasowaniu kolejności, bitów i słowników między sesjami. Zakres niewykonany ponownie: Pełnej kampanii 312 prób szumowych oraz wszystkich wcześniejszych gate nie odtwarzano w tym audycie.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "title_en": "Relational streams - recovering structure from events",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Jak odtworzyć strukturę układu, mając do dyspozycji jedynie kolejne obserwacje jego zachowania? Projekt analizuje sesje zdarzeń i próbuje odzyskać graf przejść, określoną geometrię dyskretną oraz stabilne pętle. Bada także transport pojedynczego bitu, czyli sposób, w jaki binarna cecha zmienia się podczas przechodzenia przez układ. Algorytm otrzymuje identyfikatory stanów, granice sesji i wartości bitu, lecz nie dostaje gotowego grafu ani informacji o rodzaju obserwowanej sesji.\n\nPonowne wykonanie ewaluatora odtworzyło wyniki dla wszystkich 24 zapisanych światów, z identycznym plikiem prognoz. Dodatkowe interwencje na jednym świecie kontrolnym pozwoliły sprawdzić, z czego korzysta metoda. Jednolita zmiana nazw stanów zachowała rezultat. Pomieszanie kolejności zdarzeń zniszczyło stabilną relację, natomiast pomieszanie samych bitów pozostawiło rozpoznaną geometrię, ale usunęło poprawny transport informacji. Rozdzielenie tych efektów pokazuje, że odtworzenie struktury przejść i odtworzenie pamięci drogi są odrębnymi zadaniami.\n\nWszystkie badane światy pochodzą jednak z jednej rodziny syntetycznego generatora. Ważnym założeniem jest również trwała tożsamość stanów między sesjami: system otrzymuje gotowe, zgodne identyfikatory. Dalsze badania powinny objąć niezależne generatory, ciągłe sygnały bez takich etykiet oraz porównanie z prostymi modelami przejść. Projekt stanowi platformę do sprawdzania, jakie informacje o relacji można odzyskać z historii zdarzeń i jakie dodatkowe dane są do tego potrzebne. Szczególnie istotna jest możliwość oddzielnego testowania wpływu kolejności, nazewnictwa oraz przenoszonej informacji.",
+  "description_en": "How much of a system's structure can be recovered from sequences of observations? This project analyses sessions of events to reconstruct a transition graph, a specified discrete geometry, and stable loops. It also examines the transport of a single bit: how a binary attribute changes while the system is traversed. The algorithm receives state identifiers, session boundaries, and paired bit values, but no explicit graph or labels identifying session types.\n\nRe-running the evaluator reproduces the predictions for all 24 archived synthetic worlds byte for byte. Interventions in one controlled world help identify what the method uses. A consistent renaming of states preserves the result. Shuffling event order destroys the stable relation. Shuffling only the bits preserves the recovered geometry but removes reliable bit transport. These controls distinguish the recovery of transitions from the recovery of information carried along a path.\n\nAll tested worlds nevertheless come from one designed generator family. Persistent state identity across sessions is another important input: the system is given mutually consistent identifiers. Further evaluation should use independent generators, continuous observations without ready-made labels, and strong transition-model baselines. The research value is a testable account of which relational properties depend on order, naming, and paired information. It does not yet establish equivalent reconstruction from unrestricted real-world signals.",
+  "summary_en": "How much of a system's structure can be recovered from sequences of observations? This project analyses sessions of events to reconstruct a transition graph, a specified discrete geometry, and stable loops.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Ponownie wykonano jeden syntetyczny świat i cztery interwencje. Wcześniejszy audyt odtworzył 24/24 światy; nie powtarzano pełnej kampanii szumowej.",
+    "report": "results/release_validation.json"
+  }
+}

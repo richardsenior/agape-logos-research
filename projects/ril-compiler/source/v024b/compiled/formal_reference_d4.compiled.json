@@ -1,0 +1,65 @@
+{
+  "adapter_id": "FORMAL_D4_ROOTED_ACCEPTOR_REFERENCE_v1",
+  "allow_action_permutation": true,
+  "claims_boundary": "Finite rooted D4 acceptor used only to validate the compiler and blind bisimulation evaluator.",
+  "compiled_sha256": "08da3570b2eb0c9383ad497fb64011bcab683ccaae548b10cf17c414c6f7cbef",
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "EXHAUSTIVE",
+  "kind": "finite_machine",
+  "machine": {
+    "actions": [
+      "ROTATE",
+      "REFLECT"
+    ],
+    "initial_state": "R0",
+    "outputs": {
+      "R0": 1,
+      "R0F": 0,
+      "R1": 0,
+      "R1F": 0,
+      "R2": 0,
+      "R2F": 0,
+      "R3": 0,
+      "R3F": 0
+    },
+    "states": [
+      "R0",
+      "R1",
+      "R2",
+      "R3",
+      "R0F",
+      "R1F",
+      "R2F",
+      "R3F"
+    ],
+    "transitions": {
+      "REFLECT": {
+        "R0": "R0F",
+        "R0F": "R0",
+        "R1": "R1F",
+        "R1F": "R1",
+        "R2": "R2F",
+        "R2F": "R2",
+        "R3": "R3F",
+        "R3F": "R3"
+      },
+      "ROTATE": {
+        "R0": "R1",
+        "R0F": "R3F",
+        "R1": "R2",
+        "R1F": "R0F",
+        "R2": "R3",
+        "R2F": "R1F",
+        "R3": "R0",
+        "R3F": "R2F"
+      }
+    }
+  },
+  "pillar": "formal_geometry_topology",
+  "schema_version": "MRK-RIL-ADAPTER-COMPILED-1.0",
+  "source_spec_sha256": "a8a0aed2cefaacf044b5e1a4cd31af01fa80e88f428712e064b1a57eca103444"
+}

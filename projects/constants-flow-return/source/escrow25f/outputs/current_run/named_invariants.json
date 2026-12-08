@@ -1,0 +1,166 @@
+{
+  "pass": true,
+  "checks": {
+    "all_v0_25E_local_lift_spectra_remain_unchanged": true,
+    "rank_one_quotient_center_remains_the_same_local_lift_branch": true,
+    "finite_resolution_changes_activation_not_the_local_lift_operator": true,
+    "probe_energy_rises_when_the_break_approaches_the_resolution_boundary": true
+  },
+  "exact_named_audit": {
+    "pass": true,
+    "checks": {
+      "rank_one_center_lift_matches_named_value": true,
+      "all_iterations_match_their_eigenspectra": true,
+      "parallel_relations_keep_two_rank_one_lifts": true,
+      "fused_chain_uses_one_rank_two_lift": true,
+      "quotient_center_keeps_rank_one_lift_before_reopen": true,
+      "mixed_architecture_keeps_two_local_rank_one_lifts": true
+    },
+    "rows": [
+      {
+        "network": "single_coupled_relation_q_port",
+        "center_id": "C_single_coupled_relation_q_port_0",
+        "decision": "SINGLE_RELATION_CENTER_SEAL",
+        "module_rank": 1,
+        "measured_ratio": 1.618033988749895,
+        "spectral_radius": 1.618033988749895,
+        "iteration_spectral_error": 0.0,
+        "auditor_name": "golden_ratio",
+        "named_value": 1.618033988749895,
+        "named_error": 0.0
+      },
+      {
+        "network": "single_relation_duplicated_port",
+        "center_id": "C_single_relation_duplicated_port_0",
+        "decision": "SINGLE_RELATION_CENTER_SEAL",
+        "module_rank": 1,
+        "measured_ratio": 1.618033988749895,
+        "spectral_radius": 1.618033988749895,
+        "iteration_spectral_error": 0.0,
+        "auditor_name": "golden_ratio",
+        "named_value": 1.618033988749895,
+        "named_error": 0.0
+      },
+      {
+        "network": "parallel_disjoint_relations",
+        "center_id": "C_parallel_disjoint_relations_0",
+        "decision": "PARALLEL_SEAL",
+        "module_rank": 1,
+        "measured_ratio": 1.618033988749895,
+        "spectral_radius": 1.618033988749895,
+        "iteration_spectral_error": 0.0,
+        "auditor_name": "golden_ratio",
+        "named_value": 1.618033988749895,
+        "named_error": 0.0
+      },
+      {
+        "network": "parallel_disjoint_relations",
+        "center_id": "C_parallel_disjoint_relations_1",
+        "decision": "PARALLEL_SEAL",
+        "module_rank": 1,
+        "measured_ratio": 1.618033988749895,
+        "spectral_radius": 1.618033988749895,
+        "iteration_spectral_error": 0.0,
+        "auditor_name": "golden_ratio",
+        "named_value": 1.618033988749895,
+        "named_error": 0.0
+      },
+      {
+        "network": "connected_chain_resolved",
+        "center_id": "C_connected_chain_resolved_0",
+        "decision": "FUSED_RELATION_CENTER_SEAL",
+        "module_rank": 2,
+        "measured_ratio": 1.8392867552141612,
+        "spectral_radius": 1.839286755214161,
+        "iteration_spectral_error": 2.220446049250313e-16,
+        "auditor_name": null,
+        "named_value": null,
+        "named_error": null
+      },
+      {
+        "network": "connected_chain_single_port",
+        "center_id": "C_connected_chain_single_port_0",
+        "decision": "FUSED_RELATION_CENTER_SEAL",
+        "module_rank": 2,
+        "measured_ratio": 1.8392867552141612,
+        "spectral_radius": 1.839286755214161,
+        "iteration_spectral_error": 2.220446049250313e-16,
+        "auditor_name": null,
+        "named_value": null,
+        "named_error": null
+      },
+      {
+        "network": "triangle_cycle_resolved",
+        "center_id": "C_triangle_cycle_resolved_0",
+        "decision": "FUSED_RELATION_CENTER_SEAL",
+        "module_rank": 2,
+        "measured_ratio": 1.8392867552141612,
+        "spectral_radius": 1.839286755214161,
+        "iteration_spectral_error": 2.220446049250313e-16,
+        "auditor_name": null,
+        "named_value": null,
+        "named_error": null
+      },
+      {
+        "network": "symmetric_star_resolved",
+        "center_id": "C_symmetric_star_resolved_0",
+        "decision": "FUSED_RELATION_CENTER_SEAL",
+        "module_rank": 2,
+        "measured_ratio": 1.8392867552141612,
+        "spectral_radius": 1.839286755214161,
+        "iteration_spectral_error": 2.220446049250313e-16,
+        "auditor_name": null,
+        "named_value": null,
+        "named_error": null
+      },
+      {
+        "network": "symmetric_star_aggregate",
+        "center_id": "C_symmetric_star_aggregate_0",
+        "decision": "QUOTIENT_SEAL_ESCROW",
+        "module_rank": 1,
+        "measured_ratio": 1.618033988749895,
+        "spectral_radius": 1.618033988749895,
+        "iteration_spectral_error": 0.0,
+        "auditor_name": "golden_ratio",
+        "named_value": 1.618033988749895,
+        "named_error": 0.0
+      },
+      {
+        "network": "perturbed_star_aggregate",
+        "center_id": "C_perturbed_star_aggregate_0",
+        "decision": "FUSED_RELATION_CENTER_SEAL",
+        "module_rank": 2,
+        "measured_ratio": 1.8392867552141612,
+        "spectral_radius": 1.839286755214161,
+        "iteration_spectral_error": 2.220446049250313e-16,
+        "auditor_name": null,
+        "named_value": null,
+        "named_error": null
+      },
+      {
+        "network": "mixed_parallel_resolved_and_quotient",
+        "center_id": "C_mixed_parallel_resolved_and_quotient_0",
+        "decision": "PARALLEL_SEAL_WITH_QUOTIENT",
+        "module_rank": 1,
+        "measured_ratio": 1.618033988749895,
+        "spectral_radius": 1.618033988749895,
+        "iteration_spectral_error": 0.0,
+        "auditor_name": "golden_ratio",
+        "named_value": 1.618033988749895,
+        "named_error": 0.0
+      },
+      {
+        "network": "mixed_parallel_resolved_and_quotient",
+        "center_id": "C_mixed_parallel_resolved_and_quotient_1",
+        "decision": "PARALLEL_SEAL_WITH_QUOTIENT",
+        "module_rank": 1,
+        "measured_ratio": 1.618033988749895,
+        "spectral_radius": 1.618033988749895,
+        "iteration_spectral_error": 0.0,
+        "auditor_name": "golden_ratio",
+        "named_value": 1.618033988749895,
+        "named_error": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+RELATIONAL_HYSTERETIC_LAW_DECODER_AND_CAUSAL_CERTIFICATION_BENCHMARK_v0_9B
+
+Test kodowo identycznego kandydata po rozpakowaniu do pustego katalogu:
+- manifest: 333/333 PASS
+- MINIMAL_CAUSAL_PROOF: 20/20 PASS
+- unittest: 35/35 PASS
+- compileall: PASS
+- GUI headless: PASS
+- pełna rekomputacja benchmarku: PASS_TRAJECTORY_ONLY_DNA_EXPLICIT_STATE_AND_CAUSAL_CERTIFICATION
+- results/summary.json przed/po rekomputacji: identyczny SHA-256
+
+Najważniejszy audyt reprezentacji:
+- A/C/G/T: wyłącznie zmiany twarzy
+- stan ciągły: jawny JSON/CSV
+- model: jawny JSON
+- kodowanie bajtów/floatów do DNA: brak

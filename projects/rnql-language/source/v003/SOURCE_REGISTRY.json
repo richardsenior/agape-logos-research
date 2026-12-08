@@ -1,0 +1,47 @@
+{
+  "schema": "rnql-grounded-source-registry/v0.3",
+  "sources": [
+    {
+      "source_id": "PARENT_RNQL_DEPENDENCY_V0_2_1",
+      "role": "frozen parent source and formal registry",
+      "path": "sources/parent/RNQL_DEPENDENCY_INDUCTION_v0_2_1.zip",
+      "sha256": "abf064b5d83bb10375af96cc5a1b589197c625344a859668b8c155ffc5edd734",
+      "bundled": true
+    },
+    {
+      "source_id": "FULL_UD_V0_2_1_RESULT",
+      "role": "completed PDB to PUD aggregate result",
+      "path": "sources/user_run/full_ud_2_18_results_v0_2_1.json",
+      "sha256": "3188fb9605d4df81cf0ee82ebd57ec0a1efc1979d97955af4b56f677a8df83c7",
+      "bundled": true
+    },
+    {
+      "source_id": "FULL_UD_V0_2_1_ARTIFACTS",
+      "role": "external profile dump used to derive exact candidate evidence",
+      "filename": "full_ud_2_18_results_v0_2_1_artifacts.zip",
+      "sha256": "604f7eecb499072f6efe9ba3c1c683378f6cebe9b58659415290063843e2934b",
+      "bundled": false,
+      "reason": "license-bound derived corpus artifact; required only to reproduce evidence derivation"
+    },
+    {
+      "source_id": "ANCHOR_ORIENTATION_DIAGNOSTICS",
+      "role": "parent diagnostic summary",
+      "path": "sources/user_run/anchor_orientation_diagnostics.json",
+      "sha256": "07043c667fdab1b12c7420482f86ed9df71444ff4227bbe07c93ee16f2fab27e",
+      "bundled": true
+    },
+    {
+      "source_id": "DEPENDENCY_EVIDENCE_V0_3",
+      "role": "exact aggregate evidence derived from the external profile dump",
+      "path": "data/DEPENDENCY_EVIDENCE.json",
+      "sha256": "1fdad996286aa463c02e160340fd22568fcab315a15566a7065d255aac288e06",
+      "bundled": true
+    }
+  ],
+  "claim_boundary": [
+    "full UD CoNLL-U corpora are not bundled",
+    "the full lexeme profile dump is not bundled",
+    "the v0.3 evidence file contains aggregate exact scores only",
+    "the English micro-book corpus is authored mechanism data, not external scientific evidence"
+  ]
+}

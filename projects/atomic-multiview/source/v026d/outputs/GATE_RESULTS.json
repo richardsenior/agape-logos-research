@@ -1,0 +1,130 @@
+{
+  "gate_name": "MRK_PHYSICAL_ATOMIC_MULTIPERSPECTIVE_DECODER_HOLONOMY_AND_BLIND_ELEMENT_IDENTITY_v0.26D",
+  "protocol_sha256": "71c75c60dcd85f34f792b8d7ea7a7026d380a367a1be3499be3a313019961afe",
+  "model_freeze_sha256": "eaccd14527dbb5b91a6f40652a300f9d1db7fa87d4c688b4bddef76ec96c9ada",
+  "source_sha256": "efcadb3dd180bd06fc0fa069a81082e86553ba2b8b5d679b7827bb8c03afd3ce",
+  "selected_row_count": 93,
+  "development_count": 55,
+  "validation_count": 18,
+  "holdout_count": 20,
+  "selected_alpha": 1e-05,
+  "selected_gamma": 0.001,
+  "validation_mean_accuracy": 0.4259259259259259,
+  "label_firewall": true,
+  "integrity": true,
+  "mean_forward_accuracy": 0.5166666666666667,
+  "mean_reciprocal_accuracy": 0.6333333333333334,
+  "reciprocal_minus_forward": 0.1166666666666667,
+  "exact_three_view_fraction": 0.15,
+  "cost_separation_p": 0.001996007984031936,
+  "correct_cost_median": -1.4347081444579879,
+  "wrong_cost_median": 0.13425274052870412,
+  "anchor_shuffle_p": 0.004975124378109453,
+  "anchor_shuffle_null_mean_accuracy": 0.05591666666666667,
+  "shell_boundary_p": 0.0007499625018749063,
+  "shell_boundary_mean_jump": 7.817859033180578,
+  "shell_boundary_null_mean": 3.5121935802114868,
+  "shell_boundary_no_config_p": 0.07184640767961602,
+  "shell_boundary_no_config_mean_jump": 3.5293534030640923,
+  "raw_feature_shell_boundary_p": 4.999750012499375e-05,
+  "gauge_max_error": 2.9574138693533314e-09,
+  "relabel_invariance": true,
+  "relabel_max_error": 0.0,
+  "order_memory": {
+    "median_abs_difference": 0.45761681668279475,
+    "q90_abs_difference": 3.99841243248351,
+    "fraction_nonzero_1e_8": 1.0
+  },
+  "pairwise_identity": [
+    {
+      "source_view": "configuration_boundary",
+      "target_view": "energetic_response",
+      "forward_accuracy": 0.65,
+      "reciprocal_accuracy": 0.65,
+      "forward_correct": 13,
+      "reciprocal_correct": 13,
+      "holdout_size": 20
+    },
+    {
+      "source_view": "configuration_boundary",
+      "target_view": "geometric_phase",
+      "forward_accuracy": 0.45,
+      "reciprocal_accuracy": 0.7,
+      "forward_correct": 9,
+      "reciprocal_correct": 14,
+      "holdout_size": 20
+    },
+    {
+      "source_view": "configuration_boundary",
+      "target_view": "thermal_oxidation",
+      "forward_accuracy": 0.45,
+      "reciprocal_accuracy": 0.55,
+      "forward_correct": 9,
+      "reciprocal_correct": 11,
+      "holdout_size": 20
+    }
+  ],
+  "cost_separation": {
+    "correct_cost_median": -1.4347081444579879,
+    "wrong_cost_median": 0.13425274052870412,
+    "mean_correct_margin": 1.340351591766378,
+    "permutation_p": 0.001996007984031936,
+    "null_mean": -0.17054049607077132
+  },
+  "anchor_shuffle": {
+    "observed_mean_accuracy": 0.6333333333333334,
+    "null_mean_accuracy": 0.05591666666666667,
+    "null_max_accuracy": 0.15000000000000002,
+    "permutation_p": 0.004975124378109453
+  },
+  "shell_boundary": {
+    "eligible_closure_count": 6,
+    "mean_closure_jump": 7.817859033180578,
+    "mean_null_jump": 3.5121935802114868,
+    "permutation_p": 0.0007499625018749063,
+    "median_all_jump": 2.448298483695578,
+    "q90_all_jump": 6.474759481098942
+  },
+  "shell_boundary_no_configuration": {
+    "eligible_closure_count": 6,
+    "mean_closure_jump": 3.5293534030640923,
+    "mean_null_jump": 2.2774313362956664,
+    "permutation_p": 0.07184640767961602,
+    "median_all_jump": 1.8065186236999642,
+    "q90_all_jump": 4.331034475611897
+  },
+  "raw_feature_shell_baseline": {
+    "eligible_closure_count": 6,
+    "mean_closure_jump": 13.793963068166464,
+    "mean_null_jump": 5.65525103245817,
+    "permutation_p": 4.999750012499375e-05,
+    "median_all_jump": 5.006587178161199,
+    "q90_all_jump": 12.054693565553539
+  },
+  "orthogonal_gauge": {
+    "max_signature_abs_error": 2.9574138693533314e-09,
+    "mean_signature_abs_error": 1.3241819199874492e-10,
+    "retrained_max_signature_abs_error": 1.5067376679667177e-08,
+    "retrained_mean_signature_abs_error": 4.676092599261081e-10
+  },
+  "relabel_audit": {
+    "max_signature_abs_error": 0.0,
+    "exact_within_1e_10": true
+  },
+  "criteria": {
+    "PASS_SOURCE_AND_LABEL_FIREWALL": true,
+    "PASS_PROTOCOL_AND_SOURCE_INTEGRITY": true,
+    "PASS_BLIND_RECIPROCAL_CROSS_VIEW_IDENTITY": true,
+    "PASS_EXACT_THREE_VIEW_IDENTITY": true,
+    "PASS_RECIPROCAL_OVER_ONE_WAY_DECODER": true,
+    "PASS_CORRECT_MATCH_CLOSED_PATH_SEPARATION": true,
+    "PASS_ANCHOR_CORRESPONDENCE_SHUFFLE_CONTROL": true,
+    "PASS_PHYSICAL_CLOSED_PATH_SHELL_BOUNDARY_SIGNAL": true,
+    "PASS_SHELL_SIGNAL_WITHOUT_CONFIGURATION_VIEW": false,
+    "PASS_ORTHOGONAL_GAUGE_COVARIANCE": true,
+    "PASS_RELABEL_INVARIANCE": true
+  },
+  "structural_checks_passed": 10,
+  "structural_checks_total": 11,
+  "verdict": "PARTIAL_PASS_BLIND_ATOMIC_IDENTITY_AND_SHELL_SIGNAL_WITH_CONFIGURATION_DEPENDENCE"
+}

@@ -1,0 +1,78 @@
+{
+  "claim_boundary": [
+    "typed primitive registry is frozen input",
+    "prime assignment is deterministic after canonical structural ordering",
+    "natural-language aliases are not part of the assignment key"
+  ],
+  "operators": [
+    {
+      "canonical_en": "difference / gradient",
+      "canonical_pl": "różnica / gradient",
+      "construction_depth": 0,
+      "dependencies": [],
+      "operator_id": "DIFFERENCE",
+      "prime": 2,
+      "signature": "C0_NODE_STATE->C1_EDGE_RELATION",
+      "structural_role": "DIRECTIONAL_DIFFERENCE"
+    },
+    {
+      "canonical_en": "mediation / relational return",
+      "canonical_pl": "pomiędzy / zwrot relacji",
+      "construction_depth": 0,
+      "dependencies": [],
+      "operator_id": "MEDIATION",
+      "prime": 3,
+      "signature": "C1_EDGE_RELATION->C0_NODE_STATE",
+      "structural_role": "BETWEEN_RETURN"
+    },
+    {
+      "canonical_en": "refinement / depth descent",
+      "canonical_pl": "rafinacja / zejście w głąb",
+      "construction_depth": 1,
+      "dependencies": [],
+      "operator_id": "REFINE",
+      "prime": 5,
+      "signature": "COARSE_TOKEN->REFINED_TOKEN",
+      "structural_role": "CONTEXTUAL_DEPTH"
+    },
+    {
+      "canonical_en": "order / sequence",
+      "canonical_pl": "porządek / następstwo",
+      "construction_depth": 1,
+      "dependencies": [],
+      "operator_id": "ORDER",
+      "prime": 7,
+      "signature": "ITEM_STREAM->ORDERED_HISTORY",
+      "structural_role": "NONCOMMUTATIVE_SEQUENCE"
+    },
+    {
+      "canonical_en": "observation / readback",
+      "canonical_pl": "obserwacja / odczyt",
+      "construction_depth": 1,
+      "dependencies": [],
+      "operator_id": "OBSERVE",
+      "prime": 11,
+      "signature": "SYSTEM_STATE->READBACK",
+      "structural_role": "CONTEXTUAL_READBACK"
+    },
+    {
+      "canonical_en": "memory / imprint",
+      "canonical_pl": "pamięć / imprint",
+      "construction_depth": 1,
+      "dependencies": [
+        "DIFFERENCE",
+        "MEDIATION"
+      ],
+      "operator_id": "MEMORY_APPEND",
+      "prime": 13,
+      "signature": "EXPERIENCE->MEMORY_STATE",
+      "structural_role": "PERSISTENT_IMPRINT"
+    }
+  ],
+  "schema": "rnql-formal-operator-registry/v0.1",
+  "unit": {
+    "number": 1,
+    "operator_id": "UNIT_ENVIRONMENT_ROOT",
+    "prime": false
+  }
+}

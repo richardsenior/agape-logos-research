@@ -1,0 +1,23 @@
+{
+  "scope": "Fast import/algebra smoke check. Does not rerun full state/action inference.",
+  "group_witness": {
+    "group_size": 625,
+    "orders": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "C_nontrivial": true,
+    "D_nontrivial": true,
+    "comm_B_C_identity": true,
+    "comm_A_D_identity": true,
+    "comm_B_D_identity": true,
+    "normal_form_count": 625
+  },
+  "contextual_delta_periods": [
+    3,
+    12
+  ],
+  "all_checks": true
+}

@@ -1,0 +1,19 @@
+{
+  "status": "POSTHOC_EXPLORATORY_DOES_NOT_CHANGE_SEALED_VERDICT",
+  "reference_models": 40,
+  "bootstrap_comparisons": 10,
+  "tanks_ks": {
+    "u": {
+      "statistic": 0.11694653003246754,
+      "pvalue": 0.0027771319218716528
+    },
+    "y": {
+      "statistic": 0.1357929180194805,
+      "pvalue": 0.0002835308815633293
+    },
+    "dy": {
+      "statistic": 0.07471337256493507,
+      "pvalue": 0.133969423744913
+    }
+  }
+}

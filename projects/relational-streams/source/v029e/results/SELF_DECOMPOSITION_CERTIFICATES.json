@@ -1,0 +1,147 @@
+{
+  "certificates": [
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "RETURN_ZERO",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W000"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W001"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W003"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "RETURN_GAUGE",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W004"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "MEMORIZATION_REJECTED",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W006"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W007"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W008"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W014"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "NO_STABLE_COCYCLE",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W015"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "RETURN_GAUGE",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W021"
+    },
+    {
+      "H_equals_KR_equals_RK": true,
+      "K_equals_H3": true,
+      "R_equals_H4": true,
+      "fiber_verdict": "NO_FIBER_DATA",
+      "loop_order": 6,
+      "orbit_count": 12,
+      "orbit_length_histogram": {
+        "2": 2,
+        "6": 10
+      },
+      "world_id": "W022"
+    }
+  ]
+}

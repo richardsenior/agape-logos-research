@@ -1,0 +1,33 @@
+[
+  {
+    "environment_witness": "3a40617f5f5cf789b9fd093c89c10086433be6f156b4ab81ed5fd966b2b9b442",
+    "layer_id": "QED_FULL_ONE_LOOP_TRANSVERSE_VERTEX",
+    "metrics": {
+      "bridge_transfer_rank": 7,
+      "transverse_rank": 8,
+      "ward_residual": 2.8620910736067704e-16
+    },
+    "output_witness": "3e7919b8aef0e39b272987a53c69ee08bd1befa0a406feb6a327d9e75e6c9581",
+    "plan_id": "3f0987b956c632d5356f5e54bdaed76fadda80a94c7fb44d28815e0055f30848",
+    "plan_type": "FULL_ONE_LOOP_TRANSVERSE_VERTEX_PLAN",
+    "receipt_witness": "370cfe06200518e51738c57cc755c1cabe518d76d8d978457fb2bac5c723e5af",
+    "schema": "RELATIONAL_QED_V0_6_EXECUTION_RECEIPT",
+    "status": "PASS_REGULATED_FULL_ONE_LOOP_VERTEX"
+  },
+  {
+    "environment_witness": "3a40617f5f5cf789b9fd093c89c10086433be6f156b4ab81ed5fd966b2b9b442",
+    "layer_id": "QED_EXTERNAL_ZETA_LAYER_HOLDOUT",
+    "metrics": {
+      "canonical_order_percentile": 0.8752436647173489,
+      "holdout_vectors": 24,
+      "native_median_error": 0.046553777349290754,
+      "zeta_median_error": 2.2217532473270287
+    },
+    "output_witness": "09eb4f4bb3c12b9e70ce63edf45d350402fa3adf08a60e1485aabe1a3a0af502",
+    "plan_id": "453a58328fc28a0a0c0a9dedbd37cf2aa3d27f268e70c6ce51b50b2a8d2bfaa8",
+    "plan_type": "EXTERNAL_ZETA_LAYER_HOLDOUT_PLAN",
+    "receipt_witness": "61db521db5325fc39b989d2843b5ac73471e124cd7994e554bbe9da045497aac",
+    "schema": "RELATIONAL_QED_V0_6_EXECUTION_RECEIPT",
+    "status": "PASS_BLIND_RUNTIME__ZETA_LAYER_PRIVILEGE_REJECTED"
+  }
+]

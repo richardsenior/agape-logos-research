@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-16T00:14:07.624463+00:00",
+  "python": "3.12.14",
+  "status": "passed",
+  "scope": "Ukierunkowane odtworzenie z tej paczki. Status nie oznacza prawdziwości wszystkich hipotez źródłowych.",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "checks": {
+    "frozen_models": [
+      {
+        "dataset": "bouc_wen_control",
+        "split": "test",
+        "model": "mechanism_ablation",
+        "rmse_native": 1.5573294215644717,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "bouc_wen_control",
+        "split": "test",
+        "model": "mrk_final",
+        "rmse_native": 0.5793199790151382,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "bouc_wen_control",
+        "split": "test",
+        "model": "port_only",
+        "rmse_native": 2.407834312840255,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "cascaded_tanks",
+        "split": "test",
+        "model": "mechanism_ablation",
+        "rmse_native": 0.6207276099562935,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "cascaded_tanks",
+        "split": "test",
+        "model": "mrk_final",
+        "rmse_native": 0.7588481150541381,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "cascaded_tanks",
+        "split": "test",
+        "model": "port_only",
+        "rmse_native": 0.6612350825314377,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_arrow_full",
+        "model": "mechanism_ablation",
+        "rmse_native": 0.014230790717933737,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_arrow_full",
+        "model": "mrk_final",
+        "rmse_native": 0.0006541614165656293,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_arrow_full",
+        "model": "port_only",
+        "rmse_native": 0.014230790717933737,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_arrow_no_extrapolation",
+        "model": "mechanism_ablation",
+        "rmse_native": 0.0065866806427721065,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_arrow_no_extrapolation",
+        "model": "mrk_final",
+        "rmse_native": 0.00038654946151098375,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_arrow_no_extrapolation",
+        "model": "port_only",
+        "rmse_native": 0.0065866806427721065,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_multisine",
+        "model": "mechanism_ablation",
+        "rmse_native": 0.006964422861455092,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_multisine",
+        "model": "mrk_final",
+        "rmse_native": 0.0003790555047395343,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      },
+      {
+        "dataset": "silverbox",
+        "split": "silverbox_test_multisine",
+        "model": "port_only",
+        "rmse_native": 0.006964422861455092,
+        "max_abs_vs_archived_prediction": 0.0,
+        "max_abs_after_inaccessible_tail_change": 0.0,
+        "clip_rate": 0.0
+      }
+    ],
+    "floor_formal": {
+      "command": [
+        "python",
+        "RUN_FORMAL_CERTIFICATES.py"
+      ],
+      "exit_code": 0,
+      "outputs": {
+        "results/formal_certificates.json": {
+          "all_pass": true,
+          "causal_schema": {
+            "base_columns": 36,
+            "future_output_columns_in_base": 0,
+            "known_future_input_columns": 12,
+            "past_input_columns": 12,
+            "past_output_columns": 12,
+            "target_horizon": 12,
+            "verdict": "PASS"
+          },
+          "core_integrity": {
+            "expected_sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+            "observed_sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+            "verdict": "PASS"
+          },
+          "cyclic_lift": {
+            "maximum_row_mean": 1.2027416100105862e-16,
+            "shift_equivariance_max_error": 2.7755575615628914e-16,
+            "verdict": "PASS"
+          },
+          "dimension_necessity_sanity": {
+            "base_nrmse": 0.4879792821841456,
+            "base_rank": 6,
+            "rank_increment": 2,
+            "redundant_rank": 6,
+            "two_axis_nrmse": 5.353244281149918e-12,
+            "two_axis_rank": 8,
+            "verdict": "PASS"
+          },
+          "measured_quotient": {
+            "normalized_old_span_cross_norm": 3.6169933012283246e-10,
+            "ridge": 1e-07,
+            "verdict": "PASS"
+          },
+          "relational_lift_integrity": {
+            "expected_sha256": "8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da",
+            "observed_sha256": "8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da",
+            "verdict": "PASS"
+          },
+          "version": "MRK v0.8A — measured autonomous floor crystallization"
+        }
+      }
+    },
+    "scope": "15 symulacji z zamrożonych modeli oraz formalne kontrole0.8A z pomiarami. Bez ponownego wyboru/fitu modeli0.4 i bez pełnego discovery0.8A."
+  }
+}

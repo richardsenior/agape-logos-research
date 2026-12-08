@@ -1,0 +1,85 @@
+{
+  "figure_files": 20,
+  "files": [
+    {
+      "bytes": 52313,
+      "path": "figures/01_adapter_compiler_pipeline.png"
+    },
+    {
+      "bytes": 37088,
+      "path": "figures/01_adapter_compiler_pipeline.svg"
+    },
+    {
+      "bytes": 64858,
+      "path": "figures/02_formal_blind_protocol.png"
+    },
+    {
+      "bytes": 33050,
+      "path": "figures/02_formal_blind_protocol.svg"
+    },
+    {
+      "bytes": 45754,
+      "path": "figures/03_formal_blind_outcomes.png"
+    },
+    {
+      "bytes": 26451,
+      "path": "figures/03_formal_blind_outcomes.svg"
+    },
+    {
+      "bytes": 60667,
+      "path": "figures/04_operator_js_distance.png"
+    },
+    {
+      "bytes": 38313,
+      "path": "figures/04_operator_js_distance.svg"
+    },
+    {
+      "bytes": 63741,
+      "path": "figures/05_gain_over_persistence_null.png"
+    },
+    {
+      "bytes": 39328,
+      "path": "figures/05_gain_over_persistence_null.svg"
+    },
+    {
+      "bytes": 52302,
+      "path": "figures/06_predictive_logloss_comparison.png"
+    },
+    {
+      "bytes": 35367,
+      "path": "figures/06_predictive_logloss_comparison.svg"
+    },
+    {
+      "bytes": 79934,
+      "path": "figures/07_internal_stability_vs_cross_mismatch.png"
+    },
+    {
+      "bytes": 39437,
+      "path": "figures/07_internal_stability_vs_cross_mismatch.svg"
+    },
+    {
+      "bytes": 45918,
+      "path": "figures/08_runtime_conformance_counts.png"
+    },
+    {
+      "bytes": 39635,
+      "path": "figures/08_runtime_conformance_counts.svg"
+    },
+    {
+      "bytes": 38611,
+      "path": "figures/09_conformance_ladder.png"
+    },
+    {
+      "bytes": 30958,
+      "path": "figures/09_conformance_ladder.svg"
+    },
+    {
+      "bytes": 59882,
+      "path": "figures/10_final_decision.png"
+    },
+    {
+      "bytes": 37153,
+      "path": "figures/10_final_decision.svg"
+    }
+  ]
+}

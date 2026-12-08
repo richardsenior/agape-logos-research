@@ -1,0 +1,59 @@
+WERYFIKACJA PAKIETU v0.31B
+
+[PASS] plik istnieje: README_PL.md
+[PASS] plik istnieje: REPORT_PL.md
+[PASS] plik istnieje: RESULTS_AT_A_GLANCE_PL.md
+[PASS] plik istnieje: REFERENCES.md
+[PASS] plik istnieje: VERSION.txt
+[PASS] plik istnieje: requirements.txt
+[PASS] plik istnieje: GATE_MANIFEST.json
+[PASS] plik istnieje: MANIFEST_SHA256.csv
+[PASS] plik istnieje: run_gate.py
+[PASS] plik istnieje: tests/test_gate.py
+[PASS] plik istnieje: results/FINAL_STATUS.json
+[PASS] plik istnieje: results/BRUN_LAYER_SUMMARY.json
+[PASS] plik istnieje: results/BRUN_LOG_BED_DERIVATIVE_ENERGY.csv
+[PASS] plik istnieje: results/FIXED_GAP_RECIPROCAL_LAYERS.csv
+[PASS] plik istnieje: results/INTERGATE_HANDLE_SUMMARY.json
+[PASS] plik istnieje: results/NAIVE_INTERGATE_PASSIVITY.json
+[PASS] plik istnieje: results/TRACE_CLASS_SANDWICH.json
+[PASS] plik istnieje: results/XI_TWIN_PORT_IDENTITY.json
+[PASS] plik istnieje: results/XI_INNER_GRID_SUMMARY.csv
+[PASS] plik istnieje: results/HERMITE_BIEHLER_CONTROLS.json
+[PASS] plik istnieje: figures/01_BRUN_BED_VS_DERIVATIVE.svg
+[PASS] plik istnieje: figures/02_DERIVATIVE_ENERGY_BY_SIGMA.svg
+[PASS] plik istnieje: figures/03_XI_INNER_REFLECTION_GRID.svg
+[PASS] plik istnieje: figures/04_INTERGATE_ECHO_AND_GAIN.svg
+[PASS] plik istnieje: figures/05_FIXED_GAP_COMPACT_LAYERS.svg
+[PASS] plik istnieje: figures/06_NAIVE_PASSIVITY_NO_GO.svg
+[PASS] składnia Python: run_gate.py
+[PASS] składnia Python: tests/test_gate.py
+[PASS] składnia Python: verify_package.py
+[PASS] JSON poprawny: GATE_MANIFEST.json
+[PASS] JSON poprawny: results/FINAL_STATUS.json
+[PASS] JSON poprawny: results/BRUN_LAYER_SUMMARY.json
+[PASS] JSON poprawny: results/INTERGATE_HANDLE_SUMMARY.json
+[PASS] JSON poprawny: results/NAIVE_INTERGATE_PASSIVITY.json
+[PASS] JSON poprawny: results/TRACE_CLASS_SANDWICH.json
+[PASS] JSON poprawny: results/XI_TWIN_PORT_IDENTITY.json
+[PASS] JSON poprawny: results/HERMITE_BIEHLER_CONTROLS.json
+[PASS] SVG poprawny: figures/01_BRUN_BED_VS_DERIVATIVE.svg
+[PASS] SVG poprawny: figures/02_DERIVATIVE_ENERGY_BY_SIGMA.svg
+[PASS] SVG poprawny: figures/03_XI_INNER_REFLECTION_GRID.svg
+[PASS] SVG poprawny: figures/04_INTERGATE_ECHO_AND_GAIN.svg
+[PASS] SVG poprawny: figures/05_FIXED_GAP_COMPACT_LAYERS.svg
+[PASS] SVG poprawny: figures/06_NAIVE_PASSIVITY_NO_GO.svg
+[PASS] brak znaków TAB w REPORT_PL.md
+[PASS] uczciwy status w REPORT_PL.md
+[PASS] brak znaków TAB w README_PL.md
+[PASS] uczciwy status w README_PL.md
+[PASS] brak znaków TAB w RESULTS_AT_A_GLANCE_PL.md
+[PASS] uczciwy status w RESULTS_AT_A_GLANCE_PL.md
+[PASS] uczciwy status RH_PROVED=false
+[PASS] dokładny port xi±xi'
+[PASS] no-go zwartości
+[PASS] otwarta minimalna koligacja
+[PASS] manifest SHA-256 zgodny
+[PASS] pytest
+
+WYNIK: 55/55 PASS

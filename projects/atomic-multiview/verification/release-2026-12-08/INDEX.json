@@ -1,0 +1,30 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "atomic-multiview",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/atomic-multiview",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "Ponowny fit przy zamrożonych hiperparametrach i ocena końcowego holdoutu z kontrolą skrótu protokołu."
+    }
+  ],
+  "evidence_pl": "Przy zachowanym protokole 55/18/20 ponownie dopasowano dekodery na 73 rekordach rozwojowych i walidacyjnych, bez użycia 20 końcowych. Dla trzech par uzyskano 65%, 70%, 55% trafnych przypisań wzajemnych wobec 65%, 45%, 45% jednokierunkowych. Średnia wzajemna wynosi 63,33%.",
+  "known_limits_pl": "Konfiguracja elektronowa jest wejściem. Część widoków współdzieli cechy, a pojedynczy końcowy holdout ma 20 rekordów. Nie ponowiono doboru hiperparametrów, pełnego shuffle ani shell audit. Wcześniejszy prosty Ridge nie zastępuje mocnego i jednakowo starannie dostrojonego porównania.",
+  "not_rerun_pl": "Selekcja hiperparametrów, pełne kontrole shuffle i shell oraz wcześniejszy liniowy baseline nie zostały ponowione.",
+  "artifacts": [
+    {
+      "path": "holdout_pairwise_identity.csv",
+      "bytes": 285,
+      "sha256": "b8a78f4d7e573fc71cffd83e87b206b3f44ebc788a514ed61fa2862e77e6539a"
+    },
+    {
+      "path": "latest.json",
+      "bytes": 1561,
+      "sha256": "d4dbd6b548453344615ee7306d3378f6a616f71717a79f19afcdde305c2988a0"
+    }
+  ]
+}

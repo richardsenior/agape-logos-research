@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rnql-developmental-local-zero-fiber-learner"
+version = "0.9.0"
+description = "Local-zero, partial-atlas and autonomous relation-fiber splitting witness"
+readme = "README_PL.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Relational Model Project"}]
+dependencies = []
+
+[project.scripts]
+rnql-local-zero = "rnql_developmental_local_zero_fiber_learner.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

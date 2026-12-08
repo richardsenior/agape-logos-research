@@ -1,0 +1,73 @@
+{
+  "id": "qed-one-loop",
+  "title": "QED One-Loop - kontrola obliczeń elektrodynamiki kwantowej",
+  "summary": "Bezpośrednia kwadratura standardowego jednopętlowego vertexu oraz odrębny test przypisania zer zeta do warstw.",
+  "category": "benchmark",
+  "versions": [
+    "0.6"
+  ],
+  "strengths": [
+    "Odtwarzalne residuale Warda i jawna baza ośmiu tensorów.",
+    "Zachowany negatywny wynik mocnej hipotezy uprzywilejowania kanonicznej kolejności zer."
+  ],
+  "limitations": [
+    "Algebra Diraca, QED i regulatory są zadane; nie wyłoniły się z MRK.",
+    "Spadek rangi8→7 po usunięciu kanału diagonalnego jest skutkiem projekcji.",
+    "Nowość odkrywcza nie jest potwierdzona; status benchmarku obliczeniowego."
+  ],
+  "next_step": "Porównanie z niezależną implementacją/analityką i kontrola regulatorów.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponownie wykonano 38 016 punktów kwadratury i cztery zmiany bazy. Residual pełnej tożsamości Warda wyniósł około 2,86e-16, poprzeczności 3,93e-11, a względny błąd rekonstrukcji 2,07e-7. Pełna ranga 8 spada do 7 po projekcji i wraca do 8 po przywróceniu kanału. Zakres niewykonany ponownie: Zachowana źródłowa kampania przypisania zer zeta ma wynik negatywny. Nie została ponownie wykonana 08.12.2026.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1hAAQ-DG8WKgXv_v7Z3_KKm_7YGVVlfL_/view",
+      "version": "v06"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Kwadratura 38 016 punktów odtwarza spójny z tożsamością Warda jednopętlowy vertex.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "verification/one_loop_recompute.json",
+      "limits": "Standardowe QED, zadane regulatory; bez niezależnego usuwania regulatorów."
+    }
+  ],
+  "title_en": "QED One-Loop - auditing numerical quantum electrodynamics",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "QED One-Loop jest demonstratorem numerycznym jednopętlowej poprawki do oddziaływania elektronu z fotonem. Projekt wykorzystuje standardową elektrodynamikę kwantową i algebrę Diraca, aby sprawdzić, czy wynik obliczeń pozostaje zgodny z wymaganymi relacjami matematycznymi. Jego celem jest zbudowanie przejrzystego punktu odniesienia dla dalszych eksperymentów z reprezentacją informacji. Szczególne znaczenie ma pytanie, które własności wyniku zachowują się przy zmianie opisu, a które zależą od pominięcia części danych.\n\nW odtworzonej kontroli całkę obliczono na 38 016 punktach. Sprawdzono zgodność z tożsamością Warda, poprzeczność oraz możliwość rekonstrukcji wyniku w bazie ośmiu tensorów. Otrzymane małe błędy zgodności wskazują na spójność implementacji w zastosowanych warunkach obliczeniowych. Osobny test pokazał, jak odrzucenie jednego rodzaju informacji zmniejsza rozpoznawaną rangę z ośmiu do siedmiu. Przywrócenie tego kanału odzyskuje pełną rangę. Pozwala to badać utratę informacji wynikającą z samego sposobu obserwacji znanej struktury.\n\nZachowano także negatywny wynik eksperymentu łączącego warstwy modelu z zerami funkcji zeta: ich kanoniczna kolejność nie uzyskała przewagi nad porównywanymi przypisaniami. Dzięki temu pakiet dokumentuje zarówno poprawnie odtwarzane obliczenia, jak i ograniczenie dodatkowej hipotezy. Status projektu to benchmark obliczeniowy oparty na zadanej teorii fizycznej. Dalsze prace powinny obejmować niezależną implementację, wyniki analityczne oraz systematyczne badanie zbieżności i wpływu regulatorów. Taka podstawa pozwala oceniać kolejne pomysły przy zachowaniu kontroli nad dokładnością i znaczeniem uzyskanych rezultatów.",
+  "description_en": "QED One-Loop is a numerical demonstrator of the one-loop correction to the interaction between an electron and a photon. It uses standard quantum electrodynamics and Dirac algebra to examine whether the calculation respects the required mathematical relations. The aim is to establish a transparent reference for experiments with information representation. A central question concerns which properties survive a change of description and which change when part of the information is discarded.\n\nThe reproduced calculation evaluates the integral at 38,016 quadrature points. Checks cover the Ward identity, transversality, and reconstruction in a basis of eight tensors. Small residuals support the internal consistency of this implementation under its chosen numerical and regulator settings. A separate experiment shows how removing one information channel reduces the observed rank from eight to seven. Restoring that channel recovers the full rank.\n\nThe package also retains a negative result for a proposed connection between model layers and zeta zeros: their canonical ordering did not outperform the compared assignments. Its scientific value lies in reproducible calculations and explicit limits on interpretation. The project is a computational benchmark within an assumed physical theory. Further work should compare an independent implementation and analytical results, and examine convergence and regulator dependence before advancing new physical claims.",
+  "summary_en": "QED One-Loop is a numerical demonstrator of the one-loop correction to the interaction between an electron and a photon.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "C",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Jedna pełna kwadratura 38 016 punktów i cztery zmiany bazy. Nie powtórzono całej kampanii zbieżności/regulatorów ani holdoutu zeta. Warstwa zeta ma w archiwum wynik negatywny.",
+    "report": "verification/latest.json"
+  }
+}

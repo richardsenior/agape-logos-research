@@ -1,0 +1,20 @@
+{
+  "matrix": [
+    [
+      1.0,
+      1.05
+    ],
+    [
+      1.05,
+      1.0
+    ]
+  ],
+  "eigenvalues": [
+    -0.04999999999999999,
+    2.05
+  ],
+  "normalized_coupling": 1.05,
+  "hyperbolic_excess_a": 0.314924756603848,
+  "hilbert_fillable": false,
+  "negative_mode": "difference"
+}

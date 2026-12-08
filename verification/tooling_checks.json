@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "reject unsafe project id",
+      "passed": true
+    },
+    {
+      "name": "create candidate",
+      "passed": true
+    },
+    {
+      "name": "reject incomplete candidate",
+      "passed": true
+    },
+    {
+      "name": "register complete candidate",
+      "passed": true
+    },
+    {
+      "name": "validate collection",
+      "passed": true
+    },
+    {
+      "name": "check catalogue",
+      "passed": true
+    },
+    {
+      "name": "execute declared entrypoint",
+      "passed": true
+    },
+    {
+      "name": "register a second original project",
+      "passed": true
+    },
+    {
+      "name": "export standalone projects",
+      "passed": true
+    },
+    {
+      "name": "update a single package",
+      "passed": true
+    },
+    {
+      "name": "reject command escaping project",
+      "passed": true
+    }
+  ],
+  "scope": "Isolated functional check of packaging tools, not scientific project validation."
+}

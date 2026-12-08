@@ -1,0 +1,454 @@
+{
+  "date": "2026-11-16T00:14:07.827767+00:00",
+  "python": "3.12.14",
+  "status": "passed",
+  "scope": "Ukierunkowane odtworzenie z tej paczki. Status nie oznacza prawdziwości wszystkich hipotez źródłowych.",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "checks": {
+    "pointed": {
+      "scope": "Additional controls on the original Pointed 3+1 v0.25B core; no source edits.",
+      "flow_intervention": {
+        "level": 8,
+        "original_flow": 2.712991624253442,
+        "replaced_flow": 1.0,
+        "changed_fields": [
+          "flow_value"
+        ],
+        "return_unchanged": true,
+        "lift_unchanged": true,
+        "interpretation": "Scalar FLOW readout does not drive RETURN or LIFT in resolution_row. This does not remove event-count gating from RETURN to LIFT."
+      },
+      "trigonometric_replay": [
+        {
+          "level": 5,
+          "step": 0.03125,
+          "points": 257,
+          "time_range": [
+            0.0,
+            8.0
+          ],
+          "max_component_error": 0.0006441619560650647,
+          "max_norm_sq_error": 3.774758283725532e-15
+        },
+        {
+          "level": 8,
+          "step": 0.00390625,
+          "points": 257,
+          "time_range": [
+            0.0,
+            8.0
+          ],
+          "max_component_error": 1.0066112242163028e-05,
+          "max_norm_sq_error": 2.55351295663786e-14
+        },
+        {
+          "level": 11,
+          "step": 0.00048828125,
+          "points": 257,
+          "time_range": [
+            0.0,
+            8.0
+          ],
+          "max_component_error": 1.5728325578057145e-07,
+          "max_norm_sq_error": 1.694200335577989e-13
+        },
+        {
+          "level": 13,
+          "step": 0.0001220703125,
+          "points": 257,
+          "time_range": [
+            0.0,
+            8.0
+          ],
+          "max_component_error": 9.830605024463424e-09,
+          "max_norm_sq_error": 7.012057601230026e-12
+        }
+      ],
+      "clock_normalization": [
+        {
+          "rate": 0.5,
+          "half_period": 6.283185338388425,
+          "rate_times_half_period": 3.1415926691942127,
+          "normalized_error_vs_pi": 1.5604419534298586e-08,
+          "closure_count": 3,
+          "lift_ratio_after_three_closures": 1.6666666666666667
+        },
+        {
+          "rate": 1.0,
+          "half_period": 3.141592716007386,
+          "rate_times_half_period": 3.141592716007386,
+          "normalized_error_vs_pi": 6.241759287206605e-08,
+          "closure_count": 3,
+          "lift_ratio_after_three_closures": 1.6666666666666667
+        },
+        {
+          "rate": 2.0,
+          "half_period": 1.5707964516299822,
+          "rate_times_half_period": 3.1415929032599643,
+          "normalized_error_vs_pi": 2.4967017120403057e-07,
+          "closure_count": 3,
+          "lift_ratio_after_three_closures": 1.6666666666666667
+        }
+      ],
+      "positive_integer_memory_enumeration": {
+        "coefficient_range": [
+          0,
+          8
+        ],
+        "all_matrices": 6561,
+        "primitive_count": 5120,
+        "minimum_perron_root": 1.618033988749895,
+        "minimizers": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "proof_boundary": "The all-integer claim follows from the separate elementary monotonicity argument; enumeration is finite only."
+      },
+      "readback_distinction": {
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "determinant": -2,
+        "original": [
+          5,
+          3
+        ],
+        "reached": [
+          11,
+          5
+        ],
+        "inverse": [
+          "5",
+          "3"
+        ],
+        "interpretation": "Determinant magnitude 2 blocks an automorphism of the entire integer lattice, but exact inverse is possible on reachable states."
+      }
+    },
+    "mathematical": {
+      "audit_date": "2026-11-15",
+      "scope": "Targeted mathematical controls, no full gate replay.",
+      "orbit_vs_order_memory": {
+        "v026a_certificate_passes_for_state_only_cycle": true,
+        "distinct_orbit_states": 4,
+        "state_before": [
+          1,
+          0
+        ],
+        "state_after_full_cycle": [
+          1,
+          0
+        ],
+        "max_future_readout_difference_32_continuations": 0,
+        "commutator_J_and_inverse": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "genuine_finite_order_memory_example": {
+          "group": "UT(3,F2)",
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ],
+          "AB": [
+            1,
+            1,
+            1
+          ],
+          "BA": [
+            1,
+            1,
+            0
+          ],
+          "commutator": [
+            0,
+            0,
+            1
+          ],
+          "coarse_projection_of_commutator": [
+            0,
+            0
+          ],
+          "commutator_squared": [
+            0,
+            0,
+            0
+          ],
+          "interpretation": "Nontrivial hidden bit and trivial coarse readout, with no chosen real flow or clock."
+        }
+      },
+      "clock_and_normalization": {
+        "v025b_clock_intervention": [
+          {
+            "speed": 0.5,
+            "step_in_reported_time": 0.015625,
+            "closure_count": 8,
+            "average_period": 12.566434530240565,
+            "half_period": 6.283217265120283,
+            "speed_times_half_period": 3.1416086325601413,
+            "scale_ratio_after_same_event_count": 1.6176470588235294,
+            "scale_pair": [
+              55,
+              34
+            ],
+            "steps": 6435
+          },
+          {
+            "speed": 1.0,
+            "step_in_reported_time": 0.015625,
+            "closure_count": 8,
+            "average_period": 6.2833131405797005,
+            "half_period": 3.1416565702898502,
+            "speed_times_half_period": 3.1416565702898502,
+            "scale_ratio_after_same_event_count": 1.6176470588235294,
+            "scale_pair": [
+              55,
+              34
+            ],
+            "steps": 3218
+          },
+          {
+            "speed": 2.0,
+            "step_in_reported_time": 0.015625,
+            "closure_count": 8,
+            "average_period": 3.1418482816166837,
+            "half_period": 1.5709241408083419,
+            "speed_times_half_period": 3.1418482816166837,
+            "scale_ratio_after_same_event_count": 1.6176470588235294,
+            "scale_pair": [
+              55,
+              34
+            ],
+            "steps": 1609
+          }
+        ],
+        "scalar_flows_with_same_composition_law": [
+          {
+            "rate": 0.5,
+            "finite_compound_n": 200000,
+            "value": 1.648720240220165,
+            "analytic_limit": 1.6487212707001282
+          },
+          {
+            "rate": 1.0,
+            "finite_compound_n": 200000,
+            "value": 2.7182750328034286,
+            "analytic_limit": 2.718281828459045
+          },
+          {
+            "rate": 2.0,
+            "finite_compound_n": 200000,
+            "value": 7.38898220932852,
+            "analytic_limit": 7.38905609893065
+          }
+        ],
+        "interpretation": "Timing changes the duration; the event-count-driven LIFT is identical at the same number of events."
+      },
+      "lift_axioms_and_readback": {
+        "candidate_count": 81,
+        "legal_with_unimodular_readback": 8,
+        "legal_without_unimodularity": 64,
+        "selected_original": [
+          1,
+          1
+        ],
+        "selected_without_unimodularity_same_minimum_cost": [
+          1,
+          1
+        ],
+        "det_minus_two_example": {
+          "law": [
+            1,
+            2
+          ],
+          "input": [
+            5,
+            3
+          ],
+          "forward": [
+            11,
+            5
+          ],
+          "inverse_of_forward": [
+            "5",
+            "3"
+          ],
+          "reachable_inputs_checked": 25,
+          "exact_recoveries": 25,
+          "unreachable_integer_target": [
+            10,
+            5
+          ],
+          "inverse_of_unreachable_target": [
+            "5",
+            "5/2"
+          ],
+          "interpretation": "Injective and exactly invertible on its image; not an automorphism of the entire integer lattice."
+        },
+        "legal_growth_factors_without_minimality": [
+          {
+            "a": 1,
+            "b": 1,
+            "rho": 1.618033988749895
+          },
+          {
+            "a": 2,
+            "b": 1,
+            "rho": 2.414213562373095
+          },
+          {
+            "a": 3,
+            "b": 1,
+            "rho": 3.302775637731995
+          },
+          {
+            "a": 4,
+            "b": 1,
+            "rho": 4.23606797749979
+          }
+        ]
+      },
+      "geometry_assumptions": {
+        "orientation_candidates_v026a": [
+          [
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              0
+            ]
+          ]
+        ],
+        "order_three_integer_map": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "positive_metric": [
+          [
+            2,
+            -1
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        "third_power": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "metric_invariance_error": 0,
+        "euclidean_metric_error": 1,
+        "genesis_certificate_passes": true,
+        "determinant_of_exp_A3_at_time_1": 0.3678794411714429,
+        "analytic_determinant_exp_minus_1": 0.36787944117144233,
+        "interpretation": "A finite discrete return need not yield a periodic flow when the same matrix is used as an infinitesimal generator."
+      },
+      "v025b_ring_is_commutative": {
+        "pairs_checked": 16,
+        "max_commutator_norm": 0.0,
+        "algebraic_reason": "(x+yJ)(u+vJ)=(xu-yv)+(xv+yu)J; real coefficients commute."
+      },
+      "v026a_constant_function_direct_calls": {
+        "emerge_e_compound": [
+          "ValueError"
+        ],
+        "emerge_e_series": [
+          "ValueError",
+          "range"
+        ],
+        "emerge_pi_from_closure": [
+          "first_positive_matrix_return",
+          "search_minimal_orientation_generators",
+          "sorted",
+          "tuple"
+        ],
+        "search_minimal_projective_memory": [
+          "RuntimeError",
+          "_primitive_nonnegative_matrix",
+          "abs",
+          "float",
+          "int",
+          "max",
+          "min",
+          "product",
+          "round",
+          "sorted",
+          "tuple"
+        ],
+        "emerge_phi_ratio": [
+          "range"
+        ]
+      }
+    },
+    "scope": "Świeże kontrole25B i26A, w tym zegar, niezależność FLOW i RETURN/LIFT, algebra i trygonometria. Pełne gate25C/D/F są dołączone, lecz ten entrypoint ich nie uruchamia."
+  }
+}

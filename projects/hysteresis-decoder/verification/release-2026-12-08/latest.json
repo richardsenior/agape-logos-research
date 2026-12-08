@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08T20:17:08.222272+00:00",
+  "python": "3.12.16",
+  "status": "passed",
+  "scope": "Ukierunkowane odtworzenie z tej paczki. Status nie oznacza prawdziwości wszystkich hipotez źródłowych.",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "checks": {
+    "fresh_forecasts_and_training_only_intercept_control": {
+      "count": 60,
+      "full_wins_vs_repaired": 52,
+      "medians": {
+        "full": 0.05031179183241387,
+        "no_history_original": 0.9563089258283649,
+        "no_history_intercept_repaired": 0.08163602285636147
+      },
+      "max_abs_reproduction_error": 0.0,
+      "per_world": {
+        "BW_00": {
+          "full": 0.036918710295583766,
+          "no_history_original": 0.9413478818508335,
+          "no_history_intercept_repaired": 0.08557214031562166
+        },
+        "BW_01": {
+          "full": 0.04923165649957659,
+          "no_history_original": 0.9613257706775287,
+          "no_history_intercept_repaired": 0.07375058798221956
+        },
+        "BW_02": {
+          "full": 0.049353251719635796,
+          "no_history_original": 0.9139013427012912,
+          "no_history_intercept_repaired": 0.07257338211105883
+        },
+        "BW_03": {
+          "full": 0.04978469418382314,
+          "no_history_original": 0.9422433521895662,
+          "no_history_intercept_repaired": 0.10459078748159384
+        },
+        "BW_04": {
+          "full": 0.06938242686072812,
+          "no_history_original": 0.9640914544491237,
+          "no_history_intercept_repaired": 0.0751653762128512
+        }
+      },
+      "repair_method": "Keep original weights, add training mean target coefficient vector to direct predictor. Because X was centered, this is ridge with unpenalized intercept; no test target used for training."
+    },
+    "scope": "Ponowne uczenie na pięciu syntetycznych treningach i 60 prognoz. Poprawka baseline jest jawna; nie zmienia źródłowego modelu full."
+  }
+}

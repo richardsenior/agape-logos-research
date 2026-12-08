@@ -1,0 +1,10 @@
+{
+  "blind_cli_sha256": "f3fa1f0e8d58dcccc0877e9cc90038ce6fab4af1a18055af9bea967f4c1f704a",
+  "frame_config_sha256": "55ebbd98b93c7365815013ec9e367e535cdba58498af304f3b72cbbf418cd707",
+  "freeze_created_before_target_generation": true,
+  "freeze_record_witness": "7e7aaa20eb4748c24402bc9e427827c4d60ae422a501e67eda9c848441441706",
+  "one_loop_provider_sha256": "0cea70aaeb1d8e559221ef576fd7b1c9fe32188aaf796dc214fd084bd403054f",
+  "predictor_sha256": "120c0751ca7414eed4244d1f0fe5eb6de5bb1fff5cafae74842bde2512f2377f",
+  "schema": "RELATIONAL_QED_V0_6_FREEZE_RECORD",
+  "zero_source_sha256": "7e35455d25e70f0a6831747f052107aa2acf3d57e8016fba4878915a87b6feac"
+}

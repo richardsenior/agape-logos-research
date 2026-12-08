@@ -1,0 +1,115 @@
+{
+  "adapter_count": 6,
+  "compiled_bundle_sha256": "78e88b7e493df999e33071433fdd2a2da57d6c8e07b9def127a0b2b7cc6276e4",
+  "pass": true,
+  "receipts": [
+    {
+      "adapter_id": "FORMAL_D4_ROOTED_ACCEPTOR_REFERENCE_v1",
+      "calibration_rows": 0,
+      "compiled_file_sha256": "a615c137b054481e2204b059cc5b6816d3f96b378325b834567f41d8edba66c8",
+      "compiled_path": "compiled/formal_reference_d4.compiled.json",
+      "compiled_sha256": "08da3570b2eb0c9383ad497fb64011bcab683ccaae548b10cf17c414c6f7cbef",
+      "core_primitives": [
+        "ROUTE",
+        "WRITE",
+        "RECHART"
+      ],
+      "forbidden_column_count": 0,
+      "forbidden_columns_touched": [],
+      "pass": true,
+      "source_data_sha256": null,
+      "source_path": "adapters/formal_reference_d4.json",
+      "source_spec_sha256": "a8a0aed2cefaacf044b5e1a4cd31af01fa80e88f428712e064b1a57eca103444"
+    },
+    {
+      "adapter_id": "FORMAL_OPAQUE_D4_BLIND_TARGET_v1",
+      "calibration_rows": 0,
+      "compiled_file_sha256": "0245aa7adca2ab3416f67c512d480e84c41370ff2d51cc243d0d43cd109cf475",
+      "compiled_path": "compiled/formal_opaque_exact.compiled.json",
+      "compiled_sha256": "033a3bf014d4c229ff53c65b8b7d7ed866d1bc73b05e371f56ca0e15a2d194b9",
+      "core_primitives": [
+        "ROUTE",
+        "WRITE",
+        "RECHART"
+      ],
+      "forbidden_column_count": 0,
+      "forbidden_columns_touched": [],
+      "pass": true,
+      "source_data_sha256": null,
+      "source_path": "sealed/formal_opaque_exact.json",
+      "source_spec_sha256": "3e682132471c38c3f356586dfda2d488be3dff11ff3ba208384c6be0f468ce5e"
+    },
+    {
+      "adapter_id": "FORMAL_OPAQUE_D4_SINGLE_EDGE_NEAR_MISS_v1",
+      "calibration_rows": 0,
+      "compiled_file_sha256": "3481430a934bc2f25fc4556a46b1f8270deb0a5941173ce803e713a3ceaa0d01",
+      "compiled_path": "compiled/formal_opaque_near_miss.compiled.json",
+      "compiled_sha256": "4ea8568ca32add044418c38cfeba9711208222b5265c1d85d317a2a99d4a0586",
+      "core_primitives": [
+        "ROUTE",
+        "WRITE",
+        "RECHART"
+      ],
+      "forbidden_column_count": 0,
+      "forbidden_columns_touched": [],
+      "pass": true,
+      "source_data_sha256": null,
+      "source_path": "sealed/formal_opaque_near_miss.json",
+      "source_spec_sha256": "2e6403a29b3fa583cc4af344542a48f7e6540996d8a527c3abc3e0ffaa021edc"
+    },
+    {
+      "adapter_id": "EEG_RELATIONAL_QUADRANT_SOURCE_v2",
+      "calibration_rows": 8988,
+      "compiled_file_sha256": "a2744071246485003099b86a1abd2504613a405287aeee48ae20bb85ba3cf64b",
+      "compiled_path": "compiled/eeg_source.compiled.json",
+      "compiled_sha256": "c5c74f2160698524ae2aa2a5611de2b24a785cf10433b558ae52b9e7664c1ad3",
+      "core_primitives": [
+        "ROUTE",
+        "WRITE",
+        "RECHART"
+      ],
+      "forbidden_column_count": 0,
+      "forbidden_columns_touched": [],
+      "pass": true,
+      "source_data_sha256": "e6eccba033d8ce56d38d2f0cca2087356705425a5a2ddbb1012ef3b892bd5a4b",
+      "source_path": "adapters/eeg_source.json",
+      "source_spec_sha256": "b6a449e1eae4ef22f7db7cf2492015e39fc77e921be688c6fac7f6f3b74f8f0f"
+    },
+    {
+      "adapter_id": "PROTEIN_BACKBONE_RAMACHANDRAN_QUADRANT_TARGET_v1",
+      "calibration_rows": 959,
+      "compiled_file_sha256": "0e912e5cf476c67a11141eecd0b403e35427a08c6f7ff74e1c3f42d1afe2b897",
+      "compiled_path": "compiled/protein_target.compiled.json",
+      "compiled_sha256": "1bdd5ebd32628015d6b5034c1cbbc33366dfddc0b81930592b6f8d87734536b4",
+      "core_primitives": [
+        "ROUTE",
+        "WRITE",
+        "RECHART"
+      ],
+      "forbidden_column_count": 0,
+      "forbidden_columns_touched": [],
+      "pass": true,
+      "source_data_sha256": "926f2cf1daf4dfdfbd6706c5ab27987c70b96bb379ba12afd92dc197e025dee8",
+      "source_path": "adapters/protein_target.json",
+      "source_spec_sha256": "33ecacf2f593a6506333c977891225ec86dada8c3d85c49985327b373bc2b716"
+    },
+    {
+      "adapter_id": "WATER_LOCAL_GLOBAL_ROTOR_QUADRANT_TARGET_v1",
+      "calibration_rows": 1866,
+      "compiled_file_sha256": "82fbf86d8d32b692702c0eb739c51eb44bbadb7b1fed960a802888511bf9a1ac",
+      "compiled_path": "compiled/water_target.compiled.json",
+      "compiled_sha256": "9ca6909494032cd3c7b38d206ff7a474319057cd3547a5931a52e32dc4dca888",
+      "core_primitives": [
+        "ROUTE",
+        "WRITE",
+        "RECHART"
+      ],
+      "forbidden_column_count": 0,
+      "forbidden_columns_touched": [],
+      "pass": true,
+      "source_data_sha256": "cccc9580fae60f2d207453e4a5d0c3d372aa02964a2c88b475b7c6259bad942b",
+      "source_path": "adapters/water_target.json",
+      "source_spec_sha256": "6c2236bbeac973882560bd6fdc9a46de856277c9e328e2b0fc15683c0f397996"
+    }
+  ]
+}

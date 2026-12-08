@@ -1,0 +1,135 @@
+MRK BOUNDARY-ONLY ACTIVE MEMORY TOMOGRAPH v0.29I — WERYFIKACJA
+============================================================================
+Wynik: 128/128 PASS
+
+[PASS] syntax:tomograph_core.py
+[PASS] syntax:boundary_oracle.py
+[PASS] syntax:generate_blind_challenge.py
+[PASS] syntax:evaluate_blind_challenge.py
+[PASS] syntax:unblind_score.py
+[PASS] syntax:run_additional_audits.py
+[PASS] syntax:run_gate.py
+[PASS] syntax:seal_package.py
+[PASS] syntax:verify_package.py
+[PASS] frozen evaluator bundle hash — 263d26204e9865311ef4e4de39cef9798de2c5560ec4f41f682a9eb7fa8a6ccb
+[PASS] stored evaluator bundle hash — 263d26204e9865311ef4e4de39cef9798de2c5560ec4f41f682a9eb7fa8a6ccb
+[PASS] challenge seed commitment
+[PASS] truth commitment
+[PASS] oracle payload commitment
+[PASS] prediction commitment
+[PASS] prediction sidecar hash
+[PASS] evaluator has no direct hidden payload literal — []
+[PASS] evaluator routes observations through BoundaryOracle
+[PASS] 28 blind worlds
+[PASS] 7 endpoint groups
+[PASS] memory order 28/28
+[PASS] memory profile 28/28
+[PASS] group class 7/7
+[PASS] minimal intervention sets 7/7
+[PASS] identity-aware probe set exact
+[PASS] all blind targets exact
+[PASS] truth commitment verified on unblind
+[PASS] truth has 28 unique world IDs
+[PASS] truth groups have four worlds each
+[PASS] predictions have 28 unique world IDs
+[PASS] predictions contain 7 groups
+[PASS] all seven mechanism classes present
+[PASS] probe quartet is common/difference basis
+[PASS] 1001 probe quartets audited
+[PASS] probe design global rank 1
+[PASS] probe design reaches global maximum
+[PASS] probe matrix condition number one
+[PASS] all four roles equally exposed
+[PASS] endpoint aliases 42
+[PASS] final dynamics resolves 18
+[PASS] multiscale baseline resolves 24
+[PASS] interventions resolve 36
+[PASS] irreducible equivalence leaves 6
+[PASS] blind evaluator made 4816 oracle calls
+[PASS] greedy query count optimal in all distinguishable groups
+[PASS] RH not claimed
+[PASS] ladder endpoint count
+[PASS] ladder final dynamic count
+[PASS] ladder multiscale count
+[PASS] ladder intervention count
+[PASS] same flash hides orders 4,5,6,7 — [4, 5, 6, 7]
+[PASS] final dynamic group resolves all pairs
+[PASS] multiscale group has one final order
+[PASS] multiscale group has four rank histories
+[PASS] final dynamics cannot separate multiscale group
+[PASS] multiscale baseline separates all histories
+[PASS] multiscale passive certificate needs two experiments
+[PASS] difference group invisible to common-only
+[PASS] difference group visible to difference-only
+[PASS] difference group has a one-probe passive certificate
+[PASS] common group invisible to difference-only
+[PASS] common group visible to common-only
+[PASS] common group has a one-probe passive certificate
+[PASS] one-intervention group passive responses coincide
+[PASS] one-intervention group minimal set exact
+[PASS] one-intervention group fully separated after pulse
+[PASS] two-bit group passive responses coincide
+[PASS] two-bit minimal set exact
+[PASS] both difference interventions essential
+[PASS] two-bit group separated after both interventions
+[PASS] equivalence group has no false intervention set
+[PASS] equivalence group leaves all six pairs unresolved
+[PASS] equivalence certificate baseline zero
+[PASS] equivalence certificate interventions zero
+[PASS] equivalence certificate unresolved six
+[PASS] baseline full C+D resolves 24
+[PASS] baseline common-only resolves 18
+[PASS] baseline difference-only resolves 18
+[PASS] interventional full C+D resolves 36
+[PASS] interventional common-only resolves 24
+[PASS] interventional difference-only resolves 30
+[PASS] mean full public memory order
+[PASS] mean common-only memory order
+[PASS] mean difference-only memory order
+[PASS] full view has greater mean memory than common-only
+[PASS] full view has greater mean memory than difference-only
+[PASS] eight noise levels audited
+[PASS] zero false splits of gauge-equivalent group
+[PASS] orders exact through noise 1e-4
+[PASS] classes exact through noise 1e-3
+[PASS] high-noise class accuracy remains conservative
+[PASS] common/difference transform orthogonal
+[PASS] Markov reconstruction from selected probes exact
+[PASS] block Hankel detects one memory mode
+[PASS] exact set-cover core returns A+B
+[PASS] required:README_PL.md
+[PASS] required:REPORT_PL.md
+[PASS] required:RESULTS_AT_A_GLANCE_PL.md
+[PASS] required:PARENT_LINEAGE.json
+[PASS] required:data/BLIND_PROTOCOL.json
+[PASS] required:data/PUBLIC_METADATA.json
+[PASS] required:data/PROBE_LIBRARY.json
+[PASS] required:private/HIDDEN_ORACLE.npz
+[PASS] required:private/TRUTH.json
+[PASS] required:results/PREDICTIONS.json
+[PASS] required:results/UNBLIND_SCORE.json
+[PASS] required:results/INTERVENTION_CERTIFICATES.json
+[PASS] required:results/OBSERVATIONAL_EQUIVALENCE_CERTIFICATE.json
+[PASS] required:results/KEY_EQUATIONS.md
+[PASS] required:results/PROOF_LEDGER.csv
+[PASS] required:results/METHOD_SCHEMA.json
+[PASS] eight SVG figures
+[PASS] svg:01_IDENTIFIABILITY_LADDER.svg
+[PASS] svg:02_COMMON_DIFFERENCE_SEPARABILITY.svg
+[PASS] svg:03_PROBE_DESIGN_OPTIMALITY.svg
+[PASS] svg:04_MEMORY_ORDER_BY_VIEW.svg
+[PASS] svg:05_ROBUSTNESS_FRONTIER.svg
+[PASS] svg:06_MINIMAL_INTERVENTIONS.svg
+[PASS] svg:07_BOUNDARY_ONLY_GATE_SCHEMA.svg
+[PASS] svg:08_MEMORY_RANK_PROFILES.svg
+[PASS] lineage parent is v0.29H
+[PASS] lineage child is v0.29I
+[PASS] lineage parent hash matches archive
+[PASS] lineage does not claim RH
+[PASS] manifest file count
+[PASS] manifest hashes
+[PASS] manifest excludes itself
+[PASS] manifest excludes verification report
+
+PAKIET ZAPIECZĘTOWANY
+RH_PROVED = false

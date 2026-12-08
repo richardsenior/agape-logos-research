@@ -1,0 +1,362 @@
+[
+  {
+    "json": "BW_00/REQ_000_PREDICTION.json",
+    "npz": "BW_00/REQ_000_PREDICTION.npz",
+    "request_id": "REQ_000",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_001_PREDICTION.json",
+    "npz": "BW_00/REQ_001_PREDICTION.npz",
+    "request_id": "REQ_001",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_002_PREDICTION.json",
+    "npz": "BW_00/REQ_002_PREDICTION.npz",
+    "request_id": "REQ_002",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_003_PREDICTION.json",
+    "npz": "BW_00/REQ_003_PREDICTION.npz",
+    "request_id": "REQ_003",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_004_PREDICTION.json",
+    "npz": "BW_00/REQ_004_PREDICTION.npz",
+    "request_id": "REQ_004",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_005_PREDICTION.json",
+    "npz": "BW_00/REQ_005_PREDICTION.npz",
+    "request_id": "REQ_005",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_006_PREDICTION.json",
+    "npz": "BW_00/REQ_006_PREDICTION.npz",
+    "request_id": "REQ_006",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_007_PREDICTION.json",
+    "npz": "BW_00/REQ_007_PREDICTION.npz",
+    "request_id": "REQ_007",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_008_PREDICTION.json",
+    "npz": "BW_00/REQ_008_PREDICTION.npz",
+    "request_id": "REQ_008",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_009_PREDICTION.json",
+    "npz": "BW_00/REQ_009_PREDICTION.npz",
+    "request_id": "REQ_009",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_010_PREDICTION.json",
+    "npz": "BW_00/REQ_010_PREDICTION.npz",
+    "request_id": "REQ_010",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_00/REQ_011_PREDICTION.json",
+    "npz": "BW_00/REQ_011_PREDICTION.npz",
+    "request_id": "REQ_011",
+    "world_id": "BW_00"
+  },
+  {
+    "json": "BW_01/REQ_000_PREDICTION.json",
+    "npz": "BW_01/REQ_000_PREDICTION.npz",
+    "request_id": "REQ_000",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_001_PREDICTION.json",
+    "npz": "BW_01/REQ_001_PREDICTION.npz",
+    "request_id": "REQ_001",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_002_PREDICTION.json",
+    "npz": "BW_01/REQ_002_PREDICTION.npz",
+    "request_id": "REQ_002",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_003_PREDICTION.json",
+    "npz": "BW_01/REQ_003_PREDICTION.npz",
+    "request_id": "REQ_003",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_004_PREDICTION.json",
+    "npz": "BW_01/REQ_004_PREDICTION.npz",
+    "request_id": "REQ_004",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_005_PREDICTION.json",
+    "npz": "BW_01/REQ_005_PREDICTION.npz",
+    "request_id": "REQ_005",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_006_PREDICTION.json",
+    "npz": "BW_01/REQ_006_PREDICTION.npz",
+    "request_id": "REQ_006",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_007_PREDICTION.json",
+    "npz": "BW_01/REQ_007_PREDICTION.npz",
+    "request_id": "REQ_007",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_008_PREDICTION.json",
+    "npz": "BW_01/REQ_008_PREDICTION.npz",
+    "request_id": "REQ_008",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_009_PREDICTION.json",
+    "npz": "BW_01/REQ_009_PREDICTION.npz",
+    "request_id": "REQ_009",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_010_PREDICTION.json",
+    "npz": "BW_01/REQ_010_PREDICTION.npz",
+    "request_id": "REQ_010",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_01/REQ_011_PREDICTION.json",
+    "npz": "BW_01/REQ_011_PREDICTION.npz",
+    "request_id": "REQ_011",
+    "world_id": "BW_01"
+  },
+  {
+    "json": "BW_02/REQ_000_PREDICTION.json",
+    "npz": "BW_02/REQ_000_PREDICTION.npz",
+    "request_id": "REQ_000",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_001_PREDICTION.json",
+    "npz": "BW_02/REQ_001_PREDICTION.npz",
+    "request_id": "REQ_001",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_002_PREDICTION.json",
+    "npz": "BW_02/REQ_002_PREDICTION.npz",
+    "request_id": "REQ_002",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_003_PREDICTION.json",
+    "npz": "BW_02/REQ_003_PREDICTION.npz",
+    "request_id": "REQ_003",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_004_PREDICTION.json",
+    "npz": "BW_02/REQ_004_PREDICTION.npz",
+    "request_id": "REQ_004",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_005_PREDICTION.json",
+    "npz": "BW_02/REQ_005_PREDICTION.npz",
+    "request_id": "REQ_005",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_006_PREDICTION.json",
+    "npz": "BW_02/REQ_006_PREDICTION.npz",
+    "request_id": "REQ_006",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_007_PREDICTION.json",
+    "npz": "BW_02/REQ_007_PREDICTION.npz",
+    "request_id": "REQ_007",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_008_PREDICTION.json",
+    "npz": "BW_02/REQ_008_PREDICTION.npz",
+    "request_id": "REQ_008",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_009_PREDICTION.json",
+    "npz": "BW_02/REQ_009_PREDICTION.npz",
+    "request_id": "REQ_009",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_010_PREDICTION.json",
+    "npz": "BW_02/REQ_010_PREDICTION.npz",
+    "request_id": "REQ_010",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_02/REQ_011_PREDICTION.json",
+    "npz": "BW_02/REQ_011_PREDICTION.npz",
+    "request_id": "REQ_011",
+    "world_id": "BW_02"
+  },
+  {
+    "json": "BW_03/REQ_000_PREDICTION.json",
+    "npz": "BW_03/REQ_000_PREDICTION.npz",
+    "request_id": "REQ_000",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_001_PREDICTION.json",
+    "npz": "BW_03/REQ_001_PREDICTION.npz",
+    "request_id": "REQ_001",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_002_PREDICTION.json",
+    "npz": "BW_03/REQ_002_PREDICTION.npz",
+    "request_id": "REQ_002",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_003_PREDICTION.json",
+    "npz": "BW_03/REQ_003_PREDICTION.npz",
+    "request_id": "REQ_003",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_004_PREDICTION.json",
+    "npz": "BW_03/REQ_004_PREDICTION.npz",
+    "request_id": "REQ_004",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_005_PREDICTION.json",
+    "npz": "BW_03/REQ_005_PREDICTION.npz",
+    "request_id": "REQ_005",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_006_PREDICTION.json",
+    "npz": "BW_03/REQ_006_PREDICTION.npz",
+    "request_id": "REQ_006",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_007_PREDICTION.json",
+    "npz": "BW_03/REQ_007_PREDICTION.npz",
+    "request_id": "REQ_007",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_008_PREDICTION.json",
+    "npz": "BW_03/REQ_008_PREDICTION.npz",
+    "request_id": "REQ_008",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_009_PREDICTION.json",
+    "npz": "BW_03/REQ_009_PREDICTION.npz",
+    "request_id": "REQ_009",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_010_PREDICTION.json",
+    "npz": "BW_03/REQ_010_PREDICTION.npz",
+    "request_id": "REQ_010",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_03/REQ_011_PREDICTION.json",
+    "npz": "BW_03/REQ_011_PREDICTION.npz",
+    "request_id": "REQ_011",
+    "world_id": "BW_03"
+  },
+  {
+    "json": "BW_04/REQ_000_PREDICTION.json",
+    "npz": "BW_04/REQ_000_PREDICTION.npz",
+    "request_id": "REQ_000",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_001_PREDICTION.json",
+    "npz": "BW_04/REQ_001_PREDICTION.npz",
+    "request_id": "REQ_001",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_002_PREDICTION.json",
+    "npz": "BW_04/REQ_002_PREDICTION.npz",
+    "request_id": "REQ_002",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_003_PREDICTION.json",
+    "npz": "BW_04/REQ_003_PREDICTION.npz",
+    "request_id": "REQ_003",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_004_PREDICTION.json",
+    "npz": "BW_04/REQ_004_PREDICTION.npz",
+    "request_id": "REQ_004",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_005_PREDICTION.json",
+    "npz": "BW_04/REQ_005_PREDICTION.npz",
+    "request_id": "REQ_005",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_006_PREDICTION.json",
+    "npz": "BW_04/REQ_006_PREDICTION.npz",
+    "request_id": "REQ_006",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_007_PREDICTION.json",
+    "npz": "BW_04/REQ_007_PREDICTION.npz",
+    "request_id": "REQ_007",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_008_PREDICTION.json",
+    "npz": "BW_04/REQ_008_PREDICTION.npz",
+    "request_id": "REQ_008",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_009_PREDICTION.json",
+    "npz": "BW_04/REQ_009_PREDICTION.npz",
+    "request_id": "REQ_009",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_010_PREDICTION.json",
+    "npz": "BW_04/REQ_010_PREDICTION.npz",
+    "request_id": "REQ_010",
+    "world_id": "BW_04"
+  },
+  {
+    "json": "BW_04/REQ_011_PREDICTION.json",
+    "npz": "BW_04/REQ_011_PREDICTION.npz",
+    "request_id": "REQ_011",
+    "world_id": "BW_04"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "claim_boundary_enforced": true,
+  "pass": true,
+  "rows": [
+    {
+      "classification": "EXACT_ROOTED_BLIND_BISIMULATION",
+      "evidence_boundary": "SCHEMA_BISIMULATION_ONLY_COMPILER_INDUCED_NOT_MECHANISM_EVIDENCE",
+      "pass": true,
+      "relation_sha256": "00fbd765ad7e6bf8ef4ee42514b81ffd48f505ac0ff60ff3b8cae797967707d9",
+      "source": "eeg_source",
+      "target": "protein_target"
+    },
+    {
+      "classification": "EXACT_ROOTED_BLIND_BISIMULATION",
+      "evidence_boundary": "SCHEMA_BISIMULATION_ONLY_COMPILER_INDUCED_NOT_MECHANISM_EVIDENCE",
+      "pass": true,
+      "relation_sha256": "00fbd765ad7e6bf8ef4ee42514b81ffd48f505ac0ff60ff3b8cae797967707d9",
+      "source": "eeg_source",
+      "target": "water_target"
+    }
+  ]
+}

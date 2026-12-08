@@ -1,0 +1,38 @@
+[
+  {
+    "basis": "all four principal adapters compile",
+    "level": "S0",
+    "name": "kodowalność",
+    "status": "PASS"
+  },
+  {
+    "basis": "19722 cases",
+    "level": "S1",
+    "name": "round-trip obserwabli",
+    "status": "PASS"
+  },
+  {
+    "basis": "19631 routes; reverse/cross-sequence blocked",
+    "level": "S2",
+    "name": "typy i kolejność",
+    "status": "PASS"
+  },
+  {
+    "basis": "3072 writes; 78816 recharts",
+    "level": "S3_STRUCTURAL",
+    "name": "WRITE/RECHART/runtime obligations",
+    "status": "PASS"
+  },
+  {
+    "basis": "compiler-induced XOR skeleton; schema only",
+    "level": "S4_SCHEMA",
+    "name": "wspólny skompilowany szkielet",
+    "status": "PASS"
+  },
+  {
+    "basis": "EEG holdout, protein and water fail preregistered all-required test",
+    "level": "S4_MECHANISM",
+    "name": "ten sam zamrożony operator bez refitu",
+    "status": "NOT_CERTIFIED"
+  }
+]

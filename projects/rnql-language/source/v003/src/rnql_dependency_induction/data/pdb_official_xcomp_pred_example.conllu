@@ -1,0 +1,11 @@
+# sent_id = pdb-official-xcomp-pred-example
+# text = W depresjach organicznych chory często czuje się zagubiony.
+1	W	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	2	case	_	Case=Loc
+2	depresjach	depresja	NOUN	subst:pl:loc:f	Case=Loc|Gender=Fem|Number=Plur	6	obl	_	_
+3	organicznych	organiczny	ADJ	adj:pl:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Plur	2	amod	_	_
+4	chory	chory	NOUN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	często	często	ADV	adv:pos	Degree=Pos	6	advmod	_	_
+6	czuje	czuć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	się	się	PRON	part	PronType=Prs|Reflex=Yes	6	expl:pv	_	_
+8	zagubiony	zagubiony	ADJ	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	xcomp:pred	_	SpaceAfter=No
+9	.	.	PUNCT	interp	PunctSide=Fin|PunctType=Peri	6	punct	_	_

@@ -1,0 +1,221 @@
+MRK v0.29J PACKAGE VERIFICATION
+PASS: 207/207
+
+[PASS] file:README_PL.md — size=1218
+[PASS] file:REPORT_PL.md — size=11631
+[PASS] file:RESULTS_AT_A_GLANCE_PL.md — size=2638
+[PASS] file:PARENT_LINEAGE.json — size=543
+[PASS] file:tomograph_core.py — size=17497
+[PASS] file:boundary_oracle.py — size=4443
+[PASS] file:generate_blind_challenge.py — size=24697
+[PASS] file:evaluate_blind_challenge.py — size=18659
+[PASS] file:unblind_score.py — size=8027
+[PASS] file:run_additional_audits.py — size=16853
+[PASS] file:build_reports.py — size=32857
+[PASS] file:make_conceptual_figures.py — size=3833
+[PASS] file:run_gate.py — size=1862
+[PASS] file:verify_package.py — size=13159
+[PASS] file:data/EVALUATOR_BUNDLE.sha256 — size=65
+[PASS] file:data/PUBLIC_METADATA.json — size=1012
+[PASS] file:data/BLIND_PROTOCOL.json — size=396
+[PASS] file:private/HIDDEN_BOUNDARY_RESPONSES.npz — size=3617068
+[PASS] file:private/TRUTH.json — size=10957
+[PASS] file:results/PREDICTIONS.json — size=92434
+[PASS] file:results/PREDICTIONS.sha256 — size=83
+[PASS] file:results/UNBLIND_SCORE.json — size=827
+[PASS] file:results/UNBLIND_WORLD_SCORE.csv — size=4980
+[PASS] file:results/UNBLIND_GROUP_SCORE.csv — size=431
+[PASS] file:results/WORLD_PREDICTIONS.csv — size=6926
+[PASS] file:results/QUERY_LOG.csv — size=90913
+[PASS] file:results/ROBUSTNESS_AUDIT.csv — size=1696
+[PASS] file:results/DOMAIN_CASCADE.csv — size=5690
+[PASS] file:results/DOMAIN_CASCADE_SUMMARY.csv — size=293
+[PASS] file:results/DERIVATIVE_MECHANISM_AUDIT.csv — size=677
+[PASS] file:results/DERIVATIVE_FITS.csv — size=7563
+[PASS] file:results/QUERY_BUDGET_AUDIT.json — size=607
+[PASS] file:results/HIERARCHY_INTERVENTION_TRACE.csv — size=1030
+[PASS] file:results/IDENTITY_CONTINUITY_CERTIFICATES.csv — size=3636
+[PASS] file:results/METHOD_SCHEMA.json — size=2193
+[PASS] file:results/PROOF_LEDGER.csv — size=1882
+[PASS] file:results/KEY_EQUATIONS.md — size=2700
+[PASS] file:figures/01_DOMAIN_CASCADE.svg — size=52028
+[PASS] file:figures/02_NOISE_ROBUSTNESS.svg — size=43738
+[PASS] file:figures/03_DERIVATIVE_CONTROLS.svg — size=50103
+[PASS] file:figures/04_QUERY_BUDGET.svg — size=28546
+[PASS] file:figures/05_GATE_SCHEMA.svg — size=42273
+[PASS] file:figures/06_ACTIVE_HIERARCHY_SEARCH.svg — size=38564
+[PASS] file:figures/07_COMMON_DIFFERENCE_DERIVATIVE_BRAID.svg — size=42791
+[PASS] file:tests/test_core.py — size=3473
+[PASS] json:PARENT_LINEAGE.json
+[PASS] json:data/BLIND_PROTOCOL.json
+[PASS] json:data/PUBLIC_METADATA.json
+[PASS] json:private/TRUTH.json
+[PASS] json:results/METHOD_SCHEMA.json
+[PASS] json:results/PREDICTIONS.json
+[PASS] json:results/QUERY_BUDGET_AUDIT.json
+[PASS] json:results/ROBUSTNESS_AUDIT.json
+[PASS] json:results/UNBLIND_SCORE.json
+[PASS] csv:DERIVATIVE_FITS.csv — rows=31
+[PASS] csv:DERIVATIVE_MECHANISM_AUDIT.csv — rows=4
+[PASS] csv:DOMAIN_CASCADE.csv — rows=72
+[PASS] csv:DOMAIN_CASCADE_SUMMARY.csv — rows=6
+[PASS] csv:DOMAIN_TOMOGRAM.csv — rows=93
+[PASS] csv:HIERARCHY_INTERVENTION_TRACE.csv — rows=16
+[PASS] csv:IDENTITY_CONTINUITY_CERTIFICATES.csv — rows=31
+[PASS] csv:PROOF_LEDGER.csv — rows=9
+[PASS] csv:QUERY_LOG.csv — rows=760
+[PASS] csv:ROBUSTNESS_AUDIT.csv — rows=9
+[PASS] csv:UNBLIND_GROUP_SCORE.csv — rows=8
+[PASS] csv:UNBLIND_WORLD_SCORE.csv — rows=31
+[PASS] csv:WORLD_PREDICTIONS.csv — rows=31
+[PASS] svg:01_DOMAIN_CASCADE.svg
+[PASS] svg:02_NOISE_ROBUSTNESS.svg
+[PASS] svg:03_DERIVATIVE_CONTROLS.svg
+[PASS] svg:04_QUERY_BUDGET.svg
+[PASS] svg:05_GATE_SCHEMA.svg
+[PASS] svg:06_ACTIVE_HIERARCHY_SEARCH.svg
+[PASS] svg:07_COMMON_DIFFERENCE_DERIVATIVE_BRAID.svg
+[PASS] py_compile:run_additional_audits.py
+[PASS] py_compile:unblind_score.py
+[PASS] py_compile:seal_package.py
+[PASS] py_compile:boundary_oracle.py
+[PASS] py_compile:verify_package.py
+[PASS] py_compile:run_gate.py
+[PASS] py_compile:build_reports.py
+[PASS] py_compile:generate_blind_challenge.py
+[PASS] py_compile:make_conceptual_figures.py
+[PASS] py_compile:evaluate_blind_challenge.py
+[PASS] py_compile:tomograph_core.py
+[PASS] py_compile:test_core.py
+[PASS] unit_tests_8_of_8 —  (test_core.CoreTests.test_macro_partition_count) ... ok
+test_pair_role_basis_is_orthonormal (test_core.CoreTests.test_pair_role_basis_is_orthonormal) ... ok
+test_perfect_matching_count_for_eight_ports (test_core.CoreTests.test_perfect_matching_count_for_eight_ports) ... ok
+test_real_spectrum_correlation_is_not_derivative (test_core.CoreTests.test_real_spectrum_correlation_is_not_derivative) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK
+
+[PASS] evaluator_bundle_hash_file — 564508aaa3881cdca257d205f79e6a0884633885cab0cc165e6b7b998b722019
+[PASS] evaluator_bundle_hash_protocol — 564508aaa3881cdca257d205f79e6a0884633885cab0cc165e6b7b998b722019
+[PASS] truth_commitment — 7e6f256170e4c3fbe88de5b8aa40318c0e321ec24f144a9c971a2d33dc71df09
+[PASS] prediction_commitment — 5e8fae24bf608af676086dfda3362f6dbbb32dc1963c818bbab31358f5b7413a
+[PASS] evaluator_does_not_read_truth
+[PASS] evaluator_does_not_import_generator
+[PASS] public_contract_hides_pairing
+[PASS] public_contract_hides_macro_families
+[PASS] public_contract_hides_common_difference
+[PASS] public_contract_dimensions
+[PASS] query_budget_32
+[PASS] main_noise_0_0025
+[PASS] baseline_shape — (31, 6, 18, 8, 8)
+[PASS] clamp_shape — (31, 8, 6, 18, 8, 8)
+[PASS] deterministic_prediction_replay
+[PASS] score:world_count — got=31 expected=31
+[PASS] score:class_exact — got=31 expected=31
+[PASS] score:class_total — got=31 expected=31
+[PASS] score:matching_exact — got=27 expected=27
+[PASS] score:matching_total — got=27 expected=27
+[PASS] score:macro_exact — got=27 expected=27
+[PASS] score:macro_total — got=27 expected=27
+[PASS] score:endpoint_genealogy_groups_exact — got=8 expected=8
+[PASS] score:endpoint_genealogy_group_total — got=8 expected=8
+[PASS] score:intervention_selected_hierarchy_exact — got=4 expected=4
+[PASS] score:intervention_selected_hierarchy_total — got=4 expected=4
+[PASS] score:operational_memory_point_world_exact — got=26 expected=26
+[PASS] score:operational_memory_interval_world_covered — got=31 expected=31
+[PASS] score:operational_memory_point_elements_exact — got=88 expected=88
+[PASS] score:operational_memory_interval_elements_covered — got=93 expected=93
+[PASS] score:operational_memory_element_total — got=93 expected=93
+[PASS] score:max_queries_per_world — got=28 expected=28
+[PASS] all_queries_within_budget
+[PASS] phase_error_bound — 0.000567231548265712
+[PASS] radius_error_bound — 0.000465901914161182
+[PASS] rh_not_claimed
+[PASS] budget_mean
+[PASS] passive_queries_24
+[PASS] active_queries_28
+[PASS] candidate_chains_4
+[PASS] four_generic_hierarchy_clamps
+[PASS] query_reduction_3scale
+[PASS] query_reduction_6scale
+[PASS] class_accuracy_0.0
+[PASS] pair_accuracy_0.0
+[PASS] class_accuracy_0.001
+[PASS] pair_accuracy_0.001
+[PASS] class_accuracy_0.0025
+[PASS] pair_accuracy_0.0025
+[PASS] single_snapshot_near_chance
+[PASS] multilag_main_100pct
+[PASS] multilag_8pct_100pct
+[PASS] class_1pct_above_94pct
+[PASS] pair_12pct_nontrivial
+[PASS] no_false_coherent_all_noise
+[PASS] raw_micro_scales_1_to_3
+[PASS] raw_micro_obscured_scales_4_to_6
+[PASS] micro_identity_retained_all_scales
+[PASS] macro_identity_born_by_scale3
+[PASS] derivative_mode_born_scale5
+[PASS] mechanism_class:COHERENT_DERIVATIVE_BRAID
+[PASS] mechanism_class:CORRELATED_NOT_DERIVATIVE
+[PASS] mechanism_class:SINGLE_FAMILY_COLLAPSE
+[PASS] mechanism_class:IDENTITY_EXCHANGE
+[PASS] valid_derivative_negative_discriminant
+[PASS] correlated_control_positive_discriminant
+[PASS] single_family_balance_small
+[PASS] identity_exchange_macro_unstable
+[PASS] all_8_groups_correct
+[PASS] private_gauges_one_public_class
+[PASS] truth_class_counts — {'COHERENT_DERIVATIVE_BRAID': 20, 'INTERVENTION_SELECTED_DOMAIN_TREE': 4, 'CORRELATED_NOT_DERIVATIVE': 1, 'SINGLE_FAMILY_COLLAPSE': 1, 'IDENTITY_EXCHANGE': 1, 'NO_STABLE_DOMAIN_TREE': 4}
+[PASS] manifest:PARENT_LINEAGE.json — aba3fd8b01c0a78e9576f626627b30389587f4ee0e9b2e65a5a62c323b43449a
+[PASS] manifest:README_PL.md — 60b40b0e8197ad9b66ede4c9eab1e3b192cf36cd0f3560ad2a699db59922a547
+[PASS] manifest:REPORT_PL.md — be4d01cda1c7d02bf2865a92dbbd70cf3be086ffbd34a77dddfd4da3f4844b80
+[PASS] manifest:RESULTS_AT_A_GLANCE_PL.md — c4f8781ed8d37d545a19dc55bedab71baba04babcc6148d9bcb998d0855def2a
+[PASS] manifest:boundary_oracle.py — cbb63bafc0288125cf1f4b5f9f490a54b88a98078b9f22713d15554059e43d21
+[PASS] manifest:build_reports.py — 37c84c6d5a40a137a75c38a88ae441695f385b191570c4595b98bb6ecf5f0581
+[PASS] manifest:data/BLIND_PROTOCOL.json — 9e8d597682b7cda630cb73709fb0c9818ea81909b1edfa003c2382a4121b4476
+[PASS] manifest:data/EVALUATOR_BUNDLE.sha256 — ffbefdc8b1892869b64371d7e820335fa145e149ed09a390f9d5de77a0d861a6
+[PASS] manifest:data/PUBLIC_METADATA.json — 989127f060a7e06884a60d48fd7435a7c4f227778feaf9a38b30e5caa7ecc350
+[PASS] manifest:evaluate_blind_challenge.py — ce985f056c881a4645e7a80bc8d0f6c0590d00bef3ea71cfab9f505eff3e992f
+[PASS] manifest:figures/01_DOMAIN_CASCADE.svg — f28342da746a2efa5900651175799b3488a2465089f70b008e92cac237e35e9c
+[PASS] manifest:figures/02_NOISE_ROBUSTNESS.svg — 288e8b4d404f726b7a305aa1744d82ea53246a1b0964f45759c859d50713a22e
+[PASS] manifest:figures/03_DERIVATIVE_CONTROLS.svg — e4f4b15e0686cceadf95832bc93a6da01d94afc62d4ebfabdeed1a909dcf91a7
+[PASS] manifest:figures/04_QUERY_BUDGET.svg — 8836b353c5ff6ea19c41a783045e5026a0ed1d939775d021f6c225582f97e509
+[PASS] manifest:figures/05_GATE_SCHEMA.svg — 19c6f59a312fe83b30431ae6d915580b935990e9dcfcea92d33c90a8e56e67bb
+[PASS] manifest:figures/06_ACTIVE_HIERARCHY_SEARCH.svg — f8a492d32a457b1a981e0a9b53ff843642ed7b431b55e076fe0069ba4d6de150
+[PASS] manifest:figures/07_COMMON_DIFFERENCE_DERIVATIVE_BRAID.svg — 1e021cd1352c008a2a1de266f23ddf9f5155cde99cfc7fefce21f4511f99257d
+[PASS] manifest:generate_blind_challenge.py — 00fccc251d6c37a16bff720e0ee024edd1fa036e60d6ae07357fbe375d2b5d05
+[PASS] manifest:make_conceptual_figures.py — 95e0891bdc040ca4a5b65ab76701cdcc5e349502eb5a66af1dfb617e65939578
+[PASS] manifest:private/HIDDEN_BOUNDARY_RESPONSES.npz — e84b27e589597a0fbc1b4a4a00ecc73260a821d0394d799c2e7940c29ebc723e
+[PASS] manifest:private/TRUTH.json — 7e6f256170e4c3fbe88de5b8aa40318c0e321ec24f144a9c971a2d33dc71df09
+[PASS] manifest:results/DERIVATIVE_FITS.csv — 8325509013a2b159c3886ce2dffa45985ddce6562a7f9dd64c319a9567d4d6bf
+[PASS] manifest:results/DERIVATIVE_MECHANISM_AUDIT.csv — 860154633aee1f20b7fea3b82ab36525801d37b376b923f1b9691c3413e397b2
+[PASS] manifest:results/DOMAIN_CASCADE.csv — 738d2d741e376c6b8e02862c799b7bda5f9a618cb7009861e0b5308756a01869
+[PASS] manifest:results/DOMAIN_CASCADE_SUMMARY.csv — bd7059b4d0de1a0ac410fd537599760ab7b30b379cd8eb7d29f8159a41f7841d
+[PASS] manifest:results/DOMAIN_TOMOGRAM.csv — 7b3aaad94acaad468bb89a931c78139ee09762c5219092fc8761b9b69a5badaa
+[PASS] manifest:results/HIERARCHY_INTERVENTION_TRACE.csv — 96d719e1bde0e7b8de90955307ea62b03060f4a4035c6823967e26e536e271a2
+[PASS] manifest:results/IDENTITY_CONTINUITY_CERTIFICATES.csv — 8c15d22e56c27cd6006529b7921355d4cffe9c596a2d90fad310ea4e2014dbd2
+[PASS] manifest:results/KEY_EQUATIONS.md — c607e1cd278934c3ee1cc4821be0b22d08c0f12214e8ec46b284dd1339990ce3
+[PASS] manifest:results/METHOD_SCHEMA.json — 578f6e586c9d2558b8cecde1b5b0a43b7b7f5fc0b13e09246e7fd5a2ce37a29f
+[PASS] manifest:results/PREDICTIONS.json — 5e8fae24bf608af676086dfda3362f6dbbb32dc1963c818bbab31358f5b7413a
+[PASS] manifest:results/PREDICTIONS.sha256 — 706b512f4fed11122dc068c2042861a960850d0c35ce75ed24df97d0fc86a2e0
+[PASS] manifest:results/PROOF_LEDGER.csv — 78b1450ebef1ccf6a4447c15a8baafb615a50f4e3acb6b8ceaf4ffe77987fd1d
+[PASS] manifest:results/QUERY_BUDGET_AUDIT.json — 4e5c2d8439033424bf675c3727d52e2256f4888f98be186f0b8261c58857a0fc
+[PASS] manifest:results/QUERY_LOG.csv — 413646f7cd355fbaa1562ee2e81c08c7298876b1061185d910abf363b83a45bc
+[PASS] manifest:results/ROBUSTNESS_AUDIT.csv — b2d5b073dec635c56c2ba7be79fb2bdfd95e9f28b4f362457323b7ff20deaad1
+[PASS] manifest:results/ROBUSTNESS_AUDIT.json — 038a7121ff609a853043c010472154835ef513d8e2445c8ba4b584f56ef900cb
+[PASS] manifest:results/UNBLIND_GROUP_SCORE.csv — 512b84688b2173c3750125231da0ec6c2e89c57bacaec2995c7b54a721530e73
+[PASS] manifest:results/UNBLIND_SCORE.json — 80cc76658beeb9f00d2b1dba735a96785e2640e5f19afdd69223e02eca02e0df
+[PASS] manifest:results/UNBLIND_WORLD_SCORE.csv — 40b122849f8175eaea90cbe642668068337337b66e68cd8df6e499f027f0647a
+[PASS] manifest:results/WORLD_PREDICTIONS.csv — 010d4f6d07fd86ad4c65350fd38e1290accfef23102d7f45abc4128bd8ace806
+[PASS] manifest:run_additional_audits.py — 48f0852446e4460c7737719c1e4621331de5be7ce91ec88a62525f7df8983b58
+[PASS] manifest:run_gate.py — bb747a8dd37645307455fe2efa267c2696695a46fbf613bfe0bb505f8f8166de
+[PASS] manifest:seal_package.py — 36f6a9483818d81b4312abaa373d806513bcc2c0d3634e2c11848c9e65f01f40
+[PASS] manifest:tests/__init__.py — 4292f3ea4c2b998b3a1537b9f2b13bbcd66f5995d24675b8c984a429783ff5e8
+[PASS] manifest:tests/test_core.py — cd9d1abfd692fa9457292773a346bb6a946010eeecc18fee0343ee2d326dd2d2
+[PASS] manifest:tomograph_core.py — c96c1082301bc14216ed22a189317f9831d3918a2bca97171d2548b40bc6c054
+[PASS] manifest:unblind_score.py — 7569669be5c139993c5b6c22836752d2f34d09d5a9759dfd7ab22b2ac526ae8b
+[PASS] manifest:verify_package.py — 70706922175faf407fa7e4d42b13e99d1692605c3087ef1f0719610f11d580de
+
+All checks passed.

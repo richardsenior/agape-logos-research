@@ -1,0 +1,4 @@
+source_view,target_view,forward_accuracy,reciprocal_accuracy,forward_correct,reciprocal_correct,holdout_size
+configuration_boundary,energetic_response,0.65,0.65,13,13,20
+configuration_boundary,geometric_phase,0.45,0.7,9,14,20
+configuration_boundary,thermal_oxidation,0.45,0.55,9,11,20

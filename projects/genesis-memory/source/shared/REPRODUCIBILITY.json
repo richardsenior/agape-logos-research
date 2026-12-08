@@ -1,0 +1,16 @@
+{
+  "independent_packaged_rerun": "PASS",
+  "identical_sections": [
+    "source_sha256",
+    "causal",
+    "split_control",
+    "ports",
+    "parameters",
+    "overall_status"
+  ],
+  "excluded_metadata": [
+    "runtime_seconds",
+    "test_runtime_seconds",
+    "runtime_paths"
+  ]
+}

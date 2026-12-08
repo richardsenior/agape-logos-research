@@ -1,0 +1,31 @@
+{
+  "structural_pass": true,
+  "checks": {
+    "no_prebuilt_domain_matrices": true,
+    "all_main_oriented_certified": true,
+    "all_generated_monodromies_unimodular": true,
+    "all_generated_monodromies_symplectic": true,
+    "one_active_relation_is_one_oriented_carry": true,
+    "single_scalar_port_needs_two_returns_for_orientation_closure": true,
+    "duplicate_port_adds_no_carry": true,
+    "parallel_and_fused_have_same_total_rank_but_different_architecture": true,
+    "single_port_reveals_chain_over_horizon": true,
+    "cycle_edges_compress_to_topological_capacity": true,
+    "resolved_symmetric_star_keeps_full_capacity": true,
+    "aggregate_symmetric_port_forms_quotient": true,
+    "symmetry_break_reveals_hidden_module": true,
+    "stable_scalar_trace_without_orientation_is_refused": true,
+    "late_reveal_control_is_refused": true,
+    "nonlinear_symmetric_point_is_orientation_incomplete": true,
+    "nonlinear_off_center_points_recover_one_oriented_carry": true,
+    "numeric_local_probe_is_tolerance_stable": true,
+    "refinement_preserves_module_rank": true,
+    "refinement_differences_decrease": true,
+    "return_stride_preserves_module_rank": true,
+    "proper_rechart_preserves_rank_and_orientation_closure": true,
+    "invertible_port_mix_preserves_rank": true,
+    "edge_source_modes_span_observed_relational_future": true
+  },
+  "failed_checks": [],
+  "forbidden_config_paths": []
+}

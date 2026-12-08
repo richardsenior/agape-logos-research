@@ -1,0 +1,40 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "molecular-shape-transfer",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/molecular-shape-transfer",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "Cały mały eksperyment C9 odtworzony z konfiguracji i źródłowego JSON, wraz z negatywnymi przypadkami; stały napis PASS nie służył jako kryterium."
+    }
+  ],
+  "evidence_pl": "Ponowne pełne obliczenie małego modelu: kotwica wodna i 12 układów nowych/stress, w tym 5 wybranych wodorowych. Średni względny MAE dla tych pięciu wynosi 1,8929%, dla wszystkich dwunastu 14,2203%; występują błędy przekraczające 50%. Odwzorowanie samej kotwicy ma błąd numerycznie zerowy.",
+  "known_limits_pl": "Energia minimum i skala odległości celu są wejściem. S66x8 zawiera referencyjne obliczenia chemii kwantowej, nie bezpośrednie pomiary laboratoryjne. Próba jest wybrana i mała. Historyczne pole gate_result zawiera stały napis PASS; miarodajne są rzeczywiście policzone metryki, a nie ten napis.",
+  "not_rerun_pl": "Dane referencyjne i wybór układów pochodzą z archiwalnej konfiguracji; nie dodano nowych cząsteczek ani niezależnego pomiaru.",
+  "artifacts": [
+    {
+      "path": "holdout/k124_c9_new_molecule_holdout_metrics.csv",
+      "bytes": 2504,
+      "sha256": "cfa21a8beef96fed4d16bff6e3f60b73fb2d40f77b8e05da1d851414b0550f44"
+    },
+    {
+      "path": "holdout/k124_c9_new_molecule_holdout_records.json",
+      "bytes": 10265,
+      "sha256": "3a047f43e012b6543f236a2a634289e4a55095f083db38feb44c9982416571f5"
+    },
+    {
+      "path": "holdout/k124_c9_new_molecule_holdout_summary.json",
+      "bytes": 667,
+      "sha256": "376982b4d9281fb298f00f253f0e174133fb4b802fe4b757958c88cefeb62833"
+    },
+    {
+      "path": "latest.json",
+      "bytes": 1371,
+      "sha256": "d73bfa0cf13dd3ad5b30488bfc4759f287f3465b9faa8cdda8490e46f53328ac"
+    }
+  ]
+}

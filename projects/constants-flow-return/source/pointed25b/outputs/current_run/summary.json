@@ -1,0 +1,37 @@
+{
+  "statuses": [
+    "PASS_COMMON_3PLUS1_KERNEL",
+    "PASS_FLOW_RETURN_COUPLING",
+    "PASS_ENDOGENOUS_GOLDEN_LIFT",
+    "CONDITIONAL_ON_FROZEN_MINIMALITY_AXIOMS",
+    "NO_PHYSICAL_CLAIM"
+  ],
+  "selected_matrix": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "dominant_ratio": 1.618033988749859,
+  "purity_pass": true,
+  "checks": {
+    "candidate_is_unit_pair": true,
+    "training_unique": true,
+    "holdout_unique": true,
+    "exact_refinement_bridges": true,
+    "one_carry_per_return": true,
+    "relational_to_own_role_migration": true,
+    "previous_slot_predictively_necessary": true,
+    "flow_error_improves": true,
+    "return_error_improves": true,
+    "scale_error_improves": true,
+    "ratio_matches_named_reference": true,
+    "split_matches_named_reference": true,
+    "protocol_seal": true
+  },
+  "protocol_sha256": "cd689c2f19d8cf005e019420819e9f57abfb3a1bae472c32ab854a9b5bf5b815"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-16",
+  "scope": "Fresh complete frozen synthetic v0.9 witness; no measured input. Full v0.8 witness not rerun.",
+  "command": [
+    "python",
+    "reproduce.py",
+    "--full",
+    "--version",
+    "0.9"
+  ],
+  "exact_json_equality": true,
+  "archived_report_sha256": "4c9a17e84f91a0e74268082ed8a2a476a7bb4ba7278537d20c6099e92530a5b7",
+  "rerun_report_sha256": "96d8f399ebdfe30520e67d84fc2f4919c8fafd88e9fd2cd0534b54544b646ee9",
+  "status": "PASS",
+  "real_signal_status": "BLOCK",
+  "holdout": {
+    "status": "PASS",
+    "segmented_episodes": 71,
+    "expected_episodes": 71,
+    "decoded_endpoints": 142,
+    "total_endpoints": 142,
+    "legal_transitions": 71,
+    "total_transitions": 71,
+    "missing_centers_exact": 6,
+    "missing_centers_total": 6,
+    "contextual_variants_correct": 8,
+    "contextual_variants_total": 8,
+    "reasons": [
+      "UNSEEN_MOVING_ZERO_TRACES_DECODED_WITH_THE_TRAINING_LOCKED_DIRECTION_ATLAS",
+      "MISSING_STATE_CENTERS_AND_CONTEXTUAL_ACTION_VARIANTS_PREDICTED_BEFORE_UNBLIND"
+    ]
+  }
+}

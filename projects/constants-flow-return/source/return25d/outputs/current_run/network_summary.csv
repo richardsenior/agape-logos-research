@@ -1,0 +1,12 @@
+name,suite,role,rings,edges,ports,scalar_rank,holdout_rank,orientation_closed,module_rank,oriented_certified,topological_capacity,architecture,dependency_components,symplectic,unimodular,refusal_reason
+single_coupled_relation_q_port,main,single_active_relation,2,1,1,2,2,True,1,True,1,single_resolved,1,True,True,
+single_relation_duplicated_port,main,duplicate_port_control,2,1,2,2,2,True,1,True,1,single_resolved,1,True,True,
+parallel_disjoint_relations,main,parallel_resolved,4,2,2,4,4,True,2,True,2,parallel_resolved,2,True,True,
+connected_chain_resolved,main,fused_resolved,3,2,2,4,4,True,2,True,2,fused_resolved,1,True,True,
+connected_chain_single_port,main,horizon_reveal,3,2,1,4,4,True,2,True,2,fused_resolved,1,True,True,
+triangle_cycle_resolved,main,cycle_redundancy,3,3,3,4,4,True,2,True,2,fused_resolved,1,True,True,
+symmetric_star_resolved,main,symmetry_resolved,3,2,2,4,4,True,2,True,2,fused_resolved,1,True,True,
+symmetric_star_aggregate,main,symmetry_quotient,3,2,1,2,2,True,1,True,2,fused_quotient,1,True,True,
+perturbed_star_aggregate,main,symmetry_broken_reveal,3,2,1,4,4,True,2,True,2,fused_resolved,1,True,True,
+uncoupled_pair_scalar_port,diagnostic_control,orientation_incomplete_control,2,0,1,1,1,False,,False,0,uncertified,0,True,True,training_row_space_not_orientation_closed;holdout_row_space_not_orientation_closed;orientation_complete_scalar_rank_must_be_even
+late_reveal_chain_four,diagnostic_control,holdout_refusal_control,4,3,1,5,6,True,,False,3,uncertified,1,True,True,training_rank_not_stable;new_future_direction_on_holdout;training_statistic_cannot_reconstruct_holdout

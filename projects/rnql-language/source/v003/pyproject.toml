@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rnql-grounded-operator-induction"
+version = "0.3.0"
+description = "Four-lane grounding of typed RNQL lexical senses and a world-book relational bridge"
+readme = "README_PL.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Model relacyjny project"}]
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+rnql-ground = "rnql_grounded_operator_induction.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rnql_grounded_operator_induction = ["data/*.json", "data/*.jsonl"]
+rnql_dependency_induction = ["data/*.json", "data/*.conllu", "data/*.md"]
+relational_native_query_language = ["data/*.json", "data/*.jsonl"]

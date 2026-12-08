@@ -1,0 +1,59 @@
+{
+  "project_count": 16,
+  "file_count": 2344,
+  "size_bytes": 177170318,
+  "largest_files": [
+    {
+      "path": "projects/qed-one-loop/source/v06/upstream/RELATIONAL_QED_LOOP_VERTEX_TRACE_RENORMALIZATION_AND_ZETA_CONTROL_v0_5.zip",
+      "bytes": 18522124
+    },
+    {
+      "path": "projects/prime-pair-memory/source/v031b/results/INTERGATE_HANDLE_ECHO.csv",
+      "bytes": 12117844
+    },
+    {
+      "path": "projects/measured-dynamics/source/floor08a/data/splits/silverbox_development_windows.npz",
+      "bytes": 7584658
+    },
+    {
+      "path": "projects/measured-dynamics/source/floor08a/data/raw/CascadedTanksFiles.zip",
+      "bytes": 7520592
+    },
+    {
+      "path": "projects/measured-dynamics/source/benchmark04/data/raw/CascadedTanksFiles.zip",
+      "bytes": 7520592
+    },
+    {
+      "path": "projects/measured-dynamics/source/floor08a/data/raw/SilverboxFiles.zip",
+      "bytes": 5793999
+    },
+    {
+      "path": "projects/measured-dynamics/source/benchmark04/data/raw/SilverboxFiles.zip",
+      "bytes": 5793999
+    },
+    {
+      "path": "projects/measured-dynamics/source/floor08a/data/splits/silverbox_snls_windows.npz",
+      "bytes": 5373414
+    },
+    {
+      "path": "projects/boundary-memory-tomograph/source/v029j/private/HIDDEN_BOUNDARY_RESPONSES.npz",
+      "bytes": 3617068
+    },
+    {
+      "path": "projects/boundary-memory-tomograph/verification/tomograph/port_permutation/private/HIDDEN_BOUNDARY_RESPONSES.npz",
+      "bytes": 3616895
+    },
+    {
+      "path": "projects/rnql-developmental/source/v008/reports/results.json",
+      "bytes": 3195180
+    },
+    {
+      "path": "projects/rnql-developmental/source/v008/reports/motor_trace_discovery.json",
+      "bytes": 2818974
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "scope": "Structural validation and specific accidental-publication checks. Not a proof of scientific claims or exhaustive secret detection."
+}

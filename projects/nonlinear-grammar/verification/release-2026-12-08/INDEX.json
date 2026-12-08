@@ -1,0 +1,35 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "nonlinear-grammar",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python reproduce.py",
+      "result": "PASS audytu: 12/12 prognoz i odwróceń oraz oczekiwane 6/18 niepoprawnych kompozycji.",
+      "cwd": "projects/nonlinear-grammar",
+      "date": "2026-12-08"
+    },
+    {
+      "command": "python independent_local_global.py",
+      "result": "PASS: 13/13 bramek sklejenia i 4/4 ilustracje ograniczeń zwykłej sumy.",
+      "cwd": "projects/nonlinear-grammar",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Ponownie wykonano syntezę współczynnika 3/7: 8 przykładów uczących, 2 walidacyjne, 12 nietkniętych przez wybór punktów. Uzyskano 12/12 prognoz i odwróceń. Ponownie odtworzono 6 błędów w 18 kontrolach złożenia. Osobna kontrola lokalne/globalne uzyskała 13/13 bramek i 4/4 ilustracje algebraiczne.",
+  "known_limits_pl": "Dokładne dane wymierne i ograniczona klasa rzadkich wielomianów. Błąd pierwszego slotu kompozycji pozostaje. PRIMITIVE_BORN oznacza brak wyjaśnienia przy danym budżecie. Źródłowy holdout_pairs służy wyborowi; tylko dodatkowe punkty audytu są nietkniętym testem. Sklejenie dotyczy skończonych zdarzeń i przygotowanych nakładań.",
+  "not_rerun_pl": "Pełnych historycznych RUN_GATE.py i RUN_TESTS.py nie wykonano ponownie; dodatni wynik dawnego gate nie unieważnia kontrprzykładu kompozycji.",
+  "artifacts": [
+    {
+      "path": "runs/audit_local_global.json",
+      "bytes": 5942,
+      "sha256": "05fb6aee853c7bb559ee12009fdb2bccce788c081b0f6ea5f85b2c00c1063b11"
+    },
+    {
+      "path": "runs/quick_check.json",
+      "bytes": 7326,
+      "sha256": "0de027a6811c1cb36231e131e138e992cfed53ea186cc7d515fb689ab844b362"
+    }
+  ]
+}

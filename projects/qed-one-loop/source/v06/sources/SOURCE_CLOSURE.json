@@ -1,0 +1,46 @@
+{
+  "claim_boundary": {
+    "analytic_KRP_formula_replay": false,
+    "continuum_regulator_removal": false,
+    "dimensional_regularization": false,
+    "direct_numerical_regulated_loop_execution": true,
+    "execution_order_blind_holdout": true,
+    "historical_double_blind": false
+  },
+  "local_source_locks": {
+    "odlyzko_zeros_37_84": "sources/odlyzko_zeros_37_84.txt",
+    "upstream_v0_5": "upstream/RELATIONAL_QED_LOOP_VERTEX_TRACE_RENORMALIZATION_AND_ZETA_CONTROL_v0_5.zip"
+  },
+  "primary_sources": [
+    {
+      "arxiv": "hep-ph/9503238",
+      "authors": [
+        "A. Kizilersu",
+        "M. Reenders",
+        "M. R. Pennington"
+      ],
+      "doi": "10.1103/PhysRevD.52.1242",
+      "id": "KRP_1995",
+      "role": "twelve-component vertex, Ball-Chiu longitudinal split, eight transverse tensor structures, arbitrary covariant gauge reference",
+      "title": "One-loop QED vertex in any covariant gauge: its complete analytic form"
+    },
+    {
+      "authors": [
+        "J. S. Ball",
+        "T.-W. Chiu"
+      ],
+      "doi": "10.1103/PhysRevD.22.2542",
+      "id": "BALL_CHIU_1980",
+      "role": "kinematically regular longitudinal vertex and transverse basis",
+      "title": "Analytic properties of the vertex function in gauge theories. I"
+    },
+    {
+      "author": "Andrew M. Odlyzko",
+      "id": "ODLYZKO_ZEROS",
+      "role": "external high-precision zero ordinates 37 through 84",
+      "source": "official University of Minnesota table",
+      "title": "Tables of zeros of the Riemann zeta function"
+    }
+  ],
+  "schema": "RELATIONAL_QED_V0_6_SOURCE_CLOSURE"
+}

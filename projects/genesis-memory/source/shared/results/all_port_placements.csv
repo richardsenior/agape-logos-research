@@ -1,0 +1,49 @@
+same_direction,A_ports,B_ports,schedule,shared_slot_A,shared_slot_B,spectral_radius,exact_period_le24,characteristic_polynomial
+False,"(0, 1)","(1, 2, 3)",A_then_B,1,0,0.9999999999999999,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(0, 1)","(1, 2, 3)",B_then_A,1,0,1.0000000000000007,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(0, 1)","(1, 3, 2)",A_then_B,1,0,0.9999999999999999,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(0, 1)","(1, 3, 2)",B_then_A,1,0,1.0000000000000007,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(0, 1)","(2, 1, 3)",A_then_B,1,1,1.3353890760533667,,lambda**4 + lambda**3 + lambda**2 - lambda - 1
+False,"(0, 1)","(2, 1, 3)",B_then_A,1,1,1.3353890760533682,,lambda**4 + lambda**3 + lambda**2 - lambda - 1
+False,"(0, 1)","(2, 3, 1)",A_then_B,1,2,1.0,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(0, 1)","(2, 3, 1)",B_then_A,1,2,0.9999999999999999,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(0, 1)","(3, 1, 2)",A_then_B,1,1,1.335389076053368,,lambda**4 + lambda**3 + lambda**2 - lambda - 1
+False,"(0, 1)","(3, 1, 2)",B_then_A,1,1,1.3353890760533682,,lambda**4 + lambda**3 + lambda**2 - lambda - 1
+False,"(0, 1)","(3, 2, 1)",A_then_B,1,2,1.0,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(0, 1)","(3, 2, 1)",B_then_A,1,2,0.9999999999999999,6,(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)
+False,"(1, 0)","(1, 2, 3)",A_then_B,0,0,1.2720196495140685,,lambda**4 - lambda**2 - 1
+False,"(1, 0)","(1, 2, 3)",B_then_A,0,0,1.2720196495140694,,lambda**4 - lambda**2 - 1
+False,"(1, 0)","(1, 3, 2)",A_then_B,0,0,1.2720196495140685,,lambda**4 - lambda**2 - 1
+False,"(1, 0)","(1, 3, 2)",B_then_A,0,0,1.2720196495140694,,lambda**4 - lambda**2 - 1
+False,"(1, 0)","(2, 1, 3)",A_then_B,0,1,1.2106077944060845,,(lambda - 1)*(lambda**3 + lambda + 1)
+False,"(1, 0)","(2, 1, 3)",B_then_A,0,1,1.210607794406086,,(lambda - 1)*(lambda**3 + lambda + 1)
+False,"(1, 0)","(2, 3, 1)",A_then_B,0,2,1.2720196495140685,,lambda**4 - lambda**2 - 1
+False,"(1, 0)","(2, 3, 1)",B_then_A,0,2,1.2720196495140685,,lambda**4 - lambda**2 - 1
+False,"(1, 0)","(3, 1, 2)",A_then_B,0,1,1.2106077944060845,,(lambda - 1)*(lambda**3 + lambda + 1)
+False,"(1, 0)","(3, 1, 2)",B_then_A,0,1,1.210607794406086,,(lambda - 1)*(lambda**3 + lambda + 1)
+False,"(1, 0)","(3, 2, 1)",A_then_B,0,2,1.2720196495140685,,lambda**4 - lambda**2 - 1
+False,"(1, 0)","(3, 2, 1)",B_then_A,0,2,1.2720196495140685,,lambda**4 - lambda**2 - 1
+True,"(0, 1)","(1, 2, 3)",A_then_B,1,0,1.6180339887498953,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(0, 1)","(1, 2, 3)",B_then_A,1,0,1.618033988749893,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(0, 1)","(1, 3, 2)",A_then_B,1,0,1.618033988749893,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(0, 1)","(1, 3, 2)",B_then_A,1,0,1.6180339887498931,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(0, 1)","(2, 1, 3)",A_then_B,1,1,1.4655712318767664,,(lambda + 1)*(lambda**3 - lambda**2 - 1)
+True,"(0, 1)","(2, 1, 3)",B_then_A,1,1,1.4655712318767689,,(lambda + 1)*(lambda**3 - lambda**2 - 1)
+True,"(0, 1)","(2, 3, 1)",A_then_B,1,2,1.6180339887498931,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(0, 1)","(2, 3, 1)",B_then_A,1,2,1.6180339887498956,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(0, 1)","(3, 1, 2)",A_then_B,1,1,1.4655712318767664,,(lambda + 1)*(lambda**3 - lambda**2 - 1)
+True,"(0, 1)","(3, 1, 2)",B_then_A,1,1,1.4655712318767689,,(lambda + 1)*(lambda**3 - lambda**2 - 1)
+True,"(0, 1)","(3, 2, 1)",A_then_B,1,2,1.618033988749893,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(0, 1)","(3, 2, 1)",B_then_A,1,2,1.6180339887498956,,(lambda**2 - lambda - 1)*(lambda**2 + lambda + 1)
+True,"(1, 0)","(1, 2, 3)",A_then_B,0,0,1.6180339887498945,,(lambda**2 + 1)*(lambda**2 - lambda - 1)
+True,"(1, 0)","(1, 2, 3)",B_then_A,0,0,1.618033988749894,,(lambda**2 + 1)*(lambda**2 - lambda - 1)
+True,"(1, 0)","(1, 3, 2)",A_then_B,0,0,1.6180339887498962,,(lambda**2 + 1)*(lambda**2 - lambda - 1)
+True,"(1, 0)","(1, 3, 2)",B_then_A,0,0,1.6180339887498953,,(lambda**2 + 1)*(lambda**2 - lambda - 1)
+True,"(1, 0)","(2, 1, 3)",A_then_B,0,1,1.5128763968640941,,lambda**4 - lambda**3 - lambda**2 + lambda - 1
+True,"(1, 0)","(2, 1, 3)",B_then_A,0,1,1.5128763968640946,,lambda**4 - lambda**3 - lambda**2 + lambda - 1
+True,"(1, 0)","(2, 3, 1)",A_then_B,0,2,1.6180339887498953,,(lambda**2 + 1)*(lambda**2 - lambda - 1)
+True,"(1, 0)","(2, 3, 1)",B_then_A,0,2,1.618033988749894,,(lambda**2 + 1)*(lambda**2 - lambda - 1)
+True,"(1, 0)","(3, 1, 2)",A_then_B,0,1,1.5128763968640941,,lambda**4 - lambda**3 - lambda**2 + lambda - 1
+True,"(1, 0)","(3, 1, 2)",B_then_A,0,1,1.5128763968640946,,lambda**4 - lambda**3 - lambda**2 + lambda - 1
+True,"(1, 0)","(3, 2, 1)",A_then_B,0,2,1.618033988749894,,(lambda**2 + 1)*(lambda**2 - lambda - 1)
+True,"(1, 0)","(3, 2, 1)",B_then_A,0,2,1.618033988749894,,(lambda**2 + 1)*(lambda**2 - lambda - 1)

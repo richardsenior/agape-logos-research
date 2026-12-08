@@ -1,0 +1,474 @@
+MRK RAW STREAM RELATIONAL BED GATE v0.29E
+PASS 471/471
+
+PASS required file exists: REPORT_PL.md
+PASS required file exists: RESULTS_AT_A_GLANCE_PL.md
+PASS required file exists: README_PL.md
+PASS required file exists: FROZEN_EXTERNAL_BRANCHES.md
+PASS required file exists: evaluate_blind_challenge.py
+PASS required file exists: src/core.py
+PASS required file exists: public/CHALLENGE.json
+PASS required file exists: private/TRUTH.json
+PASS required file exists: results/PREDICTIONS.json
+PASS required file exists: results/UNBLIND_SCORE.json
+PASS required file exists: results/ROBUSTNESS_AUDIT.json
+PASS required file exists: results/RELATIONAL_BED_EMERGENCE.json
+PASS required file exists: results/SELF_DECOMPOSITION_CERTIFICATES.json
+PASS required file exists: results/MRK_RAW_STREAM_GENEALOGY.graphml
+PASS required file exists: protocol/EVALUATOR_FREEZE.json
+PASS required file exists: protocol/PREDICTIONS_RERUN.json
+PASS required file exists: parent/MRK_DUAL_HELIX_MULTIVIEW_CODE_GATE_v0_29D.zip
+PASS frozen file hash: evaluate_blind_challenge.py
+PASS frozen file size: evaluate_blind_challenge.py
+PASS frozen file hash: src/core.py
+PASS frozen file size: src/core.py
+PASS frozen file hash: requirements.txt
+PASS frozen file size: requirements.txt
+PASS aggregate evaluator freeze hash
+PASS challenge points to frozen evaluator
+PASS challenge contains 24 worlds
+PASS public world hash: W000
+PASS no top-level structural aid: W000
+PASS minimal public schema: W000
+PASS sessions contain only raw fields: W000
+PASS public world hash: W001
+PASS no top-level structural aid: W001
+PASS minimal public schema: W001
+PASS sessions contain only raw fields: W001
+PASS public world hash: W002
+PASS no top-level structural aid: W002
+PASS minimal public schema: W002
+PASS sessions contain only raw fields: W002
+PASS public world hash: W003
+PASS no top-level structural aid: W003
+PASS minimal public schema: W003
+PASS sessions contain only raw fields: W003
+PASS public world hash: W004
+PASS no top-level structural aid: W004
+PASS minimal public schema: W004
+PASS sessions contain only raw fields: W004
+PASS public world hash: W005
+PASS no top-level structural aid: W005
+PASS minimal public schema: W005
+PASS sessions contain only raw fields: W005
+PASS public world hash: W006
+PASS no top-level structural aid: W006
+PASS minimal public schema: W006
+PASS sessions contain only raw fields: W006
+PASS public world hash: W007
+PASS no top-level structural aid: W007
+PASS minimal public schema: W007
+PASS sessions contain only raw fields: W007
+PASS public world hash: W008
+PASS no top-level structural aid: W008
+PASS minimal public schema: W008
+PASS sessions contain only raw fields: W008
+PASS public world hash: W009
+PASS no top-level structural aid: W009
+PASS minimal public schema: W009
+PASS sessions contain only raw fields: W009
+PASS public world hash: W010
+PASS no top-level structural aid: W010
+PASS minimal public schema: W010
+PASS sessions contain only raw fields: W010
+PASS public world hash: W011
+PASS no top-level structural aid: W011
+PASS minimal public schema: W011
+PASS sessions contain only raw fields: W011
+PASS public world hash: W012
+PASS no top-level structural aid: W012
+PASS minimal public schema: W012
+PASS sessions contain only raw fields: W012
+PASS public world hash: W013
+PASS no top-level structural aid: W013
+PASS minimal public schema: W013
+PASS sessions contain only raw fields: W013
+PASS public world hash: W014
+PASS no top-level structural aid: W014
+PASS minimal public schema: W014
+PASS sessions contain only raw fields: W014
+PASS public world hash: W015
+PASS no top-level structural aid: W015
+PASS minimal public schema: W015
+PASS sessions contain only raw fields: W015
+PASS public world hash: W016
+PASS no top-level structural aid: W016
+PASS minimal public schema: W016
+PASS sessions contain only raw fields: W016
+PASS public world hash: W017
+PASS no top-level structural aid: W017
+PASS minimal public schema: W017
+PASS sessions contain only raw fields: W017
+PASS public world hash: W018
+PASS no top-level structural aid: W018
+PASS minimal public schema: W018
+PASS sessions contain only raw fields: W018
+PASS public world hash: W019
+PASS no top-level structural aid: W019
+PASS minimal public schema: W019
+PASS sessions contain only raw fields: W019
+PASS public world hash: W020
+PASS no top-level structural aid: W020
+PASS minimal public schema: W020
+PASS sessions contain only raw fields: W020
+PASS public world hash: W021
+PASS no top-level structural aid: W021
+PASS minimal public schema: W021
+PASS sessions contain only raw fields: W021
+PASS public world hash: W022
+PASS no top-level structural aid: W022
+PASS minimal public schema: W022
+PASS sessions contain only raw fields: W022
+PASS public world hash: W023
+PASS no top-level structural aid: W023
+PASS minimal public schema: W023
+PASS sessions contain only raw fields: W023
+PASS truth commitment verified
+PASS challenge truth commitment verified
+PASS truth references frozen evaluator
+PASS predictions commitment verified
+PASS committed predictions reproduce byte-for-byte
+PASS prediction count 24
+PASS unblind truth commitment flag
+PASS blind exact worlds 24/24
+PASS blind exact accuracy 1.0
+PASS zero false promoted axis births
+PASS axis accuracy 1.0: bed
+PASS axis accuracy 1.0: fiber
+PASS axis accuracy 1.0: geometry
+PASS axis accuracy 1.0: loop
+PASS axis accuracy 1.0: overall
+PASS world exact after unblind: W000
+PASS world exact after unblind: W001
+PASS world exact after unblind: W002
+PASS world exact after unblind: W003
+PASS world exact after unblind: W004
+PASS world exact after unblind: W005
+PASS world exact after unblind: W006
+PASS world exact after unblind: W007
+PASS world exact after unblind: W008
+PASS world exact after unblind: W009
+PASS world exact after unblind: W010
+PASS world exact after unblind: W011
+PASS world exact after unblind: W012
+PASS world exact after unblind: W013
+PASS world exact after unblind: W014
+PASS world exact after unblind: W015
+PASS world exact after unblind: W016
+PASS world exact after unblind: W017
+PASS world exact after unblind: W018
+PASS world exact after unblind: W019
+PASS world exact after unblind: W020
+PASS world exact after unblind: W021
+PASS world exact after unblind: W022
+PASS world exact after unblind: W023
+PASS evaluator has no generator import
+PASS evaluator has no truth access
+PASS challenge has no transform candidates
+PASS eleven self-decomposition certificates
+PASS loop order six: W000
+PASS twelve orbits: W000
+PASS self-decomposition identities: W000
+PASS loop order six: W001
+PASS twelve orbits: W001
+PASS self-decomposition identities: W001
+PASS loop order six: W003
+PASS twelve orbits: W003
+PASS self-decomposition identities: W003
+PASS loop order six: W004
+PASS twelve orbits: W004
+PASS self-decomposition identities: W004
+PASS loop order six: W006
+PASS twelve orbits: W006
+PASS self-decomposition identities: W006
+PASS loop order six: W007
+PASS twelve orbits: W007
+PASS self-decomposition identities: W007
+PASS loop order six: W008
+PASS twelve orbits: W008
+PASS self-decomposition identities: W008
+PASS loop order six: W014
+PASS twelve orbits: W014
+PASS self-decomposition identities: W014
+PASS loop order six: W015
+PASS twelve orbits: W015
+PASS self-decomposition identities: W015
+PASS loop order six: W021
+PASS twelve orbits: W021
+PASS self-decomposition identities: W021
+PASS loop order six: W022
+PASS twelve orbits: W022
+PASS self-decomposition identities: W022
+PASS bed emergence has 24 replicates
+PASS all bed replicates eventually seal
+PASS minimum first seal 1280
+PASS median first seal 1792
+PASS maximum first seal 3072
+PASS bed seal rate is nondecreasing
+PASS bed final seal rate 100 percent
+PASS robustness row count
+PASS noise failures do not create C4 transform
+PASS 8/8 frozen-core tests passed
+PASS parent v0.29D hash verified
+PASS parent v0.29D size verified
+PASS valid SVG: 01_RELATIONAL_BED_EMERGENCE.svg
+PASS valid SVG: 02_STATE_NOISE_FRONTIER.svg
+PASS valid SVG: 03_TRANSITION_NOISE_FRONTIER.svg
+PASS valid SVG: 04_FIBER_NOISE_FRONTIER.svg
+PASS valid SVG: 05_CONTEXT_WINDOW.svg
+PASS valid SVG: 06_RAW_STREAM_TO_CODE_PIPELINE.svg
+PASS valid SVG: 07_SELF_DECOMPOSING_LOOP.svg
+PASS seven SVG figures
+PASS GraphML is well-formed XML
+PASS manifest file exists: FROZEN_EXTERNAL_BRANCHES.md
+PASS manifest size: FROZEN_EXTERNAL_BRANCHES.md
+PASS manifest hash: FROZEN_EXTERNAL_BRANCHES.md
+PASS manifest file exists: MAKE_MANIFEST.py
+PASS manifest size: MAKE_MANIFEST.py
+PASS manifest hash: MAKE_MANIFEST.py
+PASS manifest file exists: README_PL.md
+PASS manifest size: README_PL.md
+PASS manifest hash: README_PL.md
+PASS manifest file exists: REPORT_PL.md
+PASS manifest size: REPORT_PL.md
+PASS manifest hash: REPORT_PL.md
+PASS manifest file exists: REPRODUCE_COMMITTED.sh
+PASS manifest size: REPRODUCE_COMMITTED.sh
+PASS manifest hash: REPRODUCE_COMMITTED.sh
+PASS manifest file exists: RESULTS_AT_A_GLANCE_PL.md
+PASS manifest size: RESULTS_AT_A_GLANCE_PL.md
+PASS manifest hash: RESULTS_AT_A_GLANCE_PL.md
+PASS manifest file exists: RUN_ALL.sh
+PASS manifest size: RUN_ALL.sh
+PASS manifest hash: RUN_ALL.sh
+PASS manifest file exists: VERIFY_PACKAGE.py
+PASS manifest size: VERIFY_PACKAGE.py
+PASS manifest hash: VERIFY_PACKAGE.py
+PASS manifest file exists: compile_results.py
+PASS manifest size: compile_results.py
+PASS manifest hash: compile_results.py
+PASS manifest file exists: evaluate_blind_challenge.py
+PASS manifest size: evaluate_blind_challenge.py
+PASS manifest hash: evaluate_blind_challenge.py
+PASS manifest file exists: figures/01_RELATIONAL_BED_EMERGENCE.svg
+PASS manifest size: figures/01_RELATIONAL_BED_EMERGENCE.svg
+PASS manifest hash: figures/01_RELATIONAL_BED_EMERGENCE.svg
+PASS manifest file exists: figures/02_STATE_NOISE_FRONTIER.svg
+PASS manifest size: figures/02_STATE_NOISE_FRONTIER.svg
+PASS manifest hash: figures/02_STATE_NOISE_FRONTIER.svg
+PASS manifest file exists: figures/03_TRANSITION_NOISE_FRONTIER.svg
+PASS manifest size: figures/03_TRANSITION_NOISE_FRONTIER.svg
+PASS manifest hash: figures/03_TRANSITION_NOISE_FRONTIER.svg
+PASS manifest file exists: figures/04_FIBER_NOISE_FRONTIER.svg
+PASS manifest size: figures/04_FIBER_NOISE_FRONTIER.svg
+PASS manifest hash: figures/04_FIBER_NOISE_FRONTIER.svg
+PASS manifest file exists: figures/05_CONTEXT_WINDOW.svg
+PASS manifest size: figures/05_CONTEXT_WINDOW.svg
+PASS manifest hash: figures/05_CONTEXT_WINDOW.svg
+PASS manifest file exists: figures/06_RAW_STREAM_TO_CODE_PIPELINE.svg
+PASS manifest size: figures/06_RAW_STREAM_TO_CODE_PIPELINE.svg
+PASS manifest hash: figures/06_RAW_STREAM_TO_CODE_PIPELINE.svg
+PASS manifest file exists: figures/07_SELF_DECOMPOSING_LOOP.svg
+PASS manifest size: figures/07_SELF_DECOMPOSING_LOOP.svg
+PASS manifest hash: figures/07_SELF_DECOMPOSING_LOOP.svg
+PASS manifest file exists: freeze_evaluator.py
+PASS manifest size: freeze_evaluator.py
+PASS manifest hash: freeze_evaluator.py
+PASS manifest file exists: generate_blind_challenge.py
+PASS manifest size: generate_blind_challenge.py
+PASS manifest hash: generate_blind_challenge.py
+PASS manifest file exists: parent/MRK_DUAL_HELIX_MULTIVIEW_CODE_GATE_v0_29D.zip
+PASS manifest size: parent/MRK_DUAL_HELIX_MULTIVIEW_CODE_GATE_v0_29D.zip
+PASS manifest hash: parent/MRK_DUAL_HELIX_MULTIVIEW_CODE_GATE_v0_29D.zip
+PASS manifest file exists: private/TRUTH.json
+PASS manifest size: private/TRUTH.json
+PASS manifest hash: private/TRUTH.json
+PASS manifest file exists: protocol/00_FREEZE.log
+PASS manifest size: protocol/00_FREEZE.log
+PASS manifest hash: protocol/00_FREEZE.log
+PASS manifest file exists: protocol/01_GENERATE_FINAL.log
+PASS manifest size: protocol/01_GENERATE_FINAL.log
+PASS manifest hash: protocol/01_GENERATE_FINAL.log
+PASS manifest file exists: protocol/02_EVALUATE_BLIND.log
+PASS manifest size: protocol/02_EVALUATE_BLIND.log
+PASS manifest hash: protocol/02_EVALUATE_BLIND.log
+PASS manifest file exists: protocol/03_PREDICTIONS_COMMIT.log
+PASS manifest size: protocol/03_PREDICTIONS_COMMIT.log
+PASS manifest hash: protocol/03_PREDICTIONS_COMMIT.log
+PASS manifest file exists: protocol/04_UNBLIND_SCORE.log
+PASS manifest size: protocol/04_UNBLIND_SCORE.log
+PASS manifest hash: protocol/04_UNBLIND_SCORE.log
+PASS manifest file exists: protocol/05_ROBUSTNESS.log
+PASS manifest size: protocol/05_ROBUSTNESS.log
+PASS manifest hash: protocol/05_ROBUSTNESS.log
+PASS manifest file exists: protocol/06_BED_EMERGENCE.log
+PASS manifest size: protocol/06_BED_EMERGENCE.log
+PASS manifest hash: protocol/06_BED_EMERGENCE.log
+PASS manifest file exists: protocol/07_COMPILE_RESULTS.log
+PASS manifest size: protocol/07_COMPILE_RESULTS.log
+PASS manifest hash: protocol/07_COMPILE_RESULTS.log
+PASS manifest file exists: protocol/08_REPRODUCE_COMMITTED.log
+PASS manifest size: protocol/08_REPRODUCE_COMMITTED.log
+PASS manifest hash: protocol/08_REPRODUCE_COMMITTED.log
+PASS manifest file exists: protocol/09_TESTS.log
+PASS manifest size: protocol/09_TESTS.log
+PASS manifest hash: protocol/09_TESTS.log
+PASS manifest file exists: protocol/EVALUATOR_FREEZE.json
+PASS manifest size: protocol/EVALUATOR_FREEZE.json
+PASS manifest hash: protocol/EVALUATOR_FREEZE.json
+PASS manifest file exists: protocol/PARENT_PROVENANCE.json
+PASS manifest size: protocol/PARENT_PROVENANCE.json
+PASS manifest hash: protocol/PARENT_PROVENANCE.json
+PASS manifest file exists: protocol/PREDICTIONS_COMMITMENT.json
+PASS manifest size: protocol/PREDICTIONS_COMMITMENT.json
+PASS manifest hash: protocol/PREDICTIONS_COMMITMENT.json
+PASS manifest file exists: protocol/PREDICTIONS_RERUN.json
+PASS manifest size: protocol/PREDICTIONS_RERUN.json
+PASS manifest hash: protocol/PREDICTIONS_RERUN.json
+PASS manifest file exists: public/CHALLENGE.json
+PASS manifest size: public/CHALLENGE.json
+PASS manifest hash: public/CHALLENGE.json
+PASS manifest file exists: public/TRUTH_COMMITMENT.json
+PASS manifest size: public/TRUTH_COMMITMENT.json
+PASS manifest hash: public/TRUTH_COMMITMENT.json
+PASS manifest file exists: public/worlds/W000.json
+PASS manifest size: public/worlds/W000.json
+PASS manifest hash: public/worlds/W000.json
+PASS manifest file exists: public/worlds/W001.json
+PASS manifest size: public/worlds/W001.json
+PASS manifest hash: public/worlds/W001.json
+PASS manifest file exists: public/worlds/W002.json
+PASS manifest size: public/worlds/W002.json
+PASS manifest hash: public/worlds/W002.json
+PASS manifest file exists: public/worlds/W003.json
+PASS manifest size: public/worlds/W003.json
+PASS manifest hash: public/worlds/W003.json
+PASS manifest file exists: public/worlds/W004.json
+PASS manifest size: public/worlds/W004.json
+PASS manifest hash: public/worlds/W004.json
+PASS manifest file exists: public/worlds/W005.json
+PASS manifest size: public/worlds/W005.json
+PASS manifest hash: public/worlds/W005.json
+PASS manifest file exists: public/worlds/W006.json
+PASS manifest size: public/worlds/W006.json
+PASS manifest hash: public/worlds/W006.json
+PASS manifest file exists: public/worlds/W007.json
+PASS manifest size: public/worlds/W007.json
+PASS manifest hash: public/worlds/W007.json
+PASS manifest file exists: public/worlds/W008.json
+PASS manifest size: public/worlds/W008.json
+PASS manifest hash: public/worlds/W008.json
+PASS manifest file exists: public/worlds/W009.json
+PASS manifest size: public/worlds/W009.json
+PASS manifest hash: public/worlds/W009.json
+PASS manifest file exists: public/worlds/W010.json
+PASS manifest size: public/worlds/W010.json
+PASS manifest hash: public/worlds/W010.json
+PASS manifest file exists: public/worlds/W011.json
+PASS manifest size: public/worlds/W011.json
+PASS manifest hash: public/worlds/W011.json
+PASS manifest file exists: public/worlds/W012.json
+PASS manifest size: public/worlds/W012.json
+PASS manifest hash: public/worlds/W012.json
+PASS manifest file exists: public/worlds/W013.json
+PASS manifest size: public/worlds/W013.json
+PASS manifest hash: public/worlds/W013.json
+PASS manifest file exists: public/worlds/W014.json
+PASS manifest size: public/worlds/W014.json
+PASS manifest hash: public/worlds/W014.json
+PASS manifest file exists: public/worlds/W015.json
+PASS manifest size: public/worlds/W015.json
+PASS manifest hash: public/worlds/W015.json
+PASS manifest file exists: public/worlds/W016.json
+PASS manifest size: public/worlds/W016.json
+PASS manifest hash: public/worlds/W016.json
+PASS manifest file exists: public/worlds/W017.json
+PASS manifest size: public/worlds/W017.json
+PASS manifest hash: public/worlds/W017.json
+PASS manifest file exists: public/worlds/W018.json
+PASS manifest size: public/worlds/W018.json
+PASS manifest hash: public/worlds/W018.json
+PASS manifest file exists: public/worlds/W019.json
+PASS manifest size: public/worlds/W019.json
+PASS manifest hash: public/worlds/W019.json
+PASS manifest file exists: public/worlds/W020.json
+PASS manifest size: public/worlds/W020.json
+PASS manifest hash: public/worlds/W020.json
+PASS manifest file exists: public/worlds/W021.json
+PASS manifest size: public/worlds/W021.json
+PASS manifest hash: public/worlds/W021.json
+PASS manifest file exists: public/worlds/W022.json
+PASS manifest size: public/worlds/W022.json
+PASS manifest hash: public/worlds/W022.json
+PASS manifest file exists: public/worlds/W023.json
+PASS manifest size: public/worlds/W023.json
+PASS manifest hash: public/worlds/W023.json
+PASS manifest file exists: requirements.txt
+PASS manifest size: requirements.txt
+PASS manifest hash: requirements.txt
+PASS manifest file exists: results/BLIND_WORLD_SUMMARY.csv
+PASS manifest size: results/BLIND_WORLD_SUMMARY.csv
+PASS manifest hash: results/BLIND_WORLD_SUMMARY.csv
+PASS manifest file exists: results/KEY_EQUATIONS.md
+PASS manifest size: results/KEY_EQUATIONS.md
+PASS manifest hash: results/KEY_EQUATIONS.md
+PASS manifest file exists: results/METHOD_SCHEMA.json
+PASS manifest size: results/METHOD_SCHEMA.json
+PASS manifest hash: results/METHOD_SCHEMA.json
+PASS manifest file exists: results/MRK_RAW_STREAM_GENEALOGY.graphml
+PASS manifest size: results/MRK_RAW_STREAM_GENEALOGY.graphml
+PASS manifest hash: results/MRK_RAW_STREAM_GENEALOGY.graphml
+PASS manifest file exists: results/PREDICTIONS.json
+PASS manifest size: results/PREDICTIONS.json
+PASS manifest hash: results/PREDICTIONS.json
+PASS manifest file exists: results/PREDICTIONS_COMMITMENT.json
+PASS manifest size: results/PREDICTIONS_COMMITMENT.json
+PASS manifest hash: results/PREDICTIONS_COMMITMENT.json
+PASS manifest file exists: results/RELATIONAL_BED_EMERGENCE.csv
+PASS manifest size: results/RELATIONAL_BED_EMERGENCE.csv
+PASS manifest hash: results/RELATIONAL_BED_EMERGENCE.csv
+PASS manifest file exists: results/RELATIONAL_BED_EMERGENCE.json
+PASS manifest size: results/RELATIONAL_BED_EMERGENCE.json
+PASS manifest hash: results/RELATIONAL_BED_EMERGENCE.json
+PASS manifest file exists: results/ROBUSTNESS_AUDIT.csv
+PASS manifest size: results/ROBUSTNESS_AUDIT.csv
+PASS manifest hash: results/ROBUSTNESS_AUDIT.csv
+PASS manifest file exists: results/ROBUSTNESS_AUDIT.json
+PASS manifest size: results/ROBUSTNESS_AUDIT.json
+PASS manifest hash: results/ROBUSTNESS_AUDIT.json
+PASS manifest file exists: results/SELF_DECOMPOSITION_CERTIFICATES.json
+PASS manifest size: results/SELF_DECOMPOSITION_CERTIFICATES.json
+PASS manifest hash: results/SELF_DECOMPOSITION_CERTIFICATES.json
+PASS manifest file exists: results/SUMMARY.json
+PASS manifest size: results/SUMMARY.json
+PASS manifest hash: results/SUMMARY.json
+PASS manifest file exists: results/UNBLIND_SCORE.csv
+PASS manifest size: results/UNBLIND_SCORE.csv
+PASS manifest hash: results/UNBLIND_SCORE.csv
+PASS manifest file exists: results/UNBLIND_SCORE.json
+PASS manifest size: results/UNBLIND_SCORE.json
+PASS manifest hash: results/UNBLIND_SCORE.json
+PASS manifest file exists: run_bed_emergence_audit.py
+PASS manifest size: run_bed_emergence_audit.py
+PASS manifest hash: run_bed_emergence_audit.py
+PASS manifest file exists: run_robustness_audit.py
+PASS manifest size: run_robustness_audit.py
+PASS manifest hash: run_robustness_audit.py
+PASS manifest file exists: src/__init__.py
+PASS manifest size: src/__init__.py
+PASS manifest hash: src/__init__.py
+PASS manifest file exists: src/core.py
+PASS manifest size: src/core.py
+PASS manifest hash: src/core.py
+PASS manifest file exists: src/generation.py
+PASS manifest size: src/generation.py
+PASS manifest hash: src/generation.py
+PASS manifest file exists: tests/run_tests.py
+PASS manifest size: tests/run_tests.py
+PASS manifest hash: tests/run_tests.py
+PASS manifest file exists: tests/test_gate.py
+PASS manifest size: tests/test_gate.py
+PASS manifest hash: tests/test_gate.py
+PASS manifest file exists: unblind_and_score.py
+PASS manifest size: unblind_and_score.py
+PASS manifest hash: unblind_and_score.py

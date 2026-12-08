@@ -1,0 +1,50 @@
+id,category,expected,observed,pass,evidence
+G001,freeze,PASS,PASS,True,MRK-RIL 1.0 byte-identical to v0.24A
+G002,freeze,PASS,PASS,True,12 sealed files
+G003,freeze,PASS,PASS,True,unblind key excluded from protocol seal
+G004,freeze,PASS,PASS,True,primitive alphabet unchanged
+G005,freeze,PASS,PASS,True,EXTEND remains locked
+G006,compiler,PASS,PASS,True,6 valid adapters compiled
+G007,compiler,PASS,PASS,True,FORMAL_D4_ROOTED_ACCEPTOR_REFERENCE_v1
+G008,compiler,PASS,PASS,True,FORMAL_OPAQUE_D4_BLIND_TARGET_v1
+G009,compiler,PASS,PASS,True,FORMAL_OPAQUE_D4_SINGLE_EDGE_NEAR_MISS_v1
+G010,compiler,PASS,PASS,True,EEG_RELATIONAL_QUADRANT_SOURCE_v2
+G011,compiler,PASS,PASS,True,PROTEIN_BACKBONE_RAMACHANDRAN_QUADRANT_TARGET_v1
+G012,compiler,PASS,PASS,True,WATER_LOCAL_GLOBAL_ROTOR_QUADRANT_TARGET_v1
+G013,compiler_negative,PASS,PASS,True,FORBIDDEN_TARGET_COLUMN
+G014,compiler_negative,PASS,PASS,True,CORE_PRIMITIVE_MUTATION
+G015,compiler_negative,PASS,PASS,True,UNKNOWN_FINITE_TARGET
+G016,compiler_negative,PASS,PASS,True,OVERLAPPING_SPLIT
+G017,compiler_negative,PASS,PASS,True,ADDITIONAL_PROPERTY
+G018,compiler_negative,PASS,PASS,True,LOCKED_EXTEND
+G019,compiler_negative,PASS,PASS,True,PATH_ESCAPE
+G020,compiler_negative,PASS,PASS,True,EXPRESSION_WHITELIST
+G021,formal_blind,PASS,PASS,True,opaque exact target accepted
+G022,formal_blind,PASS,PASS,True,single-edge near miss rejected
+G023,formal_blind,PASS,PASS,True,state map recovered after unblind
+G024,formal_blind,PASS,PASS,True,action map recovered after unblind
+G025,formal_blind,PASS,PASS,True,source has 8 minimal classes
+G026,formal_blind,PASS,PASS,True,near miss also has 8 minimal classes; cardinality alone insufficient
+G027,runtime,PASS,PASS,True,runtime conformance formal_reference_d4
+G028,runtime,PASS,PASS,True,runtime conformance formal_opaque_exact
+G029,runtime,PASS,PASS,True,runtime conformance formal_opaque_near_miss
+G030,runtime,PASS,PASS,True,runtime conformance eeg_source
+G031,runtime,PASS,PASS,True,runtime conformance protein_target
+G032,runtime,PASS,PASS,True,runtime conformance water_target
+G033,runtime,PASS,PASS,True,zero runtime semantic violations
+G034,schema_transfer,PASS,PASS,True,eeg_source -> protein_target
+G035,schema_transfer,PASS,PASS,True,eeg_source -> water_target
+G036,schema_transfer,PASS,PASS,True,compiler skeleton never counted as mechanism evidence
+G037,empirical,PASS,PASS,True,EEG development positive control
+G038,empirical,PASS,PASS,True,EEG chronological holdout not falsely certified
+G039,empirical,PASS,PASS,True,stable protein mismatch detected
+G040,empirical,PASS,PASS,True,water near-match rejected
+G041,empirical,PASS,PASS,True,persistence null beats frozen source on water
+G042,empirical,PASS,PASS,True,protein target internally stable
+G043,empirical,PASS,PASS,True,identical frozen EEG operator hash in every test
+G044,empirical,PASS,PASS,True,common mechanism not certified
+G045,claims,PASS,PASS,True,blindness limitation disclosed
+G046,claims,PASS,PASS,True,every adapter has explicit claim boundary
+G047,claims,PASS,PASS,True,EEG target label prohibited
+G048,claims,PASS,PASS,True,water evidence not promoted to measurement
+G049,final,PASS,PASS,True,PASS_ADAPTER_COMPILER_AND_BLIND_BISIMULATION_EVALUATOR_WITH_EXACT_OPAQUE_FORMAL_RECOVERY_AND_SINGLE_EDGE_REJECTION__EEG_HOLDOUT_PROTEIN_AND_WATER_COMMON_OPERATOR_NOT_CERTIFIED

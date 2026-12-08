@@ -1,0 +1,8 @@
+{
+  "parent_gate": "MRK_GLOBAL_BRAID_MODE_TOMOGRAPH_v0_29H",
+  "parent_zip_sha256": "0fc103cb12a4fe0d2d52edb086b2e4fbd4a0251530e31360e1336e59943eddde",
+  "child_gate": "MRK_BOUNDARY_ONLY_ACTIVE_MEMORY_TOMOGRAPH_v0_29I",
+  "inherited_question": "Can the minimal public memory and causal distinctions of a global braid be recovered when the hidden B and H/R matrices are unavailable and only multiscale boundary responses can be queried?",
+  "new_focus": "Identity-preserving common/difference memory for both counterpropagating families, active probe design, minimal interventions, and observational equivalence.",
+  "RH_proved": false
+}

@@ -1,0 +1,52 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+
+# Machine-specific files and credentials
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*.pfx
+*.p12
+
+# Regenerable distribution and local orchestration logs
+/dist/
+/verification/local-runs/
+
+# Scientific reference results are deliberately versioned.
+# Do not ignore every results/ or data/ folder.
+
+# Locally imported Silverbox measurements; excluded from publication.
+/source/benchmark04/data/raw/SilverboxFiles.zip
+/source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz
+/source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz
+/source/floor08a/data/raw/SilverboxFiles.zip
+/source/floor08a/data/splits/silverbox_arrow_blocks.npz
+/source/floor08a/data/splits/silverbox_development_windows.npz
+/source/floor08a/data/splits/silverbox_schroeder_sequence.npz
+/source/floor08a/data/splits/silverbox_schroeder_windows.npz
+/source/floor08a/data/splits/silverbox_snls_sequence.npz
+/source/floor08a/data/splits/silverbox_snls_windows.npz
+/source/benchmark04/data/extracted/
+/source/floor08a/data/extracted/
+/external_data/import_status.json

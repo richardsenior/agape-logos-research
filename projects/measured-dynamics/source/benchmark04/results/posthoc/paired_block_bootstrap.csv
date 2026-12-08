@@ -1,0 +1,11 @@
+block_length,n_blocks,bootstrap_replicates,gain_point_partitioned,gain_ci_2_5,gain_ci_97_5,probability_gain_positive,nonoverlap_block_win_rate,dataset,split,comparator,posthoc
+512,78,5000,0.9535637492320683,0.9486140478195555,0.9577988437419562,1.0,1.0,silverbox,silverbox_test_arrow_full,port_only,True
+512,78,5000,0.9535637492320683,0.9485891056949598,0.9577041419965276,1.0,1.0,silverbox,silverbox_test_arrow_full,mechanism_ablation,True
+512,62,5000,0.9403561554396508,0.9278068480645427,0.9489849402934145,1.0,1.0,silverbox,silverbox_test_arrow_no_extrapolation,port_only,True
+512,62,5000,0.9403561554396508,0.9271680808117609,0.9491155888747084,1.0,1.0,silverbox,silverbox_test_arrow_no_extrapolation,mechanism_ablation,True
+512,42,5000,0.9456696625772006,0.9403942980568986,0.9493965967297779,1.0,1.0,silverbox,silverbox_test_multisine,port_only,True
+512,42,5000,0.9456696625772006,0.9403121715634885,0.949471602969143,1.0,1.0,silverbox,silverbox_test_multisine,mechanism_ablation,True
+32,30,5000,-0.1427769740148246,-0.45765734711094164,0.09727434348959267,0.146,0.5666666666666667,cascaded_tanks,cascaded_tanks_test,port_only,True
+32,30,5000,-0.21835249667520057,-0.37936638175232784,-0.07018675327018206,0.0014,0.3,cascaded_tanks,cascaded_tanks_test,mechanism_ablation,True
+256,31,5000,0.7586259604684192,0.6855221664790431,0.8187805521751551,1.0,1.0,bouc_wen_control,independent_seed_test,port_only,True
+256,31,5000,0.6277928475256171,0.540127814970557,0.6984320326292417,1.0,0.9354838709677419,bouc_wen_control,independent_seed_test,mechanism_ablation,True

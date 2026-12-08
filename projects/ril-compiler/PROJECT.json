@@ -1,0 +1,90 @@
+{
+  "title": "MRK-RIL - język relacji i kompilator adapterów",
+  "summary": "Wykonywalny język zgodności modeli; typy, runtime i kontrola granicy transferu.",
+  "category": "method",
+  "versions": [
+    "0.24A",
+    "0.24B"
+  ],
+  "strengths": [
+    "Nowy automat i 63/63 słowa",
+    "Jawny kontrakt danych i typów",
+    "Rozdzielenie schematu od mechanizmu"
+  ],
+  "limitations": [
+    "Ewaluator izomorfizmu nazwany bisymulacją",
+    "Cztery porty adaptera narzucone",
+    "Empiryczny transfer mechanizmu niepotwierdzony"
+  ],
+  "next_step": "Minimalizować automaty przed porównaniem; zewnętrzny adapter i kontrola transferu.",
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1Fonw8NNpq4AXgeEjni38YAzj5KLvZHXc/view",
+      "version": "0.24B"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1cFupSebpH8S5FKB-N8A_s0YmhO5ntn7W/view",
+      "version": "0.24A"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "63 słowa nowego automatu wykonane zgodnie z jego tablicą przejść.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/release_quick_check.json",
+      "limits": "Skończony syntetyczny automat; nie dowód wspólnego prawa fizycznego."
+    }
+  ],
+  "id": "ril-compiler",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "quick",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    },
+    {
+      "name": "full",
+      "command": [
+        "python",
+        "reproduce.py",
+        "--full"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 1800
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponownie odtworzono 63/63 słowa automatu pięciostanowego, odmowę dla złego portu, zgodność po zmianie reprezentacji, ukryte przemianowanie i wykrycie uszkodzonej krawędzi. Zmiana holdoutu nie zmienia kalibracji. Kontrprzykład potwierdza, że funkcja exact_blind_bisimulation odrzuca obserwacyjnie równoważne automaty o różnej liczbie stanów. Zakres niewykonany ponownie: Wyniki EEG, białek i wody zachowano z oryginalnej kampanii; pełnego RECOMPUTE_ALL.py nie wykonano w obecnym audycie.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "title_en": "MRK-RIL - a relational language and adapter compiler",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "MRK-RIL bada, czy różne modele można opisywać wspólnym językiem działań, zachowując jasno określone znaczenie wykonywanych operacji. Projekt obejmuje składnię, interpreter oraz kompilator adapterów, które łączą ten język z konkretnymi układami. Podstawowe działania dotyczą kierowania przepływem, zapisywania zmian i przechodzenia między reprezentacjami. Typowanie pozwala sprawdzić, czy dana operacja pasuje do wybranego obiektu i jego dostępnych połączeń. Dzięki temu podobieństwo dwóch opisów można analizować poprzez ich wykonanie i obserwowalne skutki.\n\nW teście kontrolnym pięciostanowego automatu poprawnie wykonano wszystkie 63 badane sekwencje działań. Kontrole sprawdzały również błędne porty, ukryte przemianowanie stanów, uszkodzenie połączeń i zachowanie odczytu po zmianie reprezentacji. Wynik pokazuje, że wspólny interpreter potrafi obsłużyć przygotowany przykład i ujawnić określone naruszenia jego struktury. Obecny test równoważności wymaga jednak identycznej liczby stanów, przez co odrzuca także niektóre automaty dające ten sam obserwowalny wynik.\n\nNaukowa wartość projektu polega na precyzyjnym badaniu przenośności reguł między modelami. Dotychczasowe próby transferu do EEG, białek i modelu wody nie wykazały przewagi nad przyjętym prostym punktem odniesienia. Dlatego dalsze prace koncentrują się na rozdzieleniu wspólnego języka od wspólnego mechanizmu, porównywaniu uproszczonych reprezentacji automatów oraz sprawdzeniu nowego adaptera na niezależnych danych. Pakiet stanowi wykonywalne laboratorium takich porównań, z zachowanymi wynikami dodatnimi i ujemnymi.",
+  "description_en": "MRK-RIL investigates whether different models can share a language of actions while retaining a precise meaning for each operation. The project includes a syntax, interpreter, and adapter compiler that connect this language to specific systems. Its basic actions concern routing, recording changes, and switching representations. Types check whether an operation fits the selected object and its available connections. Similarity between descriptions can therefore be examined through execution and observable consequences.\n\nIn a controlled five-state automaton, all 63 tested action sequences were executed correctly. Further checks cover incorrect ports, hidden state renaming, damaged transitions, calibration isolation, and preserved observations after a representation change. These results establish functionality for the tested finite system. The current equivalence checker, however, requires the same number of states and a bijection. It therefore rejects some machines that have identical observable behaviour.\n\nThe project's research value lies in making portability claims operational and testable. Historical attempts to transfer a mechanism to EEG, proteins, and a water model did not demonstrate gains over the chosen persistence baseline. Further work should compare minimized automata and evaluate an independent adapter with predefined observables and stronger reference methods. The package provides an executable environment for distinguishing a common descriptive language from an empirically shared mechanism, with both successful checks and failed transfers retained.",
+  "summary_en": "MRK-RIL investigates whether different models can share a language of actions while retaining a precise meaning for each operation.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Uruchomiono nowy automat i 63 słowa oraz kontrolowane odmowy i granicę bisymulacji. Pełnego historycznego transferu fizycznego nie powtarzano.",
+    "report": "results/release_validation.json"
+  }
+}

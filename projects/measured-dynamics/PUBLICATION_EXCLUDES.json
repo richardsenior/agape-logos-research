@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "reason": "Third-party measurements are imported locally; public export must not redistribute these inputs.",
+  "excluded_paths": [
+    "source/benchmark04/data/raw/SilverboxFiles.zip",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+    "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+    "source/floor08a/data/raw/SilverboxFiles.zip",
+    "source/floor08a/data/splits/silverbox_arrow_blocks.npz",
+    "source/floor08a/data/splits/silverbox_development_windows.npz",
+    "source/floor08a/data/splits/silverbox_schroeder_sequence.npz",
+    "source/floor08a/data/splits/silverbox_schroeder_windows.npz",
+    "source/floor08a/data/splits/silverbox_snls_sequence.npz",
+    "source/floor08a/data/splits/silverbox_snls_windows.npz",
+    "external_data/import_status.json"
+  ],
+  "excluded_prefixes": [
+    "source/benchmark04/data/extracted",
+    "source/floor08a/data/extracted"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mrk_ril_spec_sha256_local": "9bf4c4193a8709b404a8da6e3849286c95167ebc3a8171545dfc4bc98dcc333d",
+  "mrk_ril_spec_sha256_upstream": "9bf4c4193a8709b404a8da6e3849286c95167ebc3a8171545dfc4bc98dcc333d",
+  "package_sha256": "a1304310f9cac466971152dccd2d9ddf90deeabc2bedadb4a9b4d7b20a53dd86",
+  "spec_unchanged": true,
+  "version": "v0.24A"
+}

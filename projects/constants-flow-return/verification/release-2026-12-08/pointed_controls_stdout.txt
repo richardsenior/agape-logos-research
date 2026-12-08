@@ -1,0 +1,144 @@
+{
+  "scope": "Additional controls on the original Pointed 3+1 v0.25B core; no source edits.",
+  "flow_intervention": {
+    "level": 8,
+    "original_flow": 2.712991624253442,
+    "replaced_flow": 1.0,
+    "changed_fields": [
+      "flow_value"
+    ],
+    "return_unchanged": true,
+    "lift_unchanged": true,
+    "interpretation": "Scalar FLOW readout does not drive RETURN or LIFT in resolution_row. This does not remove event-count gating from RETURN to LIFT."
+  },
+  "trigonometric_replay": [
+    {
+      "level": 5,
+      "step": 0.03125,
+      "points": 257,
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "max_component_error": 0.0006441619560650647,
+      "max_norm_sq_error": 3.774758283725532e-15
+    },
+    {
+      "level": 8,
+      "step": 0.00390625,
+      "points": 257,
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "max_component_error": 1.0066112242163028e-05,
+      "max_norm_sq_error": 2.55351295663786e-14
+    },
+    {
+      "level": 11,
+      "step": 0.00048828125,
+      "points": 257,
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "max_component_error": 1.5728325578057145e-07,
+      "max_norm_sq_error": 1.694200335577989e-13
+    },
+    {
+      "level": 13,
+      "step": 0.0001220703125,
+      "points": 257,
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "max_component_error": 9.830605024463424e-09,
+      "max_norm_sq_error": 7.012057601230026e-12
+    }
+  ],
+  "clock_normalization": [
+    {
+      "rate": 0.5,
+      "half_period": 6.283185338388425,
+      "rate_times_half_period": 3.1415926691942127,
+      "normalized_error_vs_pi": 1.5604419534298586e-08,
+      "closure_count": 3,
+      "lift_ratio_after_three_closures": 1.6666666666666667
+    },
+    {
+      "rate": 1.0,
+      "half_period": 3.141592716007386,
+      "rate_times_half_period": 3.141592716007386,
+      "normalized_error_vs_pi": 6.241759287206605e-08,
+      "closure_count": 3,
+      "lift_ratio_after_three_closures": 1.6666666666666667
+    },
+    {
+      "rate": 2.0,
+      "half_period": 1.5707964516299822,
+      "rate_times_half_period": 3.1415929032599643,
+      "normalized_error_vs_pi": 2.4967017120403057e-07,
+      "closure_count": 3,
+      "lift_ratio_after_three_closures": 1.6666666666666667
+    }
+  ],
+  "positive_integer_memory_enumeration": {
+    "coefficient_range": [
+      0,
+      8
+    ],
+    "all_matrices": 6561,
+    "primitive_count": 5120,
+    "minimum_perron_root": 1.618033988749895,
+    "minimizers": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "proof_boundary": "The all-integer claim follows from the separate elementary monotonicity argument; enumeration is finite only."
+  },
+  "readback_distinction": {
+    "matrix": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "determinant": -2,
+    "original": [
+      5,
+      3
+    ],
+    "reached": [
+      11,
+      5
+    ],
+    "inverse": [
+      "5",
+      "3"
+    ],
+    "interpretation": "Determinant magnitude 2 blocks an automorphism of the entire integer lattice, but exact inverse is possible on reachable states."
+  }
+}

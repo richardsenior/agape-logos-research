@@ -1,0 +1,702 @@
+{
+  "evaluator_sha256": "98df9eca919963813511b259ab0a28eb129d2d6ff16639990effa9ff18602f86",
+  "master_seed_commitment_material_sha256": "48b4c10e5b0aa768a1e1727ba75ce2abe1d3a72758d07c827b27e88785a78590",
+  "protocol": "procedural_blind_after_evaluator_freeze",
+  "world_count": 24,
+  "worlds": [
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "RETURN_ZERO",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "RETURN_ZERO",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "zero",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W000"
+      },
+      "private_tag": "dual_zero",
+      "world_id": "W000",
+      "world_seed": 7479023981430139529
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "HOLONOMY_EXTEND_Z2",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "long",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 3,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W001"
+      },
+      "private_tag": "dual_sparse_loop_replicates",
+      "world_id": "W001",
+      "world_seed": 4041214167156426596
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 6,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": true,
+        "loop_verdict": "NO_LOOP_EVIDENCE",
+        "overall_verdict": "OTHER_FACTORISED_CODE",
+        "q": 2
+      },
+      "latent": {
+        "cocycle_kind": "none",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 6,
+        "latent_q": 2,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "none",
+        "loop_order": null,
+        "loop_session_count": 0,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W002"
+      },
+      "private_tag": "factor_6x2",
+      "world_id": "W002",
+      "world_seed": 9013028505318756046
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "HOLONOMY_EXTEND_Z2",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "short",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W003"
+      },
+      "private_tag": "dual_short",
+      "world_id": "W003",
+      "world_seed": 8118688238323882549
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "RETURN_GAUGE",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "RETURN_GAUGE",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "gauge",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W004"
+      },
+      "private_tag": "dual_gauge",
+      "world_id": "W004",
+      "world_seed": 8444773814712595273
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 4,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": true,
+        "loop_verdict": "NO_LOOP_EVIDENCE",
+        "overall_verdict": "OTHER_FACTORISED_CODE",
+        "q": 3
+      },
+      "latent": {
+        "cocycle_kind": "none",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 4,
+        "latent_q": 3,
+        "latent_state_count": 81,
+        "local_session_count": 8,
+        "loop_kind": "none",
+        "loop_order": null,
+        "loop_session_count": 0,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W005"
+      },
+      "private_tag": "factor_4x3",
+      "world_id": "W005",
+      "world_seed": 3860166827376801704
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "MEMORIZATION_REJECTED",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "MEMORIZATION_REJECTED",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "memorize",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W006"
+      },
+      "private_tag": "dual_memorize",
+      "world_id": "W006",
+      "world_seed": 4887726905443387301
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "HOLONOMY_EXTEND_Z2",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "long",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W007"
+      },
+      "private_tag": "dual_long",
+      "world_id": "W007",
+      "world_seed": 520260880496863140
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "HOLONOMY_EXTEND_Z2",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "long",
+        "fiber_observation_noise": 0.08,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.05,
+        "world_id": "W008"
+      },
+      "private_tag": "dual_high_noise_long",
+      "world_id": "W008",
+      "world_seed": 7129616976283463302
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": true,
+        "loop_verdict": "NO_STABLE_LOOP",
+        "overall_verdict": "NO_STABLE_LOOP",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "gauge",
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "unstable_pair",
+        "loop_order": 6,
+        "loop_session_count": 6,
+        "noise_session_count": 2,
+        "world_id": "W009"
+      },
+      "private_tag": "unstable_loop",
+      "world_id": "W009",
+      "world_seed": 8625035165798167468
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": true,
+        "loop_verdict": "NO_LOOP_EVIDENCE",
+        "overall_verdict": "NO_LOOP_EVIDENCE",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "gauge",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W010"
+      },
+      "private_tag": "dual_no_orbit_coverage",
+      "world_id": "W010",
+      "world_seed": 8791104000478452562
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": null,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": false,
+        "loop_verdict": "NO_LOOP_EVIDENCE",
+        "overall_verdict": "STABLE_NONCODE_RELATION",
+        "q": null
+      },
+      "latent": {
+        "cocycle_kind": "none",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "random_regular",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "none",
+        "loop_order": null,
+        "loop_session_count": 0,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W011"
+      },
+      "private_tag": "random_regular_control",
+      "world_id": "W011",
+      "world_seed": 3679057835957935927
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 2,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": true,
+        "loop_verdict": "NO_LOOP_EVIDENCE",
+        "overall_verdict": "OTHER_FACTORISED_CODE",
+        "q": 8
+      },
+      "latent": {
+        "cocycle_kind": "none",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 2,
+        "latent_q": 8,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "none",
+        "loop_order": null,
+        "loop_session_count": 0,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W012"
+      },
+      "private_tag": "factor_2x8",
+      "world_id": "W012",
+      "world_seed": 6149226739714678477
+    },
+    {
+      "expected": {
+        "bed_verdict": "INSUFFICIENT_RELATIONAL_BED",
+        "d": null,
+        "fiber_verdict": "SKIP",
+        "geometry_sealed": false,
+        "loop_verdict": "SKIP",
+        "overall_verdict": "INSUFFICIENT_RELATIONAL_BED",
+        "q": null
+      },
+      "latent": {
+        "cocycle_kind": "long",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 2,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W013"
+      },
+      "private_tag": "low_bed_few_sessions",
+      "world_id": "W013",
+      "world_seed": 4916961941456176588
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "HOLONOMY_EXTEND_Z2",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "HOLONOMY_EXTEND_Z2",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "short",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 6,
+        "state_observation_noise": 0.03,
+        "world_id": "W014"
+      },
+      "private_tag": "dual_more_background_noise",
+      "world_id": "W014",
+      "world_seed": 3358248439064196361
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "NO_STABLE_COCYCLE",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "NO_STABLE_COCYCLE",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "unstable",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W015"
+      },
+      "private_tag": "dual_unstable_cocycle",
+      "world_id": "W015",
+      "world_seed": 1847920921044976919
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": true,
+        "loop_verdict": "NO_LOOP_EVIDENCE",
+        "overall_verdict": "NO_LOOP_EVIDENCE",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "none",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "none",
+        "loop_order": null,
+        "loop_session_count": 0,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W016"
+      },
+      "private_tag": "geometry_no_loop",
+      "world_id": "W016",
+      "world_seed": 1142404208778748666
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "RETURN_GAUGE",
+        "geometry_sealed": true,
+        "loop_verdict": "TRANSFORM_EXTEND_C4",
+        "overall_verdict": "TRANSFORM_EXTEND_C4",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "gauge",
+        "fiber_observation_noise": 0.05,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "order12",
+        "loop_order": 12,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.04,
+        "world_id": "W017"
+      },
+      "private_tag": "order12_c4_noisy",
+      "world_id": "W017",
+      "world_seed": 2037537542122968232
+    },
+    {
+      "expected": {
+        "bed_verdict": "INSUFFICIENT_RELATIONAL_BED",
+        "d": null,
+        "fiber_verdict": "SKIP",
+        "geometry_sealed": false,
+        "loop_verdict": "SKIP",
+        "overall_verdict": "INSUFFICIENT_RELATIONAL_BED",
+        "q": null
+      },
+      "latent": {
+        "cocycle_kind": "long",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W018"
+      },
+      "private_tag": "low_bed_short_context",
+      "world_id": "W018",
+      "world_seed": 1959172527868918933
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "RETURN_GAUGE",
+        "geometry_sealed": true,
+        "loop_verdict": "STABLE_AUTOMORPHISM_OTHER",
+        "overall_verdict": "STABLE_AUTOMORPHISM_OTHER",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "gauge",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "rotation3",
+        "loop_order": 3,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W019"
+      },
+      "private_tag": "rotation3_only",
+      "world_id": "W019",
+      "world_seed": 6203427139755130800
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": null,
+        "fiber_verdict": "NO_LOOP_FOR_FIBER",
+        "geometry_sealed": false,
+        "loop_verdict": "NO_LOOP_EVIDENCE",
+        "overall_verdict": "STABLE_NONCODE_RELATION",
+        "q": null
+      },
+      "latent": {
+        "cocycle_kind": "none",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "rewired",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "none",
+        "loop_order": null,
+        "loop_session_count": 0,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W020"
+      },
+      "private_tag": "rewired_regular_control",
+      "world_id": "W020",
+      "world_seed": 3876345138815274440
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "RETURN_GAUGE",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "RETURN_GAUGE",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "gauge",
+        "fiber_observation_noise": 0.08,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.05,
+        "world_id": "W021"
+      },
+      "private_tag": "dual_high_noise_gauge",
+      "world_id": "W021",
+      "world_seed": 2473854072876982360
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "NO_FIBER_DATA",
+        "geometry_sealed": true,
+        "loop_verdict": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+        "overall_verdict": "NO_FIBER_DATA",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "no_data",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "dual6",
+        "loop_order": 6,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W022"
+      },
+      "private_tag": "dual_no_fiber",
+      "world_id": "W022",
+      "world_seed": 6820802474105334432
+    },
+    {
+      "expected": {
+        "bed_verdict": "STABLE_RELATIONAL_BED",
+        "d": 3,
+        "fiber_verdict": "RETURN_GAUGE",
+        "geometry_sealed": true,
+        "loop_verdict": "TRANSFORM_EXTEND_C4",
+        "overall_verdict": "TRANSFORM_EXTEND_C4",
+        "q": 4
+      },
+      "latent": {
+        "cocycle_kind": "gauge",
+        "fiber_observation_noise": 0.004,
+        "graph_kind": "hamming",
+        "latent_d": 3,
+        "latent_q": 4,
+        "latent_state_count": 64,
+        "local_session_count": 8,
+        "loop_kind": "order12",
+        "loop_order": 12,
+        "loop_session_count": 5,
+        "noise_session_count": 2,
+        "state_observation_noise": 0.003,
+        "world_id": "W023"
+      },
+      "private_tag": "order12_c4",
+      "world_id": "W023",
+      "world_seed": 5209582607641329173
+    }
+  ]
+}

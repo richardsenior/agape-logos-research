@@ -1,0 +1,7 @@
+{
+  "execution_date": "2026-12-08",
+  "full_json_equal": true,
+  "synthetic_status": "PASS",
+  "real_signal_status": "BLOCK",
+  "scope": "Same frozen 0.9 witness, not independent generalization."
+}

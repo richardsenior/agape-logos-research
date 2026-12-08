@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mrk.local/schema/adapter_descriptor_v1_1.schema.json",
+  "title": "MRK-RIL Adapter Descriptor 1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "adapter_id", "pillar", "version", "core_primitives",
+    "state_fields", "ports", "observers", "writes", "recharts",
+    "maximum_cell_level", "evidence_level", "claims_boundary"
+  ],
+  "properties": {
+    "schema_version": {"const": "MRK-RIL-ADAPTER-1.1"},
+    "adapter_id": {"type": "string", "minLength": 3},
+    "pillar": {"type": "string", "minLength": 3},
+    "version": {"type": "string", "minLength": 1},
+    "core_primitives": {
+      "type": "array", "minItems": 3, "uniqueItems": true,
+      "items": {"enum": ["ROUTE", "WRITE", "RECHART", "EXTEND"]}
+    },
+    "state_fields": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name", "unit", "kind"],
+        "properties": {
+          "name": {"type": "string"},
+          "unit": {"type": "string"},
+          "kind": {"enum": ["numeric", "integer", "categorical", "boolean"]},
+          "semantic": {"type": "boolean", "default": true}
+        }
+      }
+    },
+    "ports": {
+      "type": "object", "additionalProperties": false,
+      "required": ["names", "bits", "mapping"],
+      "properties": {
+        "names": {"type": "array", "minItems": 4, "maxItems": 4, "uniqueItems": true, "items": {"type": "string"}},
+        "bits": {
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["name", "expression"],
+            "properties": {
+              "name": {"type": "string"},
+              "expression": {"$ref": "#/$defs/expression"}
+            }
+          }
+        },
+        "mapping": {
+          "type": "object", "additionalProperties": false,
+          "required": ["00", "01", "10", "11"],
+          "properties": {
+            "00": {"type": "string"}, "01": {"type": "string"},
+            "10": {"type": "string"}, "11": {"type": "string"}
+          }
+        }
+      }
+    },
+    "observers": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name", "fields", "chart_invariant"],
+        "properties": {
+          "name": {"type": "string"},
+          "fields": {"type": "array", "items": {"type": "string"}},
+          "chart_invariant": {"type": "boolean"}
+        }
+      }
+    },
+    "writes": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name", "field", "delta_unit", "observer_witness"],
+        "properties": {
+          "name": {"type": "string"}, "field": {"type": "string"},
+          "delta_unit": {"type": "string"}, "observer_witness": {"type": "string"},
+          "physical_intervention": {"type": "boolean"}
+        }
+      }
+    },
+    "recharts": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name", "reversible"],
+        "properties": {"name": {"type": "string"}, "reversible": {"type": "boolean"}, "description": {"type": "string"}}
+      }
+    },
+    "maximum_cell_level": {"type": "integer", "minimum": 0},
+    "evidence_level": {
+      "enum": ["FORMAL", "EXHAUSTIVE", "SYNTHETIC", "MEASURED", "MEASURED_ARCHIVAL", "MEASURED_INPUT_SYNTHETIC_INTERVENTION", "PROCESS_BLIND", "OPEN"]
+    },
+    "measured_source": {"type": "string"},
+    "claims_boundary": {"type": "string", "minLength": 20}
+  },
+  "$defs": {
+    "expression": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["op", "name"],
+          "properties": {"op": {"const": "field"}, "name": {"type": "string"}}
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["op", "arg"],
+          "properties": {"op": {"enum": ["sign_ge_zero", "is_finite"]}, "arg": {"$ref": "#/$defs/expression"}}
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["op", "left", "right"],
+          "properties": {
+            "op": {"enum": ["difference", "sum"]},
+            "left": {"$ref": "#/$defs/expression"},
+            "right": {"$ref": "#/$defs/expression"}
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["op", "items"],
+          "properties": {"op": {"const": "pair"}, "items": {"type": "array", "items": {"$ref": "#/$defs/expression"}}}
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["op", "value", "unit"],
+          "properties": {"op": {"const": "constant"}, "value": {}, "unit": {"type": "string"}}
+        }
+      ]
+    }
+  }
+}

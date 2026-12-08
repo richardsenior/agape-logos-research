@@ -1,0 +1,79 @@
+{
+  "id": "genesis-memory",
+  "title": "Genesis — jak kolejność działań staje się pamięcią",
+  "summary": "Dokładna enumeracja reguł pamięci i kontrolowane interwencje w układzie dwóch sprzężonych rejestrów.",
+  "category": "research_prototype",
+  "versions": [
+    "binary classification 2026-09-21",
+    "shared-state 2026-09-21"
+  ],
+  "strengths": [
+    "Pełna enumeracja 512 reguł; sześć minimalnych reguł nieprzemiennych należy do D4.",
+    "Jawne eksperymenty cięcia, transplantacji i mediacji; zachowane dokładne certyfikaty."
+  ],
+  "limitations": [
+    "Binarność, centralna pamięć, koszt zapisu i sposób sprzężenia są założeniami.",
+    "Brak dowodu fizycznej genezy cząstek, uniwersalności lub samoczynnego dostrajania stabilności."
+  ],
+  "next_step": "Nowe alfabety i niezależne zaburzenia bez wyboru portów pod oczekiwany okres.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponowna enumeracja: 512 znormalizowanych reguł, 16 łącznych, 8 nieprzemiennych, 6 minimów kosztu w klasie D4 rzędu 8. Ponowne obliczenia symboliczne potwierdziły mediację, cięcie, transplantację i opóźnienie; sprawdzono 625 stanów całkowitoliczbowych. Okres wspólnej mapy wynosi dokładnie 6. Zakres niewykonany ponownie: Szersza kampania numeryczna run_shared_response.py pozostaje materiałem historycznym w source/shared/results; nie została ponowiona w tym wydaniu.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1zJLW9zWl95G0CR_UrnMXA9EH8_CXSopY/view",
+      "version": "shared"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "W zadanej binarnej klasie 512 reguł dokładna enumeracja wybiera sześć minimalnych nieprzemiennych rozszerzeń klasy D4.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "verification/binary_classification.json",
+      "limits": "Wynik dokładnego rachunku skończonego; nie fizyczny mechanizm wyboru aksjomatów."
+    },
+    {
+      "statement": "Pamięć centralna, normalizacja i koszt zapisu określają przestrzeń poszukiwań.",
+      "status": "DEFINICJA",
+      "evidence": "audit/classify_binary_genesis.py",
+      "limits": "Zmiana aksjomatów może zmienić optimum."
+    }
+  ],
+  "title_en": "Genesis - how the order of actions becomes memory",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Genesis bada, jak najprostszy układ może zachować informację o kolejności zdarzeń. Punktem wyjścia są dwie współrzędne binarne oraz dodatkowy bit pamięci. Projekt sprawdza, kiedy wykonanie tych samych działań w różnym porządku prowadzi do odmiennego wyniku i jaki koszt zapisu wiąże się z taką zdolnością. Dzięki niewielkiej liczbie możliwości można przeanalizować całą przyjętą klasę reguł, zamiast opierać wnioski wyłącznie na wybranych przykładach.\n\nPełna enumeracja objęła 512 reguł. Sześć najtańszych reguł spełniających założone warunki i zachowujących znaczenie kolejności należy do znanej grupy symetrii kwadratu, oznaczanej D4. Druga część projektu bada dwa sprzężone rejestry i ich wspólną pamięć. Kontrolowane odcięcie połączenia, przeniesienie stanu oraz sprawdzenie kierunku oddziaływania pozwalają ustalić, przez jaki element rzeczywiście przechodzi obserwowany efekt. Wynikom towarzyszą obliczenia symboliczne i dokładne kontrole stanów.\n\nWartość projektu leży w połączeniu wyczerpującej klasyfikacji z eksperymentami, które rozdzielają samo podobieństwo zachowania od wpływu wspólnej pamięci. Wyniki dotyczą jasno określonej architektury: binarnego opisu, centralnego bitu i wybranego sposobu liczenia kosztu. Stanowią podstawę do badania minimalnych mechanizmów pamięci w modelach obliczeniowych. Dalszy rozwój obejmuje większe alfabety stanów, inne koszty zapisu oraz zaburzenia sprzężenia. Pozwoli sprawdzić, które zależności przetrwają zmianę konstrukcji, a które wynikają z jej szczególnych założeń matematycznych i konstrukcyjnych.",
+  "description_en": "Genesis investigates how a minimal system can retain information about the order of events. It begins with two binary coordinates and an additional memory bit. The project asks when applying the same actions in a different order changes the outcome, and how much memory writing this ability requires. Because the model is small, the entire specified class of rules can be examined rather than a few selected examples.\n\nThe exhaustive search covers 512 rules. Six rules achieve the lowest writing cost while satisfying the imposed conditions and preserving order dependence. They belong to D4, the known symmetry group of a square. A second experiment studies two coupled registers with shared memory. Cutting their connection, transplanting a state and checking the direction of influence reveal which intermediate component carries the effect. Symbolic calculations and exact checks of 625 states support these results.\n\nThe project offers a transparent framework for studying minimal computational memory. Its conclusions are conditional on binary states, central memory, the coupling scheme and a particular cost measure. They do not establish a physical origin of particles. Future work will test larger state alphabets, alternative writing costs and independently selected coupling perturbations to distinguish robust relationships from consequences of the chosen construction.",
+  "summary_en": "Genesis investigates how a minimal system can retain information about the order of events.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "A",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Pełna enumeracja512 oraz dokładne testy mediacji, cięcia, transplantacji, opóźnienia i 625 stanów. Nie powtórzono pełnej kampanii run_shared_response.py.",
+    "report": "verification/latest.json"
+  }
+}

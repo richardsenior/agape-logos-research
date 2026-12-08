@@ -1,0 +1,162 @@
+{
+  "actions": [
+    "KEEP",
+    "FLIP_B",
+    "FLIP_A",
+    "FLIP_AB"
+  ],
+  "adapter_id": "EEG_RELATIONAL_QUADRANT_SOURCE_v2",
+  "calibration": {
+    "center": [
+      -538.9799999999996,
+      106.14999999999964
+    ],
+    "rule": "median+mad",
+    "scale": [
+      21.275310000000538,
+      12.928272000000376
+    ]
+  },
+  "claims_boundary": "Measured UCI EEG input. Only unlabeled channel relations enter compilation; eyeDetection is prohibited.",
+  "compile_split_receipt": {
+    "calibration_index_sha256": "ddc19bf3c9dc9b2af30b5cdcbd4ca9321d878c5758148a08be2cf5c27ac22144",
+    "calibration_rows": 8988,
+    "compile_phase_reads_only_calibration_values": true,
+    "development_declared": true,
+    "holdout_declared": true,
+    "mode": "rows"
+  },
+  "compiled_sha256": "c5c74f2160698524ae2aa2a5611de2b24a785cf10433b558ae52b9e7664c1ad3",
+  "coordinate_columns": [
+    "O1",
+    "O2",
+    "T7",
+    "T8"
+  ],
+  "coordinate_names": [
+    "occipital_left_right_difference",
+    "temporal_left_right_difference"
+  ],
+  "coordinates": [
+    {
+      "args": [
+        {
+          "name": "O1",
+          "op": "column"
+        },
+        {
+          "name": "O2",
+          "op": "column"
+        }
+      ],
+      "op": "sub"
+    },
+    {
+      "args": [
+        {
+          "name": "T7",
+          "op": "column"
+        },
+        {
+          "name": "T8",
+          "op": "column"
+        }
+      ],
+      "op": "sub"
+    }
+  ],
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "MEASURED",
+  "forbidden_columns": [
+    "eyeDetection"
+  ],
+  "kind": "relational_stream",
+  "pillar": "measured_eeg",
+  "ports": [
+    "Q00",
+    "Q01",
+    "Q10",
+    "Q11"
+  ],
+  "schema_version": "MRK-RIL-ADAPTER-COMPILED-1.0",
+  "sequence": {
+    "group_column": null,
+    "order_column": null
+  },
+  "skeleton": {
+    "actions": [
+      "KEEP",
+      "FLIP_B",
+      "FLIP_A",
+      "FLIP_AB"
+    ],
+    "evidence_boundary": "Schema identity only; not physical mechanism evidence.",
+    "initial_state": "Q00",
+    "origin": "compiler_induced_quadrant_xor_skeleton",
+    "outputs": {
+      "Q00": "Q00",
+      "Q01": "Q01",
+      "Q10": "Q10",
+      "Q11": "Q11"
+    },
+    "states": [
+      "Q00",
+      "Q01",
+      "Q10",
+      "Q11"
+    ],
+    "transitions": {
+      "FLIP_A": {
+        "Q00": "Q10",
+        "Q01": "Q11",
+        "Q10": "Q00",
+        "Q11": "Q01"
+      },
+      "FLIP_AB": {
+        "Q00": "Q11",
+        "Q01": "Q10",
+        "Q10": "Q01",
+        "Q11": "Q00"
+      },
+      "FLIP_B": {
+        "Q00": "Q01",
+        "Q01": "Q00",
+        "Q10": "Q11",
+        "Q11": "Q10"
+      },
+      "KEEP": {
+        "Q00": "Q00",
+        "Q01": "Q01",
+        "Q10": "Q10",
+        "Q11": "Q11"
+      }
+    }
+  },
+  "source": {
+    "loader": "arff",
+    "path": "data/EEG_Eye_State.arff",
+    "provenance_id": "UCI_EEG_EYE_STATE_COPY_FROM_v0.24A",
+    "sha256": "e6eccba033d8ce56d38d2f0cca2087356705425a5a2ddbb1012ef3b892bd5a4b"
+  },
+  "source_spec_sha256": "b6a449e1eae4ef22f7db7cf2492015e39fc77e921be688c6fac7f6f3b74f8f0f",
+  "split": {
+    "calibration": [
+      0,
+      8988
+    ],
+    "development": [
+      8988,
+      11984
+    ],
+    "holdout": [
+      11984,
+      14980
+    ],
+    "mode": "rows",
+    "split_status": "NONINDEPENDENT_CHRONOLOGICAL_REPLAY_FROM_v0.24A"
+  }
+}

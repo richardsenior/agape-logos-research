@@ -1,0 +1,17 @@
+{
+  "python": "3.12.14",
+  "platform": "linux",
+  "packages_visible_in_default_python": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "sympy": "1.14.0",
+    "scikit-learn": "1.8.0",
+    "networkx": null,
+    "pytest": null,
+    "biopython": null,
+    "jsonschema": "4.26.0",
+    "matplotlib": "3.10.8"
+  },
+  "note": "Some project checks used an additional existing dependency directory. Project reports state this explicitly; dependencies are not bundled."
+}

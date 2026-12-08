@@ -1,0 +1,153 @@
+{
+  "gate_name": "MRK_PHYSICAL_ATOMIC_MULTIPERSPECTIVE_DECODER_HOLONOMY_AND_BLIND_ELEMENT_IDENTITY_v0.26D",
+  "protocol_version": "1.0.0",
+  "frozen_utc_date": "2026-08-22",
+  "source": {
+    "file": "data/source/pubchem_periodic_table.csv",
+    "sha256": "efcadb3dd180bd06fc0fa069a81082e86553ba2b8b5d679b7827bb8c03afd3ce",
+    "provenance": "inherited verbatim from v0.25N bundled PubChem periodic-table source"
+  },
+  "row_contract": {
+    "required_nonmissing": [
+      "AtomicMass",
+      "AtomicRadius",
+      "IonizationEnergy",
+      "MeltingPoint",
+      "BoilingPoint",
+      "Density"
+    ],
+    "expected_row_count": 93,
+    "runtime_forbidden_fields": [
+      "AtomicNumber",
+      "Symbol",
+      "Name",
+      "GroupBlock",
+      "YearDiscovered",
+      "CPKHexColor"
+    ],
+    "posthoc_only_fields": [
+      "AtomicNumber",
+      "Symbol",
+      "Name",
+      "AtomicMass",
+      "GroupBlock"
+    ]
+  },
+  "anonymous_split": {
+    "seed": 26042631,
+    "development_count": 55,
+    "validation_count": 18,
+    "final_holdout_count": 20,
+    "holdout_view_permutation_seeds": [
+      26042641,
+      26042642,
+      26042643,
+      26042644
+    ]
+  },
+  "physical_perspectives": {
+    "configuration_boundary": {
+      "description": "valence-boundary pattern parsed from the written electron configuration without expanding the noble-gas core and without total electron count",
+      "feature_count": 14
+    },
+    "energetic_response": {
+      "description": "electronegativity, first ionization energy, electron affinity, missingness flags and dimensionless response ratios",
+      "feature_count": 8
+    },
+    "geometric_phase": {
+      "description": "atomic radius, density-derived geometric combinations and standard-state one-hot channels; atomic mass excluded",
+      "feature_count": 8
+    },
+    "thermal_oxidation": {
+      "description": "melting/boiling responses, phase channels and oxidation-state summary",
+      "feature_count": 16
+    }
+  },
+  "decoder_family": {
+    "type": "reciprocal_rbf_kernel_ridge",
+    "alpha_grid": [
+      1e-05,
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "gamma_grid": [
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "selection_metric": "mean reciprocal Hungarian identity accuracy from configuration_boundary to the other three views on validation",
+    "tie_break": [
+      "higher_min_pair_accuracy",
+      "smaller_gamma",
+      "smaller_alpha"
+    ],
+    "forward_cost": "euclidean prediction mismatch in standardized target view",
+    "reciprocal_cost": "robust-normalized forward mismatch plus robust-normalized reverse mismatch",
+    "final_refit_on_development_plus_validation": true,
+    "preprocessing_refit_on_development_plus_validation": true
+  },
+  "closed_path_signature": {
+    "pair_loops": [
+      "01",
+      "02",
+      "03",
+      "12",
+      "13",
+      "23"
+    ],
+    "four_view_orders": [
+      "01230",
+      "02130",
+      "03210"
+    ],
+    "norm": "per-coordinate RMS in the standardized source chart",
+    "shell_closures_posthoc": [
+      2,
+      10,
+      18,
+      36,
+      54,
+      86
+    ],
+    "shell_null_draws": 20000,
+    "identity_null_draws": 500,
+    "anchor_correspondence_shuffle_draws": 200
+  },
+  "criteria": {
+    "label_firewall": true,
+    "source_and_manifest_integrity": true,
+    "validation_selected_before_final_holdout": true,
+    "mean_reference_holdout_identity_accuracy_min": 0.25,
+    "exact_three_view_identity_fraction_min": 0.1,
+    "reciprocal_minus_forward_accuracy_min": 0.05,
+    "correct_vs_wrong_reciprocal_cost_permutation_p_max": 0.01,
+    "anchor_shuffle_identity_p_max": 0.01,
+    "closed_path_shell_boundary_p_max": 0.05,
+    "no_configuration_shell_boundary_p_max": 0.05,
+    "orthogonal_gauge_signature_error_max": 1e-08,
+    "relabel_invariance_required": true,
+    "raw_feature_shell_baseline_is_informational_only": true,
+    "no_claim_of_holonomy_superiority_over_raw_features": true
+  },
+  "claim_boundary": {
+    "allowed": [
+      "physical perspectives can support blind cross-view identity matching",
+      "reciprocal decoders define a measurable closed-path residual signature",
+      "the signature may preserve periodic shell-boundary information",
+      "the same atom can be operationally treated as a correspondence class across representations"
+    ],
+    "forbidden": [
+      "the model derives atomic number from first principles",
+      "the closed-path signature is the ontology of a physical atom",
+      "the source table proves a universal MRK language",
+      "electron configuration, spectra or chemistry are fully reconstructed",
+      "physical causality or quantum mechanics is replaced by the decoder atlas"
+    ]
+  }
+}

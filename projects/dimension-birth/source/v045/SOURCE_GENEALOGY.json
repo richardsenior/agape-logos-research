@@ -1,0 +1,78 @@
+{
+  "claim_boundary": "Genealogy records conceptual and executable ancestry. It transfers no RH, DNA biology, quantum, physical or clinical claim.",
+  "parent_release": {
+    "bytes": 296817,
+    "name": "RELATIONAL_STEREO_CORDON_v0_4_4_dev.zip",
+    "sha256": "0cefabe7c808c583a8a47f63fbd6b93f8fe56cb9c96c5203e1d4304f6994411a"
+  },
+  "project": "RelationalDimensionBirthAtlas",
+  "schema": "rnql-source-genealogy/v0.4.5-dev",
+  "sources": [
+    {
+      "bytes": 46730,
+      "path": "parents/relational_stereo_cordon.py",
+      "role": "exact executable parent v0.4.4-dev: zero ports, stereo faces, curvature cordon",
+      "sha256": "01489f4020dea926a40daf55e6167c35f9f3146d378f5f2097b8828e7e14d991"
+    },
+    {
+      "bytes": 4601,
+      "path": "sources/PARENT_v0_4_4_MATEMATYCZNY_RDZEN_PL.md",
+      "role": "parent mathematical specification",
+      "sha256": "237904e549268d0059fa91de2e24496ea7ae9d847e52cd56ab64658d11cb6dd4"
+    },
+    {
+      "bytes": 2416,
+      "path": "sources/PARENT_v0_4_4_STEREOSKOPOWE_TWARZE_I_KORDON_PL.md",
+      "role": "parent stereo-cordon interpretation",
+      "sha256": "ecd8d836267457e7c65464c98693ab8bd5492a310a90c6dce4eed7b34d8ce33a"
+    },
+    {
+      "bytes": 2651,
+      "path": "sources/RH_ATOM_06_MEMORY_AS_SCALE_REPORT.md",
+      "role": "memory as transport through scale rather than payload accumulation",
+      "sha256": "867ebfb4123c9dd9aa1af5458a030077e8e8b7b324156b58a8bee77faca16d80"
+    },
+    {
+      "bytes": 12008,
+      "path": "sources/RH_ATOM_07_INTEGRAL_COMPOSITE_REPORT.md",
+      "role": "composition and integral relation memory",
+      "sha256": "13c823b801fd4482e43fc3fa0cda32ae8db6dacb75d21ca546cbdb54acddb8a3"
+    },
+    {
+      "bytes": 27492,
+      "path": "sources/K_RUBIK_69_CST_CELL_ATLAS_PATCHING_AND_GLOBAL_ENROLLMENT.md",
+      "role": "local cells, seams, atlas and no-global-shortcut guard",
+      "sha256": "24b849cad7a6e72b805a8262bc651499cc4b6b86389c14295dfe3882e4341eb4"
+    },
+    {
+      "bytes": 31689,
+      "path": "sources/K_RUBIK_70_ATLAS_SEQUENCE_COMPACTNESS_AND_WINDOW_EXHAUSTION_GUARD.md",
+      "role": "frequency relations, atlas sequence and pending/escape ledger",
+      "sha256": "f5500d9467e1c8e77cad0737b9ad6d7f589389f140ee109ea7a261e0b0b9f327"
+    },
+    {
+      "bytes": 4321,
+      "path": "sources/K121_ISLAND_LOCAL_CHART_ATLAS_PILOT.md",
+      "role": "same law with different local charts; local chart does not imply global claim",
+      "sha256": "c1ec78ec69a442db4636d8810fee9a63d80d082055ae2742569f1caeab7e7730"
+    },
+    {
+      "bytes": 12480,
+      "path": "sources/mrk_hp_field_v0_35_optimized.py",
+      "role": "multi-level projection/reduction context; higher directions are collective, not manually named",
+      "sha256": "a778e68c8b31e6eda55baf5dee8a4f2df6da39453bd4fd0db31d6ec0f3a3d33b"
+    },
+    {
+      "bytes": 2357,
+      "path": "sources/bbp_mrk_dna_bridge_v0_01.py",
+      "role": "historical cordon/DNA bridge; used only as genealogy, not as executable rule",
+      "sha256": "c805f5b8662760c2270668fdedcccc6dbeb5248aa30fcf90d2f2526ae2ffe444"
+    },
+    {
+      "bytes": 8966,
+      "path": "sources/RHD_DNA_ENCODING_SECTION-1.md",
+      "role": "DNA as constrained readback/program metaphor; no biological claim",
+      "sha256": "e13b8cf8539499cdc416877558ff3215ac4a766b36120f4ef806798da84a84a5"
+    }
+  ]
+}

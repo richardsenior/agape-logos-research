@@ -1,0 +1,26 @@
+{
+  "edge_boundary": {
+    "formula": "boundary([A,B]) = B-A"
+  },
+  "disk": {
+    "d1d2_zero": true,
+    "cycle_closed": true,
+    "cycle_fillable": true,
+    "betti_1": 0
+  },
+  "circle": {
+    "cycle_closed": true,
+    "cycle_fillable": false,
+    "betti_1": 1
+  },
+  "annulus": {
+    "d1d2_zero": true,
+    "outer_closed": true,
+    "inner_closed": true,
+    "outer_fillable": false,
+    "inner_fillable": false,
+    "outer_minus_inner_fillable": true,
+    "band_boundary_equals_outer_minus_inner": true,
+    "betti_1": 1
+  }
+}

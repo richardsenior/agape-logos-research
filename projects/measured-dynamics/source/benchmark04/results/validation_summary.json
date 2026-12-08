@@ -1,0 +1,12 @@
+{
+  "verdict": "PARTIAL_PASS_MECHANISM_TRANSFER_WITH_EXTERNAL_LIMITATIONS",
+  "matches_sealed_verdict": true,
+  "passed_total": 25,
+  "total": 26,
+  "passed_required_for_full": 22,
+  "required_for_full_total": 23,
+  "failed_required_gates": [
+    "external_gain_cascaded_tanks_BRANCH"
+  ],
+  "integrity_ok": true
+}

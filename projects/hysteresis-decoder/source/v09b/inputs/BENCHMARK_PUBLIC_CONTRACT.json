@@ -1,0 +1,64 @@
+{
+  "generation_config": {
+    "checkpoint_fraction": 0.35,
+    "dt": 0.01,
+    "duration": 160.0,
+    "future_padding_seconds": 2.2,
+    "horizon_seconds": 3.0,
+    "requests_per_world": 12,
+    "train_fraction": 0.58,
+    "training_tail_cycles": 2,
+    "world_count": 5
+  },
+  "public_fields": [
+    "time",
+    "input_displacement",
+    "observed_output",
+    "sample_index",
+    "future input"
+  ],
+  "schema": "rnql-hysteretic-benchmark-input/v0.9B",
+  "withheld_fields": [
+    "future output",
+    "hidden hysteresis",
+    "cumulative damage",
+    "world parameters"
+  ],
+  "worlds": [
+    {
+      "loop_count": 105,
+      "request_count": 12,
+      "train_stop_sample": 9498,
+      "training_loop_count": 60,
+      "world_id": "BW_00"
+    },
+    {
+      "loop_count": 104,
+      "request_count": 12,
+      "train_stop_sample": 9615,
+      "training_loop_count": 60,
+      "world_id": "BW_01"
+    },
+    {
+      "loop_count": 104,
+      "request_count": 12,
+      "train_stop_sample": 9599,
+      "training_loop_count": 60,
+      "world_id": "BW_02"
+    },
+    {
+      "loop_count": 104,
+      "request_count": 12,
+      "train_stop_sample": 9593,
+      "training_loop_count": 60,
+      "world_id": "BW_03"
+    },
+    {
+      "loop_count": 105,
+      "request_count": 12,
+      "train_stop_sample": 9593,
+      "training_loop_count": 60,
+      "world_id": "BW_04"
+    }
+  ]
+}

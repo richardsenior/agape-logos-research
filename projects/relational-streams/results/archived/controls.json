@@ -1,0 +1,95 @@
+{
+  "audit_date": "2026-11-16",
+  "seed": 20261116,
+  "scope": "One newly generated target world; four interventions; not a statistical campaign.",
+  "source_sha256": {
+    "core.py": "ca90254e33a2a7d7f9bfe4d032c94067eed6a7c4adbf9e3cb50c33539a76066e",
+    "generation.py": "363dfb27f2b784d4fbe626712c497c9588e9a8037ee0ad340a039c5fd313f630",
+    "__init__.py": "0fd28bd2d0c6265324405dacaeb8412051a759bdbd953584480e78097bcd973f"
+  },
+  "results": {
+    "original": {
+      "overall": "HOLONOMY_EXTEND_Z2",
+      "node_count": 64,
+      "local_sessions": 8,
+      "loop_sessions": 5,
+      "bed": "STABLE_RELATIONAL_BED",
+      "geometry": {
+        "sealed": true,
+        "d": 3,
+        "q": 4
+      },
+      "loop": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+      "fiber": "HOLONOMY_EXTEND_Z2",
+      "new_axis_required": true
+    },
+    "global_bijective_relabel": {
+      "overall": "HOLONOMY_EXTEND_Z2",
+      "node_count": 64,
+      "local_sessions": 8,
+      "loop_sessions": 5,
+      "bed": "STABLE_RELATIONAL_BED",
+      "geometry": {
+        "sealed": true,
+        "d": 3,
+        "q": 4
+      },
+      "loop": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+      "fiber": "HOLONOMY_EXTEND_Z2",
+      "new_axis_required": true
+    },
+    "paired_time_shuffle_per_session": {
+      "overall": "INSUFFICIENT_RELATIONAL_BED",
+      "node_count": 64,
+      "local_sessions": 0,
+      "loop_sessions": 0,
+      "bed": "INSUFFICIENT_RELATIONAL_BED",
+      "geometry": {
+        "sealed": false,
+        "d": null,
+        "q": null
+      },
+      "loop": "NO_LOOP_EVIDENCE",
+      "fiber": "NO_LOOP_FOR_FIBER",
+      "new_axis_required": null
+    },
+    "fiber_time_shuffle_only": {
+      "overall": "NO_STABLE_COCYCLE",
+      "node_count": 64,
+      "local_sessions": 8,
+      "loop_sessions": 5,
+      "bed": "STABLE_RELATIONAL_BED",
+      "geometry": {
+        "sealed": true,
+        "d": 3,
+        "q": 4
+      },
+      "loop": "SELF_DECOMPOSED_DUAL_HELIX_LOOP",
+      "fiber": "NO_STABLE_COCYCLE",
+      "new_axis_required": null
+    },
+    "independent_relabel_per_session": {
+      "overall": "INSUFFICIENT_RELATIONAL_BED",
+      "node_count": 64,
+      "local_sessions": 8,
+      "loop_sessions": 5,
+      "bed": "INSUFFICIENT_RELATIONAL_BED",
+      "geometry": {
+        "sealed": false,
+        "d": null,
+        "q": null
+      },
+      "loop": "NO_STABLE_LOOP",
+      "fiber": "NO_LOOP_FOR_FIBER",
+      "new_axis_required": null
+    }
+  },
+  "checks": {
+    "original_detects_holonomy": true,
+    "global_rename_preserves_verdicts": true,
+    "paired_time_shuffle_breaks_bed": true,
+    "fiber_shuffle_preserves_geometry": true,
+    "fiber_shuffle_breaks_holonomy_certification": true,
+    "independent_session_names_break_cross_session_bed": true
+  }
+}

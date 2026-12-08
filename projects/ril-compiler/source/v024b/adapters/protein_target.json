@@ -1,0 +1,68 @@
+{
+  "adapter_id": "PROTEIN_BACKBONE_RAMACHANDRAN_QUADRANT_TARGET_v1",
+  "calibration": {
+    "center": "median",
+    "scale": "mad"
+  },
+  "claims_boundary": "Project-archive copies of experimental structures; backbone torsions only. No claim that protein dynamics equal EEG.",
+  "coordinate_names": [
+    "backbone_phi",
+    "backbone_psi"
+  ],
+  "coordinates": [
+    {
+      "name": "phi",
+      "op": "column"
+    },
+    {
+      "name": "psi",
+      "op": "column"
+    }
+  ],
+  "core_primitives": [
+    "ROUTE",
+    "WRITE",
+    "RECHART"
+  ],
+  "evidence_level": "MEASURED",
+  "forbidden_columns": [
+    "secondary_structure",
+    "fold_label",
+    "target_class"
+  ],
+  "kind": "relational_stream",
+  "pillar": "protein_biophysics",
+  "requests_extend": false,
+  "schema_version": "MRK-RIL-ADAPTER-SOURCE-1.0",
+  "sequence": {
+    "group_column": "sequence_id",
+    "order_column": "position"
+  },
+  "source": {
+    "loader": "csv",
+    "path": "data/protein_backbone_torsions.csv",
+    "provenance_id": "11_PROJECT_ARCHIVE_PDB_MMCIF_STRUCTURES"
+  },
+  "split": {
+    "calibration": [
+      "1CRN",
+      "1FCB",
+      "1GHS",
+      "1ONR"
+    ],
+    "development": [
+      "1ENH",
+      "1PYM",
+      "1UBQ"
+    ],
+    "group_column": "sequence_id",
+    "holdout": [
+      "1L2Y",
+      "1PKL",
+      "1VII",
+      "2CI2"
+    ],
+    "mode": "groups",
+    "split_status": "POST_EXPLORATORY_SEALED_GROUP_REPLAY"
+  }
+}

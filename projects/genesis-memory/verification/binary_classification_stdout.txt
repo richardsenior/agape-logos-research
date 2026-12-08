@@ -1,0 +1,25 @@
+{
+  "candidate_normalized_rules": 512,
+  "associative_rules": 16,
+  "rejected_nonassociative": 496,
+  "cocycle_triples_per_rule": 64,
+  "noncommutative_rules": 8,
+  "class_counts": {
+    "C2xC2xC2": 2,
+    "C4xC2": 6,
+    "D4_order_8": 6,
+    "Q8": 2
+  },
+  "minimum_memory_writes_per_16_ordered_visible_pairs": 4,
+  "minimum_rules": 6,
+  "unique_minimum_isomorphism_class": "D4_order_8 = UT(3,2)",
+  "assumptions": [
+    "two independent visible binary relations (V=C2xC2)",
+    "one central binary memory coordinate",
+    "normalized deterministic extension rule",
+    "associative composition",
+    "noncommutative order memory",
+    "minimize memory-write truth-table support"
+  ],
+  "status": "EXACT_CONDITIONAL_CLASSIFICATION_NOT_PHYSICAL_PROOF"
+}

@@ -1,0 +1,102 @@
+{
+  "files": [
+    {
+      "path": "spec/LOCAL_ZERO_FIBER_CONTRACT_v0_9.md",
+      "sha256": "5f81ae70a47bb31d3a51802dc50629f6b1d771387034c8f26c5016c144e23306"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/__init__.py",
+      "sha256": "31bfd1a10ed5cc6910aa12eeb7044a9bc415b7fd04969cc5debe3e5e965e83ef"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/actions.py",
+      "sha256": "6d48dd7a36e7d74c05f5b91a4231358899a1ee946bce70d804b5b04060d2440c"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/atlas.py",
+      "sha256": "6dbe934cf65620b35cd6ef3b32d996419d006a49ee474c19d9540fdbd9bee8b5"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/chart.py",
+      "sha256": "b0281716efcb23a6fddc12f93b8969cf650357440f8c93497bf0953bfd6bae22"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/cli.py",
+      "sha256": "aa357de7b8a10512d3ac8eaccfaee2753b16b75cd9e4cefc43addfe947e80156"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/contextual.py",
+      "sha256": "8fd5252522b38439ecfef86e582a930a5186bb2d0723820d1e889dff466a9a8a"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/controls.py",
+      "sha256": "96684fd3878f70692de37ee7aa3171bd8983745dd7735b31e4664e6ba19101a5"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/decode.py",
+      "sha256": "91ef1ae07cdc4e0cc36909d5f940ec71699bd172eb8d4b1ad5a6733b30c9a0c0"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/exact.py",
+      "sha256": "d4d5721316a05e56ee3aee25c27b13c2f2bfdf1db97933ebb5a40f2b226c64ad"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/kernel_bridge.py",
+      "sha256": "7dc858533be2db07a5f4461d9ae9ca362b40787745c43907a0e6f6898a97e216"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/kinematics.py",
+      "sha256": "9f0bfbe487a8f8e70df3e2b3a567aa3124e378555398423edc9dbc77025fa15f"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/learner.py",
+      "sha256": "e0ed64b95a7ae55d12381894641ba1e3e6bffbc1270400757afe2a0b385b8ca5"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/memory.py",
+      "sha256": "69172539f5a2593969e4c11b495d22fce1ae3df9ff3934f55b4d51a6a9c3272f"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/model.py",
+      "sha256": "e78e9e3960c9a464bb1b50f2c5eb0058718c8637c5cdf76a1a0a64aabcf15a84"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/quotient.py",
+      "sha256": "3d2100f7a278fb7ac7fce1d0b6c5038ec581fe38e4fae571408c1e2c3e121f97"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/report.py",
+      "sha256": "4fe190d259c416db5a50dc700378bad8cef6edd3df4d9bbfd4db2683ce49d988"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/serialization.py",
+      "sha256": "d34167adbbfbac812886cc1ccdb944de35742c46a204298bfdf1baa88dce0258"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/signal_probe.py",
+      "sha256": "f012f5cf0f43b2ecd8505c6b6f1adafc50be74798653db2a92d2e4be6fbd54a8"
+    },
+    {
+      "path": "src/rnql_developmental_local_zero_fiber_learner/world.py",
+      "sha256": "83f2b4b551a37e26a79f41e6d838a28f457848125bd5e5fe19bd1690376943a6"
+    }
+  ],
+  "normative_claims": [
+    "NO_SHARED_SPATIAL_REST_POINT",
+    "RELATION_LOCAL_ZERO_FROM_TRANSVERSE_ENERGY_CURRENT_REVERSAL",
+    "NO_HIDDEN_ACTION_OR_CONTEXT_LABELS_BEFORE_FINGERPRINT",
+    "TRAINING_COVERS_54_OF_60_STATES",
+    "ONE_COARSE_RELATION_SPLITS_BY_PREDICTIVE_RETURN",
+    "OBSERVER_HIERARCHY_FROZEN_AT_PAIRWISE_ORDER",
+    "HOLDOUT_SCORED_AFTER_PRE_UNBLIND_FINGERPRINT",
+    "REAL_MEASURED_SIGNAL_CLAIM_BLOCKED_WITHOUT_SOURCE_BYTES",
+    "NO_RH_PROOF_CLAIM"
+  ],
+  "schema": "rnql-local-zero-fiber-protocol-seal/v0.9",
+  "seal_sha256": "6385c8b96dc71665a8ac3b042446519a2e5f4c308a8fc0553bfd054c0354aecd",
+  "temporal_status": "POST_IMPLEMENTATION_INTEGRITY_SEAL_NOT_A_PROSPECTIVE_PREREGISTRATION"
+}

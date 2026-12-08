@@ -1,0 +1,7 @@
+{
+  "correct_cost_median": -1.4347081444579879,
+  "wrong_cost_median": 0.13425274052870412,
+  "mean_correct_margin": 1.340351591766378,
+  "permutation_p": 0.001996007984031936,
+  "null_mean": -0.17054049607077132
+}

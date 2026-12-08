@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Cite the release and the original data sources listed in THIRD_PARTY_NOTICES.md;
+  state the supported scope.
+type: software
+title: Memory Tomograph - reconstructing hidden structure from boundary responses
+authors:
+- name: Agape Logos
+  website: https://www.agapelogos.pl
+version: 2026.12.08
+date-released: '2026-12-08'
+url: https://www.agapelogos.pl
+license: AGPL-3.0-or-later
+abstract: Memory Tomograph investigates what can be learned about a system's interior
+  from responses to external stimulation.
+keywords:
+- memory
+- hysteresis
+- relational models
+- reproducibility
+- local-global reconstruction

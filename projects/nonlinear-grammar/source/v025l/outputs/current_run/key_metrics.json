@@ -1,0 +1,68 @@
+{
+  "async_final_tick": 82,
+  "dimension": 3,
+  "equal_local_epoch_pair_count": 0,
+  "event_count": 30,
+  "eventwise_roundtrip_exact": true,
+  "forward_derived_count": 1,
+  "forward_primitive_count": 2,
+  "global_patch_intersection_size": 0,
+  "layer_summary": [
+    {
+      "arity": 1,
+      "degree": 2,
+      "insertion_slot": 1,
+      "law_digest": "c93087631792c3fb2506357defe043412384f10975b4ede6e16af3b4229e14ee",
+      "origin": "PRIMITIVE_BORN",
+      "patch_index": 1,
+      "prefix_digest_after": "af58a31e6e6695c57c43733c10571b7bde3a0b0ae7d869c4d92751a0aa170cb2",
+      "prefix_digest_before": "b55140bd68a419409dd4a4ca200a949652cd8503cd9a6711e6584a333bb3cec5",
+      "support_axes": [
+        1
+      ],
+      "target_axis": 0,
+      "term_count": 1
+    },
+    {
+      "arity": 2,
+      "degree": 2,
+      "insertion_slot": 1,
+      "law_digest": "884286d0c47fd75391c3618858bdc798762bf88937d9735c3669c218a28eb136",
+      "origin": "PRIMITIVE_BORN",
+      "patch_index": 2,
+      "prefix_digest_after": "db45c74b3638d802028cf71135e7a8fff0e96b6e2e88285126365636b7d1e510",
+      "prefix_digest_before": "af58a31e6e6695c57c43733c10571b7bde3a0b0ae7d869c4d92751a0aa170cb2",
+      "support_axes": [
+        0,
+        1
+      ],
+      "target_axis": 2,
+      "term_count": 1
+    },
+    {
+      "arity": 2,
+      "degree": 3,
+      "insertion_slot": 3,
+      "law_digest": "f43a8fb8434b2040d9ef0f1a01b7a60691ca55001730dcdb4c3be2043f448bd1",
+      "origin": "OPERAD_COMPOSED",
+      "patch_index": 3,
+      "prefix_digest_after": "9f6a31e23946ad52fef1c102f911ecfeaad8a84f646ab6c161f85e1812bc0acb",
+      "prefix_digest_before": "db45c74b3638d802028cf71135e7a8fff0e96b6e2e88285126365636b7d1e510",
+      "support_axes": [
+        0,
+        2
+      ],
+      "target_axis": 1,
+      "term_count": 1
+    }
+  ],
+  "local_section_count": 4,
+  "operad_associativity_exact": true,
+  "ordered_stack_noncommutative": true,
+  "pairwise_overlap_sizes": [
+    2,
+    2,
+    2
+  ],
+  "relation_compiler_sheaf_state": "OPEN"
+}

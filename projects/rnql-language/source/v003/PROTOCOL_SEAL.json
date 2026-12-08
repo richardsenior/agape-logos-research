@@ -1,0 +1,30 @@
+{
+  "files": {
+    "data/DEPENDENCY_EVIDENCE.json": "1fdad996286aa463c02e160340fd22568fcab315a15566a7065d255aac288e06",
+    "data/GROUNDING_PROTOCOL.json": "f5ebdf55727358cb04ec1405554f6801ce83fbe9833ca62958e5c3e6c264a908",
+    "spec/BOOK_RELATIONAL_CORPUS_SCHEMA.json": "5e532514dae01a7b9f5621a02ccef478b05f190bf3ea47f04b97250762cb7345",
+    "spec/GROUNDED_OPERATOR_CONTRACT_v0_3.md": "cce635d1f89238b2f93f08a948d9dc2a65a2619c1744a5bdfb35e219fe38a5c5",
+    "src/rnql_grounded_operator_induction/__init__.py": "cf6d44953c0147625bea9e2a9528b8b55b935c71d948d4423bba866f16f88aaf",
+    "src/rnql_grounded_operator_induction/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/rnql_grounded_operator_induction/book_bridge.py": "057b4972e2eea8434e9bc57c489585d94fc562ba8d5bc6b9243f431f089605a0",
+    "src/rnql_grounded_operator_induction/canonical.py": "debf85eabc8a75aca0f58166ec9b0309913754a029c2b1f8dbc12a24acc29da3",
+    "src/rnql_grounded_operator_induction/cli.py": "2dbb3e31270cf9b87a2f35e73717a16e4ba9ea09e291f6a5a7d100bfcaf1cc6b",
+    "src/rnql_grounded_operator_induction/contrast_lane.py": "b0cae6e958b69293fcbf82cf0905b6aad9ce5723b956fc77d3b9313d90cb2124",
+    "src/rnql_grounded_operator_induction/data/__init__.py": "fa84f76dee3ebeeadca20ea3beef0f9ce6c51afd9b3c37110c8af108caea4036",
+    "src/rnql_grounded_operator_induction/data/dependency_evidence.json": "1fdad996286aa463c02e160340fd22568fcab315a15566a7065d255aac288e06",
+    "src/rnql_grounded_operator_induction/data/english_micro_books.jsonl": "d1ef3eea1f13e776a2c6ab80ed0170bc908da0e2aff5f126fa50d3107bf3023f",
+    "src/rnql_grounded_operator_induction/data/grounding_protocol.json": "f5ebdf55727358cb04ec1405554f6801ce83fbe9833ca62958e5c3e6c264a908",
+    "src/rnql_grounded_operator_induction/dependency_lane.py": "5969b44a1dfddd4c0069134b00dcb28439243eac360712f63da7999e0d989ead",
+    "src/rnql_grounded_operator_induction/evidence_builder.py": "edfd55f2de418bb2c4a24c73776fd54f2038892434f629122142c97f4d58a126",
+    "src/rnql_grounded_operator_induction/gate.py": "f8cfe8409b466e230fb6791542a75aec97b950fa8615220759fe7ee4a6c5b1e5",
+    "src/rnql_grounded_operator_induction/kernel_bridge.py": "36284e675f285b77ff333a4e7856779c00dfa944f7d233f0074289ee131f466c",
+    "src/rnql_grounded_operator_induction/model.py": "d29ea95340066e135ebb34e0cbfb92ffccec3bd1371b7486040cbe01bd8f3d32",
+    "src/rnql_grounded_operator_induction/registry.py": "ee8ca8f5257d86d611482857eb7a567863eb549ebfea50e70df6bb34ec9f3450",
+    "src/rnql_grounded_operator_induction/report.py": "82d9121d05e8bc73959fa6b1feb1079b8b472560b0a26af9c3d9381a89e1fffa",
+    "src/rnql_grounded_operator_induction/semantic_codec.py": "396c8835ebefcf899cdd447ff34be295bf0ecc513fff77794528d8f2594829e8",
+    "src/rnql_grounded_operator_induction/type_lane.py": "6cdf422461ffe6f2eab5d15524b09d522703c80248bb506e8319bdbfad80448d",
+    "src/rnql_grounded_operator_induction/witnesses.py": "672feb1766bd05e5e838f5d2226a42c3b3e6a0f8763b034ae5bc62cef26d67c6"
+  },
+  "schema": "rnql-grounded-local-protocol-seal/v0.3",
+  "status": "LOCAL_HASH_SEAL__NOT_EXTERNALLY_TIMESTAMPED__RETROSPECTIVE"
+}

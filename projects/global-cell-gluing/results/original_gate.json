@@ -1,0 +1,1284 @@
+{
+  "version": "0.22.0",
+  "title": "MRK_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION",
+  "verdict": "PASS_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION_WITH_CLASSICAL_RH_NO_GO",
+  "criteria_passed": 21,
+  "criteria_total": 21,
+  "criteria": [
+    {
+      "criterion": "DIRECT_GENERATOR_NO_RECURRENCE",
+      "pass": true,
+      "value": "direct finite-field enumeration"
+    },
+    {
+      "criterion": "LOCAL_CELL_ORDER_2",
+      "pass": true,
+      "value": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "criterion": "LOCAL_HOLDOUT",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "criterion": "LOCAL_DUAL_MEMORY",
+      "pass": true,
+      "value": 1.7763568394002506e-16
+    },
+    {
+      "criterion": "LOCAL_POSITIVE_POLARIZATION",
+      "pass": true,
+      "value": 0.5
+    },
+    {
+      "criterion": "BINARY_GLUE_BORN",
+      "pass": true,
+      "value": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "criterion": "BINARY_GLUE_HOLDOUT",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "criterion": "PAIR_RELATION_CELLS",
+      "pass": true,
+      "value": 3
+    },
+    {
+      "criterion": "TRIPLE_RELATION_CELL",
+      "pass": true,
+      "value": 1
+    },
+    {
+      "criterion": "RELATION_LAYER_IMPROVES",
+      "pass": true,
+      "value": [
+        4.402459308709719e-05,
+        4.1927325307449656e-08,
+        0.0
+      ]
+    },
+    {
+      "criterion": "FULL_LAYER_EXACT",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "criterion": "SELF_COMPILER_LAYER_DIMENSIONS",
+      "pass": true,
+      "value": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ]
+    },
+    {
+      "criterion": "RELATION_WEIGHT_CIRCLES",
+      "pass": true,
+      "value": 1.2434497875801752e-15
+    },
+    {
+      "criterion": "GLOBAL_WEIL_POLARIZATION",
+      "pass": true,
+      "value": [
+        0.3584549288602911,
+        1.4771516306743004e-14
+      ]
+    },
+    {
+      "criterion": "CHART_COVARIANCE",
+      "pass": true,
+      "value": [
+        32,
+        32
+      ]
+    },
+    {
+      "criterion": "DISJOINT_UNION_NO_FALSE_RELATION",
+      "pass": true,
+      "value": "DIRECT_SUM"
+    },
+    {
+      "criterion": "SHUFFLED_RELATION_REJECTED",
+      "pass": true,
+      "value": 4.183471074380165
+    },
+    {
+      "criterion": "DUALITY_WITHOUT_POLARIZATION_REJECTED",
+      "pass": true,
+      "value": -0.20156211871642438
+    },
+    {
+      "criterion": "ARCHIMEDEAN_COMPLETION_REQUIRED",
+      "pass": true,
+      "value": [
+        6.842634184735931e-51,
+        0.6472555454509649
+      ]
+    },
+    {
+      "criterion": "ZEROS_RECONSTRUCT_PRIME_MEMORY",
+      "pass": true,
+      "value": 0.913265706122806
+    },
+    {
+      "criterion": "CLASSICAL_RH_NO_GO_IS_EXPLICIT",
+      "pass": true,
+      "value": "NO_GLOBAL_POLARIZATION_CERTIFICATE"
+    }
+  ],
+  "config": {
+    "seed": 22021,
+    "field_prime": 5,
+    "maximum_extension_degree": 7,
+    "training_degree": 4,
+    "curves": [
+      {
+        "anonymous_id": "CELL_7F2A",
+        "a": 1,
+        "b": 1
+      },
+      {
+        "anonymous_id": "CELL_31C9",
+        "a": 3,
+        "b": 2
+      },
+      {
+        "anonymous_id": "CELL_A084",
+        "a": 1,
+        "b": 0
+      }
+    ],
+    "chart_trials": 32,
+    "explicit_formula_zero_counts": [
+      5,
+      20,
+      50,
+      100
+    ],
+    "explicit_formula_x_min": 2.5,
+    "explicit_formula_x_max": 199.5,
+    "explicit_formula_x_step": 1.0,
+    "functional_equation_points": [
+      [
+        0.23,
+        7.5
+      ],
+      [
+        0.41,
+        14.0
+      ],
+      [
+        0.67,
+        19.0
+      ],
+      [
+        1.3,
+        5.0
+      ]
+    ]
+  },
+  "generator_audit": {
+    "protocol": "direct finite-field enumeration for each local cell; product point sets counted by exact Cartesian cardinality; no Frobenius recurrence in generator",
+    "field_audit": [
+      {
+        "p": 5,
+        "degree": 1,
+        "size": 5,
+        "modulus_low": [
+          3,
+          1
+        ],
+        "primitive_element": 2
+      },
+      {
+        "p": 5,
+        "degree": 2,
+        "size": 25,
+        "modulus_low": [
+          3,
+          2,
+          1
+        ],
+        "primitive_element": 5
+      },
+      {
+        "p": 5,
+        "degree": 3,
+        "size": 125,
+        "modulus_low": [
+          4,
+          3,
+          4,
+          1
+        ],
+        "primitive_element": 9
+      },
+      {
+        "p": 5,
+        "degree": 4,
+        "size": 625,
+        "modulus_low": [
+          3,
+          3,
+          4,
+          2,
+          1
+        ],
+        "primitive_element": 5
+      },
+      {
+        "p": 5,
+        "degree": 5,
+        "size": 3125,
+        "modulus_low": [
+          2,
+          0,
+          2,
+          1,
+          2,
+          1
+        ],
+        "primitive_element": 5
+      },
+      {
+        "p": 5,
+        "degree": 6,
+        "size": 15625,
+        "modulus_low": [
+          3,
+          3,
+          1,
+          3,
+          1,
+          2,
+          1
+        ],
+        "primitive_element": 5
+      },
+      {
+        "p": 5,
+        "degree": 7,
+        "size": 78125,
+        "modulus_low": [
+          4,
+          3,
+          1,
+          2,
+          3,
+          0,
+          0,
+          1
+        ],
+        "primitive_element": 6
+      }
+    ],
+    "streams": {
+      "CELL_7F2A": [
+        9,
+        27,
+        108,
+        675,
+        3069,
+        15552,
+        78633
+      ],
+      "CELL_31C9": [
+        5,
+        35,
+        140,
+        595,
+        3025,
+        15680,
+        78685
+      ],
+      "CELL_A084": [
+        4,
+        32,
+        148,
+        640,
+        3044,
+        15392,
+        78068
+      ]
+    },
+    "pair_stream": [
+      45,
+      945,
+      15120,
+      401625,
+      9283725,
+      243855360,
+      6187237605
+    ],
+    "triple_stream": [
+      180,
+      30240,
+      2237760,
+      257040000,
+      28259658900,
+      3753421701120,
+      483025265347140
+    ],
+    "hidden_curve_audit": [
+      {
+        "anonymous_id": "CELL_7F2A",
+        "a": 1,
+        "b": 1
+      },
+      {
+        "anonymous_id": "CELL_31C9",
+        "a": 3,
+        "b": 2
+      },
+      {
+        "anonymous_id": "CELL_A084",
+        "a": 1,
+        "b": 0
+      }
+    ]
+  },
+  "q_inference": [
+    {
+      "q": 5,
+      "root_estimates": [
+        8.0,
+        5.0990195135927845,
+        4.7474593985234,
+        5.0952438579026165,
+        4.981625445685856,
+        4.996045522628092,
+        5.004622587806948
+      ],
+      "candidate_scores": [
+        {
+          "q": 5,
+          "log_error": 0.0023028851974612463,
+          "relative_error": 0.002299714212109194
+        },
+        {
+          "q": 4,
+          "log_error": 0.22320999234473016,
+          "relative_error": 0.2500835138043801
+        },
+        {
+          "q": 7,
+          "log_error": 0.3364057955906925,
+          "relative_error": 0.28566656354035425
+        },
+        {
+          "q": 8,
+          "log_error": 0.469937188215215,
+          "relative_error": 0.37495824309780995
+        },
+        {
+          "q": 3,
+          "log_error": 0.510892064796511,
+          "relative_error": 0.6667780184058401
+        },
+        {
+          "q": 9,
+          "log_error": 0.5877202238715988,
+          "relative_error": 0.4444073271980533
+        },
+        {
+          "q": 11,
+          "log_error": 0.7883909193337499,
+          "relative_error": 0.5454241767984072
+        },
+        {
+          "q": 2,
+          "log_error": 0.9163571729046754,
+          "relative_error": 1.5001670276087602
+        },
+        {
+          "q": 13,
+          "log_error": 0.955445003996916,
+          "relative_error": 0.6153589188294215
+        },
+        {
+          "q": 16,
+          "log_error": 1.1630843687751604,
+          "relative_error": 0.6874791215489049
+        },
+        {
+          "q": 17,
+          "log_error": 1.2237089905915954,
+          "relative_error": 0.7058627026342634
+        },
+        {
+          "q": 19,
+          "log_error": 1.3349346257018195,
+          "relative_error": 0.7368245234096041
+        },
+        {
+          "q": 23,
+          "log_error": 1.525989862464529,
+          "relative_error": 0.7825941715122817
+        },
+        {
+          "q": 25,
+          "log_error": 1.6093714714035798,
+          "relative_error": 0.7999866377912991
+        },
+        {
+          "q": 27,
+          "log_error": 1.6863325125397084,
+          "relative_error": 0.8148024423993511
+        },
+        {
+          "q": 29,
+          "log_error": 1.7577914765218534,
+          "relative_error": 0.82757468775112
+        },
+        {
+          "q": 31,
+          "log_error": 1.8244828510205255,
+          "relative_error": 0.838698901444596
+        },
+        {
+          "q": 32,
+          "log_error": 1.8562315493351058,
+          "relative_error": 0.8437395607744524
+        }
+      ]
+    },
+    {
+      "q": 5,
+      "root_estimates": [
+        4.0,
+        5.830951894845301,
+        5.180101467380292,
+        4.936812252244143,
+        4.9672538764872405,
+        5.0028758615375,
+        5.005095253693561
+      ],
+      "candidate_scores": [
+        {
+          "q": 5,
+          "log_error": 0.00379464841660182,
+          "relative_error": 0.0037841377206320635
+        },
+        {
+          "q": 4,
+          "log_error": 0.22014567230675597,
+          "relative_error": 0.2462662172530926
+        },
+        {
+          "q": 7,
+          "log_error": 0.3394701156286667,
+          "relative_error": 0.28784787585537563
+        },
+        {
+          "q": 8,
+          "log_error": 0.4730015082531892,
+          "relative_error": 0.3768668913734537
+        },
+        {
+          "q": 3,
+          "log_error": 0.5078277447585368,
+          "relative_error": 0.6616882896707901
+        },
+        {
+          "q": 9,
+          "log_error": 0.590784543909573,
+          "relative_error": 0.44610390344306994
+        },
+        {
+          "q": 11,
+          "log_error": 0.7914552393717241,
+          "relative_error": 0.546812284635239
+        },
+        {
+          "q": 2,
+          "log_error": 0.9132928528667013,
+          "relative_error": 1.4925324345061852
+        },
+        {
+          "q": 13,
+          "log_error": 0.9585093240348902,
+          "relative_error": 0.6165334716144331
+        },
+        {
+          "q": 16,
+          "log_error": 1.1661486888131347,
+          "relative_error": 0.6884334456867268
+        },
+        {
+          "q": 17,
+          "log_error": 1.2267733106295697,
+          "relative_error": 0.7067608900580958
+        },
+        {
+          "q": 19,
+          "log_error": 1.3379989457397938,
+          "relative_error": 0.7376281647888225
+        },
+        {
+          "q": 23,
+          "log_error": 1.5290541825025032,
+          "relative_error": 0.7832580491733752
+        },
+        {
+          "q": 25,
+          "log_error": 1.6124357914415541,
+          "relative_error": 0.8005974052395052
+        },
+        {
+          "q": 27,
+          "log_error": 1.6893968325776827,
+          "relative_error": 0.8153679678143566
+        },
+        {
+          "q": 29,
+          "log_error": 1.7608557965598277,
+          "relative_error": 0.8281012114133666
+        },
+        {
+          "q": 31,
+          "log_error": 1.8275471710584998,
+          "relative_error": 0.8391914558383107
+        },
+        {
+          "q": 32,
+          "log_error": 1.8592958693730801,
+          "relative_error": 0.8442167228433635
+        }
+      ]
+    },
+    {
+      "q": 5,
+      "root_estimates": [
+        3.0,
+        5.5677643628300215,
+        5.277632087904077,
+        5.027767826732761,
+        4.973480167557076,
+        4.987441404437834,
+        4.9994695454863685
+      ],
+      "candidate_scores": [
+        {
+          "q": 5,
+          "log_error": 0.003916480612740303,
+          "relative_error": 0.003907842800508998
+        },
+        {
+          "q": 4,
+          "log_error": 0.22183306366344036,
+          "relative_error": 0.2483638687405253
+        },
+        {
+          "q": 7,
+          "log_error": 0.3377827242719823,
+          "relative_error": 0.286649217862557
+        },
+        {
+          "q": 8,
+          "log_error": 0.4713141168965048,
+          "relative_error": 0.37581806562973735
+        },
+        {
+          "q": 3,
+          "log_error": 0.5095151361152211,
+          "relative_error": 0.6644851583207003
+        },
+        {
+          "q": 9,
+          "log_error": 0.5890971525528886,
+          "relative_error": 0.4451716138930999
+        },
+        {
+          "q": 11,
+          "log_error": 0.7897678480150397,
+          "relative_error": 0.5460495022761727
+        },
+        {
+          "q": 2,
+          "log_error": 0.9149802442233856,
+          "relative_error": 1.4967277374810506
+        },
+        {
+          "q": 13,
+          "log_error": 0.9568219326782058,
+          "relative_error": 0.6158880403875306
+        },
+        {
+          "q": 16,
+          "log_error": 1.1644612974564503,
+          "relative_error": 0.6879090328148687
+        },
+        {
+          "q": 17,
+          "log_error": 1.2250859192728853,
+          "relative_error": 0.7062673250022293
+        },
+        {
+          "q": 19,
+          "log_error": 1.3363115543831094,
+          "relative_error": 0.737186553949363
+        },
+        {
+          "q": 23,
+          "log_error": 1.5273667911458189,
+          "relative_error": 0.7828932402190389
+        },
+        {
+          "q": 25,
+          "log_error": 1.6107484000848697,
+          "relative_error": 0.8002617810015159
+        },
+        {
+          "q": 27,
+          "log_error": 1.6877094412209983,
+          "relative_error": 0.8150572046310333
+        },
+        {
+          "q": 29,
+          "log_error": 1.7591684052031433,
+          "relative_error": 0.8278118801737206
+        },
+        {
+          "q": 31,
+          "log_error": 1.8258597797018155,
+          "relative_error": 0.8389207911302548
+        },
+        {
+          "q": 32,
+          "log_error": 1.8576084780163957,
+          "relative_error": 0.8439545164074342
+        }
+      ]
+    }
+  ],
+  "local_cells": [
+    {
+      "anonymous_id": "CELL_7F2A",
+      "q": 5,
+      "counts": [
+        9,
+        27,
+        108,
+        675,
+        3069,
+        15552,
+        78633
+      ],
+      "traces": [
+        -3,
+        -1,
+        18,
+        -49,
+        57,
+        74,
+        -507
+      ],
+      "recurrence_order": 2,
+      "recurrence_coefficients": [
+        -3,
+        -5
+      ],
+      "predicted_counts": [
+        9,
+        27,
+        108,
+        675,
+        3069,
+        15552,
+        78633
+      ],
+      "holdout_max_relative_error": 0.0,
+      "frobenius_matrix": [
+        [
+          0,
+          -5
+        ],
+        [
+          1,
+          -3
+        ]
+      ],
+      "zeta_numerator_low": [
+        1,
+        3,
+        5
+      ],
+      "roots": [
+        [
+          -1.5,
+          1.6583123951777001
+        ],
+        [
+          -1.5,
+          -1.6583123951777001
+        ]
+      ],
+      "duality_pair_error": 1.7763568394002506e-16,
+      "polarization_matrix": [
+        [
+          1.0,
+          -1.5
+        ],
+        [
+          -1.5,
+          5.0
+        ]
+      ],
+      "polarization_min_eigenvalue": 0.5,
+      "polarization_invariance_error": 9.155133597044475e-16,
+      "center_log_radius": 0.8047189562170501,
+      "center_error": 1.1102230246251565e-16
+    },
+    {
+      "anonymous_id": "CELL_31C9",
+      "q": 5,
+      "counts": [
+        5,
+        35,
+        140,
+        595,
+        3025,
+        15680,
+        78685
+      ],
+      "traces": [
+        1,
+        -9,
+        -14,
+        31,
+        101,
+        -54,
+        -559
+      ],
+      "recurrence_order": 2,
+      "recurrence_coefficients": [
+        1,
+        -5
+      ],
+      "predicted_counts": [
+        5,
+        35,
+        140,
+        595,
+        3025,
+        15680,
+        78685
+      ],
+      "holdout_max_relative_error": 0.0,
+      "frobenius_matrix": [
+        [
+          0,
+          -5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "zeta_numerator_low": [
+        1,
+        -1,
+        5
+      ],
+      "roots": [
+        [
+          0.49999999999999994,
+          2.1794494717703365
+        ],
+        [
+          0.49999999999999994,
+          -2.1794494717703365
+        ]
+      ],
+      "duality_pair_error": 1.7763568394002506e-16,
+      "polarization_matrix": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.5,
+          5.0
+        ]
+      ],
+      "polarization_min_eigenvalue": 0.9384471871911696,
+      "polarization_invariance_error": 1.1102230246251565e-16,
+      "center_log_radius": 0.8047189562170501,
+      "center_error": 1.1102230246251565e-16
+    },
+    {
+      "anonymous_id": "CELL_A084",
+      "q": 5,
+      "counts": [
+        4,
+        32,
+        148,
+        640,
+        3044,
+        15392,
+        78068
+      ],
+      "traces": [
+        2,
+        -6,
+        -22,
+        -14,
+        82,
+        234,
+        58
+      ],
+      "recurrence_order": 2,
+      "recurrence_coefficients": [
+        2,
+        -5
+      ],
+      "predicted_counts": [
+        4,
+        32,
+        148,
+        640,
+        3044,
+        15392,
+        78068
+      ],
+      "holdout_max_relative_error": 0.0,
+      "frobenius_matrix": [
+        [
+          0,
+          -5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "zeta_numerator_low": [
+        1,
+        -2,
+        5
+      ],
+      "roots": [
+        [
+          1.0000000000000002,
+          2.0
+        ],
+        [
+          1.0000000000000002,
+          -2.0
+        ]
+      ],
+      "duality_pair_error": 0.0,
+      "polarization_matrix": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          5.0
+        ]
+      ],
+      "polarization_min_eigenvalue": 0.7639320225002103,
+      "polarization_invariance_error": 9.155133597044475e-16,
+      "center_log_radius": 0.8047189562170501,
+      "center_error": 1.1102230246251565e-16
+    }
+  ],
+  "global_glue": {
+    "cell_ids": [
+      "CELL_7F2A",
+      "CELL_31C9",
+      "CELL_A084"
+    ],
+    "learned_binary_rule": "CARTESIAN_RELATIONAL_PRODUCT",
+    "learned_rule_coefficients": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "train_rule_error": 0.0,
+    "holdout_rule_error": 0.0,
+    "layer_dimensions": {
+      "0": 1,
+      "1": 6,
+      "2": 15,
+      "3": 20,
+      "4": 15,
+      "5": 6,
+      "6": 1
+    },
+    "expected_binomial_dimensions": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6,
+      1
+    ],
+    "layer_trace_rows": [
+      {
+        "degree": 0,
+        "dimension": 1,
+        "target_modulus": 1.0,
+        "max_modulus_relative_error": 0.0,
+        "polarization_min_eigenvalue": 1.0,
+        "polarization_invariance_error": 0.0
+      },
+      {
+        "degree": 1,
+        "dimension": 6,
+        "target_modulus": 2.23606797749979,
+        "max_modulus_relative_error": 1.9860273225978183e-16,
+        "polarization_min_eigenvalue": 0.5,
+        "polarization_invariance_error": 9.155133597044475e-16
+      },
+      {
+        "degree": 2,
+        "dimension": 15,
+        "target_modulus": 5.0,
+        "max_modulus_relative_error": 1.4210854715202005e-15,
+        "polarization_min_eigenvalue": 0.38196601125010454,
+        "polarization_invariance_error": 2.2716115728160314e-15
+      },
+      {
+        "degree": 3,
+        "dimension": 20,
+        "target_modulus": 11.180339887498949,
+        "max_modulus_relative_error": 7.944109290391273e-16,
+        "polarization_min_eigenvalue": 0.3584549288602911,
+        "polarization_invariance_error": 1.4771516306743004e-14
+      },
+      {
+        "degree": 4,
+        "dimension": 15,
+        "target_modulus": 25.0,
+        "max_modulus_relative_error": 8.526512829121202e-16,
+        "polarization_min_eigenvalue": 0.38196601125010454,
+        "polarization_invariance_error": 2.2716115728160314e-15
+      },
+      {
+        "degree": 5,
+        "dimension": 6,
+        "target_modulus": 55.90169943749474,
+        "max_modulus_relative_error": 2.542114972925208e-16,
+        "polarization_min_eigenvalue": 0.5,
+        "polarization_invariance_error": 9.155133597044475e-16
+      },
+      {
+        "degree": 6,
+        "dimension": 1,
+        "target_modulus": 125.0,
+        "max_modulus_relative_error": 0.0,
+        "polarization_min_eigenvalue": 1.0,
+        "polarization_invariance_error": 0.0
+      }
+    ],
+    "local_only_nrmse": 4.402459308709719e-05,
+    "pair_layer_nrmse": 4.1927325307449656e-08,
+    "full_layer_nrmse": 0.0,
+    "global_count_holdout_max_relative_error": 0.0,
+    "zeta_layer_factors_low": {
+      "0": [
+        1,
+        -1
+      ],
+      "1": [
+        1,
+        0,
+        8,
+        6,
+        40,
+        0,
+        125
+      ],
+      "2": [
+        1,
+        -8,
+        -40,
+        479,
+        400,
+        -18800,
+        46250,
+        440000,
+        -2200000,
+        -5781250,
+        58750000,
+        -31250000,
+        -935546875,
+        1953125000,
+        9765625000,
+        -30517578125
+      ],
+      "3": [
+        1,
+        6,
+        445,
+        2250,
+        101500,
+        41250,
+        12346875,
+        -104718750,
+        608359375,
+        -28289062500,
+        9015625000,
+        -3536132812500,
+        9505615234375,
+        -204528808593750,
+        3014373779296875,
+        1258850097656250,
+        387191772460937500,
+        1072883605957031250,
+        26524066925048828125,
+        44703483581542968750,
+        931322574615478515625
+      ],
+      "4": [
+        1,
+        -40,
+        -1000,
+        59875,
+        250000,
+        -58750000,
+        722656250,
+        34375000000,
+        -859375000000,
+        -11291503906250,
+        573730468750000,
+        -1525878906250000,
+        -228404998779296875,
+        2384185791015625000,
+        59604644775390625000,
+        -931322574615478515625
+      ],
+      "5": [
+        1,
+        0,
+        5000,
+        93750,
+        15625000,
+        0,
+        30517578125
+      ],
+      "6": [
+        1,
+        -125
+      ]
+    },
+    "global_polarization_min_eigenvalue": 0.3584549288602911,
+    "global_polarization_max_invariance_error": 1.4771516306743004e-14,
+    "primitive_relation_cells": [
+      {
+        "subset": [
+          "CELL_7F2A",
+          "CELL_31C9"
+        ],
+        "weight": 2,
+        "dimension": 4,
+        "traces": [
+          -3,
+          9,
+          -252,
+          -1519,
+          5757,
+          -3996,
+          283413
+        ],
+        "matrix_shape": [
+          4,
+          4
+        ],
+        "zeta_memory_low": [
+          1,
+          3,
+          0,
+          75,
+          625
+        ],
+        "root_modulus_target": 5.0,
+        "root_modulus_max_relative_error": 1.2434497875801752e-15,
+        "polarization_min_eigenvalue": 0.4692235935955843,
+        "polarization_invariance_error": 1.2658302833499503e-15,
+        "holdout_trace_max_relative_error": 0.0
+      },
+      {
+        "subset": [
+          "CELL_7F2A",
+          "CELL_A084"
+        ],
+        "weight": 2,
+        "dimension": 4,
+        "traces": [
+          -6,
+          6,
+          -396,
+          686,
+          4674,
+          17316,
+          -29406
+        ],
+        "matrix_shape": [
+          4,
+          4
+        ],
+        "zeta_memory_low": [
+          1,
+          6,
+          15,
+          150,
+          625
+        ],
+        "root_modulus_target": 5.0,
+        "root_modulus_max_relative_error": 3.552713678800501e-16,
+        "polarization_min_eigenvalue": 0.38196601125010476,
+        "polarization_invariance_error": 2.2716115728160314e-15,
+        "holdout_trace_max_relative_error": 0.0
+      },
+      {
+        "subset": [
+          "CELL_31C9",
+          "CELL_A084"
+        ],
+        "weight": 2,
+        "dimension": 4,
+        "traces": [
+          2,
+          54,
+          308,
+          -434,
+          8282,
+          -12636,
+          -32422
+        ],
+        "matrix_shape": [
+          4,
+          4
+        ],
+        "zeta_memory_low": [
+          1,
+          -2,
+          -25,
+          -50,
+          625
+        ],
+        "root_modulus_target": 5.0,
+        "root_modulus_max_relative_error": 8.881784197001252e-16,
+        "polarization_min_eigenvalue": 0.7169098577205839,
+        "polarization_invariance_error": 1.141854948738256e-15,
+        "holdout_trace_max_relative_error": 0.0
+      },
+      {
+        "subset": [
+          "CELL_7F2A",
+          "CELL_31C9",
+          "CELL_A084"
+        ],
+        "weight": 3,
+        "dimension": 8,
+        "traces": [
+          -6,
+          -54,
+          5544,
+          21266,
+          472074,
+          -935064,
+          16437954
+        ],
+        "matrix_shape": [
+          8,
+          8
+        ],
+        "zeta_memory_low": [
+          1,
+          6,
+          45,
+          -1650,
+          -15500,
+          -206250,
+          703125,
+          11718750,
+          244140625
+        ],
+        "root_modulus_target": 11.180339887498949,
+        "root_modulus_max_relative_error": 7.944109290391273e-16,
+        "polarization_min_eigenvalue": 0.3584549288602914,
+        "polarization_invariance_error": 1.4771516306743004e-14,
+        "holdout_trace_max_relative_error": 0.0
+      }
+    ],
+    "relation_birth": true
+  },
+  "controls": {
+    "disjoint_union_rule": "DIRECT_SUM",
+    "disjoint_union_relation_birth": false,
+    "shuffled_holdout_relative_error": 4.183471074380165,
+    "shuffled_rejected": true,
+    "off_circle_trace": 5,
+    "off_circle_duality_defect": 0.0,
+    "off_circle_polarization_min_eigenvalue": -0.20156211871642438,
+    "off_circle_rejected": true,
+    "chart_trials": 32,
+    "chart_passed": 32,
+    "chart_max_spectrum_error": 4.2886810377193653e-14,
+    "chart_max_metric_invariance_error": 3.328473753915261e-12,
+    "all_controls_pass": true
+  },
+  "riemann_boundary": {
+    "xi_functional_equation_max_relative_error": 6.842634184735931e-51,
+    "raw_zeta_duality_min_relative_mismatch": 0.6472555454509649,
+    "explicit_formula_rows": [
+      {
+        "positive_zeros_used": 5,
+        "psi_rmse": 1.6357988756847612,
+        "fluctuation_correlation": 0.6331409275272555,
+        "fluctuation_r2": 0.3949107121891786
+      },
+      {
+        "positive_zeros_used": 20,
+        "psi_rmse": 1.198406143557613,
+        "fluctuation_correlation": 0.8218390036325042,
+        "fluctuation_r2": 0.6752361305349988
+      },
+      {
+        "positive_zeros_used": 50,
+        "psi_rmse": 0.8863601161203603,
+        "fluctuation_correlation": 0.9069112285671728,
+        "fluctuation_r2": 0.8223439240659968
+      },
+      {
+        "positive_zeros_used": 100,
+        "psi_rmse": 0.6193207010074433,
+        "fluctuation_correlation": 0.9556990247668847,
+        "fluctuation_r2": 0.913265706122806
+      }
+    ],
+    "reconstruction_monotone": true,
+    "archimedean_cell_required": true,
+    "classical_rh_status": "NO_GLOBAL_POLARIZATION_CERTIFICATE",
+    "finite_tests_can_prove_rh": false
+  },
+  "interpretation": {
+    "local_cell": "dual H1 memory of one compiled cell",
+    "relation_cell": "tensor memory that disappears if any parent cell is removed",
+    "global_zeta": "alternating determinant of all recursively glued memory layers",
+    "polarization": "positive invariant metric converting reciprocal duality into a weight circle",
+    "classical_rh": "not proved; canonical global polarization for xi was not constructed"
+  },
+  "runtime_seconds": 31.091396621999593
+}

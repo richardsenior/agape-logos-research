@@ -1,0 +1,33 @@
+gate,category,value,threshold,status,claim
+A00_SOURCE_LITERAL_AUDIT,source,True,True,PASS,No target constants embedded in generator
+A01_IDENTITY_ROOT,genesis,1,exact,PASS,Neutral relation exists
+A02_E_COMPOUND,genesis,2.718198679030337e-06,<4e-6,PASS,Flow invariant from infinitesimal compounding
+A03_E_SECOND_WITNESS,genesis,4.440892098500626e-16,<1e-13,PASS,Independent factorial-series witness
+A04_PI_MINIMAL_ORIENTATION,genesis,"[[0, -1], [1, 0]]","J^T J=I, det=1, J^2=-I",PASS,Minimal two-axis orientation generator
+A05_PI_FIRST_RETURN,genesis,8.881784197001252e-16,<2e-11,PASS,Closure half-turn from first return
+A06_PI_WALLIS_WITNESS,genesis,3.9257841422113415e-10,<2e-9,PASS,Independent even/odd product witness
+A07_PHI_MINIMAL_MEMORY,genesis,0.0,<1e-12,PASS,Minimal primitive two-state memory
+A08_PHI_RECURRENCE_WITNESS,genesis,8.881784197001252e-16,<1e-13,PASS,Fibonacci/projective ratio witness
+A09_GENESIS_EXTERNAL_RETURN,genesis,0.0,<1e-10,PASS,External identity with internal nonzero winding
+A10_FOUR_PORT_ORBIT,cell,4,4 unique,PASS,Four directions compiled from one orbit
+A11_TWO_AXES,cell,"[[1, 0], [0, 1], [-1, 0], [0, -1]]",antipodal pairs,PASS,Two axes rather than four independent labels
+A12_FOUR_CHILDREN,cell,4,4 from C2xC2,PASS,Child radix compiled from product of two binary distinctions
+A13_COMMON_DIFFERENCE_BASIS,cell,0.0,<1e-14,PASS,Haar/Hadamard modes compiled as group characters
+A14_LOCAL_HILBERT_CLASS,cell,8,8,PASS,Admissible local traversal class emerges by enumeration
+A15_SCALE_ORDER_INTERCHANGE,cell,0,0,PASS,Fine order compiles to radix-sized coarse order
+A16_NAIVE_SCALE_ORDER_NO_GO,cell,3,radix-1=3,PASS,Same successor quantum cannot be reused across scales
+A17_PRIME_DERIVATION,arithmetic,25,25,PASS,"Primes derived as irreducibles, not supplied"
+A18_UNIQUE_STRUCTURE_CODE,arithmetic,500,all reconstruct,PASS,Valuation vector is exact structural code
+A19_FINITE_EULER_FOLD,arithmetic,8.881784197001252e-15,<2e-11,PASS,Local prime factors equal global address sum
+A20_MOBIUS_INCIDENCE_INVERSE,arithmetic,0,0,PASS,Möbius memory emerges as divisibility-poset inverse
+A21_SPECTRAL_CHARACTER,arithmetic,1.889182392841407e-14,<2e-11,PASS,Multiplicative structure has phase-dual readout
+A22_PRIME_POWER_WINDINGS,arithmetic,193,>primes,PASS,Primitive generators and repeated windings separated
+A23_THETA_MIRROR,rh_bridge,4.437446836342175e-16,<2e-11,PASS,Derived closure passes archimedean mirror
+A24_WRONG_MIRROR_CONTROLS,rh_bridge,25338975362710.535,>1e5,PASS,Mirror result is not generic in the scale constant
+A25_NO_PRIME_ZERO_PAIRING,rh_boundary,enforced,distributional only,PASS,"Compiler exposes trace/explicit-formula contract, not point pairing"
+A26_NO_RH_CLAIM,rh_boundary,open positivity,explicit,PASS,Functional reflection does not imply RH
+A27_ANTICOMMUTING_SECOND_AXIS,physics_seed,0.0,<1e-12,PASS,Quaternionic/SU2 kinematic skeleton from second complex structure
+A28_NO_LAYER_TO_SU_N,physics_boundary,rejected,rank+closure required,PASS,Layer ordinal cannot label SU(n)
+A29_MAXWELL_NOT_INSERTED,physics_boundary,kinematics only,no action/metric,PASS,Gauge plaquette skeleton retained; Maxwell dynamics remains open
+A30_STANDARD_MODEL_NOT_DERIVED,physics_boundary,open,explicit,PASS,"No claim for spacetime signature, couplings, masses or Standard Model"
+A31_SELF_COMPILER_DESCRIPTOR,compiler,same kernel,structure/order/spectrum,PASS,"Layer described by active generators, representation and resolution"

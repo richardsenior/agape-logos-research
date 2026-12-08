@@ -1,0 +1,34 @@
+gate_id,category,description,required,status,evidence
+G01,integrity,Frozen protocol is present and versioned,1,PASS,MRK v0.8A — measured autonomous floor crystallization
+G02,integrity,Raw measured archives match the split manifest,1,PASS,Silverbox and Cascaded Tanks SHA-256
+G03,integrity,Minimal MRK core is bitwise unchanged from v0.7B,1,PASS,63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6
+G04,integrity,Frozen relational lift is bitwise unchanged,1,PASS,8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da
+G05,formal,All lightweight formal certificates pass,1,PASS,"{""causal_schema"": ""PASS"", ""core_integrity"": ""PASS"", ""cyclic_lift"": ""PASS"", ""dimension_necessity_sanity"": ""PASS"", ""measured_quotient"": ""PASS"", ""relational_lift_integrity"": ""PASS""}"
+G06,reproducibility,Measured replay certificate is exact in its declared scope,1,PASS,exact full replay for Cascaded Tanks plus exact frozen rank-1 holdout replay for Silverbox depth 1
+G07,silverbox,Silverbox creates no global or contextual floor,1,PASS,NO_BIRTH
+G08,silverbox,Every Silverbox candidate remains below the frozen MDL floor-birth threshold in at least one environment,1,PASS,"[[0.0037349773557490197, 0.003580340394067092, -0.00010150599105111811], [0.003797949591054291, 0.0016828682469286057, 0.0011835738027865552], [0.004253268744297411, -0.0002933022901202816, -0.0002836881000047463]]"
+G09,silverbox,No rejected Silverbox axis reaches the holdout necessity threshold,1,PASS,"max=0.007349703, threshold=0.025"
+G10,silverbox,No Silverbox diagnostic is reclassified after observing holdout,1,PASS,all accepted=false
+G11,tanks,Cascaded Tanks creates no global or contextual floor,1,PASS,NO_BIRTH
+G12,tanks,Depth-2 Tanks candidate is not invariant across development environments,1,PASS,"[0.10422243059186388, 0.08902221478391219, -0.156271999289196, 0.11462863259312908]"
+G13,tanks,Depth-2 Tanks candidate fails matched-random specificity on development data,1,PASS,"median=0.096622, q95+margin=0.117426"
+G14,tanks,Depth-2 Tanks candidate has a positive teacher-forced holdout signal (diagnostic only),1,PASS,gain=0.107519
+G15,tanks,Depth-2 Tanks candidate fails topology specificity on holdout,1,PASS,"canonical=0.107519, destroyed+margin=0.118260"
+G16,tanks,Depth-2 Tanks candidate does not survive continuous free-run,1,PASS,gain=-0.330971
+G17,tanks,Free-run rejection is not caused by clipping,1,PASS,"{'base_rmse': 0.33137005051266505, 'clip_rate_base': 0.0, 'clip_rate_full': 0.0, 'full_rmse': 0.44104391488850975, 'relative_gain': -0.33097096193867587}"
+G18,baselines,Matched longer-memory baseline is evaluated and does not manufacture the candidate,1,PASS,gain=-0.008016
+G19,baselines,Polynomial NARX baseline is evaluated on the same holdout,1,PASS,gain=0.064269
+G20,positive_control,Measured-carrier rank-1 control crystallizes exactly one axis,1,PASS,[1]
+G21,positive_control,Rank-1 injected axis is invariant and stable in development,1,PASS,"{'axis_index': 1, 'direction_stability': 0.9998678800360498, 'environment_gains': [0.39267717373158895, 0.3874282407499797, 0.2784649705894837], 'mdl_threshold': 0.025, 'median_gain': 0.3848823244114683, 'min_environment_gain': 0.2784649705894837, 'orbit_readback': 0.9997685612229996, 'random_q95_gain': 0.2466489303554445, 'selection_frequency': 1.0, 'status': 'GLOBAL_AXIS_CANDIDATE'}"
+G22,positive_control,Rank-1 injected axis has an independent holdout necessity witness,1,PASS,gain=0.317059
+G23,positive_control,Rank-1 injected floor beats topology-destroyed control by the frozen margin,1,PASS,margin=0.040939
+G24,positive_control,Measured-carrier rank-2 control crystallizes exactly two axes,1,PASS,[2]
+G25,positive_control,Both rank-2 axes have individual holdout necessity witnesses,1,PASS,"[0.23364554626459572, 0.1732338370372443]"
+G26,positive_control,Rank-2 injected floor beats topology-destroyed control,1,PASS,margin=0.115946
+G27,null_control,Measured-carrier null control creates no floor,1,PASS,"{'any_contextual': False, 'decision': 'NO_BIRTH', 'selected_ranks': []}"
+G28,null_control,Null control creates no contextual axis,1,PASS,"{'any_contextual': False, 'decision': 'NO_BIRTH', 'selected_ranks': []}"
+G29,rank_ambiguity,Near-degenerate stress returns necessary rank-2 subspace with ambiguous basis,1,PASS,"{'classification': 'RANK_2_SUBSPACE_NECESSARY_AXIS_BASIS_AMBIGUOUS', 'median_best_axiswise_cosine': 0.9265926375305786, 'median_min_subspace_cosine': 0.9999945657009424, 'minimum_subspace_cosine': 0.9999753377491917, 'singular_ratio_2_to_1': 0.9995129918296956, 'singular_values': [0.3604093738780794, 0.3602338515683475, 9.421474328717817e-05]}"
+G30,conservatism,No raw measured axis is emitted anywhere in the audited depth range,1,PASS,emitted axes=0
+G31,conservatism,All post-selection holdout diagnostics remain explicitly non-accepted,1,PASS,n=9
+G32,protocol,Holdout diagnostics are excluded from selection by construction,1,PASS,selection reads development only; holdout rows accepted=false
+G33,research_target,At least one autonomous floor crystallizes in unmodified raw measured data,0,FAIL,emitted axes=0

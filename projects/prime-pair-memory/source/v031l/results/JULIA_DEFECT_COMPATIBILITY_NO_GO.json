@@ -1,0 +1,14 @@
+{
+  "C2_norm": 0.670820393249937,
+  "C_extension_error": 0.0,
+  "D1_embedded": [
+    0.8660254037844386,
+    0.0
+  ],
+  "D2_on_old_vector": [
+    0.8581496415952311,
+    -0.11652979288566499
+  ],
+  "defect_port_mismatch": 0.11679563459323695,
+  "old_subspace_reducing_failure": 0.2
+}

@@ -1,0 +1,22 @@
+{
+  "seed": 22021,
+  "field_prime": 5,
+  "maximum_extension_degree": 7,
+  "training_degree": 4,
+  "curves": [
+    {"anonymous_id": "CELL_7F2A", "a": 1, "b": 1},
+    {"anonymous_id": "CELL_31C9", "a": 3, "b": 2},
+    {"anonymous_id": "CELL_A084", "a": 1, "b": 0}
+  ],
+  "chart_trials": 32,
+  "explicit_formula_zero_counts": [5, 20, 50, 100],
+  "explicit_formula_x_min": 2.5,
+  "explicit_formula_x_max": 199.5,
+  "explicit_formula_x_step": 1.0,
+  "functional_equation_points": [
+    [0.23, 7.5],
+    [0.41, 14.0],
+    [0.67, 19.0],
+    [1.3, 5.0]
+  ]
+}

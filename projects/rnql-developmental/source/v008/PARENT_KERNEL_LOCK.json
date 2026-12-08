@@ -1,0 +1,57 @@
+{
+  "claim": "BYTE_IDENTITY_OF_THE_FROZEN_RELATIONAL_KERNEL_COPY",
+  "kernel_file_count": 9,
+  "kernel_files": [
+    {
+      "bytes": 872,
+      "path": "src/relational_kernel/__init__.py",
+      "sha256": "1bc3ceddd2602b6320cffe419d3acf0c3b87174b40d7eda59a1d41c8a9731162"
+    },
+    {
+      "bytes": 3367,
+      "path": "src/relational_kernel/canonical.py",
+      "sha256": "3b3dd8ef5bd93f4001cbc680f855a6fb5ed82ee3415607d0bda7a032165470f5"
+    },
+    {
+      "bytes": 2351,
+      "path": "src/relational_kernel/causal.py",
+      "sha256": "4b71e5b7abad099c1d5134da5845feb631757948387a3334c6535f0fecf89feb"
+    },
+    {
+      "bytes": 2228,
+      "path": "src/relational_kernel/compiler.py",
+      "sha256": "a21236aeb105bd007b74c9b45fbd9384e08dfa28ac442576864b8b37aec1b69c"
+    },
+    {
+      "bytes": 2456,
+      "path": "src/relational_kernel/contracts.py",
+      "sha256": "e7e15d86d26fc808c1297f37df799906da04c8c1585ff7e6304b6064ee2bc330"
+    },
+    {
+      "bytes": 185,
+      "path": "src/relational_kernel/decision.py",
+      "sha256": "bba18ff962e44f3bf5a5f3b9bacdeb93bb36ea21ba5dc2bba91826dd2f2414e0"
+    },
+    {
+      "bytes": 888,
+      "path": "src/relational_kernel/ledger.py",
+      "sha256": "9d4fb101b45d0b17e2b1133c0725a7f4a62ef7138c915b934c76ce19593567c8"
+    },
+    {
+      "bytes": 2872,
+      "path": "src/relational_kernel/model.py",
+      "sha256": "1c417860f3115af8dbfb3764e236d7441e02be3999078c99e874d3361da6a158"
+    },
+    {
+      "bytes": 3240,
+      "path": "src/relational_kernel/runtime.py",
+      "sha256": "e8b2af4ce980893fbe0e198803a79bad3b24c276738463b88ada886e14c0faaa"
+    }
+  ],
+  "parent_artifact": {
+    "bytes": 2431215,
+    "path": "sources/parent/RNQL_DEVELOPMENTAL_ACTION_ALGEBRA_LEARNER_v0_7.zip",
+    "sha256": "2ee8b964b99a16e84abf160f98edf5d8a1d6b9ced23d57413f0c8cecd0c33f0b"
+  },
+  "schema": "rnql-parent-kernel-lock/v0.8"
+}

@@ -1,0 +1,9 @@
+{
+  "bytes": 52271,
+  "passed": 23,
+  "schema": "rnql-frozen-witness-expectation/v0.4.5-dev",
+  "sha256": "cd5a51aba9c6be67729bc8db8effa6bf76bddc4bc4ad5e946b79d8febf97bb50",
+  "source": "reports/SYNTHETIC_EXPERIMENTS.json",
+  "status": "PASS",
+  "total": 23
+}

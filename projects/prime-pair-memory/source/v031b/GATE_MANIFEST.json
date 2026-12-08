@@ -1,0 +1,10 @@
+{
+  "gate": "MRK_RH_BRUN_HALF_DENSITY_DERIVATIVE_TWIN_PORT_INNER_LOOP_v0.31B",
+  "date": "2026-09-03",
+  "parent_gate": "MRK_RH_TWIN_BOTTOM_GATE_HALF_AXIS_MULTISCALE_v0.31A",
+  "question": "Czy skończona warstwa Bruna może być łożem dla wiernej, pasywnej pętli międzywarstwowej zamykającej się tylko na osi 1/2?",
+  "main_result": "Dokładny dwuport E_+=xi+xi', E_-=xi-xi' oraz identyfikacja brakującego warunku jako wewnętrzności/pasywności i minimalności, nie samej zwartości.",
+  "numerical_limit": 10000000,
+  "RH_PROVED": false,
+  "next_gate": "MRK_RH_BRUN_DE_BRANGES_MINIMAL_PASSIVE_COLLIGATION_v0.31C"
+}

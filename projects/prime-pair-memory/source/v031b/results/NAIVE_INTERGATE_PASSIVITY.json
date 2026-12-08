@@ -1,0 +1,25 @@
+{
+  "definition": "Normalize Lambda(n)/n inside each log-cell to a probability measure; compare its characteristic function with the uniform bed via Theta_naive=(phi_bed-phi_echo)/(phi_bed+phi_echo).",
+  "intervals_scanned": 5000,
+  "omega_points": 100,
+  "samples": 500000,
+  "contractivity_violations": 54328,
+  "fraction_violating": 0.108656,
+  "median_modulus": 0.03690574748331389,
+  "p90_modulus": 1.033178703791857,
+  "p99_modulus": 3.134856326167622,
+  "p999_modulus": 25.637059091336834,
+  "worst": {
+    "interval_index": 3186,
+    "left_centre": 321618,
+    "right_centre": 321708,
+    "events": 6,
+    "omega": 16.628235040951814,
+    "max_modulus": 649.1648032268477,
+    "atomic_real": 0.04759278897166665,
+    "atomic_imag": 0.09635769043788199,
+    "uniform_real": -0.047856325957379146,
+    "uniform_imag": -0.09655888958012712
+  },
+  "verdict": "NO_GO_NAIVE_EQUAL_MASS_CELL_NORMALIZATION_IS_PASSIVE"
+}

@@ -1,0 +1,11 @@
+{
+  "symbolic_mediation": "PASS",
+  "symbolic_cut": "PASS",
+  "symbolic_transplant": "PASS",
+  "symbolic_reverse_latency": "PASS",
+  "exact_period": "6",
+  "integer_initial_states_verified": 625,
+  "F3_parameter_inheritance": "PASS",
+  "two_parameter_polynomial": "PASS",
+  "scope": "New shared-register embedding; no exchange statistics tested."
+}

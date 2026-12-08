@@ -1,0 +1,88 @@
+{
+  "id": "measured-dynamics",
+  "title": "Dynamika na pomiarach — sprawdzian modeli poza symulacją",
+  "summary": "Procedura wyboru reprezentacji dynamiki oraz konserwatywna bramka poszukiwania nowej osi na publicznych pomiarach.",
+  "category": "benchmark",
+  "versions": [
+    "MEASURED0.4",
+    "FLOOR0.8A"
+  ],
+  "strengths": [
+    "Rzeczywiste benchmarki Silverbox i Cascaded Tanks oraz jawna syntetyczna kontrola Bouc–Wena.",
+    "Sukces Silverbox i negatywny test zbiorników zachowano razem.",
+    "0.8A odmawia narodzin nowej osi w niezmodyfikowanych pomiarach, przy dodatnich kontrolach."
+  ],
+  "limitations": [
+    "Wybrany Silverbox jest wielomianowym NARX; brak dowodu nowego prawa fizycznego.",
+    "Cascaded Tanks wypada gorzej niż ablacją; wynik częściowy.",
+    "0.8A jest retrospektywny, a część runnerów korzysta z zapisanych wyników discovery."
+  ],
+  "next_step": "Niezależny protokół porównawczy i własny obiekt pomiarowy; błąd długiej symulacji i koszt modelu.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180,
+      "blocked_exit_codes": [
+        2
+      ]
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Świeżo odtworzono 15 trajektorii zamrożonych modeli i potwierdzono brak użycia niedostępnego ogona odpowiedzi. Silverbox: RMSE około 0,379 mV na multisine i 0,654 mV na pełnym arrowhead. Cascaded Tanks: pełny wariant około 0,759 V, ablacja 0,621 V. Ponowione certyfikaty FLOOR0.8A przeszły kontrole liftu, ilorazu względem widocznej przestrzeni i przyrostu rangi. Zakres niewykonany ponownie: Wybór modeli MEASURED0.4 i pełne wyniki discovery FLOOR0.8A pozostają archiwalne. Konserwatywna odmowa nowej osi w surowych pomiarach to wynik zachowanej kampanii.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1TTcgQxB19j3rR7QIFBQiPTswmr5n2-Ve/view",
+      "version": "benchmark04"
+    },
+    {
+      "url": "https://drive.google.com/file/d/13wDoyRvvFu8Buy6yOuVxkyFr9FxpMXXl/view",
+      "version": "floor08a"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Zapisane modele odtwarzają 15 trajektorii i nie czytają niedostępnego ogona odpowiedzi.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "verification/measured_frozen_replay.json",
+      "limits": "Nie powtórzono wyboru i uczenia; wynik Cascaded Tanks pozostaje słabszy niż ablacja."
+    }
+  ],
+  "title_en": "Measured Dynamics - evaluating models on experimental data",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Projekt przenosi badanie pamięci i reprezentacji dynamiki na publiczne dane pomiarowe Silverbox i Cascaded Tanks. Sprawdza, jak wybór modelu wpływa na przewidywanie odpowiedzi rzeczywistego układu oraz kiedy pozostający błąd uzasadnia dodanie nowej zmiennej opisowej. Syntetyczny model Bouc–Wena służy jako dodatkowa kontrola. Takie zestawienie pozwala porównywać zachowanie metod w warunkach kontrolowanych i w danych, których szczegółów nie ustala autor generatora.\n\nW zbiorze Silverbox dobre rezultaty osiągnął wielomianowy model NARX, wykorzystujący wcześniejsze wartości sygnałów. W Cascaded Tanks pełny wariant wypadł gorzej od wariantu uproszczonego. Oba wyniki pozostają częścią oceny, dzięki czemu zakres skuteczności metody jest widoczny. Osobna procedura bada, czy błąd przewidywania zawiera informację wymagającą dodatkowej osi. W niezmodyfikowanych pomiarach odmówiła jej utworzenia; kontrolowane dodawanie sygnałów pozwalało sprawdzać zdolność wykrywania nowych wymiarów. Audyt ponownie zasymulował 15 zapisanych modeli, bez powtarzania całego procesu ich wyboru i uczenia.\n\nWartość projektu wynika z zestawienia trafnych prognoz, nieudanego przeniesienia metody i procedury ograniczającej niepotrzebną rozbudowę opisu. Jest to narzędzie do oceny modeli na konkretnych danych, z jawnymi warunkami porównania. Dalsze prace powinny objąć niezależny obiekt pomiarowy, długie przebiegi symulacji oraz koszt obliczeniowy. Szczególnie istotne będzie ustalenie, czy zwiększenie złożoności daje powtarzalną poprawę poza danymi użytymi do wyboru modelu i czy utrzymuje się ona przy zmianie wymuszenia. Do odtworzenia części Silverbox trzeba osobno pobrać oryginalny zbiór danych.",
+  "description_en": "Measured Dynamics brings the study of memory and dynamical representations to public Silverbox and Cascaded Tanks measurements. It examines how model selection affects predictions of a real system and when the remaining error justifies an additional descriptive variable. A synthetic Bouc-Wen model provides a controlled comparison. Together, these datasets expose methods to both constructed examples and observations whose details are not defined by the project generator.\n\nFor Silverbox, a polynomial NARX model using earlier signal values achieves good results. For Cascaded Tanks, the full variant performs worse than a simpler ablation. Both outcomes remain part of the assessment. A separate procedure tests whether residual error supports an additional axis. It declines to introduce one in the unmodified measurements, while injected signals serve as positive controls. Reproduction checks simulate 15 saved models without repeating the complete selection and training process.\n\nThe project's value is methodological: it combines successful predictions, unsuccessful transfer and a mechanism for limiting unnecessary model growth. Its claims concern particular datasets and explicit evaluation conditions. Future work should include an independently measured system, long simulation horizons and computational cost. A decisive question is whether greater complexity delivers repeatable improvements beyond the data used to choose the model, and whether those improvements survive changes in forcing and initialization. Reproducing Silverbox requires obtaining its original dataset separately.",
+  "summary_en": "Measured Dynamics brings the study of memory and dynamical representations to public Silverbox and Cascaded Tanks measurements.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "A",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "15 symulacji z zamrożonych modeli oraz formalne kontrole 0.8A z pomiarami. Bez ponownego wyboru/fitu modeli 0.4 i bez pełnego discovery 0.8A.",
+    "report": "verification/latest.json"
+  },
+  "external_data": {
+    "status": "local_import_required",
+    "instructions": "external_data/README.md",
+    "manifest": "external_data/silverbox_manifest.json",
+    "publication_excludes": "PUBLICATION_EXCLUDES.json"
+  }
+}

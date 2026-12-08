@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "external_auditor_recognizes_binary_product_second_law": true,
+    "external_auditor_recognizes_composed_third_law": true,
+    "external_auditor_recognizes_middle_stack_insertion": true,
+    "external_auditor_recognizes_unary_quadratic_first_law": true,
+    "external_auditor_recognizes_zero_global_overlap": true,
+    "relation_center_is_open": true,
+    "reverse_third_law_is_derived_as_inverse_composition": true,
+    "third_law_is_named_only_after_runtime_birth": true
+  },
+  "failed_checks": [],
+  "pass": true
+}

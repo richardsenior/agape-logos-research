@@ -1,0 +1,297 @@
+{
+  "gate_name": "MRK_COUPLED_RETURN_RELATION_OBSERVABILITY_AND_ENDOGENOUS_ORIENTED_CARRY_MODULE_RANK_v0_25D",
+  "frozen_at": "2026-08-20",
+  "research_question": "Can coupled oriented return rings generate their own relational future traces, and does one primitive relation form one carry only after the scalar predictive fiber is closed under the local orientation operator?",
+  "training_horizons": [1, 2, 3, 4, 5],
+  "holdout_horizons": [6, 7, 8],
+  "stability_window": 2,
+  "main_refinement": 1,
+  "refinement_levels": [1, 2, 4, 8],
+  "refinement_networks": [
+    "single_coupled_relation_q_port",
+    "connected_chain_resolved"
+  ],
+  "return_stride_factors": [1, 2, 3],
+  "architecture_horizon": 8,
+  "lift_iteration_depth": 64,
+  "linear_networks": [
+    {
+      "name": "single_coupled_relation_q_port",
+      "role": "single_active_relation",
+      "ring_count": 2,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"}
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "one active conservative relation, observed through one scalar closure port"
+    },
+    {
+      "name": "single_relation_duplicated_port",
+      "role": "duplicate_port_control",
+      "ring_count": 2,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"}
+      ],
+      "ports": [
+        {
+          "name": "q01_a",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        },
+        {
+          "name": "q01_b",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "two raw readouts of the same relation must not create another carry"
+    },
+    {
+      "name": "parallel_disjoint_relations",
+      "role": "parallel_resolved",
+      "ring_count": 4,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r23", "left": 2, "right": 3, "strength": "1/3"}
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        },
+        {
+          "name": "q23",
+          "terms": [
+            {"kind": "q_difference", "left": 2, "right": 3, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "two resolved relations with no future dependency between their sources"
+    },
+    {
+      "name": "connected_chain_resolved",
+      "role": "fused_resolved",
+      "ring_count": 3,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r12", "left": 1, "right": 2, "strength": "1/3"}
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        },
+        {
+          "name": "q12",
+          "terms": [
+            {"kind": "q_difference", "left": 1, "right": 2, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "two source relations become one future-connected relational component"
+    },
+    {
+      "name": "connected_chain_single_port",
+      "role": "horizon_reveal",
+      "ring_count": 3,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r12", "left": 1, "right": 2, "strength": "1/4"}
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "one local port reveals the full connected relation only over several returns"
+    },
+    {
+      "name": "triangle_cycle_resolved",
+      "role": "cycle_redundancy",
+      "ring_count": 3,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r12", "left": 1, "right": 2, "strength": "1/3"},
+        {"name": "r20", "left": 2, "right": 0, "strength": "1/5"}
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        },
+        {
+          "name": "q12",
+          "terms": [
+            {"kind": "q_difference", "left": 1, "right": 2, "coefficient": "1"}
+          ]
+        },
+        {
+          "name": "q20",
+          "terms": [
+            {"kind": "q_difference", "left": 2, "right": 0, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "three raw edges contain only two independent oriented relation modes because the cycle closes"
+    },
+    {
+      "name": "symmetric_star_resolved",
+      "role": "symmetry_resolved",
+      "ring_count": 3,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r02", "left": 0, "right": 2, "strength": "1/4"}
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        },
+        {
+          "name": "q02",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 2, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "equal couplings retain two relation modes when the observer resolves both ports"
+    },
+    {
+      "name": "symmetric_star_aggregate",
+      "role": "symmetry_quotient",
+      "ring_count": 3,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r02", "left": 0, "right": 2, "strength": "1/4"}
+      ],
+      "ports": [
+        {
+          "name": "q01_plus_q02",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"},
+            {"kind": "q_difference", "left": 0, "right": 2, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "a symmetric aggregate perspective identifies two sources as one oriented carry"
+    },
+    {
+      "name": "perturbed_star_aggregate",
+      "role": "symmetry_broken_reveal",
+      "ring_count": 3,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r02", "left": 0, "right": 2, "strength": "1/3"}
+      ],
+      "ports": [
+        {
+          "name": "q01_plus_q02",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"},
+            {"kind": "q_difference", "left": 0, "right": 2, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "the same aggregate port can distinguish both relation modes after symmetry is broken"
+    }
+  ],
+  "diagnostic_controls": [
+    {
+      "name": "uncoupled_pair_scalar_port",
+      "role": "orientation_incomplete_control",
+      "ring_count": 2,
+      "edges": [],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "a stable scalar trace without its oriented partner must not be certified as a complete carry"
+    },
+    {
+      "name": "late_reveal_chain_four",
+      "role": "holdout_refusal_control",
+      "ring_count": 4,
+      "edges": [
+        {"name": "r01", "left": 0, "right": 1, "strength": "1/4"},
+        {"name": "r12", "left": 1, "right": 2, "strength": "1/4"},
+        {"name": "r23", "left": 2, "right": 3, "strength": "1/4"}
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+          ]
+        }
+      ],
+      "meaning": "the training horizon is too short and must not freeze the relational fiber"
+    }
+  ],
+  "nonlinear_local_probe": {
+    "name": "cubic_pair_local_probe",
+    "ring_count": 2,
+    "edge": {"left": 0, "right": 1, "strength": "1/64"},
+    "port": {
+      "name": "q01",
+      "terms": [
+        {"kind": "q_difference", "left": 0, "right": 1, "coefficient": "1"}
+      ]
+    },
+    "anchors": [
+      {"name": "symmetric_zero", "state": [0, 0, 0, 0]},
+      {"name": "off_center_q", "state": [0, 0, 1, 0]},
+      {"name": "off_center_p", "state": [0, 1, 0, 0]}
+    ],
+    "horizons": [1, 2],
+    "meaning": "local predictive rank can depend on state; a one-row scalar Jacobian is not a complete oriented carry unless its row space closes under orientation"
+  },
+  "selection_order": [
+    "generate_full_return_from_local_shears_and_edge_kicks",
+    "collect_raw_future_traces",
+    "minimum_exact_scalar_predictive_rank",
+    "training_plateau",
+    "exact_holdout_factorization",
+    "holdout_rank_stability",
+    "orientation_closure_of_predictive_row_space",
+    "module_rank_only_after_orientation_closure",
+    "dependency_component_architecture",
+    "refinement_and_return_stride_stability"
+  ],
+  "kernel_forbidden": [
+    "prebuilt transition matrices",
+    "prebuilt readout matrices",
+    "hard-coded expected ranks",
+    "named mathematical constants",
+    "trigonometric functions",
+    "exponential functions",
+    "square-root target construction",
+    "named recursive sequences",
+    "digit streams",
+    "target-derived thresholds"
+  ],
+  "claim_boundary": "exact finite-dimensional structural gate generated from a frozen local return grammar; synthetic coupled-ring networks; no physical universality claim"
+}

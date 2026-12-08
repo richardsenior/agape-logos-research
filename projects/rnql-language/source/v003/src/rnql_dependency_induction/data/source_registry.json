@@ -1,0 +1,57 @@
+{
+  "schema": "rnql-dependency-source-registry/v0.2",
+  "release": "Universal Dependencies 2.18",
+  "release_date": "2026-05-15",
+  "lock_kind": "TAG_LOCATOR_PLUS_STRUCTURAL_COUNTS__NO_EXTERNAL_BYTES_IN_RELEASE",
+  "sources": [
+    {
+      "source_id": "PDB_TRAIN",
+      "treebank": "UD_Polish-PDB",
+      "tag": "r2.18",
+      "filename": "pl_pdb-ud-train.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Polish-PDB/r2.18/pl_pdb-ud-train.conllu",
+      "license": "CC BY-NC-SA 4.0",
+      "expected_sentences": 17722,
+      "expected_syntactic_words": 281685
+    },
+    {
+      "source_id": "PDB_DEV",
+      "treebank": "UD_Polish-PDB",
+      "tag": "r2.18",
+      "filename": "pl_pdb-ud-dev.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Polish-PDB/r2.18/pl_pdb-ud-dev.conllu",
+      "license": "CC BY-NC-SA 4.0",
+      "expected_sentences": 2215,
+      "expected_syntactic_words": 34677
+    },
+    {
+      "source_id": "PDB_TEST",
+      "treebank": "UD_Polish-PDB",
+      "tag": "r2.18",
+      "filename": "pl_pdb-ud-test.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Polish-PDB/r2.18/pl_pdb-ud-test.conllu",
+      "license": "CC BY-NC-SA 4.0",
+      "expected_sentences": 2215,
+      "expected_syntactic_words": 33616
+    },
+    {
+      "source_id": "PUD_TEST",
+      "treebank": "UD_Polish-PUD",
+      "tag": "r2.18",
+      "filename": "pl_pud-ud-test.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Polish-PUD/r2.18/pl_pud-ud-test.conllu",
+      "license": "CC BY-SA 4.0",
+      "expected_sentences": 1000,
+      "expected_syntactic_words": 18384
+    }
+  ],
+  "treebank_totals": {
+    "UD_Polish-PDB": {"sentences": 22152, "syntactic_words": 349978},
+    "UD_Polish-PUD": {"sentences": 1000, "syntactic_words": 18384}
+  },
+  "claim_boundary": [
+    "URLs and release tags are frozen, but raw external bytes are not bundled",
+    "per-file counts are verification obligations, not substitutes for SHA-256",
+    "an acquisition manifest with computed SHA-256 is required before a scientific run"
+  ]
+}

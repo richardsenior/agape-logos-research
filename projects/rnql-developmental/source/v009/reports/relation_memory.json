@@ -1,0 +1,2436 @@
+{
+  "core_relation": {
+    "coarse_action_id": "ACT_A573A1A902BB",
+    "signed_curvature_word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "topological_effects": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "distinct_local_zero_frames": 89,
+  "distinct_reflection_count": 80,
+  "duration_distribution": [
+    [
+      16,
+      89
+    ]
+  ],
+  "energy_margin_distribution": [
+    [
+      633,
+      12
+    ],
+    [
+      840,
+      3
+    ],
+    [
+      1248,
+      7
+    ],
+    [
+      1284,
+      1
+    ],
+    [
+      1449,
+      4
+    ],
+    [
+      1648,
+      5
+    ],
+    [
+      1728,
+      7
+    ],
+    [
+      1899,
+      9
+    ],
+    [
+      2100,
+      7
+    ],
+    [
+      2299,
+      6
+    ],
+    [
+      2409,
+      15
+    ],
+    [
+      2616,
+      2
+    ],
+    [
+      2691,
+      2
+    ],
+    [
+      2743,
+      2
+    ],
+    [
+      3024,
+      4
+    ],
+    [
+      3225,
+      3
+    ]
+  ],
+  "interpretation": "THE_RELATION_CORE_REMAINS_FIXED_WHILE_ITS_APPEND_ONLY_MEMORY_ACCUMULATES_DISTINCT_CONTEXTUAL_REFLECTIONS_AND_LOCAL_ZERO_FRAMES",
+  "memory_growth": [
+    {
+      "distinct_reflections": 1,
+      "occurrences": 1
+    },
+    {
+      "distinct_reflections": 5,
+      "occurrences": 5
+    },
+    {
+      "distinct_reflections": 10,
+      "occurrences": 10
+    },
+    {
+      "distinct_reflections": 80,
+      "occurrences": 89
+    }
+  ],
+  "occurrence_count": 89,
+  "occurrences": [
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "b555f2dc24b47cc43d2f89f9e66ac635fab2b8908807bba6e0fdb223e81d5d65",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0000:episode:0",
+      "source_coordinate": [
+        0,
+        0,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 3024,
+      "local_zero_frame_id": "a66e05a05a3ff2a833808dcc9b6205ea9fae57bc21ed683dc73881d860c81004",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0003:episode:0",
+      "source_coordinate": [
+        0,
+        0,
+        1
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "1a7421855acc09341c8dea08ab70e0f99ecc5d9f97d99b97723c8f23943394cd",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0005:episode:0",
+      "source_coordinate": [
+        0,
+        0,
+        2
+      ],
+      "target_coordinate": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 3225,
+      "local_zero_frame_id": "a6559f8f8feab64431e13d4275515aa8feea27c4c47d40e2714370cdf6bdaad9",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0007:episode:0",
+      "source_coordinate": [
+        0,
+        0,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1648,
+      "local_zero_frame_id": "f0ff691b778a20c823c40ca660bbf267ea1f05549ad6731babe45d18361154bf",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0008:episode:0",
+      "source_coordinate": [
+        0,
+        1,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "c8f7ee35d0a60deae0334d01250f8d991dc5255ebc658c5ee8944581ab124426",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0011:episode:0",
+      "source_coordinate": [
+        0,
+        1,
+        1
+      ],
+      "target_coordinate": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1728,
+      "local_zero_frame_id": "a779db560d3fc8c21cd86b4a7d857132c9b7fb79ba4114a9c25a4e4bf76cbd04",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0014:episode:0",
+      "source_coordinate": [
+        0,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2100,
+      "local_zero_frame_id": "847e6bab7fb515133f0c0fa24b01c14d3d27eece9497da4dcc2a4d2b80536ac4",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0016:episode:0",
+      "source_coordinate": [
+        0,
+        1,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1728,
+      "local_zero_frame_id": "ea813f7c9b42a8878f137e08c2dc494f1804579a8037b682c4c7a67a3ba83664",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0019:episode:0",
+      "source_coordinate": [
+        0,
+        1,
+        4
+      ],
+      "target_coordinate": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "447e65637ed03adff37afa88565861f3fbe604d4595c960eb78cf74d39f99854",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0021:episode:0",
+      "source_coordinate": [
+        0,
+        2,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "66371e98cd741dc2e44a5c00d2f170ca63b84b0f87e0b2b2b9df11e013ba871a",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0024:episode:0",
+      "source_coordinate": [
+        0,
+        2,
+        1
+      ],
+      "target_coordinate": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1284,
+      "local_zero_frame_id": "5b73f3f526cfe8abfcf6cf4fda0ac96b3ddf5f93e73e67d382348dc35ac0901f",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0026:episode:0",
+      "source_coordinate": [
+        0,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1728,
+      "local_zero_frame_id": "b7ae83e00eebde96a3d0ea58bdee08aa5b8354919ce55e1c31d02a6df0b96eac",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0028:episode:0",
+      "source_coordinate": [
+        0,
+        2,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "7cf6863931a5b930714d294d90ffe52ffe4f016a65286f1e318defea41fa1472",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0029:episode:0",
+      "source_coordinate": [
+        0,
+        3,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 3225,
+      "local_zero_frame_id": "c721510d2737dd8c5c9144721af7da3fae48828be0b246486d1c98f563ea736c",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0031:episode:0",
+      "source_coordinate": [
+        0,
+        3,
+        1
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2299,
+      "local_zero_frame_id": "8dd971f901d99ec491c69fc14b03f2880fed9dff9d010e261ee5a9a0d175c57d",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0033:episode:0",
+      "source_coordinate": [
+        0,
+        3,
+        2
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "731b0ed7535369b0a829394717ca1c312d36edc75f11066d91ad2319a5c25c6a",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0036:episode:0",
+      "source_coordinate": [
+        0,
+        3,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1728,
+      "local_zero_frame_id": "1a5545ae4b194f5be94641fe5d2985dd2d72f94c13e098b9c9207796b562b4c9",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0039:episode:0",
+      "source_coordinate": [
+        0,
+        3,
+        4
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2691,
+      "local_zero_frame_id": "5ab132982a4e57cd0b9305f662c9533812eeb677a5d267740bc2da3982b08d55",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0041:episode:0",
+      "source_coordinate": [
+        1,
+        0,
+        0
+      ],
+      "target_coordinate": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "654271a466ff8189e6955c1f9a50b608b5b9f6b35dd8fe220f894c2a96ceb56f",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0044:episode:0",
+      "source_coordinate": [
+        1,
+        0,
+        1
+      ],
+      "target_coordinate": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2616,
+      "local_zero_frame_id": "34908df944bd4c26c5feaea5e5ddd2b639789bdcceeaff5bb163c9d0af5dc8b7",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0046:episode:0",
+      "source_coordinate": [
+        1,
+        0,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "9936ed41234365f1f048b2c36415cc64ce296fba9fbaf33e6df30b3dc613e579",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0048:episode:0",
+      "source_coordinate": [
+        1,
+        0,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 3024,
+      "local_zero_frame_id": "a3f6e1e14bd73772a3602d55f50e5c66924d809d1cb6011b1ed9dc61c82f5066",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0051:episode:0",
+      "source_coordinate": [
+        1,
+        0,
+        4
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "b3dd31066ed8b770993fa18fafffc791ae3ec0722da359687c0f5624a7ed0e15",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0053:episode:0",
+      "source_coordinate": [
+        1,
+        1,
+        0
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1648,
+      "local_zero_frame_id": "d053563ac08b96fb8053642a230488d4413c70e43f62a5b6f8808c09b154eaed",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0056:episode:0",
+      "source_coordinate": [
+        1,
+        1,
+        1
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "f7fbbb504dce6b98da49bc9cc9e056799080ce73c58ce2894f26376326333f4e",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0058:episode:0",
+      "source_coordinate": [
+        1,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "91117491c36d083784ebf2588bfc1aae9da6a383a1512411aaed8e05c181efc0",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0059:episode:0",
+      "source_coordinate": [
+        1,
+        1,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "bce78a4fc702e839cc471b32730185fc0b9f5b9efe26b5ec15ebff0210bd32e5",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0060:episode:0",
+      "source_coordinate": [
+        1,
+        2,
+        0
+      ],
+      "target_coordinate": [
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1728,
+      "local_zero_frame_id": "85aa274c1566c28880e6920ed67ed674ac6cebe1f5802e4fbcdbb83aff059336",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0062:episode:0",
+      "source_coordinate": [
+        1,
+        2,
+        1
+      ],
+      "target_coordinate": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2100,
+      "local_zero_frame_id": "59dbf29514ff1df7f53afddf45b573368a839a4f0b573989b85dcd175d3bfc7d",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0064:episode:0",
+      "source_coordinate": [
+        1,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "b8fe4b3fba3c15540e8778118a58fd739dc7ca879c5a026ebe5e18c2c5dd3f07",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0066:episode:0",
+      "source_coordinate": [
+        1,
+        2,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "64d351aa1ad051b30e9f93e179d33ab33b114eac3bd2159b63bad0d87be85293",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0069:episode:0",
+      "source_coordinate": [
+        1,
+        3,
+        0
+      ],
+      "target_coordinate": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2743,
+      "local_zero_frame_id": "bb304430d3818a2b8081ea23e9f9e8efe645a343f0756cb1bc71485d640b96e7",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0071:episode:0",
+      "source_coordinate": [
+        1,
+        3,
+        1
+      ],
+      "target_coordinate": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2299,
+      "local_zero_frame_id": "d92985732cb8dc8d704f16bbdf2a71ce57e8dee500379a2b21a1014cc6198fca",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0073:episode:0",
+      "source_coordinate": [
+        1,
+        3,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 3024,
+      "local_zero_frame_id": "95c3be202f6b311bc19732b13474ba14b1c8192c5e49e53f3eff23c22d713e7c",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0075:episode:0",
+      "source_coordinate": [
+        1,
+        3,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "17fedf98acfb96044b217f31cc46afa3df1a7696937b63b4f069a281503ee85a",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0077:episode:0",
+      "source_coordinate": [
+        2,
+        0,
+        0
+      ],
+      "target_coordinate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1728,
+      "local_zero_frame_id": "2b317d22afb465ac75f531ed54e4c2abee0aadcb25816b7192ab56fa94101469",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0078:episode:0",
+      "source_coordinate": [
+        2,
+        0,
+        1
+      ],
+      "target_coordinate": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2299,
+      "local_zero_frame_id": "7f249f5ded30b0f8e998a5b5d75866d7f6768d6d12490ed61f2aa09c5f7cd28d",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0081:episode:0",
+      "source_coordinate": [
+        2,
+        0,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "d153018f889a34373a449e0fe91ad8ed3f73e70a830349c1267c2279ea5a2b19",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0083:episode:0",
+      "source_coordinate": [
+        2,
+        0,
+        3
+      ],
+      "target_coordinate": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2616,
+      "local_zero_frame_id": "b91bb693b8c4d14acdeb262e43fbe88088cf64f5466b69a773e148d745b860a9",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0085:episode:0",
+      "source_coordinate": [
+        2,
+        1,
+        0
+      ],
+      "target_coordinate": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1728,
+      "local_zero_frame_id": "74d55a740c2298e1031f1903110bc052238462a918690a8d8763d2de83df7dbe",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0086:episode:0",
+      "source_coordinate": [
+        2,
+        1,
+        1
+      ],
+      "target_coordinate": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2100,
+      "local_zero_frame_id": "fa27522617077d8d4ba7daa7d4fd8bc0d29e99b5063aaef7c06219352c273e6a",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0088:episode:0",
+      "source_coordinate": [
+        2,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2691,
+      "local_zero_frame_id": "3cc3b9666858566928eb9a587eec18bd5f6b75418d48565ce437104d7aa7b0be",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0089:episode:0",
+      "source_coordinate": [
+        2,
+        1,
+        3
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "38045ea3ced4919a89520b5d64f96ed7970114bf91267d383f09f77cc5747265",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0093:episode:0",
+      "source_coordinate": [
+        2,
+        2,
+        0
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2743,
+      "local_zero_frame_id": "149746640343dd595b6b9a106828d2fe14e37176efe08ce9b3c61f41338cbd4f",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0095:episode:0",
+      "source_coordinate": [
+        2,
+        2,
+        1
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2299,
+      "local_zero_frame_id": "655e7c1fd385a0ec0b08271e3ff49dd5e7d64e432c6dba5b18612c6df3e6ba44",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0097:episode:0",
+      "source_coordinate": [
+        2,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 3024,
+      "local_zero_frame_id": "d8614b19ec113f964740dbbdc6f02d0218533f26c0aed579872ab78050abfcdc",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0099:episode:0",
+      "source_coordinate": [
+        2,
+        2,
+        3
+      ],
+      "target_coordinate": [
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "23a6346b070d144d0b8d633ad7f518c88d669d782d8806ad794697bbd20cd6e0",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0101:episode:0",
+      "source_coordinate": [
+        2,
+        2,
+        4
+      ],
+      "target_coordinate": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 3225,
+      "local_zero_frame_id": "fa788be582c6aae0e86909406ad963731a23e85319b79f92d0aada1f69244873",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0103:episode:0",
+      "source_coordinate": [
+        2,
+        3,
+        0
+      ],
+      "target_coordinate": [
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1648,
+      "local_zero_frame_id": "e268b124f13893fba5cf49e9a9ddcf73e4f6ae1a10364caf076972202e06ead9",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0104:episode:0",
+      "source_coordinate": [
+        2,
+        3,
+        1
+      ],
+      "target_coordinate": [
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "68564abfef17d7e12313717cc763ad2d666ec7ffaf1f262a97738cee6bba4915",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0106:episode:0",
+      "source_coordinate": [
+        2,
+        3,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2409,
+      "local_zero_frame_id": "7043effffdd3a95488cb5f73590453b2d9f307141ad34ae9db5e09f856d4a0db",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_EDGE_0108:episode:0",
+      "source_coordinate": [
+        2,
+        3,
+        3
+      ],
+      "target_coordinate": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "cfbe6c916cb42ae971884458d17ff22a783916c3eab5b6b3f9bc3f227ab680b7",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 7
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:0",
+      "source_coordinate": [
+        0,
+        0,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "1d830f1dcc86a03b5523a44c46ccaf704f0fb3df22c1d6182dad84f2dd7eef2b",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 40
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:3",
+      "source_coordinate": [
+        1,
+        1,
+        1
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 840,
+      "local_zero_frame_id": "0304b312bf49ebc64d640056425701020f3c1cbe8fbe0677bb9fbacb8e22775e",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 64
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:5",
+      "source_coordinate": [
+        2,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "32e19f71070f510c74ccfc96577e07200427e95acdf58d10344c72b0d8412481",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 79
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:6",
+      "source_coordinate": [
+        0,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2100,
+      "local_zero_frame_id": "cbaa8c2ff73a569f19d5794aeb654ca58118d2635da5b0a26af3e44ae514764c",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 101
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:8",
+      "source_coordinate": [
+        1,
+        0,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "044a2b61b9def95e5ca2403a151c1cbccfa7546f95ab83da8686e7c3283fdcfc",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 116
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:9",
+      "source_coordinate": [
+        2,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2100,
+      "local_zero_frame_id": "4100ef76eea7eea1d0e249b6471db85cf2b81923efe79e0fd0361adb1a1adc81",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 140
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:11",
+      "source_coordinate": [
+        0,
+        2,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "fde5eb55685b2bf765e587ffa43ae8a45385b246b304799aac5c0f7b89b0fd74",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 155
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:12",
+      "source_coordinate": [
+        1,
+        3,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1648,
+      "local_zero_frame_id": "54d7c886ed1bf578e8bf8b5a558e564782155a226a6958df3d4e5c7aa60cc8ba",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 201
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:16",
+      "source_coordinate": [
+        2,
+        1,
+        0
+      ],
+      "target_coordinate": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "091afc42acdffe23db1825728e767b2b06f3edc8f9e309d7587eddc9b925bbf5",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 226
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:18",
+      "source_coordinate": [
+        0,
+        2,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1248,
+      "local_zero_frame_id": "b62949bae381ed80a682e9ff0a9d4d27befedc9a77e51e58eb18b6b9babf3cc1",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 261
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:21",
+      "source_coordinate": [
+        1,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1449,
+      "local_zero_frame_id": "7186b049e07c8678381ae81c348de9e34aa5dc74a01364aa6f0bf83e693918db",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 285
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:23",
+      "source_coordinate": [
+        2,
+        3,
+        3
+      ],
+      "target_coordinate": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1248,
+      "local_zero_frame_id": "572fa9008151c4f9fdb3e517ed56b67700d1d7c8d9c680c570f649307100ba6a",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 300
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:24",
+      "source_coordinate": [
+        0,
+        0,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1648,
+      "local_zero_frame_id": "c876d20f533f8040cdf04c4cb07c93a0745a6ef73cdec10dd17a0894102e1629",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 315
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:25",
+      "source_coordinate": [
+        1,
+        1,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "e88bba6513b233646f222267eef6ce8b79472a46b48675c306b9ca3627974297",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 341
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:27",
+      "source_coordinate": [
+        2,
+        2,
+        4
+      ],
+      "target_coordinate": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1248,
+      "local_zero_frame_id": "0af5d1fc6a43d61f781451dcea96018d816c9370fd8f2d3fbf8912c0c538cf94",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 375
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:30",
+      "source_coordinate": [
+        0,
+        0,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1248,
+      "local_zero_frame_id": "3781cc707ba5f5723a34313e1663cca21c6b5a0f55a6ebce6f7d0e08f0d141ea",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 408
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:33",
+      "source_coordinate": [
+        1,
+        1,
+        1
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1449,
+      "local_zero_frame_id": "384b19c235817d352cba7b18b0ade2e24e319d457ef626d06bd81724ff2eb958",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 432
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:35",
+      "source_coordinate": [
+        2,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1248,
+      "local_zero_frame_id": "ae78b1966609ec9562c44c381fb345c02ab02ed44e4131ef74a661afbf445fb8",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 447
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:36",
+      "source_coordinate": [
+        0,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 840,
+      "local_zero_frame_id": "358a604599ceaca3e41ed774a69511a0b87057c4f2cf05b1245197ffd0f2c6b7",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 469
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:38",
+      "source_coordinate": [
+        1,
+        0,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "b89ff4e40495b6ce3f573a761a77cd4d5b977a9eb9bb564f34257a7e4492e68e",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 484
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:39",
+      "source_coordinate": [
+        2,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 840,
+      "local_zero_frame_id": "367c83f97ad517ce52d3b1d320bf066562bb8aad54d0a2d6c5d1174283e04d69",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 508
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:41",
+      "source_coordinate": [
+        0,
+        2,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "2573e8f3c1a8f159ed59088db0d087ed904c3e75703dff30cb4c6a016be8693a",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 523
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:42",
+      "source_coordinate": [
+        1,
+        3,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2299,
+      "local_zero_frame_id": "8c0ff71e9c038e968aab92fc236086bdad0da9e2569b02d3d39188bbc3f8a67d",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 569
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:46",
+      "source_coordinate": [
+        2,
+        1,
+        0
+      ],
+      "target_coordinate": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1248,
+      "local_zero_frame_id": "620e58087fa4e4a1c21327d3b93c3528575f03910fb49ed1f90acb35a26da717",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 594
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:48",
+      "source_coordinate": [
+        0,
+        2,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "8e4b3cf8e592870fd6823d9bbecdad5adfc971cb165d015948abb0ac291d16c6",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 629
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:51",
+      "source_coordinate": [
+        1,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2100,
+      "local_zero_frame_id": "7a2cb7aa51b03d79d5aaca397be89397d7675c99a4891d06af079679938af799",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 653
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:53",
+      "source_coordinate": [
+        2,
+        3,
+        3
+      ],
+      "target_coordinate": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "7043d45d3e3107ab682e83e71dcee1a6e325ea7325a0bd6109b3a31ced9a5745",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 668
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:54",
+      "source_coordinate": [
+        0,
+        0,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2299,
+      "local_zero_frame_id": "ad03dc4de074b0ad8fb7995b27fc21aa8c3d204b65d848588eed931cb01746c6",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 683
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:55",
+      "source_coordinate": [
+        1,
+        1,
+        3
+      ],
+      "target_coordinate": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 633,
+      "local_zero_frame_id": "02a4fdb60b2db0ce1b8cfa8b14d6f236308a8d1664de82df61ef13dee87d91f6",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 709
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:57",
+      "source_coordinate": [
+        2,
+        2,
+        4
+      ],
+      "target_coordinate": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "7e11410fbc398d98f3a219398d4dcebb85ae60aadb9dd92225d624d0d72c90b5",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 743
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:60",
+      "source_coordinate": [
+        0,
+        0,
+        0
+      ],
+      "target_coordinate": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "delta": [
+        1,
+        0,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "49bcc2e4c9a67edd4dcdd9abf38128b67ecc60379ffc4bc29a15d03d810ab6bc",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 776
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:63",
+      "source_coordinate": [
+        1,
+        1,
+        1
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 2100,
+      "local_zero_frame_id": "a58ce42c36dfa2edcdbdb01543bd8c41fd6ae8dda8b0ab92e10b69b38915a88c",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 800
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:65",
+      "source_coordinate": [
+        2,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1899,
+      "local_zero_frame_id": "1450d1ebccc02266a8363596409592f79b08746f922e22ce4a7ae6c821717bb5",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 815
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:66",
+      "source_coordinate": [
+        0,
+        2,
+        2
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1449,
+      "local_zero_frame_id": "dbf6f8db029314225fe16215ec35dcfb67f302b2d108cb1e5e16d0b47eb79e95",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 837
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:68",
+      "source_coordinate": [
+        1,
+        0,
+        2
+      ],
+      "target_coordinate": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1248,
+      "local_zero_frame_id": "f0b535637d56346d6b838c6864d69c2c957ccd4c0a8e9aa3a74f742dc2e1264a",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 852
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:69",
+      "source_coordinate": [
+        2,
+        1,
+        2
+      ],
+      "target_coordinate": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1,
+        0
+      ],
+      "duration_samples": 16,
+      "energy_margin": 1449,
+      "local_zero_frame_id": "0e9185defd3af92f4cbda54a038c405f754b3dbc0484b729ed92e4971349b8da",
+      "local_zero_tick": {
+        "denominator": 1,
+        "numerator": 876
+      },
+      "record_id": "TRAIN_UNINTERRUPTED_0000:episode:71",
+      "source_coordinate": [
+        0,
+        2,
+        3
+      ],
+      "target_coordinate": [
+        1,
+        3,
+        3
+      ]
+    }
+  ],
+  "status": "PASS",
+  "three_faces": {
+    "causal_contextual": {
+      "context_axis": 2,
+      "direct_experience_count": 89,
+      "rules": [
+        {
+          "accepted_levels": [
+            0,
+            1
+          ],
+          "coordinate_axis": 2,
+          "delta": [
+            1,
+            0,
+            0
+          ],
+          "variant_id": "ACT_A573A1A902BB_RETURN_3"
+        },
+        {
+          "accepted_levels": [
+            2,
+            3,
+            4
+          ],
+          "coordinate_axis": 2,
+          "delta": [
+            1,
+            1,
+            0
+          ],
+          "variant_id": "ACT_A573A1A902BB_RETURN_12"
+        }
+      ]
+    },
+    "spectral_temporal": {
+      "duration_values": [
+        16
+      ],
+      "energy_margin_values": [
+        633,
+        840,
+        1248,
+        1284,
+        1449,
+        1648,
+        1728,
+        1899,
+        2100,
+        2299,
+        2409,
+        2616,
+        2691,
+        2743,
+        3024,
+        3225
+      ],
+      "local_zero_definition": "unique transverse sign reversal of discrete motor-energy current"
+    },
+    "topological": {
+      "contextual_deltas": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "curvature_word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predictive_returns": [
+        3,
+        12
+      ]
+    }
+  }
+}

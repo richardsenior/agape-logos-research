@@ -1,0 +1,226 @@
+{
+  "holdout_depth_diagnostics": [
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.04242892607801555,
+          "axis_index": 1,
+          "full_loss": 0.042351661147716865,
+          "marginal_gain": 0.001821043741635465,
+          "random_q95_gain": 0.0013751962826214594,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.04242892607801555,
+      "dataset": "SNLS_UNSEEN",
+      "depth": 1,
+      "floor_gain": 0.001821043741635465,
+      "full_loss": 0.042351661147716865,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "SILVERBOX",
+      "topology_gain": 0.0012428358211991986,
+      "topology_loss": 0.04237619388883078
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.20088158376737933,
+          "axis_index": 1,
+          "full_loss": 0.20057888697600024,
+          "marginal_gain": 0.0015068419200120076,
+          "random_q95_gain": 0.0013003481924763775,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.20088158376737933,
+      "dataset": "SCHROEDER",
+      "depth": 1,
+      "floor_gain": 0.0015068419200120076,
+      "full_loss": 0.20057888697600024,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "SILVERBOX",
+      "topology_gain": 0.004210627268171621,
+      "topology_loss": 0.2000357462930949
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.04242892607801555,
+          "axis_index": 1,
+          "full_loss": 0.04233481927468807,
+          "marginal_gain": 0.0022179869260524,
+          "random_q95_gain": 0.0013212806004489698,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.04242892607801555,
+      "dataset": "SNLS_UNSEEN",
+      "depth": 2,
+      "floor_gain": 0.0022179869260524,
+      "full_loss": 0.04233481927468807,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "SILVERBOX",
+      "topology_gain": 0.0009321114701583062,
+      "topology_loss": 0.04238937758935173
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.20088158376737933,
+          "axis_index": 1,
+          "full_loss": 0.199405163790532,
+          "marginal_gain": 0.007349702989981488,
+          "random_q95_gain": 0.005045355128975408,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.20088158376737933,
+      "dataset": "SCHROEDER",
+      "depth": 2,
+      "floor_gain": 0.007349702989981488,
+      "full_loss": 0.199405163790532,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "SILVERBOX",
+      "topology_gain": 0.01078257586700736,
+      "topology_loss": 0.19871556285012296
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.04242892607801555,
+          "axis_index": 1,
+          "full_loss": 0.042404407300186436,
+          "marginal_gain": 0.0005778788221985787,
+          "random_q95_gain": 0.0010648033486459515,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.04242892607801555,
+      "dataset": "SNLS_UNSEEN",
+      "depth": 3,
+      "floor_gain": 0.0005778788221985787,
+      "full_loss": 0.042404407300186436,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "SILVERBOX",
+      "topology_gain": 0.0011048360339045613,
+      "topology_loss": 0.042382049071604685
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.20088158376737933,
+          "axis_index": 1,
+          "full_loss": 0.20135476616787282,
+          "marginal_gain": -0.002355529021721725,
+          "random_q95_gain": 0.001259661748603361,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.20088158376737933,
+      "dataset": "SCHROEDER",
+      "depth": 3,
+      "floor_gain": -0.002355529021721725,
+      "full_loss": 0.20135476616787282,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "SILVERBOX",
+      "topology_gain": 0.007830429785891508,
+      "topology_loss": 0.19930859463041017
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.1416549443753858,
+          "axis_index": 1,
+          "full_loss": 0.1426178028327728,
+          "marginal_gain": -0.0067972103736486395,
+          "random_q95_gain": 0.012037965365812588,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.1416549443753858,
+      "dataset": "TANKS_VALIDATION",
+      "depth": 1,
+      "floor_gain": -0.0067972103736486395,
+      "full_loss": 0.1426178028327728,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "CASCADED_TANKS",
+      "topology_gain": -0.0070516535772377105,
+      "topology_loss": 0.14265384597062392
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.1416549443753858,
+          "axis_index": 1,
+          "full_loss": 0.12642427772378406,
+          "marginal_gain": 0.10751948489168406,
+          "random_q95_gain": 0.09553018897952097,
+          "status": "NECESSARY_AXIS"
+        }
+      ],
+      "base_loss": 0.1416549443753858,
+      "dataset": "TANKS_VALIDATION",
+      "depth": 2,
+      "floor_gain": 0.10751948489168406,
+      "full_loss": 0.12642427772378406,
+      "rank": 1,
+      "stage_status": "TOPOLOGY_SPECIFICITY_FAILED",
+      "system": "CASCADED_TANKS",
+      "topology_gain": 0.10326043796126044,
+      "topology_loss": 0.12702759277980538
+    },
+    {
+      "accepted": false,
+      "axis_witnesses": [
+        {
+          "ablated_loss": 0.1416549443753858,
+          "axis_index": 1,
+          "full_loss": 0.14403073148312673,
+          "marginal_gain": -0.016771649716970427,
+          "random_q95_gain": 0.022340060606647862,
+          "status": "FAILED_HOLDOUT_GAIN"
+        }
+      ],
+      "base_loss": 0.1416549443753858,
+      "dataset": "TANKS_VALIDATION",
+      "depth": 3,
+      "floor_gain": -0.016771649716970427,
+      "full_loss": 0.14403073148312673,
+      "rank": 1,
+      "stage_status": "AXIS_NECESSITY_FAILED",
+      "system": "CASCADED_TANKS",
+      "topology_gain": 0.0137825048002395,
+      "topology_loss": 0.13970258442455438
+    }
+  ],
+  "interpretation": "Rejected candidates were evaluated only to diagnose why the raw measured floor did not crystallize. They remain rejected.",
+  "tanks_conventional_controls": {
+    "base_12_lag_nrmse": 0.13492094272353608,
+    "extra_24_gain_vs_base": -0.008015802427280387,
+    "extra_24_lag_nrmse": 0.13600244234371037,
+    "polynomial_gain_vs_base": 0.06426947030854345,
+    "polynomial_narx_nrmse": 0.12624964520116502
+  },
+  "tanks_depth2_free_run": {
+    "base_rmse": 0.33137005051266505,
+    "clip_rate_base": 0.0,
+    "clip_rate_full": 0.0,
+    "full_rmse": 0.44104391488850975,
+    "relative_gain": -0.33097096193867587
+  }
+}

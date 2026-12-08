@@ -1,0 +1,12 @@
+{
+  "sieve_limit": 10000000,
+  "twin_pairs_up_to_limit": 58980,
+  "partial_brun_endpoint_mass": 1.7383570439172709,
+  "partial_log_euler_state_l2_sq_at_half": 1.8053271123245436,
+  "partial_derivative_energy_at_half": 37.22047124187729,
+  "exact_implication": "Brun convergence makes the diagonal reciprocal bed trace-class and the full twin log-Euler state square summable at sigma=1/2.",
+  "orbit_statement": "The phase orbit t -> (p^{-m/2-it m}/m) is relatively compact in l2 by uniform tail truncation plus finite-dimensional torus compactness.",
+  "boundary_warning": "Brun convergence alone does not put the scale derivative in l2 at sigma=1/2; the derivative carries log(p) weights.",
+  "dilog_terms": 40,
+  "dilog_uniform_tail_bound_for_x_le_1_over_3": 2.446538768581184e-23
+}

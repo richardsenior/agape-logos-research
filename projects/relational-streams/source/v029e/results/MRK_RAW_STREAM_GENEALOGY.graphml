@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="RAW">
+  <data key="d0">surowe strumienie</data>
+</node>
+<node id="BED">
+  <data key="d0">stabilna relacja</data>
+</node>
+<node id="H34">
+  <data key="d0">K4 □ K4 □ K4</data>
+</node>
+<node id="H">
+  <data key="d0">pętla H</data>
+</node>
+<node id="K">
+  <data key="d0">K=H^3</data>
+</node>
+<node id="R">
+  <data key="d0">R=H^4</data>
+</node>
+<node id="ORB">
+  <data key="d0">12 orbit</data>
+</node>
+<node id="GAUGE">
+  <data key="d0">RETURN_GAUGE</data>
+</node>
+<node id="Z2">
+  <data key="d0">HOLONOMY_EXTEND_Z2</data>
+</node>
+<node id="C4">
+  <data key="d0">TRANSFORM_EXTEND_C4</data>
+</node>
+<node id="NO">
+  <data key="d0">NO_STABLE / INSUFFICIENT</data>
+</node>
+<node id="FUTURE6K">
+  <data key="d0">zamrożona gałąź 6k±1</data>
+</node>
+<edge source="RAW" target="BED">
+  <data key="d1">reciprocal support</data>
+</edge>
+<edge source="RAW" target="NO">
+  <data key="d1">insufficient/unstable</data>
+</edge>
+<edge source="BED" target="H34">
+  <data key="d1">factorisation</data>
+</edge>
+<edge source="H34" target="H">
+  <data key="d1">contextual transport</data>
+</edge>
+<edge source="H" target="K">
+  <data key="d1">power 3</data>
+</edge>
+<edge source="H" target="R">
+  <data key="d1">power 4</data>
+</edge>
+<edge source="H" target="C4">
+  <data key="d1">order 12 control</data>
+</edge>
+<edge source="K" target="ORB">
+  <data key="d1">quotient</data>
+</edge>
+<edge source="R" target="ORB">
+  <data key="d1">quotient</data>
+</edge>
+<edge source="ORB" target="GAUGE">
+  <data key="d1">zero holonomy</data>
+</edge>
+<edge source="ORB" target="Z2">
+  <data key="d1">nonzero stable holonomy</data>
+</edge>
+<edge source="Z2" target="FUTURE6K">
+  <data key="d1">external test only</data>
+</edge>
+</graph></graphml>

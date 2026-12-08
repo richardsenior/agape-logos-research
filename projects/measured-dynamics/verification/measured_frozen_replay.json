@@ -1,0 +1,137 @@
+[
+  {
+    "dataset": "bouc_wen_control",
+    "split": "test",
+    "model": "mechanism_ablation",
+    "rmse_native": 1.5573294215644717,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "bouc_wen_control",
+    "split": "test",
+    "model": "mrk_final",
+    "rmse_native": 0.5793199790151382,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "bouc_wen_control",
+    "split": "test",
+    "model": "port_only",
+    "rmse_native": 2.407834312840255,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "cascaded_tanks",
+    "split": "test",
+    "model": "mechanism_ablation",
+    "rmse_native": 0.6207276099562935,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "cascaded_tanks",
+    "split": "test",
+    "model": "mrk_final",
+    "rmse_native": 0.7588481150541381,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "cascaded_tanks",
+    "split": "test",
+    "model": "port_only",
+    "rmse_native": 0.6612350825314377,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_arrow_full",
+    "model": "mechanism_ablation",
+    "rmse_native": 0.014230790717933737,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_arrow_full",
+    "model": "mrk_final",
+    "rmse_native": 0.0006541614165656293,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_arrow_full",
+    "model": "port_only",
+    "rmse_native": 0.014230790717933737,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_arrow_no_extrapolation",
+    "model": "mechanism_ablation",
+    "rmse_native": 0.0065866806427721065,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_arrow_no_extrapolation",
+    "model": "mrk_final",
+    "rmse_native": 0.00038654946151098375,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_arrow_no_extrapolation",
+    "model": "port_only",
+    "rmse_native": 0.0065866806427721065,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_multisine",
+    "model": "mechanism_ablation",
+    "rmse_native": 0.006964422861455092,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_multisine",
+    "model": "mrk_final",
+    "rmse_native": 0.0003790555047395343,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  },
+  {
+    "dataset": "silverbox",
+    "split": "silverbox_test_multisine",
+    "model": "port_only",
+    "rmse_native": 0.006964422861455092,
+    "max_abs_vs_archived_prediction": 0.0,
+    "max_abs_after_inaccessible_tail_change": 0.0,
+    "clip_rate": 0.0
+  }
+]

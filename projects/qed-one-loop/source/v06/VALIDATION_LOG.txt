@@ -1,0 +1,61 @@
+RELATIONAL_QED_FULL_ONE_LOOP_TRANSVERSE_VERTEX_AND_EXTERNAL_ZETA_LAYER_HOLDOUT_v0_6
+VALIDATION LOG — 2026-07-28
+======================================================================
+Environment
+  Platform:   Linux 6.12.13 x86_64, glibc 2.41
+  Python:     3.13.5
+  NumPy:      2.3.5
+  SciPy:      1.17.0
+  Matplotlib: 3.10.8
+  mpmath:     1.3.0
+  pytest:     9.0.2
+
+Executed validations
+  1. python MINIMAL_CAUSAL_PROOF.py
+     PASS — 30/30 causal and honesty locks.
+
+  2. pytest -q
+     PASS — 227/227 unit and contract tests.
+
+  3. python RECOMPUTE_ALL.py
+     PASS_RECOMPUTE_MATCH — primary one-loop results and external holdout
+     metrics reproduced in a fresh temporary workspace.
+
+  4. python RECOMPUTE_ALL.py --no-evaluation
+     PASS_RECOMPUTE_RUNTIME_ONLY — evaluation targets remained unopened.
+     Runtime status: PASS_RUNTIME_ONLY__EXTERNAL_TARGETS_NOT_OPENED.
+
+  5. Python compileall over the package
+     PASS — all Python sources compiled.
+
+Primary execution summary
+  Runtime gates:                 24/24 PASS
+  Scientific hypotheses:         0 PASS, 4 FAIL, 2 OPEN
+  Quadrature points:              38,016
+  Full Ward residual:             2.8620910736067704e-16
+  Transverse residual:            3.931571859899267e-11
+  8-tensor reconstruction error:  2.065177292507219e-07
+  Full transverse rank:           8
+  Directed anchor-transfer rank:  7
+  Combined diagonal+transfer:     8
+
+External zeta holdout summary
+  Hidden trace vectors:                 24
+  Canonical zeta median relative error: 2.2217532473270287
+  Native affine median relative error:  0.046553777349290754
+  Canonical layer-order percentile:     0.8752436647173489
+  Cumulative redundancy improvement:    8.750639295737999x
+
+Claim status
+  PASS_PV_REGULATED_FULL_ONE_LOOP_TRANSVERSE_VERTEX_AND_BLIND_EXTERNAL_CONTROL
+  __EIGHT_TENSORS_RESOLVE_AS_ONE_DIAGONAL_BED_PLUS_SEVEN_TRANSFER_MODES
+  __CANONICAL_ZETA_LAYER_PRIVILEGE_REJECTED
+  __CONTINUUM_DIMREG_AND_NATURAL_LAYER_DECODER_OPEN
+
+Important boundary
+  This package executes a finite, Euclidean, Pauli–Villars-regulated numerical
+  one-loop model. It is not a continuum dimensional-regularization calculation
+  of full physical QED. The external zeta test rejects the preregistered strong
+  zero-block-to-layer assignment hypothesis; it does not treat that rejection
+  as a software failure.
+======================================================================

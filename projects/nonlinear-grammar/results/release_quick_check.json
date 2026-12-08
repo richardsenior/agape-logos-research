@@ -1,0 +1,308 @@
+{
+  "checks": {
+    "new_rule_induced": true,
+    "12_new_points": true,
+    "12_roundtrips": true,
+    "known_composition_bug_reproduced": true,
+    "known_search_budget_limit_reproduced": true
+  },
+  "induction": {
+    "status": "UNIQUE_ENDOGENOUS_MODIFIER",
+    "training_count": 8,
+    "selection_validation_count": 2,
+    "independent_test_count": 12,
+    "external_test_points_used_in_inference": false,
+    "candidate_count": 2,
+    "minimal_candidate_count": 1,
+    "elapsed_seconds": 0.24228240699994785,
+    "truth": "affine(x), then y0 += (3/7)*y1^2; new seed and coefficient",
+    "scope": "Exact rational synthetic map in the declared bounded meta-grammar.",
+    "candidate": {
+      "target_axis": 0,
+      "support_axes": [
+        1
+      ],
+      "raw_law": {
+        "arity": 1,
+        "terms": [
+          {
+            "exponents": [
+              2
+            ],
+            "coefficient": "3/7"
+          }
+        ],
+        "degree": 2,
+        "term_count": 1,
+        "law_digest": "697adb8f3808876408c29542d46538076878d43296b49a61784cc622ae8d7b44",
+        "expression": {
+          "kind": "PRIMITIVE_BORN",
+          "parent_digests": [],
+          "insertion_slot": null,
+          "variable_permutation": [],
+          "sign": 1,
+          "equivalent_witness_count": 1
+        }
+      },
+      "law": {
+        "arity": 1,
+        "terms": [
+          {
+            "exponents": [
+              2
+            ],
+            "coefficient": "3/7"
+          }
+        ],
+        "degree": 2,
+        "term_count": 1,
+        "law_digest": "697adb8f3808876408c29542d46538076878d43296b49a61784cc622ae8d7b44",
+        "expression": {
+          "kind": "PRIMITIVE_BORN",
+          "parent_digests": [],
+          "insertion_slot": null,
+          "variable_permutation": [],
+          "sign": 1,
+          "equivalent_witness_count": 1
+        }
+      },
+      "insertion_slot": 1,
+      "training_exact": true,
+      "holdout_exact": true,
+      "overlap_exact": true,
+      "complexity": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "explanation_count": 0,
+      "compiler_digest": "9c04da48baa0603d5134f74e67f0855aa346b44c87c19d366daa0e059e54843c"
+    },
+    "independent_test_exact": 12,
+    "independent_roundtrips_exact": 12
+  },
+  "composition": {
+    "reported_last_slot_case_correct": true,
+    "right_identity_first_slot": {
+      "expected": "f(x,y)=xy/3",
+      "package_result": {
+        "arity": 2,
+        "terms": [
+          {
+            "exponents": [
+              2,
+              0
+            ],
+            "coefficient": "1/3"
+          }
+        ],
+        "degree": 2,
+        "term_count": 1,
+        "law_digest": "98f03bd412cb88d6b86d492e790d2fade955f13358689dc6ce98454292c4c0de",
+        "expression": {
+          "kind": "OPERAD_COMPOSED",
+          "parent_digests": [
+            "884286d0c47fd75391c3618858bdc798762bf88937d9735c3669c218a28eb136",
+            "46f92659a321bd54208cb1e7c3f92c692bc11f89ce43ae77c354937678a11217"
+          ],
+          "insertion_slot": 0,
+          "variable_permutation": [],
+          "sign": 1,
+          "equivalent_witness_count": 1
+        }
+      },
+      "expected_at_2_3": "2",
+      "actual_at_2_3": "4/3"
+    },
+    "first_slot_square": {
+      "expected": "x^2*y/6",
+      "package_result": {
+        "arity": 2,
+        "terms": [
+          {
+            "exponents": [
+              3,
+              0
+            ],
+            "coefficient": "1/6"
+          }
+        ],
+        "degree": 3,
+        "term_count": 1,
+        "law_digest": "c8587b4cfd625c0643a066da1c431d40f1ec0c37c905df8c144e7630624a3fca",
+        "expression": {
+          "kind": "OPERAD_COMPOSED",
+          "parent_digests": [
+            "884286d0c47fd75391c3618858bdc798762bf88937d9735c3669c218a28eb136",
+            "c93087631792c3fb2506357defe043412384f10975b4ede6e16af3b4229e14ee"
+          ],
+          "insertion_slot": 0,
+          "variable_permutation": [],
+          "sign": 1,
+          "equivalent_witness_count": 1
+        }
+      }
+    },
+    "direct_composition_cases": [
+      {
+        "outer": 0,
+        "inner": 0,
+        "slot": 0,
+        "expected": "2",
+        "actual": "2",
+        "matches": true
+      },
+      {
+        "outer": 0,
+        "inner": 1,
+        "slot": 0,
+        "expected": "2",
+        "actual": "2",
+        "matches": true
+      },
+      {
+        "outer": 0,
+        "inner": 2,
+        "slot": 0,
+        "expected": "2",
+        "actual": "2",
+        "matches": true
+      },
+      {
+        "outer": 1,
+        "inner": 0,
+        "slot": 0,
+        "expected": "2",
+        "actual": "2",
+        "matches": true
+      },
+      {
+        "outer": 1,
+        "inner": 1,
+        "slot": 0,
+        "expected": "2",
+        "actual": "2",
+        "matches": true
+      },
+      {
+        "outer": 1,
+        "inner": 2,
+        "slot": 0,
+        "expected": "2",
+        "actual": "2",
+        "matches": true
+      },
+      {
+        "outer": 2,
+        "inner": 0,
+        "slot": 0,
+        "expected": "2",
+        "actual": "4/3",
+        "matches": false
+      },
+      {
+        "outer": 2,
+        "inner": 0,
+        "slot": 1,
+        "expected": "2",
+        "actual": "2",
+        "matches": true
+      },
+      {
+        "outer": 2,
+        "inner": 1,
+        "slot": 0,
+        "expected": "2",
+        "actual": "4/3",
+        "matches": false
+      },
+      {
+        "outer": 2,
+        "inner": 1,
+        "slot": 1,
+        "expected": "3",
+        "actual": "3",
+        "matches": true
+      },
+      {
+        "outer": 2,
+        "inner": 2,
+        "slot": 0,
+        "expected": "8/3",
+        "actual": "2",
+        "matches": false
+      },
+      {
+        "outer": 2,
+        "inner": 2,
+        "slot": 1,
+        "expected": "8/3",
+        "actual": "8/3",
+        "matches": true
+      },
+      {
+        "outer": 3,
+        "inner": 0,
+        "slot": 0,
+        "expected": "8",
+        "actual": "6",
+        "matches": false
+      },
+      {
+        "outer": 3,
+        "inner": 0,
+        "slot": 1,
+        "expected": "8",
+        "actual": "8",
+        "matches": true
+      },
+      {
+        "outer": 3,
+        "inner": 1,
+        "slot": 0,
+        "expected": "8",
+        "actual": "6",
+        "matches": false
+      },
+      {
+        "outer": 3,
+        "inner": 1,
+        "slot": 1,
+        "expected": "11",
+        "actual": "11",
+        "matches": true
+      },
+      {
+        "outer": 3,
+        "inner": 2,
+        "slot": 0,
+        "expected": "10",
+        "actual": "8",
+        "matches": false
+      },
+      {
+        "outer": 3,
+        "inner": 2,
+        "slot": 1,
+        "expected": "10",
+        "actual": "10",
+        "matches": true
+      }
+    ],
+    "direct_composition_passes": 12,
+    "direct_composition_total": 18,
+    "bounded_reuse_search": {
+      "stored_primitive": "2*x",
+      "target": "8*x",
+      "exact_threefold_composition_verified": true,
+      "explanation_found": false,
+      "registered_as": "PRIMITIVE_BORN",
+      "degree": 1,
+      "arity": 1,
+      "term_count": 1
+    }
+  },
+  "status": "POSITIVE_INDUCTION_WITH_KNOWN_COMPOSITION_BUG",
+  "scope": "A successful audit run confirms both working induction and the documented bug; it does not certify every operad axiom."
+}

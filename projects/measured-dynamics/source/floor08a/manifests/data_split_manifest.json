@@ -1,0 +1,27 @@
+{
+  "cascaded_tanks_archive_sha256": "eb0fa05851e8a7136846c2e3b61fbef87def78d0852c86ab91b02ac5db541b51",
+  "cascaded_tanks_development_rows": {
+    "0": 164,
+    "1": 164,
+    "2": 164,
+    "3": 164
+  },
+  "cascaded_tanks_holdout_rows": 1001,
+  "silverbox_archive_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+  "silverbox_development_rows": {
+    "0": 8008,
+    "1": 8008,
+    "2": 8008
+  },
+  "silverbox_holdout_rows": {
+    "schroeder": 2761,
+    "snls": 10080
+  },
+  "silverbox_offsets": {
+    "u": 0.006292485456627775,
+    "u_scale": 0.01718668432630094,
+    "y": 0.0008019412793940745,
+    "y_scale": 0.04237470253672897
+  },
+  "statement": "All offsets and scales are fixed from development data. Holdout outputs are not used in preprocessing except the allowed Schroeder initial-output gauge inherited from v0.6C."
+}

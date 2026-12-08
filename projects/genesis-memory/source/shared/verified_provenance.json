@@ -1,0 +1,8 @@
+{
+  "outer_archive": "part 1 - 2026.08.14-2026.08.25.zip",
+  "inner_archive": "part 1 - 2026.08.14-2026.08.25/MRK_GENESIS_3PLUS1_ARITHMETIC_META_KERNEL_PRIME_SPECTRUM_COMPILER_v0_26A.zip",
+  "source_member": "MRK_GENESIS_3PLUS1_ARITHMETIC_META_KERNEL_PRIME_SPECTRUM_COMPILER_v0_26A/src/mrk_v026a.py",
+  "source_sha256": "30d406666f58a8c439e5be7e22c30428e1dd1795c68316e531f242e10a8baeae",
+  "inner_archive_sha256": "3ef8413f77c5ed532efcefa6862fdde858c471c682932035c0df8e47796cde89",
+  "current_direct_source_comparison": "identical"
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Cite the release and the original data sources listed in THIRD_PARTY_NOTICES.md;
+  state the supported scope.
+type: software
+title: QED One-Loop - auditing numerical quantum electrodynamics
+authors:
+- name: Agape Logos
+  website: https://www.agapelogos.pl
+version: 2026.12.08
+date-released: '2026-12-08'
+url: https://www.agapelogos.pl
+license: AGPL-3.0-or-later
+abstract: QED One-Loop is a numerical demonstrator of the one-loop correction to the
+  interaction between an electron and a photon.
+keywords:
+- memory
+- hysteresis
+- relational models
+- reproducibility
+- local-global reconstruction

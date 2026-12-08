@@ -1,0 +1,74 @@
+{
+  "claim_boundary": "Synthetic/software development probe only. No real-signal, physical, DNA biology, quantum, RH or clinical claim.",
+  "entrypoint": "RUN_ALL.py",
+  "project": "RelationalDimensionBirthAtlas",
+  "runtime": "CPython >= 3.11; standard library only",
+  "schema": "rnql-package-contents/v0.4.5-dev",
+  "sections": [
+    {
+      "path": "relational_dimension_birth_atlas.py",
+      "role": "main dimension-birth and multi-cordon atlas implementation"
+    },
+    {
+      "path": "parents/relational_stereo_cordon.py",
+      "role": "exact executable parent v0.4.4-dev"
+    },
+    {
+      "path": "synthetic_worlds.py",
+      "role": "deterministic scalar and multivariable worlds"
+    },
+    {
+      "path": "synthetic_experiments.py",
+      "role": "frozen witness and sharded recomputation"
+    },
+    {
+      "path": "stress_audit.py",
+      "role": "extended stress audit"
+    },
+    {
+      "path": "independent_audit.py",
+      "role": "independent mathematical identities"
+    },
+    {
+      "path": "tests/",
+      "role": "unit and genealogy tests"
+    },
+    {
+      "path": "reports/",
+      "role": "frozen witness, stress, independent audit and shards"
+    },
+    {
+      "path": "sources/",
+      "role": "project genealogy; not executable claims"
+    },
+    {
+      "path": "docs/",
+      "role": "mathematical, algorithmic and validation documentation"
+    },
+    {
+      "path": "RUN_ALL.py",
+      "role": "single-command verifier and review-package builder"
+    },
+    {
+      "path": "SOURCE_GENEALOGY.json",
+      "role": "source hashes and conceptual ancestry"
+    },
+    {
+      "path": "PROJECT_MANIFEST.json",
+      "role": "immutable file hashes; generated separately and not self-hashed"
+    },
+    {
+      "path": "CLAIM_LEDGER.md",
+      "role": "PASS/ROUTE/BLOCK claim separation"
+    },
+    {
+      "path": "VALIDATION_REPORT_PL.md",
+      "role": "human validation report"
+    },
+    {
+      "path": "FINAL_VERIFICATION.json",
+      "role": "machine-readable final validation and representative fresh replays"
+    }
+  ],
+  "version": "0.4.5-dev"
+}

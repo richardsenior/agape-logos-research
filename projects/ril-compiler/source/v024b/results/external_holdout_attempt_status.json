@@ -1,0 +1,30 @@
+{
+  "attempt_id": "MRK_v0_24B_COORDINATE_SEQUESTER_v2",
+  "classification": "NOT_EXECUTED__EXCLUDED_FROM_GATE_AND_MECHANISM_VERDICT",
+  "entries": [
+    {
+      "entry_id": "4HHB",
+      "local_file": "data/external_holdout/4HHB.cif",
+      "bytes": 740108,
+      "sha256": "13b391be76011903cb96f001f3209db6566be2191362076a08cb2e01e8fa68f2",
+      "transport_status": "ACQUIRED_AFTER_SUPPLEMENTAL_SEAL",
+      "parsed_for_verdict": false
+    },
+    {
+      "entry_id": "1AKE",
+      "local_file": null,
+      "bytes": null,
+      "sha256": null,
+      "transport_status": "NOT_PERSISTED__ENVIRONMENT_MIME_SAFEGUARD",
+      "parsed_for_verdict": false
+    }
+  ],
+  "protocol_required_all_entries": true,
+  "partial_execution_forbidden": true,
+  "included_in_core_protocol_seal": false,
+  "included_in_gate": false,
+  "included_in_mechanism_verdict": false,
+  "preregistration_sha256": "a58e57750fc273f8b698f90c92e25b550366c69d3c8660178e9fc23a9b4a5aa3",
+  "holdout_selection_sha256": "ad28043026f86c1aed6d0ff0e3e346e013afef5c9e3eddad44ee6f48733f532c",
+  "supplemental_seal_sha256": "cbe2073a7e2c6f22b060a0dbe2161add690358d84ea6bc2990b694e063210c47"
+}

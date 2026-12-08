@@ -1,0 +1,24 @@
+{
+  "module": "K124.C9",
+  "title": "true new-molecule benchmark acquisition / frozen atlas test",
+  "source": "S66x8 2022 sterling-silver dissociation energies, RSC PCCP 2022 Table 1",
+  "frozen_anchor_system": "Water-Water",
+  "anchor_mode": "one_point_equilibrium_scale",
+  "holdout_rule": "use only each holdout dimer's 1.00 r_e energy as scale; evaluate all other r_e points",
+  "claim_boundary": "external new-molecule radial/tail shape witness, not arbitrary-molecule ab-initio force prediction",
+  "r_factors": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "pass_thresholds": {
+    "hbond_shape_mean_relative_mae_max": 0.08,
+    "hbond_shape_mean_corr_min": 0.98,
+    "non_hbond_flag_if_relative_mae_above": 0.15
+  }
+}

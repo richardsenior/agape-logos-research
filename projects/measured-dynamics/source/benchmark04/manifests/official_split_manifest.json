@@ -1,0 +1,17 @@
+{
+  "silverbox": {
+    "full_samples": 131072,
+    "train_val_samples": 65062,
+    "test_multisine_samples": 21688,
+    "test_arrow_full_samples": 40475,
+    "test_arrow_no_extrapolation_samples": 32000,
+    "state_initialization": 50,
+    "sampling_time": 0.0016384041943147375
+  },
+  "cascaded_tanks": {
+    "train_val_samples": 1024,
+    "test_samples": 1024,
+    "state_initialization": 50,
+    "sampling_time": 4.0
+  }
+}

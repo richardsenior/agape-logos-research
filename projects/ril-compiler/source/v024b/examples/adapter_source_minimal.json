@@ -1,0 +1,17 @@
+{
+  "schema_version": "MRK-RIL-ADAPTER-SOURCE-1.0",
+  "adapter_id": "EXAMPLE_STREAM",
+  "pillar": "example",
+  "kind": "relational_stream",
+  "evidence_level": "SYNTHETIC",
+  "claims_boundary": "Example only.",
+  "core_primitives": ["ROUTE", "WRITE", "RECHART"],
+  "requests_extend": false,
+  "source": {"loader": "csv", "path": "data/example.csv", "provenance_id": "EXAMPLE"},
+  "coordinate_names": ["x", "y"],
+  "coordinates": [{"op": "column", "name": "x"}, {"op": "column", "name": "y"}],
+  "calibration": {"center": "median", "scale": "mad"},
+  "split": {"mode": "rows", "calibration": [0, 10], "development": [10, 15], "holdout": [15, 20], "split_status": "EXAMPLE"},
+  "sequence": {"group_column": null, "order_column": null},
+  "forbidden_columns": ["target"]
+}

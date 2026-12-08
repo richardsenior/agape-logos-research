@@ -1,0 +1,70 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "boundary-memory-tomograph",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python3 run_checks.py",
+      "cwd": "projects/boundary-memory-tomograph",
+      "date": "2026-12-08",
+      "result": "passed",
+      "scope_pl": "Powtórzenie oryginalnego przypadku oraz kontrprzykładu z bezszumową permutacją portów. Sukces runnera oznacza reprodukcję także porażki modelu."
+    }
+  ],
+  "evidence_pl": "Świeżo powtórzony oryginalny przypadek: klasy 31/31, pary 27/27, makrogrupy 27/27. Po permutacji portów [3,0,6,1,7,4,2,5], z poprawnie przepisanymi odpowiedziami i prawdą, klasy 10/31; pary i grupy nadal 27/27. Przypadek permutacji nie zawiera szumu, więc spadku nie wyjaśnia zaszumienie pomiaru.",
+  "known_limits_pl": "Generator narzuca rodzinę 8→4→2. Globalny odczyt zależy od konwencji znaków i orientacji; błąd nie został naprawiony. Wyniki szumowe 29/31 przy 1% oraz 11/31 przy 2% są archiwalne. Katalog private zawiera syntetyczną prawdę eksperymentu, nie prywatne pomiary użytkownika.",
+  "not_rerun_pl": "Szersze próby z nowymi ziarnami, bezszumowy oryginał i kampania 1%/2% szumu pozostają wynikami historycznymi; nie zostały ponowione w tej ocenie.",
+  "artifacts": [
+    {
+      "path": "latest.json",
+      "bytes": 9118,
+      "sha256": "481ce6e078a9b91a469ec004fe1895a055bfd84c4ef2dc8657475ac9695f752e"
+    },
+    {
+      "path": "port_permutation_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "port_permutation_stdout.txt",
+      "bytes": 5475,
+      "sha256": "66f401086dbb515e2017c021b74ddbec5275526d3eac2b47b4637860c9e8c29d"
+    },
+    {
+      "path": "tomograph/audit_results.json",
+      "bytes": 7407,
+      "sha256": "a03158a10f7855068d4e549ef69b49e2993c677d329d4e20114c52229049a92f"
+    },
+    {
+      "path": "tomograph/original_predictions.json",
+      "bytes": 100201,
+      "sha256": "cb62dcc953d57b6621280eff107b08dfa9b4cf45d1736d6e2ae5c7a92fdebec4"
+    },
+    {
+      "path": "tomograph/port_permutation/data/PUBLIC_METADATA.json",
+      "bytes": 1069,
+      "sha256": "d951d8ecc09b38de1a0e99da1f4d3f72c4a74b1756429ff64c3c54cc5fad473f"
+    },
+    {
+      "path": "tomograph/port_permutation/permutation.json",
+      "bytes": 104,
+      "sha256": "681d14df737ee0eab6313aa6bf932d014a5b36bcb81f3d2767627a932530c100"
+    },
+    {
+      "path": "tomograph/port_permutation/private/HIDDEN_BOUNDARY_RESPONSES.npz",
+      "bytes": 3616895,
+      "sha256": "6e0d71af2d829525d824e2ffec645c19d816b189bc757d09121807c96afddb9d"
+    },
+    {
+      "path": "tomograph/port_permutation/private/TRUTH.json",
+      "bytes": 12286,
+      "sha256": "806f50c38db92806e119952be4d41b09d49e354340ae2139adde93c941bd0268"
+    },
+    {
+      "path": "tomograph/port_permutation_noiseless_predictions.json",
+      "bytes": 95767,
+      "sha256": "5e88bd27609f4502068adb120975b0c1a367b091a333988fc9200057926bba4e"
+    }
+  ]
+}

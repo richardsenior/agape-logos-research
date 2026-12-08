@@ -1,0 +1,26 @@
+state_observation_noise 0 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+state_observation_noise 0.01 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+state_observation_noise 0.03 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+state_observation_noise 0.05 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+state_observation_noise 0.08 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+state_observation_noise 0.1 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+state_observation_noise 0.12 0.0 {'NO_STABLE_LOOP': 9, 'STABLE_NONCODE_RELATION': 3}
+background_jump_noise 0 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+background_jump_noise 0.05 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+background_jump_noise 0.1 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+background_jump_noise 0.18 0.9166666666666666 {'HOLONOMY_EXTEND_Z2': 11, 'STABLE_NONCODE_RELATION': 1}
+background_jump_noise 0.25 0.9166666666666666 {'HOLONOMY_EXTEND_Z2': 11, 'STABLE_NONCODE_RELATION': 1}
+background_jump_noise 0.35 0.4166666666666667 {'HOLONOMY_EXTEND_Z2': 5, 'STABLE_NONCODE_RELATION': 7}
+fiber_observation_noise 0 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+fiber_observation_noise 0.05 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+fiber_observation_noise 0.1 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+fiber_observation_noise 0.15 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+fiber_observation_noise 0.2 0.75 {'NO_STABLE_COCYCLE': 3, 'HOLONOMY_EXTEND_Z2': 9}
+fiber_observation_noise 0.25 0.0 {'NO_STABLE_COCYCLE': 12}
+loop_restart_context 0 0.0 {'NO_LOOP_EVIDENCE': 12}
+loop_restart_context 0.01 0.16666666666666666 {'INCONCLUSIVE_FIBER': 10, 'HOLONOMY_EXTEND_Z2': 2}
+loop_restart_context 0.02 0.8333333333333334 {'HOLONOMY_EXTEND_Z2': 10, 'INCONCLUSIVE_FIBER': 2}
+loop_restart_context 0.05 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+loop_restart_context 0.1 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+loop_restart_context 0.18 1.0 {'HOLONOMY_EXTEND_Z2': 12}
+loop_restart_context 0.3 0.0 {'NO_LOOP_EVIDENCE': 12}

@@ -1,0 +1,23 @@
+{
+  "version": "MRK v0.4",
+  "verdict": "PARTIAL_PASS_MECHANISM_TRANSFER_WITH_EXTERNAL_LIMITATIONS",
+  "protocol_sha256": "9a461db4972f0227e101186bf23d7f3881ac2090baaee327ebb0d998f0e327ca",
+  "main_measured_gates": {
+    "silverbox": "PASS",
+    "cascaded_tanks": "FAIL"
+  },
+  "positive_control": {
+    "bouc_wen": "PASS"
+  },
+  "key_metrics": {
+    "silverbox_multisine_rmse_mV": 0.3790555047395343,
+    "silverbox_arrow_full_rmse_mV": 0.6541614165656293,
+    "silverbox_arrow_no_extrapolation_rmse_mV": 0.38654946151098374,
+    "cascaded_tanks_final_rmse_V": 0.7588481150541381,
+    "cascaded_tanks_ablation_rmse_V": 0.6207276099562935,
+    "cascaded_tanks_gain_vs_ablation": -0.22251387385095914,
+    "bouc_wen_final_nrmse": 0.298814,
+    "bouc_wen_gain_vs_cycle_ablation": 0.6280042160676645
+  },
+  "central_conclusion": "Local active residual closure is not sufficient for environment-invariant mechanism certification."
+}

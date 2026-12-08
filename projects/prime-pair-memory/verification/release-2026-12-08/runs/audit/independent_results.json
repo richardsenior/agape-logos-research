@@ -1,0 +1,173 @@
+{
+  "new_audit": true,
+  "date": "2026-11-15",
+  "six_k_pair_cells": {
+    "k_min": 1,
+    "k_max": 1000000,
+    "left_is_first_bit": true,
+    "counts": {
+      "00": 625068,
+      "01": 168430,
+      "10": 168587,
+      "11": 37915
+    },
+    "retained_nonzero_cells": 374932,
+    "gap_recorded_roundtrip_exact": true,
+    "caveat": "The symbol stream without recorded gaps loses original arithmetic positions."
+  },
+  "illustrative_sieve_baseline": {
+    "test_k_min": 500001,
+    "test_k_max": 1000000,
+    "training": "none; deterministic small-prime divisibility only",
+    "activity_target": "at least one prime at 6k-1/6k+1",
+    "twin_target": "both endpoints prime",
+    "historical_auc_protocol_matched": false,
+    "results": [
+      {
+        "max_small_prime": 5,
+        "activity_auc": 0.5982651370039737,
+        "twin_auc": 0.7070324792553455,
+        "twin_eligible_fraction": 0.6
+      },
+      {
+        "max_small_prime": 7,
+        "activity_auc": 0.6437376947603346,
+        "twin_auc": 0.795760388889809,
+        "twin_eligible_fraction": 0.428572
+      },
+      {
+        "max_small_prime": 13,
+        "activity_auc": 0.6954268036168432,
+        "twin_auc": 0.8640107160011262,
+        "twin_eligible_fraction": 0.296708
+      },
+      {
+        "max_small_prime": 31,
+        "activity_auc": 0.7639899732175339,
+        "twin_auc": 0.9211672077115458,
+        "twin_eligible_fraction": 0.186278
+      }
+    ]
+  },
+  "brun_layers": [
+    {
+      "limit": 100,
+      "pairs": 8,
+      "reciprocal_mass": 1.330990365719087,
+      "log_euler_norm_squared": 1.3977064127642276,
+      "derivative_norm_squared": 7.199474731716212
+    },
+    {
+      "limit": 10000,
+      "pairs": 205,
+      "reciprocal_mass": 1.6168935574322005,
+      "log_euler_norm_squared": 1.6838629984118911,
+      "derivative_norm_squared": 19.104252923166115
+    },
+    {
+      "limit": 1000000,
+      "pairs": 8169,
+      "reciprocal_mass": 1.7107769308042213,
+      "log_euler_norm_squared": 1.777746996349756,
+      "derivative_norm_squared": 31.0833599642163
+    },
+    {
+      "limit": 10000000,
+      "pairs": 58980,
+      "reciprocal_mass": 1.7383570439172709,
+      "log_euler_norm_squared": 1.8053271123245436,
+      "derivative_norm_squared": 37.22047124187729
+    }
+  ],
+  "fresh_one_cell_passivity_failure": {
+    "left_centre": 321618,
+    "right_centre": 321708,
+    "event_locations": [
+      321619,
+      321631,
+      321647,
+      321661,
+      321679,
+      321707
+    ],
+    "omega": 16.628235040951814,
+    "reflection_modulus": 649.1648032268477,
+    "denominator_modulus": 0.0003315612125665588
+  },
+  "generic_nonprime_same_mass_failure": {
+    "omega": "3*pi",
+    "atoms": [
+      0.49,
+      0.51
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "reflection_modulus": 1.541788817394673
+  },
+  "polynomial_controls": [
+    {
+      "name": "real",
+      "max_modulus": 0.9847434628133845,
+      "max_at": [
+        -4.0,
+        0.025
+      ],
+      "violations": 0
+    },
+    {
+      "name": "off_axis",
+      "max_modulus": 72.31785256258503,
+      "max_at": [
+        0.40000000000000036,
+        0.8
+      ],
+      "violations": 3019
+    }
+  ],
+  "midpoint_controls": [
+    {
+      "endpoints": [
+        5,
+        7
+      ],
+      "both_prime": true,
+      "additive_second_difference": 0,
+      "log_second_difference": -0.02817087696669632
+    },
+    {
+      "endpoints": [
+        11,
+        13
+      ],
+      "both_prime": true,
+      "additive_second_difference": 0,
+      "log_second_difference": -0.00696866931609334
+    },
+    {
+      "endpoints": [
+        23,
+        25
+      ],
+      "both_prime": false,
+      "additive_second_difference": 0,
+      "log_second_difference": -0.0017376198985407992
+    },
+    {
+      "endpoints": [
+        119,
+        121
+      ],
+      "both_prime": false,
+      "additive_second_difference": 0,
+      "log_second_difference": -6.944685582151501e-05
+    }
+  ],
+  "v031l_small_exact_countermodels": {
+    "spectral_positive_part_compression_defect": 0.4999999999999999,
+    "compatible_contraction_norm": 0.670820393249937,
+    "defect_port_mismatch": 0.11679563459323695
+  },
+  "elapsed_seconds": 0.3880448120000892
+}

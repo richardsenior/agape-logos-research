@@ -1,0 +1,104 @@
+{
+  "case_count": 8,
+  "cases": [
+    {
+      "expected_rejection": "forbidden",
+      "id": "FORBIDDEN_TARGET_COLUMN",
+      "observed": "forbidden target/leakage columns used by coordinate program: ('eyeDetection',)",
+      "pass": true
+    },
+    {
+      "expected_rejection": "primitive",
+      "id": "CORE_PRIMITIVE_MUTATION",
+      "observed": "schema validation failed: core_primitives.2: 'RECHART' was expected",
+      "pass": true
+    },
+    {
+      "expected_rejection": "unknown",
+      "id": "UNKNOWN_FINITE_TARGET",
+      "observed": "action x targets unknown states ['C']",
+      "pass": true
+    },
+    {
+      "expected_rejection": "overlapping",
+      "id": "OVERLAPPING_SPLIT",
+      "observed": "overlapping row splits",
+      "pass": true
+    },
+    {
+      "expected_rejection": "additional properties",
+      "id": "ADDITIONAL_PROPERTY",
+      "observed": "schema validation failed: <root>: Additional properties are not allowed ('undeclared_escape_hatch' was unexpected)",
+      "pass": true
+    },
+    {
+      "expected_rejection": "EXTEND is locked",
+      "id": "LOCKED_EXTEND",
+      "observed": "EXTEND is locked in v0.24B",
+      "pass": true
+    },
+    {
+      "expected_rejection": "escapes package root",
+      "id": "PATH_ESCAPE",
+      "observed": "source path escapes package root",
+      "pass": true
+    },
+    {
+      "expected_rejection": "schema validation failed",
+      "id": "EXPRESSION_WHITELIST",
+      "observed": "schema validation failed: coordinates.0: {'op': 'eval', 'value': 'eyeDetection'} is not valid under any of the given schemas",
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "rows": [
+    {
+      "expected_rejection": "forbidden",
+      "id": "FORBIDDEN_TARGET_COLUMN",
+      "observed": "forbidden target/leakage columns used by coordinate program: ('eyeDetection',)",
+      "pass": true
+    },
+    {
+      "expected_rejection": "primitive",
+      "id": "CORE_PRIMITIVE_MUTATION",
+      "observed": "schema validation failed: core_primitives.2: 'RECHART' was expected",
+      "pass": true
+    },
+    {
+      "expected_rejection": "unknown",
+      "id": "UNKNOWN_FINITE_TARGET",
+      "observed": "action x targets unknown states ['C']",
+      "pass": true
+    },
+    {
+      "expected_rejection": "overlapping",
+      "id": "OVERLAPPING_SPLIT",
+      "observed": "overlapping row splits",
+      "pass": true
+    },
+    {
+      "expected_rejection": "additional properties",
+      "id": "ADDITIONAL_PROPERTY",
+      "observed": "schema validation failed: <root>: Additional properties are not allowed ('undeclared_escape_hatch' was unexpected)",
+      "pass": true
+    },
+    {
+      "expected_rejection": "EXTEND is locked",
+      "id": "LOCKED_EXTEND",
+      "observed": "EXTEND is locked in v0.24B",
+      "pass": true
+    },
+    {
+      "expected_rejection": "escapes package root",
+      "id": "PATH_ESCAPE",
+      "observed": "source path escapes package root",
+      "pass": true
+    },
+    {
+      "expected_rejection": "schema validation failed",
+      "id": "EXPRESSION_WHITELIST",
+      "observed": "schema validation failed: coordinates.0: {'op': 'eval', 'value': 'eyeDetection'} is not valid under any of the given schemas",
+      "pass": true
+    }
+  ]
+}

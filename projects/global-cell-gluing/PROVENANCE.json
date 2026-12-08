@@ -1,0 +1,620 @@
+{
+  "schema_version": "2.0",
+  "release_date": "2026-12-08",
+  "project": "global-cell-gluing",
+  "public_attribution": "Agape Logos",
+  "homepage": "https://www.agapelogos.pl",
+  "input_collection_sha256": "d1b666438eb703ebd19180fb6c72bc3685d907d368bcc6a523f19c015156a241",
+  "license_scope": "AGPL-3.0-or-later for original code and new release material; retained historical and third-party grants as specified in LICENSE_SCOPE.md and THIRD_PARTY_NOTICES.md.",
+  "historical_import": {
+    "note": "Verbatim provenance record from the 2026-11-16 curated input. Its hashes and unchanged-source statements refer to that earlier snapshot, not the current publication.",
+    "record": {
+      "project": "global-cell-gluing",
+      "source_archive": {
+        "name": "MRK_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION_v0_22.zip",
+        "url": "https://drive.google.com/file/d/1tqKLv4o5ogCYEL3DrJS7d9WHiJGTSOBj/view",
+        "sha256": "2389f8b80b11e376e647961adb0b3833bb7000609417b21ca3c9847c52e42abc",
+        "size_bytes": 1015465
+      },
+      "version": "0.22.0",
+      "source_files_sha256": {
+        "CITATION.cff": "31636669056707232a99798d3eeca672994c16242234cc15f202faa3cd8b4cd7",
+        "LICENSE": "f5208747483ac91d8a69300f8eda9c3bd64b7d617e2821f055a76f29b6c70bbe",
+        "LICENSE_CODE_MIT.txt": "f5208747483ac91d8a69300f8eda9c3bd64b7d617e2821f055a76f29b6c70bbe",
+        "MANIFEST_SHA256.csv": "c13067f239dbebfb8fb33a451e4fc7829670a3ea46aaa8206db38756f1eab73c",
+        "PROTOCOL_LOCK.json": "6515f5ac39bd6c666470c0794e116029127a7f7bd0a631e7dd02d5acdea5650b",
+        "PROTOCOL_LOCK.sha256": "12f1b039a33e9ea824b62046f430f774374485e4973228057e35285ff70c63aa",
+        "PROVENANCE.md": "9ae5c73e633ad2fecca465f489f105fd4e9aee7cf70dc3a08df4de0eb091097b",
+        "README_PL.md": "066d98b7605fd22b2ae492df208d9e25c27bb514eddf9d91ae695c6d15410937",
+        "REPORT_PL.md": "c1e2cc7648c94db3d70490d6cd027ad785a63646f58c75c0512e031fafb9465d",
+        "REPRODUCIBILITY.md": "de25904fceadc63fedffe028e8d1c3aff7525c0e7bc15c8e5f71684ad3fbb019",
+        "RUN_ALL.py": "750842cc4fff1deb78a0edd7ead73e18d830a146357367e5a549ca156fd4491d",
+        "RUN_CONTROLS.py": "6a56d56fa852ca7c9112841246a6c6dac31b5a12cbe184a479378b531e528201",
+        "RUN_GATE.py": "a9f855a29ba98a2002250ae71644968286cf60e124f0384b5cb655db5e68f152",
+        "START_HERE_PL.md": "408d82146141af799d06f9ae279d96b89ead8f286efe7c9c1c738772db4d898b",
+        "START_LINUX.sh": "88970ba6d698ef3e08daf64b0081cc1c54e9b9d8c371c1eaba754f348856fc93",
+        "START_WINDOWS.ps1": "56c8dba9caf26fc444cf5222e688f53f4122ec03b9dbdca7077452b04655d71c",
+        "VERDICT.txt": "fc7ac4a6ece4761b2106d762c641bd44bc451e5de8ebb0cd13d95348d9dda40a",
+        "VERSION.txt": "464863ee696ca862f6ae2bfee9728ebbd84463597825442efc62838d945b00fb",
+        "configs/default.json": "97145bd7c49961565834bd6785096b15a6d2120d514e03588786290c6fae2e75",
+        "docs/ABSTRACT_EN.md": "0351017dfefe94be3572394a5790a302c5f73376e2abd5bd013bece12aaf5370",
+        "docs/ARCHITEKTURA_v0_22.md": "840d57c6846e2694379619792a6ec894886955ebe3f5e4acf35e41c8a412e3d5",
+        "docs/CERTYFIKAT_ARCHIMEDEAN_CELL_AND_CLASSICAL_RH_NO_GO.md": "e0be7afd18a87b1424013fb6c795297cd33f2159bb7877da348f27f08cc3be39",
+        "docs/CERTYFIKAT_KOMOREK_RELACYJNYCH.md": "e7d9229ddc3d0d5f0736d46efe608880ea3dfde73efda8d226c815af1eb7fae1",
+        "docs/CERTYFIKAT_NOWEJ_JAKOSCI_RELACJI.md": "d666bb4c5d0874c478df982109537cbd4da666c14d6a7daea6c48c7df2ad5227",
+        "docs/CERTYFIKAT_WARSTWOWEGO_ZETA_GLUE.md": "6de512740c41238a3d982e047836686dac97756558603d1e97c1cf270796298c",
+        "docs/CERTYFIKAT_WEIL_MEMORY_POLARIZATION.md": "e9a98d9cfdde98f00adf3546eee217b04f6121ded897984ed17da60094a0729e",
+        "docs/CO_JEST_NATURALNE_A_CO_ZALOZONE.md": "38952b1fa257cd83f5cb8d1ac5eeb8829d0f9636bfeab3fdc1abccb88237b6de",
+        "docs/KOREKTA_MODELU_GENESIS_PO_v0_22.md": "3426e9e745e40f716209cce27c0508f4426d1385b8c269d0ba4f616f614f2ec5",
+        "docs/PROTOKOL_BADAWCZY_v0_22.md": "caf040947c1620d2cbcbfb5f3846fefbb0add74fd9387c1a6dd494a10e0ac90c",
+        "docs/PUBLICATION_CLAIM_BOUNDARY.md": "bcc161015764a4015c1cb2bc77ea18f98bdd331f5b060c8a23868193294c1228",
+        "mrk_global_zeta/__init__.py": "17754b02e58b6eb18f8d680cac745c6facc381d3013398db8e0180d12d9f60e2",
+        "mrk_global_zeta/__main__.py": "490c2bc711cd56e9a618475fb9ba8ee2ddeaca4fdbfa431d4ab34b928090c139",
+        "mrk_global_zeta/controls.py": "be2a64f2c08a99ec50756965d36c3c577d88dc4b4d41706b9e03458737cc39e2",
+        "mrk_global_zeta/experiment.py": "a0a1f884e855521033380aa8888ba1bbebe521799badf9f8db4382f6bb96a6b1",
+        "mrk_global_zeta/finite_field.py": "a67402f958a5f303b204baa349dcb12355553efe85d4ed5a921122249bcab2a4",
+        "mrk_global_zeta/global_glue.py": "f4b82847e8b4038e152fecabd4d692f19364866b6229fea35c8e6c4d5693a574",
+        "mrk_global_zeta/local_cell.py": "66941985e38e7ea0541cd5d0a93559dee976990df37201bddbf6958a9b492cfa",
+        "mrk_global_zeta/recurrence.py": "d5b8f18d175225329319ef50d0cdfbef546b98b4b78636714e2766c303d0e109",
+        "mrk_global_zeta/reporting.py": "d06ce19213a36fcf2de7cfdd649bb409df90fc4465d57a14e7a8e7622c224da1",
+        "mrk_global_zeta/riemann_boundary.py": "71b93496cc872341513b9a991751c7f33dd90cab6b985af8105814a807ce3770",
+        "outputs/PURITY_AUDIT.txt": "944e09ccb5e4aadd6eed38648aaf89c5000d86e5564c0c9e3f0021f0246c0664",
+        "outputs/TEST_RESULTS.txt": "25f51c1610742ec7aa006207a1e0b90df7e2d94be04dd9a21fd57c5319155ac9",
+        "outputs/controls/CONTROLS_REPORT_PL.md": "a1883ed68857b8208ede28a7c086a4fdf81cde2580a254dbf33db72d1cda2d25",
+        "outputs/controls/controls.json": "136aab0838b38d69cda9a6ea8470c74d539264e68bc97d91a7c8fcd5c7d3cb13",
+        "outputs/default_run/GLOBAL_ZETA_GLUE_INTERPRETER.html": "d809a2ea1d36e8043648b9d912d1834330b9b23b8fc1e3412578a03a8e69981c",
+        "outputs/default_run/REPORT_PL.md": "c1e2cc7648c94db3d70490d6cd027ad785a63646f58c75c0512e031fafb9465d",
+        "outputs/default_run/criteria.csv": "d5ba408cd8ed092381421168286c1bef24eb24f5ca0a72a93fe99c52db319117",
+        "outputs/default_run/direct_point_counts.csv": "2685e0adc9b51f1ed7eb0c3057d5a85acf31aa13e761273f670eca8d0cdcfbba",
+        "outputs/default_run/explicit_formula_reconstruction_stats.csv": "9287a0c0892252963d7e109939d59f6e8bed4f18d327c698ee9be1f4b85c4667",
+        "outputs/default_run/figures/cohomology_memory_layers.png": "fe6be7bb782009f5741cf0169cebc0d92bf0593351bb58a4fe1daf79860d1303",
+        "outputs/default_run/figures/functional_equation_completion.png": "d58c4071ded485fccf71e59fb1daf38c50798c20f3653a46b4c73998decdbefe",
+        "outputs/default_run/figures/global_counts_layered_compilation.png": "609faac5949e187a8fe26ff5e3ebb9338efda6638875e2aa07513f0d587820e4",
+        "outputs/default_run/figures/polarization_duality_control.png": "6712dc9cf775082adfa9bd79ac9462400e1c9bf1db7c8b185d4e5a4ca3267f10",
+        "outputs/default_run/figures/primitive_relation_cells_weight_circles.png": "8593ae268e2bc61212f2bc61b88563769f16b8416a56e3347b91019ec3769ffe",
+        "outputs/default_run/figures/zeros_reconstruct_prime_memory.png": "981e62315ab18f35a7bc197beea4743d92d97c1f84f8643c39690ab0b6a5d53f",
+        "outputs/default_run/memory_layer_audit.csv": "365549ee417ff6bdd571876c9098fb5fb2f7d91c08262eee3f80ea01f5e998eb",
+        "outputs/default_run/primitive_relation_cells.csv": "b6e83c6bfc1f57f95dab22b3f7fd3d2e26fab465677dbfe5b97fa362954e5dc6",
+        "outputs/default_run/result_seal.json": "747811a835085a8382751f02f16a05b4db21804817918f2a399f06a9f2494a59",
+        "outputs/default_run/result_seal.sha256": "713d322bf812d585581ddb14b7c37a813202d02a58d9c190f84861afd6efdc22",
+        "outputs/default_run/summary.json": "2b84705ac70bdbe1f4d60a29195963f7b5b0f064aece776445c3d7a8c3cfac8b",
+        "pyproject.toml": "d3a0303674790c656ba9b39c40cfc33b6265616a124a530a624602b29501a18a",
+        "pytest.ini": "c809c969ec7e11b9ff37784e9c6fcc0b7c5148d168e18b05aed797e03fbd6ead",
+        "requirements.txt": "429e33e66841488b3cb071efd5d38756c7360e835277f6f580ed03e357435023",
+        "tests/conftest.py": "f96f28e052ad8cc7c215f8a473b9f88607a464268e39221baa7c322d15bb252a",
+        "tests/test_finite_field.py": "5bb9faf1eb3450538ff5cfcbcc08c0132ff689ae6c63840cdf0869fbd15ea098",
+        "tests/test_gate.py": "7d7f84f2d8f23f94e036b5241b65182093d24b2fb9677b14435d35905b99fff6",
+        "tools/BUILD_MANIFEST.py": "327ce96cfaaaa2881cf36a3e3733417abc77576180051f1c59dfa359496e3ddf",
+        "tools/PURITY_AUDIT.py": "8b80fde68a5ff5d2fcf1113920bcb9d8ed0b9c7cad3d09e7bbeb9a4d9b221733",
+        "tools/VERIFY_MANIFEST.py": "ca2037ee16c6b5dd7bf81228f2617b7a300fb2543a94ea0b7b60dd29094baa1d",
+        "tools/generate_package_docs.py": "d16673e0145607d01e064f438d1c0dd10139060f939f147797d49136bf0aaa8e"
+      },
+      "source_changes": [],
+      "packaging_changes": [
+        "Zachowano oryginalny kod, dokumentację, licencje i małe wyniki w source/v022.",
+        "Dodano opis krytyczny, manifest i reprodukcję z niezależnym podziałem uczenie/prognoza.",
+        "Nie dołączono prywatnych rozmów ani zagnieżdżonych archiwów rodziców."
+      ],
+      "license": "Oryginalna LICENSE_CODE_MIT.txt zachowana bez zmian.",
+      "verification_date": "2026-11-16"
+    }
+  },
+  "release_changes": {
+    "modified": [
+      {
+        "path": "LICENSE_CODE_MIT.txt",
+        "original_sha256": "f5208747483ac91d8a69300f8eda9c3bd64b7d617e2821f055a76f29b6c70bbe",
+        "release_sha256": "3b2a0937bac28a499c785e8cce80337aa26aba150cafa953eb64e6344933d9d4"
+      },
+      {
+        "path": "PROJECT.json",
+        "original_sha256": "b8626e17d7f69d31a28ee520f4e52e36fb7d2f42f4d546ae1441d2d6e14bf4e0",
+        "release_sha256": "64b82c742b45d1b9a96898f227233109d2a6bc847265588f8372445b07b566e0"
+      },
+      {
+        "path": "README.md",
+        "original_sha256": "e5a7d3fbdf4914b79635fa9bafcea12f31c2df7855df6ee577ab091e8ebe3a27",
+        "release_sha256": "0a47f09e7d4bb46f51b6b791a78eff611480f2262d24c3012c068206f2a2766d"
+      },
+      {
+        "path": "README_PL.md",
+        "original_sha256": "135cc253d58edfb38b6ffaaaeb2f420b7a588f625042235089bfc7f6403b9e9e",
+        "release_sha256": "0a47f09e7d4bb46f51b6b791a78eff611480f2262d24c3012c068206f2a2766d"
+      },
+      {
+        "path": "source/v022/CITATION.cff",
+        "original_sha256": "31636669056707232a99798d3eeca672994c16242234cc15f202faa3cd8b4cd7",
+        "release_sha256": "a0a705d6a36f2b22f616beb0da03b6d584fa7ad9553da5060c036aa543cbf950"
+      },
+      {
+        "path": "source/v022/LICENSE",
+        "original_sha256": "f5208747483ac91d8a69300f8eda9c3bd64b7d617e2821f055a76f29b6c70bbe",
+        "release_sha256": "3b2a0937bac28a499c785e8cce80337aa26aba150cafa953eb64e6344933d9d4"
+      },
+      {
+        "path": "source/v022/LICENSE_CODE_MIT.txt",
+        "original_sha256": "f5208747483ac91d8a69300f8eda9c3bd64b7d617e2821f055a76f29b6c70bbe",
+        "release_sha256": "3b2a0937bac28a499c785e8cce80337aa26aba150cafa953eb64e6344933d9d4"
+      }
+    ],
+    "added": [
+      ".gitignore",
+      "CITATION.cff",
+      "DESCRIPTION_EN.md",
+      "DESCRIPTION_PL.md",
+      "LICENSE",
+      "LICENSE_SCOPE.md",
+      "NOTICE",
+      "README_EN.md",
+      "SCIENTIFIC_VALUE_PL.md",
+      "THIRD_PARTY_NOTICES.md",
+      "verification/release-2026-12-08/INDEX.json",
+      "verification/release-2026-12-08/results/original_gate.json",
+      "verification/release-2026-12-08/results/verification.json"
+    ],
+    "omitted_from_publication": [],
+    "scientific_source_code_unchanged": true,
+    "note": "Attribution, licenses, metadata, documentation and wrappers changed. Current hashes are listed below. Historical manifests inside source/history remain evidence of their own versions."
+  },
+  "current_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 474,
+      "sha256": "33149c6efae6f8630f2fc8810cc5ac9113cc0d0d300cd521d60f92a6da37e02e"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 618,
+      "sha256": "3d2e11ac38fed68223966f11f9a7c221880a6ece4b292a69bd93bfa5d6d7b706"
+    },
+    {
+      "path": "DESCRIPTION_EN.md",
+      "bytes": 1639,
+      "sha256": "1ded344a55c85d9fd58c33e20db3d312a983cb070480be2ca1c651025241ab93"
+    },
+    {
+      "path": "DESCRIPTION_PL.md",
+      "bytes": 1780,
+      "sha256": "571900bc75a1ee9cc0321ec145a6374d1718f69d437f12412d939729d411ecf9"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "LICENSE_CODE_MIT.txt",
+      "bytes": 736,
+      "sha256": "3b2a0937bac28a499c785e8cce80337aa26aba150cafa953eb64e6344933d9d4"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "bytes": 2376,
+      "sha256": "eabf4b1dbca5d3dcf70d83c3cc0181981ae0d94ba0c388d7a702b5d30c2b858d"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 661,
+      "sha256": "7c4232ef67492806bbe828d48791401a8833073528565479c454761c7ddd48b8"
+    },
+    {
+      "path": "PROJECT.json",
+      "bytes": 8998,
+      "sha256": "64b82c742b45d1b9a96898f227233109d2a6bc847265588f8372445b07b566e0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3004,
+      "sha256": "0a47f09e7d4bb46f51b6b791a78eff611480f2262d24c3012c068206f2a2766d"
+    },
+    {
+      "path": "README_EN.md",
+      "bytes": 3248,
+      "sha256": "82f61ba1abd7eb3f9413c420f8d82d3629b80b910e03f0232246d48488e28b3f"
+    },
+    {
+      "path": "README_PL.md",
+      "bytes": 3004,
+      "sha256": "0a47f09e7d4bb46f51b6b791a78eff611480f2262d24c3012c068206f2a2766d"
+    },
+    {
+      "path": "SCIENTIFIC_VALUE_PL.md",
+      "bytes": 2946,
+      "sha256": "9c05d5def616722fc836a5ca39be342e387589a1fadf0d65eac1910add434201"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 2691,
+      "sha256": "7f7c213a6aa373034ac4e7896d716ce8ac5b8ed9e17f08be30d0cc09152d2943"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 5798,
+      "sha256": "028fd59128a3f9424d7b48d674b9a745b5c23fcf448d0212bc332c2774c3e838"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 76,
+      "sha256": "429e33e66841488b3cb071efd5d38756c7360e835277f6f580ed03e357435023"
+    },
+    {
+      "path": "results/original_gate.json",
+      "bytes": 27670,
+      "sha256": "e65f5434923f12fad8091ef2a6d7b3201ae76a91b24d469a103d9f4867a930f1"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 2612,
+      "sha256": "c48b2d502a7748671a6d93cb202a2c78d6b9ecb333e87ec7cc23fbe90755993f"
+    },
+    {
+      "path": "source/v022/CITATION.cff",
+      "bytes": 313,
+      "sha256": "a0a705d6a36f2b22f616beb0da03b6d584fa7ad9553da5060c036aa543cbf950"
+    },
+    {
+      "path": "source/v022/LICENSE",
+      "bytes": 736,
+      "sha256": "3b2a0937bac28a499c785e8cce80337aa26aba150cafa953eb64e6344933d9d4"
+    },
+    {
+      "path": "source/v022/LICENSE_CODE_MIT.txt",
+      "bytes": 736,
+      "sha256": "3b2a0937bac28a499c785e8cce80337aa26aba150cafa953eb64e6344933d9d4"
+    },
+    {
+      "path": "source/v022/MANIFEST_SHA256.csv",
+      "bytes": 7012,
+      "sha256": "c13067f239dbebfb8fb33a451e4fc7829670a3ea46aaa8206db38756f1eab73c"
+    },
+    {
+      "path": "source/v022/PROTOCOL_LOCK.json",
+      "bytes": 1947,
+      "sha256": "6515f5ac39bd6c666470c0794e116029127a7f7bd0a631e7dd02d5acdea5650b"
+    },
+    {
+      "path": "source/v022/PROTOCOL_LOCK.sha256",
+      "bytes": 85,
+      "sha256": "12f1b039a33e9ea824b62046f430f774374485e4973228057e35285ff70c63aa"
+    },
+    {
+      "path": "source/v022/PROVENANCE.md",
+      "bytes": 229,
+      "sha256": "9ae5c73e633ad2fecca465f489f105fd4e9aee7cf70dc3a08df4de0eb091097b"
+    },
+    {
+      "path": "source/v022/README_PL.md",
+      "bytes": 306,
+      "sha256": "066d98b7605fd22b2ae492df208d9e25c27bb514eddf9d91ae695c6d15410937"
+    },
+    {
+      "path": "source/v022/REPORT_PL.md",
+      "bytes": 8185,
+      "sha256": "c1e2cc7648c94db3d70490d6cd027ad785a63646f58c75c0512e031fafb9465d"
+    },
+    {
+      "path": "source/v022/REPRODUCIBILITY.md",
+      "bytes": 215,
+      "sha256": "de25904fceadc63fedffe028e8d1c3aff7525c0e7bc15c8e5f71684ad3fbb019"
+    },
+    {
+      "path": "source/v022/RUN_ALL.py",
+      "bytes": 1385,
+      "sha256": "750842cc4fff1deb78a0edd7ead73e18d830a146357367e5a549ca156fd4491d"
+    },
+    {
+      "path": "source/v022/RUN_CONTROLS.py",
+      "bytes": 240,
+      "sha256": "6a56d56fa852ca7c9112841246a6c6dac31b5a12cbe184a479378b531e528201"
+    },
+    {
+      "path": "source/v022/RUN_GATE.py",
+      "bytes": 83,
+      "sha256": "a9f855a29ba98a2002250ae71644968286cf60e124f0384b5cb655db5e68f152"
+    },
+    {
+      "path": "source/v022/START_HERE_PL.md",
+      "bytes": 310,
+      "sha256": "408d82146141af799d06f9ae279d96b89ead8f286efe7c9c1c738772db4d898b"
+    },
+    {
+      "path": "source/v022/START_LINUX.sh",
+      "bytes": 45,
+      "sha256": "88970ba6d698ef3e08daf64b0081cc1c54e9b9d8c371c1eaba754f348856fc93"
+    },
+    {
+      "path": "source/v022/START_WINDOWS.ps1",
+      "bytes": 50,
+      "sha256": "56c8dba9caf26fc444cf5222e688f53f4122ec03b9dbdca7077452b04655d71c"
+    },
+    {
+      "path": "source/v022/VERDICT.txt",
+      "bytes": 80,
+      "sha256": "fc7ac4a6ece4761b2106d762c641bd44bc451e5de8ebb0cd13d95348d9dda40a"
+    },
+    {
+      "path": "source/v022/VERSION.txt",
+      "bytes": 7,
+      "sha256": "464863ee696ca862f6ae2bfee9728ebbd84463597825442efc62838d945b00fb"
+    },
+    {
+      "path": "source/v022/configs/default.json",
+      "bytes": 551,
+      "sha256": "97145bd7c49961565834bd6785096b15a6d2120d514e03588786290c6fae2e75"
+    },
+    {
+      "path": "source/v022/docs/ABSTRACT_EN.md",
+      "bytes": 997,
+      "sha256": "0351017dfefe94be3572394a5790a302c5f73376e2abd5bd013bece12aaf5370"
+    },
+    {
+      "path": "source/v022/docs/ARCHITEKTURA_v0_22.md",
+      "bytes": 1247,
+      "sha256": "840d57c6846e2694379619792a6ec894886955ebe3f5e4acf35e41c8a412e3d5"
+    },
+    {
+      "path": "source/v022/docs/CERTYFIKAT_ARCHIMEDEAN_CELL_AND_CLASSICAL_RH_NO_GO.md",
+      "bytes": 368,
+      "sha256": "e0be7afd18a87b1424013fb6c795297cd33f2159bb7877da348f27f08cc3be39"
+    },
+    {
+      "path": "source/v022/docs/CERTYFIKAT_KOMOREK_RELACYJNYCH.md",
+      "bytes": 328,
+      "sha256": "e7d9229ddc3d0d5f0736d46efe608880ea3dfde73efda8d226c815af1eb7fae1"
+    },
+    {
+      "path": "source/v022/docs/CERTYFIKAT_NOWEJ_JAKOSCI_RELACJI.md",
+      "bytes": 908,
+      "sha256": "d666bb4c5d0874c478df982109537cbd4da666c14d6a7daea6c48c7df2ad5227"
+    },
+    {
+      "path": "source/v022/docs/CERTYFIKAT_WARSTWOWEGO_ZETA_GLUE.md",
+      "bytes": 320,
+      "sha256": "6de512740c41238a3d982e047836686dac97756558603d1e97c1cf270796298c"
+    },
+    {
+      "path": "source/v022/docs/CERTYFIKAT_WEIL_MEMORY_POLARIZATION.md",
+      "bytes": 388,
+      "sha256": "e9a98d9cfdde98f00adf3546eee217b04f6121ded897984ed17da60094a0729e"
+    },
+    {
+      "path": "source/v022/docs/CO_JEST_NATURALNE_A_CO_ZALOZONE.md",
+      "bytes": 812,
+      "sha256": "38952b1fa257cd83f5cb8d1ac5eeb8829d0f9636bfeab3fdc1abccb88237b6de"
+    },
+    {
+      "path": "source/v022/docs/KOREKTA_MODELU_GENESIS_PO_v0_22.md",
+      "bytes": 1301,
+      "sha256": "3426e9e745e40f716209cce27c0508f4426d1385b8c269d0ba4f616f614f2ec5"
+    },
+    {
+      "path": "source/v022/docs/PROTOKOL_BADAWCZY_v0_22.md",
+      "bytes": 487,
+      "sha256": "caf040947c1620d2cbcbfb5f3846fefbb0add74fd9387c1a6dd494a10e0ac90c"
+    },
+    {
+      "path": "source/v022/docs/PUBLICATION_CLAIM_BOUNDARY.md",
+      "bytes": 540,
+      "sha256": "bcc161015764a4015c1cb2bc77ea18f98bdd331f5b060c8a23868193294c1228"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/__init__.py",
+      "bytes": 177,
+      "sha256": "17754b02e58b6eb18f8d680cac745c6facc381d3013398db8e0180d12d9f60e2"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/__main__.py",
+      "bytes": 68,
+      "sha256": "490c2bc711cd56e9a618475fb9ba8ee2ddeaca4fdbfa431d4ab34b928090c139"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/controls.py",
+      "bytes": 4125,
+      "sha256": "be2a64f2c08a99ec50756965d36c3c577d88dc4b4d41706b9e03458737cc39e2"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/experiment.py",
+      "bytes": 10736,
+      "sha256": "a0a1f884e855521033380aa8888ba1bbebe521799badf9f8db4382f6bb96a6b1"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/finite_field.py",
+      "bytes": 5878,
+      "sha256": "a67402f958a5f303b204baa349dcb12355553efe85d4ed5a921122249bcab2a4"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/global_glue.py",
+      "bytes": 11911,
+      "sha256": "f4b82847e8b4038e152fecabd4d692f19364866b6229fea35c8e6c4d5693a574"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/local_cell.py",
+      "bytes": 4680,
+      "sha256": "66941985e38e7ea0541cd5d0a93559dee976990df37201bddbf6958a9b492cfa"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/recurrence.py",
+      "bytes": 3402,
+      "sha256": "d5b8f18d175225329319ef50d0cdfbef546b98b4b78636714e2766c303d0e109"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/reporting.py",
+      "bytes": 10785,
+      "sha256": "d06ce19213a36fcf2de7cfdd649bb409df90fc4465d57a14e7a8e7622c224da1"
+    },
+    {
+      "path": "source/v022/mrk_global_zeta/riemann_boundary.py",
+      "bytes": 3976,
+      "sha256": "71b93496cc872341513b9a991751c7f33dd90cab6b985af8105814a807ce3770"
+    },
+    {
+      "path": "source/v022/outputs/PURITY_AUDIT.txt",
+      "bytes": 360,
+      "sha256": "944e09ccb5e4aadd6eed38648aaf89c5000d86e5564c0c9e3f0021f0246c0664"
+    },
+    {
+      "path": "source/v022/outputs/TEST_RESULTS.txt",
+      "bytes": 99,
+      "sha256": "25f51c1610742ec7aa006207a1e0b90df7e2d94be04dd9a21fd57c5319155ac9"
+    },
+    {
+      "path": "source/v022/outputs/controls/CONTROLS_REPORT_PL.md",
+      "bytes": 276,
+      "sha256": "a1883ed68857b8208ede28a7c086a4fdf81cde2580a254dbf33db72d1cda2d25"
+    },
+    {
+      "path": "source/v022/outputs/controls/controls.json",
+      "bytes": 515,
+      "sha256": "136aab0838b38d69cda9a6ea8470c74d539264e68bc97d91a7c8fcd5c7d3cb13"
+    },
+    {
+      "path": "source/v022/outputs/default_run/GLOBAL_ZETA_GLUE_INTERPRETER.html",
+      "bytes": 713481,
+      "sha256": "d809a2ea1d36e8043648b9d912d1834330b9b23b8fc1e3412578a03a8e69981c"
+    },
+    {
+      "path": "source/v022/outputs/default_run/REPORT_PL.md",
+      "bytes": 8185,
+      "sha256": "c1e2cc7648c94db3d70490d6cd027ad785a63646f58c75c0512e031fafb9465d"
+    },
+    {
+      "path": "source/v022/outputs/default_run/criteria.csv",
+      "bytes": 1080,
+      "sha256": "d5ba408cd8ed092381421168286c1bef24eb24f5ca0a72a93fe99c52db319117"
+    },
+    {
+      "path": "source/v022/outputs/default_run/direct_point_counts.csv",
+      "bytes": 282,
+      "sha256": "2685e0adc9b51f1ed7eb0c3057d5a85acf31aa13e761273f670eca8d0cdcfbba"
+    },
+    {
+      "path": "source/v022/outputs/default_run/explicit_formula_reconstruction_stats.csv",
+      "bytes": 311,
+      "sha256": "9287a0c0892252963d7e109939d59f6e8bed4f18d327c698ee9be1f4b85c4667"
+    },
+    {
+      "path": "source/v022/outputs/default_run/figures/cohomology_memory_layers.png",
+      "bytes": 105600,
+      "sha256": "fe6be7bb782009f5741cf0169cebc0d92bf0593351bb58a4fe1daf79860d1303"
+    },
+    {
+      "path": "source/v022/outputs/default_run/figures/functional_equation_completion.png",
+      "bytes": 46056,
+      "sha256": "d58c4071ded485fccf71e59fb1daf38c50798c20f3653a46b4c73998decdbefe"
+    },
+    {
+      "path": "source/v022/outputs/default_run/figures/global_counts_layered_compilation.png",
+      "bytes": 96402,
+      "sha256": "609faac5949e187a8fe26ff5e3ebb9338efda6638875e2aa07513f0d587820e4"
+    },
+    {
+      "path": "source/v022/outputs/default_run/figures/polarization_duality_control.png",
+      "bytes": 114072,
+      "sha256": "6712dc9cf775082adfa9bd79ac9462400e1c9bf1db7c8b185d4e5a4ca3267f10"
+    },
+    {
+      "path": "source/v022/outputs/default_run/figures/primitive_relation_cells_weight_circles.png",
+      "bytes": 90849,
+      "sha256": "8593ae268e2bc61212f2bc61b88563769f16b8416a56e3347b91019ec3769ffe"
+    },
+    {
+      "path": "source/v022/outputs/default_run/figures/zeros_reconstruct_prime_memory.png",
+      "bytes": 77920,
+      "sha256": "981e62315ab18f35a7bc197beea4743d92d97c1f84f8643c39690ab0b6a5d53f"
+    },
+    {
+      "path": "source/v022/outputs/default_run/memory_layer_audit.csv",
+      "bytes": 545,
+      "sha256": "365549ee417ff6bdd571876c9098fb5fb2f7d91c08262eee3f80ea01f5e998eb"
+    },
+    {
+      "path": "source/v022/outputs/default_run/primitive_relation_cells.csv",
+      "bytes": 1009,
+      "sha256": "b6e83c6bfc1f57f95dab22b3f7fd3d2e26fab465677dbfe5b97fa362954e5dc6"
+    },
+    {
+      "path": "source/v022/outputs/default_run/result_seal.json",
+      "bytes": 703,
+      "sha256": "747811a835085a8382751f02f16a05b4db21804817918f2a399f06a9f2494a59"
+    },
+    {
+      "path": "source/v022/outputs/default_run/result_seal.sha256",
+      "bytes": 83,
+      "sha256": "713d322bf812d585581ddb14b7c37a813202d02a58d9c190f84861afd6efdc22"
+    },
+    {
+      "path": "source/v022/outputs/default_run/summary.json",
+      "bytes": 27667,
+      "sha256": "2b84705ac70bdbe1f4d60a29195963f7b5b0f064aece776445c3d7a8c3cfac8b"
+    },
+    {
+      "path": "source/v022/pyproject.toml",
+      "bytes": 285,
+      "sha256": "d3a0303674790c656ba9b39c40cfc33b6265616a124a530a624602b29501a18a"
+    },
+    {
+      "path": "source/v022/pytest.ini",
+      "bytes": 27,
+      "sha256": "c809c969ec7e11b9ff37784e9c6fcc0b7c5148d168e18b05aed797e03fbd6ead"
+    },
+    {
+      "path": "source/v022/requirements.txt",
+      "bytes": 76,
+      "sha256": "429e33e66841488b3cb071efd5d38756c7360e835277f6f580ed03e357435023"
+    },
+    {
+      "path": "source/v022/tests/conftest.py",
+      "bytes": 354,
+      "sha256": "f96f28e052ad8cc7c215f8a473b9f88607a464268e39221baa7c322d15bb252a"
+    },
+    {
+      "path": "source/v022/tests/test_finite_field.py",
+      "bytes": 303,
+      "sha256": "5bb9faf1eb3450538ff5cfcbcc08c0132ff689ae6c63840cdf0869fbd15ea098"
+    },
+    {
+      "path": "source/v022/tests/test_gate.py",
+      "bytes": 3574,
+      "sha256": "7d7f84f2d8f23f94e036b5241b65182093d24b2fb9677b14435d35905b99fff6"
+    },
+    {
+      "path": "source/v022/tools/BUILD_MANIFEST.py",
+      "bytes": 662,
+      "sha256": "327ce96cfaaaa2881cf36a3e3733417abc77576180051f1c59dfa359496e3ddf"
+    },
+    {
+      "path": "source/v022/tools/PURITY_AUDIT.py",
+      "bytes": 3213,
+      "sha256": "8b80fde68a5ff5d2fcf1113920bcb9d8ed0b9c7cad3d09e7bbeb9a4d9b221733"
+    },
+    {
+      "path": "source/v022/tools/VERIFY_MANIFEST.py",
+      "bytes": 491,
+      "sha256": "ca2037ee16c6b5dd7bf81228f2617b7a300fb2543a94ea0b7b60dd29094baa1d"
+    },
+    {
+      "path": "source/v022/tools/generate_package_docs.py",
+      "bytes": 20096,
+      "sha256": "d16673e0145607d01e064f438d1c0dd10139060f939f147797d49136bf0aaa8e"
+    },
+    {
+      "path": "verification/release-2026-12-08/INDEX.json",
+      "bytes": 1977,
+      "sha256": "fd9c2a03996736a298b55e39066a795278c34d88fa73513fd0e85fa484b7edbb"
+    },
+    {
+      "path": "verification/release-2026-12-08/results/original_gate.json",
+      "bytes": 27669,
+      "sha256": "ecdaa4dc114859db43dab1090a0978054eaa4d6354b80f91d70184fbaedc0a2e"
+    },
+    {
+      "path": "verification/release-2026-12-08/results/verification.json",
+      "bytes": 2611,
+      "sha256": "4b2c70141d99b01dad4153798fc6a7ed2cca6c8952fc9a8fdc7428e92c9ff3b0"
+    }
+  ],
+  "inventory_excludes": [
+    "PROVENANCE.json",
+    "CHECKSUMS.sha256"
+  ]
+}

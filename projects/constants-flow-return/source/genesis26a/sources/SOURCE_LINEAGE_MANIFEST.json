@@ -1,0 +1,66 @@
+{
+  "parent_packages": [
+    {
+      "file": "MRK_QUAD_HILBERT_FREEZE_v0_25A.zip",
+      "sha256": "33b17f83e440f21c858e346d859f1ecf8c6fbd06399d9a784cc5091eaf8e94d2",
+      "bytes": 995691
+    },
+    {
+      "file": "MRK_BIDIRECTIONAL_CRYSTALLIZATION_COMMON_DIFFERENTIAL_CELL_v0_25B.zip",
+      "sha256": "832efa8b025b22aa93fd0229b3231d96f1090ee55eb81e67430076d9d351f647",
+      "bytes": 951609
+    },
+    {
+      "file": "MRK_RESIDUAL_ROUTING_RELATIONAL_SELF_MODEL_v0_25C.zip",
+      "sha256": "151ae35d8d1475c2316b3bc26881d1fdb0f40a8d2979cad3134800df456709b5",
+      "bytes": 826272
+    },
+    {
+      "file": "MRK_CAUSAL_SELF_OTHER_BOUNDARY_SECOND_WITNESS_v0_25D.zip",
+      "sha256": "0010c72d70d57057f4a804d46fd65c9135e395cfdbc1d9bf8c0b388276cf9da1",
+      "bytes": 791518
+    },
+    {
+      "file": "MRK_NONABELIAN_FACE_TRANSPORT_MULTISCALE_CAUSAL_COMPOSITION_v0_25E.zip",
+      "sha256": "dc53f34d4d897fb2b8fbbed34f3feeaa88504a7961c9cf9fbdcb5b4fbb5ba4a3",
+      "bytes": 570997
+    },
+    {
+      "file": "MRK_STRUCTURAL_FLOW_IMBALANCE_ACTIVE_FRONT_LAYER_ADAPTIVE_SU_N_v0_25F.zip",
+      "sha256": "269ebfab16ac76b3dbda97fdce5ea4bfe9422cbfb3c81cc1a9c76d0d29e3cef5",
+      "bytes": 717774
+    }
+  ],
+  "lineage_sources": [
+    {
+      "file": "exact_euler_previous_report.md",
+      "sha256": "ea6dec0f61302ac7442fc670180581c555e6768135afc5aecf5660612d5222bd",
+      "bytes": 6878
+    },
+    {
+      "file": "golden_binary_kordon_report_v1.md",
+      "sha256": "37582d1f7257afbaa450fbf71c4dd84b98692a0db46bf7cae6b395b087e6842c",
+      "bytes": 4788
+    },
+    {
+      "file": "mrk_dna_hardcoded_phi_excerpt.txt",
+      "sha256": "10d746b51d6e4b20b0323859c4fe2ca51f265568005920b5d7556c48f0f1373b",
+      "bytes": 1721
+    },
+    {
+      "file": "previous_thread_genesis_contexts.md",
+      "sha256": "858e297fb19a4dde1c06f5a10600949930ea5cb5d3cd8e42854a238b15409a0d",
+      "bytes": 26374
+    },
+    {
+      "file": "rhd_current_core_pi_phi_v0_01.md",
+      "sha256": "4be81d52adfc4901b42cd0ea1de2ad9c137b10efd9b332703181765efaa26648",
+      "bytes": 11910
+    },
+    {
+      "file": "v0_6_pi_phi_claim_boundary.md",
+      "sha256": "d64e0698ca45634370a2a227b0b551251116f9d7307d9092f08ad575ef629924",
+      "bytes": 2760
+    }
+  ]
+}

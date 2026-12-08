@@ -1,0 +1,8 @@
+claim,status,boundary
+"e, pi, phi are generated without their numerical values in the generator",VERIFIED_NUMERICALLY_AND_ALGEBRAICALLY,The chosen minimality language is still a modelling choice.
+v0.25 four-port cell can be compiled from smaller relations,VERIFIED_FOR_LOCAL_KINEMATICS,Global spherical/Hilbert realization remains inherited from v0.25A.
+primes compile from successor and multiplication,EXACT_FINITE,No claim that arithmetic alone is physical spacetime.
+Euler local-global fold,EXACT_FINITE,Infinite analytic continuation is not established by this finite test.
+theta mirror selects the closure invariant,VERIFIED_NUMERICALLY,"This is a precursor to the zeta functional equation, not RH."
+current physics is compiled,NOT_ESTABLISHED,"Only kinematic seeds for flow, U(1), plaquettes and quaternionic extension are obtained."
+RH is proved,FALSE_NOT_CLAIMED,Positivity/spectral convergence remains open.

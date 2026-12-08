@@ -1,0 +1,132 @@
+# Agape Logos - Projekty badawcze
+
+https://www.agapelogos.pl
+
+## Genesis — jak kolejność działań staje się pamięcią
+
+Genesis bada, jak najprostszy układ może zachować informację o kolejności zdarzeń. Punktem wyjścia są dwie współrzędne binarne oraz dodatkowy bit pamięci. Projekt sprawdza, kiedy wykonanie tych samych działań w różnym porządku prowadzi do odmiennego wyniku i jaki koszt zapisu wiąże się z taką zdolnością. Dzięki niewielkiej liczbie możliwości można przeanalizować całą przyjętą klasę reguł, zamiast opierać wnioski wyłącznie na wybranych przykładach.
+
+Pełna enumeracja objęła 512 reguł. Sześć najtańszych reguł spełniających założone warunki i zachowujących znaczenie kolejności należy do znanej grupy symetrii kwadratu, oznaczanej D4. Druga część projektu bada dwa sprzężone rejestry i ich wspólną pamięć. Kontrolowane odcięcie połączenia, przeniesienie stanu oraz sprawdzenie kierunku oddziaływania pozwalają ustalić, przez jaki element rzeczywiście przechodzi obserwowany efekt. Wynikom towarzyszą obliczenia symboliczne i dokładne kontrole stanów.
+
+Wartość projektu leży w połączeniu wyczerpującej klasyfikacji z eksperymentami, które rozdzielają samo podobieństwo zachowania od wpływu wspólnej pamięci. Wyniki dotyczą jasno określonej architektury: binarnego opisu, centralnego bitu i wybranego sposobu liczenia kosztu. Stanowią podstawę do badania minimalnych mechanizmów pamięci w modelach obliczeniowych. Dalszy rozwój obejmuje większe alfabety stanów, inne koszty zapisu oraz zaburzenia sprzężenia. Pozwoli sprawdzić, które zależności przetrwają zmianę konstrukcji, a które wynikają z jej szczególnych założeń matematycznych i konstrukcyjnych.
+
+## FLOW–RETURN–LIFT — stałe matematyczne, powrót i pamięć
+
+FLOW–RETURN–LIFT bada związki między przepływem, powrotem do wcześniejszego stanu i rozbudową pamięci potrzebnej do przewidywania. W centrum projektu znajduje się pytanie, jak znane stałe i funkcje matematyczne pojawiają się w prostych procesach obliczeniowych. Poszczególne konstrukcje prowadzą do liczby e, liczby π, złotej proporcji oraz sinusa i cosinusa, bez wpisywania rozwinięć dziesiętnych tych wartości do generatora. Ich źródłem są określone reguły składania zmian, obrotu i rekurencji.
+
+W przeprowadzonych kontrolach odtworzono zbieżność tych konstrukcji oraz sprawdzono ich zależność od rozdzielczości i przyjętego zegara. Eksperymenty pokazują, jak dokładność wyniku zmienia się wraz ze sposobem wykonywania kolejnych kroków. Osobno zbadano, które części mechanizmu rzeczywiście wpływają na wynik. Kontrola odłączenia jednego kanału pokazała, że jego obecność nie jest konieczna dla części rezultatów. Pomaga to precyzyjnie ustalić, co wynika z przepływu, a co zostało wcześniej zapisane w architekturze.
+
+Projekt rozwija także rozróżnienie między pamięcią przechowywaną, aktywnie wykorzystywaną i potrzebną do prognozowania. Wyniki są konstrukcjami warunkowymi: zależą od wybranej algebry, metryki, normalizacji czasu i reguł rozbudowy modelu. Ich znaczenie polega na pokazaniu tych zależności w uruchamialnym kodzie i poddaniu ich kontrolom. Kolejnym etapem jest jeden wspólny mechanizm, w którym zachowana historia wpływa na dalszy przepływ, oraz sprawdzenie odporności uzyskiwanych zależności na zmianę sposobu opisu.
+
+## Hysteretic Law Decoder — przewidywanie układów z pamięcią
+
+Hysteretic Law Decoder bada układy, których odpowiedź zależy od aktualnego wejścia oraz przebytej drogi. Przy tej samej wartości wymuszenia mogą one zachowywać się inaczej, ponieważ zachowują ślad wcześniejszych zmian. Celem projektu jest wykorzystanie tej historii do prognozowania dalszego przebiegu. Model rozdziela dyskretną trasę zmian, ciągły stan oraz wyuczone wagi. Poszczególne składniki można niezależnie wyłączać, aby sprawdzić ich rzeczywisty udział w trafności przewidywań.
+
+Badania objęły pięć syntetycznych światów, z osobnym uczeniem dla każdego z nich i łącznie 60 prognozami. Powtórny audyt odtworzył wyniki oraz poprawił porównanie z wariantem pozbawionym historii. Po tej korekcie pełny model nadal uzyskiwał lepszy wynik w 52 przypadkach, choć jego przewaga była mniejsza niż w pierwotnym porównaniu. Eksperymenty pokazują użyteczność pamięci w tej klasie zadań i pozwalają oddzielić wpływ całego modelu od wkładu poszczególnych mechanizmów.
+
+Prognozy zakładają znajomość przyszłego wymuszenia: model przewiduje odpowiedź układu na zadane działanie. Obecne wyniki dotyczą danych sztucznych oraz obiektów, na których model wcześniej się uczył. Projekt jest prototypem identyfikacji dynamiki, z możliwym kierunkiem zastosowań w analizie sygnałów i sterowaniu. Następny etap to test według wcześniej ustalonej procedury na nowym obiekcie pomiarowym oraz nowych wymuszeniach. Porównanie z silnymi metodami odniesienia przy jednakowym budżecie danych pozwoli określić, kiedy dodatkowa reprezentacja historii przynosi praktyczną korzyść.
+
+## Dynamika na pomiarach — sprawdzian modeli poza symulacją
+
+Projekt przenosi badanie pamięci i reprezentacji dynamiki na publiczne dane pomiarowe Silverbox i Cascaded Tanks. Sprawdza, jak wybór modelu wpływa na przewidywanie odpowiedzi rzeczywistego układu oraz kiedy pozostający błąd uzasadnia dodanie nowej zmiennej opisowej. Syntetyczny model Bouc–Wena służy jako dodatkowa kontrola. Takie zestawienie pozwala porównywać zachowanie metod w warunkach kontrolowanych i w danych, których szczegółów nie ustala autor generatora.
+
+W zbiorze Silverbox dobre rezultaty osiągnął wielomianowy model NARX, wykorzystujący wcześniejsze wartości sygnałów. W Cascaded Tanks pełny wariant wypadł gorzej od wariantu uproszczonego. Oba wyniki pozostają częścią oceny, dzięki czemu zakres skuteczności metody jest widoczny. Osobna procedura bada, czy błąd przewidywania zawiera informację wymagającą dodatkowej osi. W niezmodyfikowanych pomiarach odmówiła jej utworzenia; kontrolowane dodawanie sygnałów pozwalało sprawdzać zdolność wykrywania nowych wymiarów. Audyt ponownie zasymulował 15 zapisanych modeli, bez powtarzania całego procesu ich wyboru i uczenia.
+
+Wartość projektu wynika z zestawienia trafnych prognoz, nieudanego przeniesienia metody i procedury ograniczającej niepotrzebną rozbudowę opisu. Jest to narzędzie do oceny modeli na konkretnych danych, z jawnymi warunkami porównania. Dalsze prace powinny objąć niezależny obiekt pomiarowy, długie przebiegi symulacji oraz koszt obliczeniowy. Szczególnie istotne będzie ustalenie, czy zwiększenie złożoności daje powtarzalną poprawę poza danymi użytymi do wyboru modelu i czy utrzymuje się ona przy zmianie wymuszenia. Do odtworzenia części Silverbox trzeba osobno pobrać oryginalny zbiór danych.
+
+## Dimension Birth Atlas — kiedy sygnał potrzebuje nowego wymiaru
+
+Dimension Birth Atlas bada, ile niezależnych rytmów naprawdę kryje się w obserwowanym sygnale. Wiele widocznych częstotliwości może pochodzić z jednego procesu: być jego harmonicznymi, czyli wielokrotnościami podstawowego rytmu. Projekt szuka sposobu odróżnienia takiej sytuacji od obecności dodatkowej, niezależnej fazy. Nazwa „narodziny wymiaru” oznacza tutaj rozszerzenie opisu potrzebnego do wyjaśnienia danych. Jest to pytanie o budowę modelu, istotne wszędzie tam, gdzie z jednego przebiegu trzeba odtworzyć ukryte składowe.
+
+Metoda analizuje to, czego dotychczasowy opis nie potrafi wyjaśnić, sprawdza zgodność lokalnych reprezentacji oraz ocenia wynik na odłożonej części sygnału. Uwzględnia też zależności między częstotliwościami. W ponownie wykonanych eksperymentach syntetycznych poprawnie zachowała jeden wymiar dla wspólnych harmonicznych i rozpoznała dwa wymiary dla pary niezależnych rytmów quasiokresowych. Pakiet zawiera również kontrole matematyczne i testy programu. W sytuacjach niejednoznacznych algorytm może pozostawić wynik nierozstrzygnięty.
+
+Wartością projektu jest jawne kryterium, kiedy dodawać modelowi nową składową, a kiedy wystarcza lepszy opis istniejącej. Dotychczasowe wyniki dotyczą ograniczonej rodziny sztucznie generowanych sygnałów. Cztery niezależne fazy zmieszane w jednym kanale pozostają trudnym przypadkiem. Kolejnym etapem są sygnały rzeczywiste, bliskie częstotliwości, szum oraz porównania ze standardowymi metodami analizy przy jednakowej długości obserwacji. Takie sprawdzenie pozwoli ocenić przydatność podejścia w praktycznych zadaniach rozpoznawania dynamiki.
+
+## Atomic Multiview — rozpoznawanie tego samego pierwiastka z różnych perspektyw
+
+Atomic Multiview bada, czy ten sam obiekt można rozpoznać w różnych zestawach jego własności. Materiałem eksperymentalnym są dane dotyczące 93 pierwiastków, przedstawione poprzez odmienne opisy fizykochemiczne. Model otrzymuje anonimowe rekordy i próbuje ustalić, które z nich odnoszą się do tego samego pierwiastka. Pozwala to sprawdzić ideę tożsamości zachowanej pomimo zmiany sposobu opisu. Praktyczne pytanie brzmi: jak łączyć informacje z różnych źródeł, kiedy ich wspólna etykieta została usunięta?
+
+Algorytm uczy się przekształceń między reprezentacjami i ocenia zgodność przejścia w obu kierunkach. Następnie dopasowuje rekordy jeden do jednego. W odtworzonym eksperymencie na końcowej próbie 20 pierwiastków uzyskano odpowiednio 65%, 70% i 55% poprawnych przypisań dla trzech par opisów. W dwóch przypadkach uwzględnienie wzajemności poprawiło wynik względem samego przejścia jednokierunkowego. Oddzielono dane służące rozwojowi, doborowi ustawień i końcowemu sprawdzianowi, co umożliwia kontrolę sposobu oceny.
+
+Konfiguracja elektronowa oraz znane własności pierwiastków stanowią dane wejściowe. Wynik dotyczy więc jakości rozpoznawania i łączenia reprezentacji. Obiecującym kierunkiem zastosowania jest integracja zbiorów opisujących te same obiekty za pomocą różnych pomiarów. Obecna próba końcowa jest mała, a część opisów współdzieli cechy. Dalsza ocena powinna obejmować kolejne podziały danych, brakujące pomiary, szum oraz porównanie z dobrze dostrojonymi metodami referencyjnymi. Dopiero wtedy będzie można oszacować zakres przewagi tego podejścia.
+
+## Molecular Shape Transfer — przenoszenie kształtu oddziaływania między cząsteczkami
+
+Molecular Shape Transfer sprawdza, czy kształt krzywej energii oddziaływania można przenieść między parami cząsteczek po odpowiednim przeskalowaniu. Punktem odniesienia jest para cząsteczek wody. Jej krzywa zostaje znormalizowana, a następnie wykorzystana do odtworzenia przebiegu energii w innych układach. Projekt bada w ten sposób zakres wspólnej struktury różnych oddziaływań. Jest to prosty, przejrzysty eksperyment: niewielka liczba założeń pozwala dokładnie zobaczyć zarówno działanie metody, jak i przyczyny jej ograniczeń.
+
+Model korzysta z podanej energii minimum oraz odpowiadającej mu odległości badanego układu. Na tej podstawie przewiduje pozostały kształt krzywej. Porównanie wykonano z referencyjnymi obliczeniami chemii kwantowej S66x8. Dla pięciu wybranych układów z wiązaniem wodorowym średni względny błąd bezwzględny wyniósł około 1,9%. W całej próbie 12 nowych układów wzrósł do około 14,2%, a niektóre przypadki oddziaływań dyspersyjnych dały znacznie większe odchylenia. Wyniki wskazują więc na wyraźną zależność jakości transferu od rodziny oddziaływania.
+
+Projekt może służyć jako niewielki wzorzec porównawczy dla metod przenoszenia informacji między podobnymi układami molekularnymi. Jego zakres obejmuje przewidywanie kształtu przy znanych punktach odniesienia, co pozwala oddzielić to zadanie od obliczania całej energii od podstaw. Następnym krokiem jest badanie pełnego zestawu referencyjnego, sprawdzanie nowych rodzin cząsteczek oraz ocena pochodnych energii, związanych z siłami. Szczególnie istotne będzie porównanie metod korzystających z dokładnie takiej samej informacji wejściowej.
+
+## Tomograf pamięci — odkrywanie ukrytej struktury
+
+Tomograf pamięci bada, ile można dowiedzieć się o wnętrzu układu, obserwując jego odpowiedzi na zewnętrzne pobudzenia. Punktem wyjścia jest sytuacja, w której dostępne są wejścia i wyjścia, natomiast połączenia wewnętrzne pozostają ukryte. Projekt analizuje odpowiedzi pojawiające się z różnym opóźnieniem oraz wyniki kontrolowanego blokowania wybranych kanałów. Na tej podstawie próbuje rozpoznać, które elementy tworzą pary i większe grupy. Rozdziela przy tym zwykłą obserwację od interwencji, która zmienia warunki działania badanego układu.
+
+W zaprojektowanej rodzinie eksperymentów poprawnie odtworzono wszystkie 27 sprawdzanych par i grup, także po zmianie nazw portów. Jednocześnie kontrola ujawniła słabość globalnego klasyfikatora: po zmianie numeracji tych samych portów skuteczność spadła z 31/31 do 10/31. Projekt zachowuje ten kontrprzykład: ujawnia on zależność globalnego klasyfikatora od numeracji portów, przy zachowanej poprawności parowania i grupowania.
+
+Wartość badawcza polega na sprawdzaniu granic poznawania układu z jego zachowania. Zestaw pozwala porównywać skuteczność różnych pytań eksperymentalnych i oceniać, kiedy dostępne obserwacje wystarczają do rekonstrukcji. Obecne wyniki dotyczą syntetycznej, z góry określonej hierarchii. Dalsze prace obejmują odporność na szum, nowe struktury i usunięcie zależności od oznaczeń. Tak rozwijana metoda może stać się punktem wyjścia do identyfikacji układów dynamicznych oraz analizy sieci o częściowo niedostępnym wnętrzu.
+
+## QED One-Loop - kontrola obliczeń elektrodynamiki kwantowej
+
+QED One-Loop jest demonstratorem numerycznym jednopętlowej poprawki do oddziaływania elektronu z fotonem. Projekt wykorzystuje standardową elektrodynamikę kwantową i algebrę Diraca, aby sprawdzić, czy wynik obliczeń pozostaje zgodny z wymaganymi relacjami matematycznymi. Jego celem jest zbudowanie przejrzystego punktu odniesienia dla dalszych eksperymentów z reprezentacją informacji. Szczególne znaczenie ma pytanie, które własności wyniku zachowują się przy zmianie opisu, a które zależą od pominięcia części danych.
+
+W odtworzonej kontroli całkę obliczono na 38 016 punktach. Sprawdzono zgodność z tożsamością Warda, poprzeczność oraz możliwość rekonstrukcji wyniku w bazie ośmiu tensorów. Otrzymane małe błędy zgodności wskazują na spójność implementacji w zastosowanych warunkach obliczeniowych. Osobny test pokazał, jak odrzucenie jednego rodzaju informacji zmniejsza rozpoznawaną rangę z ośmiu do siedmiu. Przywrócenie tego kanału odzyskuje pełną rangę. Pozwala to badać utratę informacji wynikającą z samego sposobu obserwacji znanej struktury.
+
+Zachowano także negatywny wynik eksperymentu łączącego warstwy modelu z zerami funkcji zeta: ich kanoniczna kolejność nie uzyskała przewagi nad porównywanymi przypisaniami. Dzięki temu pakiet dokumentuje zarówno poprawnie odtwarzane obliczenia, jak i ograniczenie dodatkowej hipotezy. Status projektu to benchmark obliczeniowy oparty na zadanej teorii fizycznej. Dalsze prace powinny obejmować niezależną implementację, wyniki analityczne oraz systematyczne badanie zbieżności i wpływu regulatorów. Taka podstawa pozwala oceniać kolejne pomysły przy zachowaniu kontroli nad dokładnością i znaczeniem uzyskanych rezultatów.
+
+## MRK-RIL - język relacji i kompilator adapterów
+
+MRK-RIL bada, czy różne modele można opisywać wspólnym językiem działań, zachowując jasno określone znaczenie wykonywanych operacji. Projekt obejmuje składnię, interpreter oraz kompilator adapterów, które łączą ten język z konkretnymi układami. Podstawowe działania dotyczą kierowania przepływem, zapisywania zmian i przechodzenia między reprezentacjami. Typowanie pozwala sprawdzić, czy dana operacja pasuje do wybranego obiektu i jego dostępnych połączeń. Dzięki temu podobieństwo dwóch opisów można analizować poprzez ich wykonanie i obserwowalne skutki.
+
+W teście kontrolnym pięciostanowego automatu poprawnie wykonano wszystkie 63 badane sekwencje działań. Kontrole sprawdzały również błędne porty, ukryte przemianowanie stanów, uszkodzenie połączeń i zachowanie odczytu po zmianie reprezentacji. Wynik pokazuje, że wspólny interpreter potrafi obsłużyć przygotowany przykład i ujawnić określone naruszenia jego struktury. Obecny test równoważności wymaga jednak identycznej liczby stanów, przez co odrzuca także niektóre automaty dające ten sam obserwowalny wynik.
+
+Naukowa wartość projektu polega na precyzyjnym badaniu przenośności reguł między modelami. Dotychczasowe próby transferu do EEG, białek i modelu wody nie wykazały przewagi nad przyjętym prostym punktem odniesienia. Dlatego dalsze prace koncentrują się na rozdzieleniu wspólnego języka od wspólnego mechanizmu, porównywaniu uproszczonych reprezentacji automatów oraz sprawdzeniu nowego adaptera na niezależnych danych. Pakiet stanowi wykonywalne laboratorium takich porównań, z zachowanymi wynikami dodatnimi i ujemnymi.
+
+## Gramatyka nieliniowa - odkrywanie i składanie reguł
+
+Projekt bada, jak z przykładów zmian stanu odtworzyć prostą regułę matematyczną, a następnie włączyć ją do większej biblioteki przekształceń. Punktem wyjścia są niewielkie, rzadkie wielomiany o współczynnikach wymiernych. Reguła zmienia jedną współrzędną na podstawie pozostałych, dzięki czemu można analizować zarówno jej wykonanie, jak i odwrócenie. Rejestr przechowuje pochodzenie reguł oraz sposoby ich składania. Towarzyszący moduł sprawdza, czy lokalne opisy zgadzają się tam, gdzie obejmują te same zdarzenia.
+
+W teście kontrolnym ze współczynnikiem 3/7 system odtworzył właściwy argument, stopień wielomianu i sposób działania reguły. Na 12 punktach niewykorzystanych przy wyborze rozwiązania uzyskał 12 poprawnych przewidywań oraz 12 poprawnych odwróceń. Dodatkowe przykłady pokazały, że złożenie lokalnych widoków wymaga kontroli ich zgodności, nakładania i brakujących informacji. Takie eksperymenty pozwalają badać, kiedy mała kolekcja zasad wystarcza do opisu bogatszej struktury.
+
+Projekt pozostaje prototypem z jawnie opisanym błędem składania funkcji: kontrola podstawień ujawniła sześć niepowodzeń w 18 przypadkach. Ponadto uznanie reguły za nową oznacza jedynie, że nie znaleziono jej wyjaśnienia w dostępnej bibliotece i przy danym budżecie poszukiwań. Kolejne etapy obejmują naprawę składania, testy odporności na szum oraz sprawdzanie lokalnych modeli na nowych obszarach. Wartością naukową jest tu możliwość badania samego procesu budowania języka przekształceń, wraz z jego ograniczeniami.
+
+## Strumienie relacyjne - od zdarzeń do struktury
+
+Jak odtworzyć strukturę układu, mając do dyspozycji jedynie kolejne obserwacje jego zachowania? Projekt analizuje sesje zdarzeń i próbuje odzyskać graf przejść, określoną geometrię dyskretną oraz stabilne pętle. Bada także transport pojedynczego bitu, czyli sposób, w jaki binarna cecha zmienia się podczas przechodzenia przez układ. Algorytm otrzymuje identyfikatory stanów, granice sesji i wartości bitu, lecz nie dostaje gotowego grafu ani informacji o rodzaju obserwowanej sesji.
+
+Ponowne wykonanie ewaluatora odtworzyło wyniki dla wszystkich 24 zapisanych światów, z identycznym plikiem prognoz. Dodatkowe interwencje na jednym świecie kontrolnym pozwoliły sprawdzić, z czego korzysta metoda. Jednolita zmiana nazw stanów zachowała rezultat. Pomieszanie kolejności zdarzeń zniszczyło stabilną relację, natomiast pomieszanie samych bitów pozostawiło rozpoznaną geometrię, ale usunęło poprawny transport informacji. Rozdzielenie tych efektów pokazuje, że odtworzenie struktury przejść i odtworzenie pamięci drogi są odrębnymi zadaniami.
+
+Wszystkie badane światy pochodzą jednak z jednej rodziny syntetycznego generatora. Ważnym założeniem jest również trwała tożsamość stanów między sesjami: system otrzymuje gotowe, zgodne identyfikatory. Dalsze badania powinny objąć niezależne generatory, ciągłe sygnały bez takich etykiet oraz porównanie z prostymi modelami przejść. Projekt stanowi platformę do sprawdzania, jakie informacje o relacji można odzyskać z historii zdarzeń i jakie dodatkowe dane są do tego potrzebne. Szczególnie istotna jest możliwość oddzielnego testowania wpływu kolejności, nazewnictwa oraz przenoszonej informacji.
+
+## RNQL - język pytań i kontrola znaczenia
+
+RNQL bada przejście od zdania do jawnie określonej operacji: co dane pytanie oznacza, jakiego kontekstu wymaga i kiedy można je poprawnie wykonać. Projekt łączy parser ograniczonego podjęzyka polskiego, opis gramatyki, typowanie operatorów i analizę profili użycia słów. Celem jest język, którego interpretację można prześledzić krok po kroku. Każda proponowana reguła znaczenia musi przejść kontrolę zgodności z zadaniem i dostępnym świadectwem wykonania, zanim zostanie uznana za obowiązującą.
+
+W aktualnej kontroli oceniono 12 kandydatów na nowe reguły lub aliasy. Żaden nie spełnił wszystkich warunków zatwierdzenia nowego znaczenia. Jednocześnie kontrolowany przykład potwierdził możliwość przejścia od zdania do reprezentacji, ponownego odtworzenia zdania i wykonania jawnie zdefiniowanej operacji. Publiczna demonstracja polska korzysta z sześciu syntetycznych zdań. Wyniki pokazują działanie określonego języka oraz jego mechanizmu kwalifikowania hipotez, przy zachowaniu widocznej granicy między przygotowaną interpretacją a nowo rozpoznanym znaczeniem.
+
+Badania profili gramatycznych korzystają z wcześniej oznaczonych ról składniowych i zamkniętego słownika. Kodowanie cech za pomocą liczb pierwszych służy ich odwracalnemu adresowaniu. Naukowy potencjał projektu dotyczy przejrzystego łączenia gramatyki, kontekstu i działania. Następnym krokiem jest jedna dobrze określona rodzina czynności, obejmująca wieloznaczność, nowe zdania i porównanie z mocną metodą leksykalną. RNQL może w ten sposób stać się narzędziem badania, kiedy uzasadnione jest wykonanie polecenia, a kiedy potrzebne jest doprecyzowanie.
+
+## RNQL Developmental - uczenie działania w kontekście
+
+RNQL Developmental bada, jak rozpoznawać działania na podstawie śladów ruchu i zmian stanu. Szczególne znaczenie ma kontekst: podobnie wyglądająca relacja może prowadzić do innych skutków zależnie od miejsca rozpoczęcia lub wcześniejszych działań. Projekt obejmuje dwie gałęzie eksperymentów: rozpoznawanie gestów w syntetycznym świecie o 625 stanach oraz budowanie częściowego atlasu, w którym nie zawsze istnieje jeden wspólny punkt odniesienia. Pozwala to pytać, kiedy potrzebna jest dodatkowa informacja o stanie.
+
+Pełne powtórzenie zapisanego eksperymentu wersji 0.9 odtworzyło cały obiekt wynikowy: 71 przejść, 142 stany końcowe i sześć przypadków braku wspólnego centrum. To potwierdzenie odtwarzalności konkretnego świata i protokołu. Metoda pracuje jednak w ustalonej rodzinie konstrukcji: dopuszczalne pierwotne okresy ograniczono do 3, 4 i 5, a schemat rozdzielania relacji jest z góry określony. Wyniki dotyczą więc rozpoznawania struktury w przygotowanej klasie modeli.
+
+Wartość projektu polega na sprawdzaniu, czy uwzględnienie kontekstu zmienia przewidywanie skutków działania i pozwala poprawnie rozdzielić pozornie identyczne przypadki. Transfer do rzeczywistych danych pomiarowych pozostaje otwarty. Przygotowany zapis dźwiękowy pochodzi z modelu; potwierdzenie metody na niezależnych pomiarach wymaga osobnego eksperymentu. Kolejne badania powinny wprowadzić generator o innych okresach i geometrii, porównanie z klasycznym modelem stanowym oraz testy nowych przyszłych przebiegów. Dzięki temu można ocenić, czy dodatkowa struktura służy przewidywaniu, czy przede wszystkim odtwarza założenia konstrukcji.
+
+## Liczby pierwsze bliźniacze - struktura, przerwy i pamięć
+
+Projekt bada strukturę liczb pierwszych przez układ par otaczających wielokrotności sześciu. Dla liczb 6k−1 i 6k+1 zapisuje dwa bity wskazujące ich pierwszość. W tym obrazie para bliźniacza otrzymuje kod 11, a obie liczby złożone kod 00; para 3 i 5 stanowi osobny wyjątek. Pierwszość wyznacza sito, natomiast reprezentacja pozwala analizować kolejność, sąsiedztwo i odległości między zdarzeniami. Metafora „DNA liczb” odnosi się tutaj do zapisu struktury i historii kolejnych przekształceń tego kodu.
+
+Weryfikacja objęła milion komórek oraz wielowarstwową selekcję, porównaną z dwudziestoma przestawieniami kolejności. Pokazała, że wzrost udziału par bliźniaczych w głębszych warstwach w dużej mierze wynika z samej reguły wyboru. To pozwala postawić precyzyjniejsze pytanie: jaka informacja o pierwszych pozostaje ponad efekt sita, lokalnej gęstości i selekcji? Zachowanie długości przerw i granic badanego zakresu umożliwia odwrócenie operacji usuwania pustych komórek, która bez tej pamięci traciłaby część informacji.
+
+Projekt łączy eksperymenty na ciągach z kontrolami matematycznych modeli bram. Analogia między bliźniaczymi pierwszymi a bramą półprzewodnika pozostaje hipotezą wymagającą określenia mierzalnej odpowiedzi fizycznej. Obecna wartość leży w odtwarzalnych testach, jawnych kontrprzykładach i sposobie rozliczania informacji traconej podczas kompresji. Kolejny etap to sprawdzenie z góry ustalonych miar na nowych zakresach liczb oraz porównanie ich z odpowiednio dobranymi modelami kontrolnymi.
+
+## Lokalne i globalne - jak części tworzą wspólną strukturę
+
+Projekt sprawdza, jak z lokalnych opisów odtworzyć całość i jaką rolę odgrywają relacje między częściami. Posługuje się kontrolowanym przykładem matematycznym: zlicza punkty trzech krzywych eliptycznych w arytmetyce ciał skończonych, a następnie buduje opis ich wspólnego obiektu. Lokalna pamięć przyjmuje postać krótkiej reguły odtwarzającej kolejne zliczenia. Połączenie tych reguł wymaga uwzględnienia składników związanych z pojedynczymi częściami, parami i całą trójką. Dzięki temu można dokładnie prześledzić, skąd bierze się informacja potrzebna na poziomie globalnym.
+
+W osobnym teście parametry wyznaczono wyłącznie z czterech pierwszych zliczeń dla każdej z trzech krzywych. Otrzymany model poprawnie przewidział trzy następne globalne liczności, z błędami równymi zeru. Kontrole zmian współrzędnych sprawdziły, czy wynik zależy od struktury, czy od sposobu jej zapisania. Dodatkowy kontrprzykład pokazał, że symetria wzajemności sama nie gwarantuje dodatniości formy matematycznej używanej w opisie.
+
+Badanie stanowi wykonywalny przykład znanych konstrukcji algebraicznych. Reguła globalnego iloczynu jest zadana w generatorze, dlatego wynik dotyczy konkretnej rodziny obiektów. Jego znaczenie polega na precyzyjnym rozwinięciu intuicji, że lokalna perspektywa może ujawniać część większej struktury. Odtworzenie całości wymaga odpowiednich danych, zgodności oraz właściwej reguły składania. Dalsze eksperymenty mają rozróżniać sumę, iloczyn i bardziej złożone zależności, a także wskazywać sytuacje, w których dostępna informacja nie pozwala jednoznacznie wyznaczyć całości.
+

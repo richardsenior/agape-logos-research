@@ -1,0 +1,99 @@
+{
+  "id": "constants-flow-return",
+  "title": "FLOW–RETURN–LIFT — stałe matematyczne, powrót i pamięć",
+  "summary": "Warunkowe konstrukcje e, pi, phi i trygonometrii oraz rozwój obserwowalnej pamięci residualnej.",
+  "category": "research_prototype",
+  "versions": [
+    "POINTED25B",
+    "RAW_CARRY25C",
+    "COUPLED_RETURN25D",
+    "FINITE_RESOLUTION25F",
+    "GENESIS26A"
+  ],
+  "strengths": [
+    "Odtwarzalne wyjścia bez wpisania cyfr stałych do generatora.",
+    "Rozróżnienie rangi predykcyjnej, pamięci zachowanej i aktywnej; jawne progi histerezy."
+  ],
+  "limitations": [
+    "Klasa algebry, metryka, zegar i architektura LIFT są wejściem.",
+    "Trzy granice nie są dowodem, że sama pamięć i kolejność jednoznacznie wybierają wszystkie stałe.",
+    "POINTED25B–F i Genesis26A są odrębnymi gałęziami; nie tworzą automatycznie jednej chronologii."
+  ],
+  "next_step": "Jeden zamrożony mechanizm z treścią residualu wpływającą na przyszły przepływ, interwencje w kolejność i legalne zmiany zegara.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Świeżo odtworzono: niezmienność RETURN i LIFT po odłączeniu skalarnego odczytu FLOW; 257 punktów trygonometrycznych dla czterech rozdzielczości, z najdrobniejszym błędem około 9,83×10⁻⁹; kontrolę zmiany zegara; enumerację 6561 macierzy 2×2 z elementami 0–8, której minima w zadanej klasie mają promień Perrona równy φ. Odtworzono także kontrole algebry Genesis26A. Zakres niewykonany ponownie: Pełne bramki RAW_CARRY25C, COUPLED_RETURN25D i FINITE_RESOLUTION25F pozostają wynikami historycznymi; domyślny runner ich nie ponawia.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1yqyURse4TePSQ4IBbob5znPnrfotllhR/view",
+      "version": "pointed25b"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1hf7eygzXVw4_iT1w9CAg_q1YnZU2KT5X/view",
+      "version": "carry25c"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1h2zOvUEltZqkqes51Ss4VpgB8HeBWG8_/view",
+      "version": "return25d"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1dofxC2oiHMQrMqquORW9rvGSjzWNpJAU/view",
+      "version": "escrow25f"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1UV7GHwfixy9h9520c0qixOUNHLXBfCa4/view",
+      "version": "genesis26a"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Granice złożenia przyrostów, algebra J²=−I i macierz Fibonacciego dają e, pi, phi i trygonometrię.",
+      "status": "ZNANE",
+      "evidence": "audit/ASSESSMENT_PL.md",
+      "limits": "Klasa operatorów, geometria i normalizacja czasu są zadane."
+    },
+    {
+      "statement": "Odłączenie odczytu FLOW w 25B nie zmienia RETURN ani LIFT.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "verification/pointed_controls.json",
+      "limits": "Kontrola konkretnej implementacji resolution_row; nie usuwa bramkowania liczby zdarzeń."
+    }
+  ],
+  "title_en": "FLOW-RETURN-LIFT - mathematical constants, return and memory",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "FLOW–RETURN–LIFT bada związki między przepływem, powrotem do wcześniejszego stanu i rozbudową pamięci potrzebnej do przewidywania. W centrum projektu znajduje się pytanie, jak znane stałe i funkcje matematyczne pojawiają się w prostych procesach obliczeniowych. Poszczególne konstrukcje prowadzą do liczby e, liczby π, złotej proporcji oraz sinusa i cosinusa, bez wpisywania rozwinięć dziesiętnych tych wartości do generatora. Ich źródłem są określone reguły składania zmian, obrotu i rekurencji.\n\nW przeprowadzonych kontrolach odtworzono zbieżność tych konstrukcji oraz sprawdzono ich zależność od rozdzielczości i przyjętego zegara. Eksperymenty pokazują, jak dokładność wyniku zmienia się wraz ze sposobem wykonywania kolejnych kroków. Osobno zbadano, które części mechanizmu rzeczywiście wpływają na wynik. Kontrola odłączenia jednego kanału pokazała, że jego obecność nie jest konieczna dla części rezultatów. Pomaga to precyzyjnie ustalić, co wynika z przepływu, a co zostało wcześniej zapisane w architekturze.\n\nProjekt rozwija także rozróżnienie między pamięcią przechowywaną, aktywnie wykorzystywaną i potrzebną do prognozowania. Wyniki są konstrukcjami warunkowymi: zależą od wybranej algebry, metryki, normalizacji czasu i reguł rozbudowy modelu. Ich znaczenie polega na pokazaniu tych zależności w uruchamialnym kodzie i poddaniu ich kontrolom. Kolejnym etapem jest jeden wspólny mechanizm, w którym zachowana historia wpływa na dalszy przepływ, oraz sprawdzenie odporności uzyskiwanych zależności na zmianę sposobu opisu.",
+  "description_en": "FLOW-RETURN-LIFT explores relationships between flow, return to an earlier state and the memory needed for prediction. It asks how familiar mathematical constants and functions arise in simple computational processes. Separate constructions approach e, pi, the golden ratio, sine and cosine without inserting their decimal expansions into the generators. The results follow from specified rules for composing increments, rotating states and updating recurrent memory.\n\nReproduction checks examine convergence, numerical resolution and clock normalization. They also test which components actually influence the outputs. Replacing the scalar FLOW readout leaves RETURN and LIFT unchanged in one implementation. This intervention helps identify which relationships are causal within the code and which follow from an architecture chosen beforehand. Changing the clock alters the measured return time, making the role of normalization explicit.\n\nThe project also distinguishes stored memory, active memory and memory required for prediction. Its scientific value lies in executable constructions and tests that expose their assumptions. The conclusions depend on the algebra, metric, clock and permitted update rules; they do not establish that memory and order alone uniquely determine every constant. The next step is a single frozen mechanism in which retained history affects subsequent flow, followed by interventions on order, timing and representation to test the robustness of its behavior.",
+  "summary_en": "FLOW-RETURN-LIFT explores relationships between flow, return to an earlier state and the memory needed for prediction.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Świeże kontrole 25B i 26A, w tym zegar, niezależność FLOW i RETURN/LIFT, algebra i trygonometria. Pełne gate 25C/D/F są dołączone, lecz ten entrypoint ich nie uruchamia.",
+    "report": "verification/latest.json"
+  }
+}

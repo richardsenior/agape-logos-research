@@ -1,0 +1,10 @@
+{
+  "evaluation_reads": 0,
+  "freeze_record_witness": "7e7aaa20eb4748c24402bc9e427827c4d60ae422a501e67eda9c848441441706",
+  "network_attempts": 0,
+  "prediction_file_sha256": "a198b8ab41870c1e69c8a3b83028baf2129703267d2a602e031443a056ac39a7",
+  "prediction_witness": "7109b5ad147a9d68392dfd7d08791ef331778f6d2f6eb42a3fdc6e11d36bb3e8",
+  "schema": "RELATIONAL_EXTERNAL_ZETA_PREDICTION_SEAL_V0_6",
+  "seal_witness": "d308a67c94f923ffced1912c474341dddd3e95f84501fea98e35562ed008329a",
+  "target_files_not_present_in_blind_workspace": true
+}

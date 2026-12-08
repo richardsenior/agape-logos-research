@@ -1,0 +1,11 @@
+{
+  "source": "native/MRK_DUAL_CYCLE_LEDGER_WRITE_AND_TIME_ARROW_CAUSAL_LOCKBOX_v0_22E/MRK_DUAL_CYCLE_LEDGER_WRITE_AND_TIME_ARROW_CAUSAL_LOCKBOX_v0_22E/src/dual_cycle_ledger.py",
+  "function": "simulate_dual_cycle",
+  "generator_has_ledger_dependency": false,
+  "audit_type": "static source dependency, not global Genesis theorem",
+  "sha256": "fa1de06cd33e70a73ddeedc1cfc367f5c58bb9e01049bf2d8ea9cbbd705e7879",
+  "lines": [
+    30,
+    75
+  ]
+}

@@ -1,0 +1,13 @@
+criterion,pass
+candidate_is_unit_pair,True
+training_unique,True
+holdout_unique,True
+exact_refinement_bridges,True
+one_carry_per_return,True
+relational_to_own_role_migration,True
+previous_slot_predictively_necessary,True
+flow_error_improves,True
+return_error_improves,True
+scale_error_improves,True
+ratio_matches_named_reference,True
+split_matches_named_reference,True

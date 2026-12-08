@@ -1,0 +1,3 @@
+# Plan v0.25J z v0.25I
+
+Usunąć z nowej warstwy gotowe dekodery atlasu. Każde centrum zachowuje własny chart i inicjuje wspólne returny kalibracyjne. Kierunkowy dekoder afiniczny może narodzić się dopiero po trzech afinicznie niezależnych kotwicach. Link zostaje zapieczętowany wyłącznie wtedy, gdy druga strona niezależnie rekonstruuje mapę odwrotną, oba kierunki przechodzą osobny holdout, a pełny atlas ma zerową holonomię. Kontrole muszą odrzucać wspólną ślepotę, narzucenie jednokierunkowe, dopasowanie bez holdoutu, mapę osobliwą i niezerową holonomię. Niezależna zmiana chartu powinna zmieniać współczynniki dekodera, ale nie decyzję atlasową.

@@ -1,0 +1,50 @@
+{
+  "gate_id": "MRK_RH_TWIN_CYCLOIDAL_BALANCING_CONTRACTION_BOUNDARY_FILLING_DIRECT_LIMIT_v0_31L",
+  "version": "v0.31L",
+  "date": "2026-09-04",
+  "RH_PROVED": false,
+  "verdict": "PASS_WITH_EXACT_COMPATIBLE_FILLING_EQUIVALENCE_AND_DIRECT_LIMIT_CIRCULARITY_NO_GO",
+  "passes": [
+    "exact edge/cycle/filling chain-complex distinction",
+    "annulus paired-boundary filling",
+    "Hilbert Gram filling and canonical nested direct limit",
+    "block Schur shell and inertia localization",
+    "common/difference split of reflection-symmetric pair shells",
+    "dense two-channel criterion equivalent to RH",
+    "causal Cholesky compatibility on tested screw Grams",
+    "unitary gauge identity of independently built interiors",
+    "hyperbolic two-boundary filling obstruction",
+    "unconditional causal Krein filling"
+  ],
+  "no_go": [
+    "closed cycles automatically possess interiors",
+    "compatible Hilbert fillings bypass Weil positivity",
+    "finite positive prefixes certify the infinite tower",
+    "aperture-wise spectral Jordan decompositions are functorial",
+    "compatible contractions alone yield compatible Julia defect ports"
+  ],
+  "open": [
+    "causal prime-side proof that all pair shells are positive",
+    "common ambient Krein decomposition for prime and archimedean channels",
+    "compatible defect-bundle connection across apertures",
+    "unconditional screw-line feature factorization",
+    "exact xi or Theta_xi characteristic readback"
+  ],
+  "missing_object": "A source-defined common Krein space and a defect-compatible connection that constructs the Schur pair shells causally from prime-power events and the archimedean background, without using full-kernel positivity or aperture-wise spectral decompositions.",
+  "next_gate": "MRK_RH_TWIN_CYCLOIDAL_DEFECT_BUNDLE_CONNECTION_CAUSAL_KOLMOGOROV_v0.31M",
+  "headline_metrics": {
+    "diagnostic_gram_size": 48,
+    "diagnostic_min_eigenvalue": 0.01149772919309204,
+    "min_scalar_schur_residual": 0.024702167034512498,
+    "max_cholesky_compatibility_error": 1.8648277366750676e-16,
+    "max_feature_raw_mismatch": 0.18188323610861817,
+    "max_feature_aligned_mismatch": 3.2769625520011483e-15,
+    "min_twin_common_residual": 0.02490283328612563,
+    "min_twin_difference_residual": 0.024759472681076505,
+    "max_twin_hadamard_mixing": 1.7095879477849736e-17,
+    "jordan_Qplus_defect_max": 0.12985439733440188,
+    "jordan_C_defect_max": 0.3441505775654343,
+    "julia_defect_port_mismatch": 0.11679563459323695,
+    "hyperbolic_excess_a": 0.314924756603848
+  }
+}

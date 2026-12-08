@@ -1,0 +1,447 @@
+{
+  "laws": {
+    "general_text": "parse(text) returns a fiber; it does not guess a world relation",
+    "grounded_round_trip": "parse(render(query_token)) = query_token",
+    "world_validation": "book frames propose; typed operational witnesses decide executability"
+  },
+  "micro_book_atlas": {
+    "atlas_id": "15bfdcbe798369e6b8b917eeb70f989ae7e629d650b7d08997420db21c7a2f37",
+    "books": 4,
+    "claim_boundary": "MECHANISM_WITNESS__NOT_A_MODEL_TRAINED_ON_5000_BOOKS",
+    "frame_counts": {
+      "DIFFERENCE": 2,
+      "MEDIATION": 2,
+      "MEMORY_APPEND": 2,
+      "NOT_DIFFERENCE_OPERATOR": 1,
+      "NOT_MEDIATION_OPERATOR": 1,
+      "NOT_MEMORY_APPEND_OPERATOR": 1,
+      "NOT_OBSERVE_OPERATOR": 1,
+      "NOT_ORDER_OPERATOR": 1,
+      "NOT_REFINE_OPERATOR": 1,
+      "OBSERVE": 2,
+      "ORDER": 2,
+      "REFINE": 2
+    },
+    "role_counts": {
+      "DIFFERENCE": {
+        "input": 1,
+        "result": 2,
+        "source": 1,
+        "target": 1
+      },
+      "MEDIATION": {
+        "input": 2,
+        "result": 2
+      },
+      "MEMORY_APPEND": {
+        "input": 2,
+        "result": 2
+      },
+      "NOT_DIFFERENCE_OPERATOR": {
+        "result": 1
+      },
+      "NOT_MEDIATION_OPERATOR": {
+        "result": 1
+      },
+      "NOT_MEMORY_APPEND_OPERATOR": {
+        "input": 1,
+        "result": 1
+      },
+      "NOT_OBSERVE_OPERATOR": {
+        "input": 1,
+        "result": 1
+      },
+      "NOT_ORDER_OPERATOR": {
+        "input": 1,
+        "result": 1
+      },
+      "NOT_REFINE_OPERATOR": {
+        "input": 1,
+        "result": 1
+      },
+      "OBSERVE": {
+        "input": 2,
+        "result": 2
+      },
+      "ORDER": {
+        "input": 2,
+        "result": 2
+      },
+      "REFINE": {
+        "input": 2,
+        "result": 2
+      }
+    },
+    "schema": "rnql-book-relational-frame-atlas/v0.3",
+    "sentences": 18
+  },
+  "round_trips": [
+    {
+      "execution": {
+        "operator_id": "DIFFERENCE",
+        "query_token": {
+          "frame_id": "bbec67a106c33d787d3170669cd2a4c96b1a5632cc5c8508530909ae0b56806f",
+          "operator_id": "DIFFERENCE",
+          "prime": 2,
+          "roles": [
+            [
+              "source",
+              "transition J32"
+            ],
+            [
+              "target",
+              "transition J12"
+            ]
+          ],
+          "schema": "rnql-relational-interlingua-frame/v0.3",
+          "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+        },
+        "status": "PASS",
+        "surface_answer": "The typed relation DIFFERENCE is executable and its exact witness is closed.",
+        "witness": {
+          "evidence": {
+            "antisymmetric": true,
+            "forward": 5,
+            "node_state": [
+              2,
+              7
+            ],
+            "reverse": -5
+          },
+          "law": "d(x)_edge = x_target - x_source and reversing orientation changes sign",
+          "operator_id": "DIFFERENCE",
+          "witness_id": "ff040f3a0f151b475f3ccd3644842ac4d4922eaddef9cf82fde6702cebbe85e8"
+        }
+      },
+      "query_token": {
+        "frame_id": "bbec67a106c33d787d3170669cd2a4c96b1a5632cc5c8508530909ae0b56806f",
+        "operator_id": "DIFFERENCE",
+        "prime": 2,
+        "roles": [
+          [
+            "source",
+            "transition J32"
+          ],
+          [
+            "target",
+            "transition J12"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+      },
+      "reason": "PARSE_RENDER_PARSE_TOKEN_IDENTITY",
+      "rendered": "What is the difference between transition J32 and transition J12?",
+      "status": "PASS",
+      "surface": "What is the difference between transition J32 and transition J12?"
+    },
+    {
+      "execution": {
+        "operator_id": "MEDIATION",
+        "query_token": {
+          "frame_id": "3ff5ab90c17f899c000715eadbdb2cf63db338132d64202aae0f0c524bb7fb78",
+          "operator_id": "MEDIATION",
+          "prime": 3,
+          "roles": [
+            [
+              "mediator",
+              "bridge M"
+            ],
+            [
+              "source",
+              "port A"
+            ],
+            [
+              "target",
+              "port B"
+            ]
+          ],
+          "schema": "rnql-relational-interlingua-frame/v0.3",
+          "signature": "C1_EDGE_RELATION->C0_NODE_STATE"
+        },
+        "status": "PASS",
+        "surface_answer": "The typed relation MEDIATION is executable and its exact witness is closed.",
+        "witness": {
+          "evidence": {
+            "edge_relation": 5,
+            "ledger_total": 0,
+            "node_return": [
+              -5,
+              5
+            ]
+          },
+          "law": "d_star returns an oriented edge relation to its incident nodes with zero total",
+          "operator_id": "MEDIATION",
+          "witness_id": "6310d218efc2ecaf7927de2e7950d9f9471c952d5aa90f0cfe75b53c703b91c2"
+        }
+      },
+      "query_token": {
+        "frame_id": "3ff5ab90c17f899c000715eadbdb2cf63db338132d64202aae0f0c524bb7fb78",
+        "operator_id": "MEDIATION",
+        "prime": 3,
+        "roles": [
+          [
+            "mediator",
+            "bridge M"
+          ],
+          [
+            "source",
+            "port A"
+          ],
+          [
+            "target",
+            "port B"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "C1_EDGE_RELATION->C0_NODE_STATE"
+      },
+      "reason": "PARSE_RENDER_PARSE_TOKEN_IDENTITY",
+      "rendered": "bridge M mediates between port A and port B.",
+      "status": "PASS",
+      "surface": "bridge M mediates between port A and port B."
+    },
+    {
+      "execution": {
+        "operator_id": "REFINE",
+        "query_token": {
+          "frame_id": "99dcc94a3c97e751132644acdf6d57bcb7883c38785821effc3cee697af8a5c9",
+          "operator_id": "REFINE",
+          "prime": 5,
+          "roles": [
+            [
+              "context",
+              "context C"
+            ],
+            [
+              "input",
+              "token T"
+            ]
+          ],
+          "schema": "rnql-relational-interlingua-frame/v0.3",
+          "signature": "COARSE_TOKEN->REFINED_TOKEN"
+        },
+        "status": "PASS",
+        "surface_answer": "The typed relation REFINE is executable and its exact witness is closed.",
+        "witness": {
+          "evidence": {
+            "coarse": "BECOME",
+            "context": "atom",
+            "folded": "BECOME",
+            "missing_context_blocked": true,
+            "refined": "PHOTOIONIZATION"
+          },
+          "law": "fold(refine(token, committed_context)) = token and absent detail is not invented",
+          "operator_id": "REFINE",
+          "witness_id": "1d77377a1d169dd2d70699189f6f5e9d4576e0d41c622c5b5156893894f8013e"
+        }
+      },
+      "query_token": {
+        "frame_id": "99dcc94a3c97e751132644acdf6d57bcb7883c38785821effc3cee697af8a5c9",
+        "operator_id": "REFINE",
+        "prime": 5,
+        "roles": [
+          [
+            "context",
+            "context C"
+          ],
+          [
+            "input",
+            "token T"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "COARSE_TOKEN->REFINED_TOKEN"
+      },
+      "reason": "PARSE_RENDER_PARSE_TOKEN_IDENTITY",
+      "rendered": "Refine token T in context C.",
+      "status": "PASS",
+      "surface": "Refine token T in context C."
+    },
+    {
+      "execution": {
+        "operator_id": "ORDER",
+        "query_token": {
+          "frame_id": "f687945ffd3459bcea6bf10ec6ebffe0d12071069f6712b26faf67fd9b9565a6",
+          "operator_id": "ORDER",
+          "prime": 7,
+          "roles": [
+            [
+              "first",
+              "residue A"
+            ],
+            [
+              "second",
+              "residue B"
+            ]
+          ],
+          "schema": "rnql-relational-interlingua-frame/v0.3",
+          "signature": "ITEM_STREAM->ORDERED_HISTORY"
+        },
+        "status": "PASS",
+        "surface_answer": "The typed relation ORDER is executable and its exact witness is closed.",
+        "witness": {
+          "evidence": {
+            "distinct_history": true,
+            "first": [
+              "G",
+              "A",
+              "S"
+            ],
+            "same_inventory": true,
+            "second": [
+              "A",
+              "G",
+              "S"
+            ]
+          },
+          "law": "ordered history is noncommutative even when its inventory is unchanged",
+          "operator_id": "ORDER",
+          "witness_id": "87675ae7f8940d40f1b6eb1866465a98f7e4c383c413da6e27647636112e4629"
+        }
+      },
+      "query_token": {
+        "frame_id": "f687945ffd3459bcea6bf10ec6ebffe0d12071069f6712b26faf67fd9b9565a6",
+        "operator_id": "ORDER",
+        "prime": 7,
+        "roles": [
+          [
+            "first",
+            "residue A"
+          ],
+          [
+            "second",
+            "residue B"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "ITEM_STREAM->ORDERED_HISTORY"
+      },
+      "reason": "PARSE_RENDER_PARSE_TOKEN_IDENTITY",
+      "rendered": "Order residue A before residue B.",
+      "status": "PASS",
+      "surface": "Order residue A before residue B."
+    },
+    {
+      "execution": {
+        "operator_id": "OBSERVE",
+        "query_token": {
+          "frame_id": "1e7026987f696d5c91ec91c651bc249418fd3b04f70d5abf97b513a59b088877",
+          "operator_id": "OBSERVE",
+          "prime": 11,
+          "roles": [
+            [
+              "input",
+              "hydrogen"
+            ],
+            [
+              "observer",
+              "spectrometer O"
+            ]
+          ],
+          "schema": "rnql-relational-interlingua-frame/v0.3",
+          "signature": "SYSTEM_STATE->READBACK"
+        },
+        "status": "PASS",
+        "surface_answer": "The typed relation OBSERVE is executable and its exact witness is closed.",
+        "witness": {
+          "evidence": {
+            "mismatch_blocked": true,
+            "mismatched_observer": {
+              "convention": "CENTROID_WITHOUT_HFS_BRIDGE",
+              "quantity": "FINE_STRUCTURE_CENTROID",
+              "unit": "Hz"
+            },
+            "observer": {
+              "convention": "COMMON_F1_REGISTER",
+              "quantity": "6P_F1_SPLITTING",
+              "unit": "Hz"
+            },
+            "readback": 405164610,
+            "system_frequency_hz": 405164610
+          },
+          "law": "readback is typed by observer quantity and convention; a mismatched observer is blocked",
+          "operator_id": "OBSERVE",
+          "witness_id": "f8d0509050d0064fa454325717f848d123a04193c33ebca8d6fa0db00dbdfc3c"
+        }
+      },
+      "query_token": {
+        "frame_id": "1e7026987f696d5c91ec91c651bc249418fd3b04f70d5abf97b513a59b088877",
+        "operator_id": "OBSERVE",
+        "prime": 11,
+        "roles": [
+          [
+            "input",
+            "hydrogen"
+          ],
+          [
+            "observer",
+            "spectrometer O"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "SYSTEM_STATE->READBACK"
+      },
+      "reason": "PARSE_RENDER_PARSE_TOKEN_IDENTITY",
+      "rendered": "Observe hydrogen through spectrometer O.",
+      "status": "PASS",
+      "surface": "Observe hydrogen through spectrometer O."
+    },
+    {
+      "execution": {
+        "operator_id": "MEMORY_APPEND",
+        "query_token": {
+          "frame_id": "55cd1bf46b0d475c7beca491406f38710667824b435c105713f64db02de64b74",
+          "operator_id": "MEMORY_APPEND",
+          "prime": 13,
+          "roles": [
+            [
+              "input",
+              "event E"
+            ]
+          ],
+          "schema": "rnql-relational-interlingua-frame/v0.3",
+          "signature": "EXPERIENCE->MEMORY_STATE"
+        },
+        "status": "PASS",
+        "surface_answer": "The typed relation MEMORY_APPEND is executable and its exact witness is closed.",
+        "witness": {
+          "evidence": {
+            "deterministic_replay": true,
+            "first": "c11d85365c6b82c591c69d89f05077e6e4d89f32ae8ef05726dd1a9112fe5326",
+            "prefix_retained": true,
+            "root": "0000000000000000000000000000000000000000000000000000000000000000",
+            "second": "3cb051ca2ed2028ed10d07d68f964041d2a664257d5fde3073fad3b56e90e76f"
+          },
+          "law": "append-only imprint retains causal prefix and replays deterministically",
+          "operator_id": "MEMORY_APPEND",
+          "witness_id": "86e9686d0ec233202cc041fb5d39dcdd947db1c0abe77a9db05abbe1681ba820"
+        }
+      },
+      "query_token": {
+        "frame_id": "55cd1bf46b0d475c7beca491406f38710667824b435c105713f64db02de64b74",
+        "operator_id": "MEMORY_APPEND",
+        "prime": 13,
+        "roles": [
+          [
+            "input",
+            "event E"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "EXPERIENCE->MEMORY_STATE"
+      },
+      "reason": "PARSE_RENDER_PARSE_TOKEN_IDENTITY",
+      "rendered": "Record event E in memory.",
+      "status": "PASS",
+      "surface": "Record event E in memory."
+    }
+  ],
+  "schema": "rnql-world-book-bridge-witness/v0.3",
+  "status": "PASS",
+  "unknown_natural_sentence": {
+    "fiber_size": 0,
+    "reason": "OUTSIDE_GROUNDED_CONTROLLED_SUBLANGUAGE",
+    "status": "ROUTE"
+  }
+}

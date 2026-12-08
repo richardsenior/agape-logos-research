@@ -1,0 +1,86 @@
+{
+  "method": "experimental/project-archive structures; first model; longest continuous peptide; internal residues with both phi and psi",
+  "output_path": "protein_backbone_torsions.csv",
+  "row_count": 1808,
+  "sequence_count": 11,
+  "source_count": 11,
+  "sources": [
+    {
+      "path": "1CRN.cif",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1CRN",
+      "sha256": "23787562c427d7c1abe5420e86d5f1d0a6c7007dec1e8ce85645a6d69c32e8ba",
+      "usable_residues": 44
+    },
+    {
+      "path": "1ENH.cif",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1ENH",
+      "sha256": "80c861fd8559f1a8842e0ae1de7d742aca803aabaf0b3107f93dab91d70e8ca5",
+      "usable_residues": 52
+    },
+    {
+      "path": "1FCB.pdb",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1FCB",
+      "sha256": "20a1e75251cf81d39b438ed09701be393818c9a36d20ed36db9b444df1e7fbcd",
+      "usable_residues": 297
+    },
+    {
+      "path": "1GHS.pdb",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1GHS",
+      "sha256": "785670b2e2ad5e552e6578eff7a3f43be1bcf0addac24cf2adad5b9fa57cae05",
+      "usable_residues": 304
+    },
+    {
+      "path": "1L2Y.cif",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1L2Y",
+      "sha256": "8face44439c270c7bb9734a5eda12551460a9228969153f9caa306e1da75c671",
+      "usable_residues": 18
+    },
+    {
+      "path": "1ONR.pdb",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1ONR",
+      "sha256": "3463869bc0d0bb744f723fc1f4bf6976b3cac029af0d78d0a4b22599de4aedac",
+      "usable_residues": 314
+    },
+    {
+      "path": "1PKL.pdb",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1PKL",
+      "sha256": "b8b734c4bd8aea3b99c67e061ec628c4f7247156395e1ed1a4f4577ea9b057dc",
+      "usable_residues": 496
+    },
+    {
+      "path": "1PYM.pdb",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1PYM",
+      "sha256": "ab8c39929154325811b4a559bffa7fd9aa62ccb31aba21d1cdaa7c6ca3586233",
+      "usable_residues": 112
+    },
+    {
+      "path": "1UBQ.cif",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1UBQ",
+      "sha256": "056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6",
+      "usable_residues": 74
+    },
+    {
+      "path": "1VII.cif",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "1VII",
+      "sha256": "f8f69df4a43443d0c06c58384f147bd28815453e2b16707954401183a441a566",
+      "usable_residues": 34
+    },
+    {
+      "path": "2CI2.cif",
+      "selection": "longest PPBuilder peptide in first structural model",
+      "sequence_id": "2CI2",
+      "sha256": "62c6ec30a5986404a30417f585b77c59d95b4f6029587c810b4b5d213d9727cc",
+      "usable_residues": 63
+    }
+  ]
+}

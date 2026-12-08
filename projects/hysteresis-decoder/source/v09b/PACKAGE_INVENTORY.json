@@ -1,0 +1,1692 @@
+{
+  "schema": "rnql-package-inventory/v0.9B",
+  "representation_contract": {
+    "dna": "A/C/G/T face-change route only",
+    "continuous_state": "explicit JSON/CSV",
+    "learned_model": "explicit JSON"
+  },
+  "file_count_excluding_inventory_and_manifest": 333,
+  "total_bytes_excluding_inventory_and_manifest": 36745540,
+  "category_bytes": {
+    "config": 2818,
+    "docs": 10574,
+    "evaluation": 7608345,
+    "examples": 500167,
+    "genomes": 105101,
+    "inputs": 4851034,
+    "results": 6284283,
+    "root": 13174,
+    "screenshots": 152638,
+    "sources": 527,
+    "src": 142975,
+    "tests": 14499,
+    "upstream": 17059405
+  },
+  "files": [
+    {
+      "path": "BUILD_MANIFEST.py",
+      "bytes": 504,
+      "category": "root"
+    },
+    {
+      "path": "MINIMAL_CAUSAL_PROOF.py",
+      "bytes": 3236,
+      "category": "root"
+    },
+    {
+      "path": "README_PL.md",
+      "bytes": 3688,
+      "category": "root"
+    },
+    {
+      "path": "RECOMPUTE_ALL.py",
+      "bytes": 173,
+      "category": "root"
+    },
+    {
+      "path": "RUN_BENCHMARK.py",
+      "bytes": 156,
+      "category": "root"
+    },
+    {
+      "path": "RUN_GUI.py",
+      "bytes": 77,
+      "category": "root"
+    },
+    {
+      "path": "RUN_PROOF.py",
+      "bytes": 486,
+      "category": "root"
+    },
+    {
+      "path": "START_GUI.py",
+      "bytes": 77,
+      "category": "root"
+    },
+    {
+      "path": "START_LINUX.sh",
+      "bytes": 198,
+      "category": "root"
+    },
+    {
+      "path": "START_WINDOWS.bat",
+      "bytes": 76,
+      "category": "root"
+    },
+    {
+      "path": "START_WINDOWS.ps1",
+      "bytes": 272,
+      "category": "root"
+    },
+    {
+      "path": "TEST_WINDOWS.ps1",
+      "bytes": 216,
+      "category": "root"
+    },
+    {
+      "path": "VALIDATION_LOG.txt",
+      "bytes": 2552,
+      "category": "root"
+    },
+    {
+      "path": "VERIFY_MANIFEST.py",
+      "bytes": 812,
+      "category": "root"
+    },
+    {
+      "path": "ZIP_SMOKE_TEST.txt",
+      "bytes": 603,
+      "category": "root"
+    },
+    {
+      "path": "config/default_gui.json",
+      "bytes": 370,
+      "category": "config"
+    },
+    {
+      "path": "config/preregistration.json",
+      "bytes": 1185,
+      "category": "config"
+    },
+    {
+      "path": "config/runtime_freeze_record.json",
+      "bytes": 1263,
+      "category": "config"
+    },
+    {
+      "path": "docs/ALGORITHM_TRAJECTORY_ONLY_DNA_AND_EXPLICIT_STATE_PL.md",
+      "bytes": 2113,
+      "category": "docs"
+    },
+    {
+      "path": "docs/CAUSAL_CERTIFICATION_PL.md",
+      "bytes": 1000,
+      "category": "docs"
+    },
+    {
+      "path": "docs/DATA_FORMAT_PL.md",
+      "bytes": 525,
+      "category": "docs"
+    },
+    {
+      "path": "docs/GUI_GUIDE_PL.md",
+      "bytes": 955,
+      "category": "docs"
+    },
+    {
+      "path": "docs/HONESTY_AND_CLAIM_BOUNDARY_PL.md",
+      "bytes": 877,
+      "category": "docs"
+    },
+    {
+      "path": "docs/PILLARS_UPDATE_V0_9B_PL.md",
+      "bytes": 1053,
+      "category": "docs"
+    },
+    {
+      "path": "docs/PROOF_FOR_NON_PHYSICIST_PL.md",
+      "bytes": 655,
+      "category": "docs"
+    },
+    {
+      "path": "docs/REPORT_V0_9B_PL.md",
+      "bytes": 1149,
+      "category": "docs"
+    },
+    {
+      "path": "docs/REPRESENTATION_CORRECTION_V0_9_TO_V0_9B_PL.md",
+      "bytes": 1852,
+      "category": "docs"
+    },
+    {
+      "path": "docs/ROADMAP_PUBLIC_BENCHMARKS_PL.md",
+      "bytes": 395,
+      "category": "docs"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_000_TARGET.npz",
+      "bytes": 43010,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_001_TARGET.npz",
+      "bytes": 56637,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_002_TARGET.npz",
+      "bytes": 70069,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_003_TARGET.npz",
+      "bytes": 90550,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_004_TARGET.npz",
+      "bytes": 106301,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_005_TARGET.npz",
+      "bytes": 124126,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_006_TARGET.npz",
+      "bytes": 137100,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_007_TARGET.npz",
+      "bytes": 153882,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_008_TARGET.npz",
+      "bytes": 165379,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_009_TARGET.npz",
+      "bytes": 180288,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_010_TARGET.npz",
+      "bytes": 192835,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00/REQ_011_TARGET.npz",
+      "bytes": 212640,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_00_PRIVATE_METADATA.json",
+      "bytes": 686,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_000_TARGET.npz",
+      "bytes": 43529,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_001_TARGET.npz",
+      "bytes": 57985,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_002_TARGET.npz",
+      "bytes": 71891,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_003_TARGET.npz",
+      "bytes": 92390,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_004_TARGET.npz",
+      "bytes": 107476,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_005_TARGET.npz",
+      "bytes": 120229,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_006_TARGET.npz",
+      "bytes": 136233,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_007_TARGET.npz",
+      "bytes": 148470,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_008_TARGET.npz",
+      "bytes": 160474,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_009_TARGET.npz",
+      "bytes": 175972,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_010_TARGET.npz",
+      "bytes": 188200,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01/REQ_011_TARGET.npz",
+      "bytes": 208313,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_01_PRIVATE_METADATA.json",
+      "bytes": 749,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_000_TARGET.npz",
+      "bytes": 43428,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_001_TARGET.npz",
+      "bytes": 58969,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_002_TARGET.npz",
+      "bytes": 73512,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_003_TARGET.npz",
+      "bytes": 92885,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_004_TARGET.npz",
+      "bytes": 107708,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_005_TARGET.npz",
+      "bytes": 120428,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_006_TARGET.npz",
+      "bytes": 135592,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_007_TARGET.npz",
+      "bytes": 147232,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_008_TARGET.npz",
+      "bytes": 159405,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_009_TARGET.npz",
+      "bytes": 175994,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_010_TARGET.npz",
+      "bytes": 188484,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02/REQ_011_TARGET.npz",
+      "bytes": 207986,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_02_PRIVATE_METADATA.json",
+      "bytes": 720,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_000_TARGET.npz",
+      "bytes": 43350,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_001_TARGET.npz",
+      "bytes": 59695,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_002_TARGET.npz",
+      "bytes": 74893,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_003_TARGET.npz",
+      "bytes": 93288,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_004_TARGET.npz",
+      "bytes": 107250,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_005_TARGET.npz",
+      "bytes": 120078,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_006_TARGET.npz",
+      "bytes": 135094,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_007_TARGET.npz",
+      "bytes": 146225,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_008_TARGET.npz",
+      "bytes": 158142,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_009_TARGET.npz",
+      "bytes": 175701,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_010_TARGET.npz",
+      "bytes": 188991,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03/REQ_011_TARGET.npz",
+      "bytes": 207796,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_03_PRIVATE_METADATA.json",
+      "bytes": 720,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_000_TARGET.npz",
+      "bytes": 43702,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_001_TARGET.npz",
+      "bytes": 60546,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_002_TARGET.npz",
+      "bytes": 76432,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_003_TARGET.npz",
+      "bytes": 93998,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_004_TARGET.npz",
+      "bytes": 106828,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_005_TARGET.npz",
+      "bytes": 123509,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_006_TARGET.npz",
+      "bytes": 134791,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_007_TARGET.npz",
+      "bytes": 149554,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_008_TARGET.npz",
+      "bytes": 161585,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_009_TARGET.npz",
+      "bytes": 180332,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_010_TARGET.npz",
+      "bytes": 194526,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04/REQ_011_TARGET.npz",
+      "bytes": 212858,
+      "category": "evaluation"
+    },
+    {
+      "path": "evaluation/BW_04_PRIVATE_METADATA.json",
+      "bytes": 704,
+      "category": "evaluation"
+    },
+    {
+      "path": "examples/demo_bouc_wen.csv",
+      "bytes": 472265,
+      "category": "examples"
+    },
+    {
+      "path": "examples/demo_prediction.csv",
+      "bytes": 26366,
+      "category": "examples"
+    },
+    {
+      "path": "examples/demo_session.json",
+      "bytes": 1536,
+      "category": "examples"
+    },
+    {
+      "path": "genomes/EXAMPLE_MODEL_STATE.json",
+      "bytes": 101926,
+      "category": "genomes"
+    },
+    {
+      "path": "genomes/EXAMPLE_TRAJECTORY.dna",
+      "bytes": 7,
+      "category": "genomes"
+    },
+    {
+      "path": "genomes/EXAMPLE_TRAJECTORY_STATE.json",
+      "bytes": 3168,
+      "category": "genomes"
+    },
+    {
+      "path": "inputs/BENCHMARK_PUBLIC_CONTRACT.json",
+      "bytes": 1382,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_00_PUBLIC_METADATA.json",
+      "bytes": 152,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_00_TRAIN.npz",
+      "bytes": 167889,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_01_PUBLIC_METADATA.json",
+      "bytes": 152,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_01_TRAIN.npz",
+      "bytes": 169929,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_02_PUBLIC_METADATA.json",
+      "bytes": 152,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_02_TRAIN.npz",
+      "bytes": 169628,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_03_PUBLIC_METADATA.json",
+      "bytes": 152,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_03_TRAIN.npz",
+      "bytes": 169494,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_04_PUBLIC_METADATA.json",
+      "bytes": 152,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/BW_04_TRAIN.npz",
+      "bytes": 169517,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/REQUEST_INDEX.json",
+      "bytes": 14588,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_000.npz",
+      "bytes": 20039,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_001.npz",
+      "bytes": 27486,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_002.npz",
+      "bytes": 34871,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_003.npz",
+      "bytes": 46321,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_004.npz",
+      "bytes": 55111,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_005.npz",
+      "bytes": 65020,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_006.npz",
+      "bytes": 72128,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_007.npz",
+      "bytes": 81438,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_008.npz",
+      "bytes": 87817,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_009.npz",
+      "bytes": 96145,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_010.npz",
+      "bytes": 103204,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_00/REQ_011.npz",
+      "bytes": 114230,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_000.npz",
+      "bytes": 20317,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_001.npz",
+      "bytes": 28239,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_002.npz",
+      "bytes": 35942,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_003.npz",
+      "bytes": 47410,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_004.npz",
+      "bytes": 55822,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_005.npz",
+      "bytes": 62926,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_006.npz",
+      "bytes": 71694,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_007.npz",
+      "bytes": 78434,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_008.npz",
+      "bytes": 85151,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_009.npz",
+      "bytes": 93765,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_010.npz",
+      "bytes": 100619,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_01/REQ_011.npz",
+      "bytes": 111862,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_000.npz",
+      "bytes": 20270,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_001.npz",
+      "bytes": 28804,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_002.npz",
+      "bytes": 36845,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_003.npz",
+      "bytes": 47707,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_004.npz",
+      "bytes": 55970,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_005.npz",
+      "bytes": 63065,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_006.npz",
+      "bytes": 71371,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_007.npz",
+      "bytes": 77752,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_008.npz",
+      "bytes": 84520,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_009.npz",
+      "bytes": 93732,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_010.npz",
+      "bytes": 100725,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_02/REQ_011.npz",
+      "bytes": 111641,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_000.npz",
+      "bytes": 20230,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_001.npz",
+      "bytes": 29254,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_002.npz",
+      "bytes": 37619,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_003.npz",
+      "bytes": 47924,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_004.npz",
+      "bytes": 55730,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_005.npz",
+      "bytes": 62856,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_006.npz",
+      "bytes": 71148,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_007.npz",
+      "bytes": 77224,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_008.npz",
+      "bytes": 83820,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_009.npz",
+      "bytes": 93544,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_010.npz",
+      "bytes": 100981,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_03/REQ_011.npz",
+      "bytes": 111490,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_000.npz",
+      "bytes": 20450,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_001.npz",
+      "bytes": 29772,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_002.npz",
+      "bytes": 38509,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_003.npz",
+      "bytes": 48319,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_004.npz",
+      "bytes": 55527,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_005.npz",
+      "bytes": 64774,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_006.npz",
+      "bytes": 71009,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_007.npz",
+      "bytes": 79090,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_008.npz",
+      "bytes": 85729,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_009.npz",
+      "bytes": 96120,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_010.npz",
+      "bytes": 104041,
+      "category": "inputs"
+    },
+    {
+      "path": "inputs/requests/BW_04/REQ_011.npz",
+      "bytes": 114294,
+      "category": "inputs"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 48,
+      "category": "root"
+    },
+    {
+      "path": "results/blind/BLIND_ACCESS_AUDIT.json",
+      "bytes": 3076,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/MODEL_CONTRACT.json",
+      "bytes": 1348,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/MODEL_STATE_EXPLICIT.json",
+      "bytes": 101689,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_000_PREDICTION.json",
+      "bytes": 63185,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_000_PREDICTION.npz",
+      "bytes": 23612,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_001_PREDICTION.json",
+      "bytes": 63396,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_001_PREDICTION.npz",
+      "bytes": 23593,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_002_PREDICTION.json",
+      "bytes": 63409,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_002_PREDICTION.npz",
+      "bytes": 23649,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_003_PREDICTION.json",
+      "bytes": 63394,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_003_PREDICTION.npz",
+      "bytes": 23666,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_004_PREDICTION.json",
+      "bytes": 63484,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_004_PREDICTION.npz",
+      "bytes": 23600,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_005_PREDICTION.json",
+      "bytes": 63449,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_005_PREDICTION.npz",
+      "bytes": 22976,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_006_PREDICTION.json",
+      "bytes": 63353,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_006_PREDICTION.npz",
+      "bytes": 23619,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_007_PREDICTION.json",
+      "bytes": 63458,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_007_PREDICTION.npz",
+      "bytes": 23603,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_008_PREDICTION.json",
+      "bytes": 63671,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_008_PREDICTION.npz",
+      "bytes": 23645,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_009_PREDICTION.json",
+      "bytes": 63440,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_009_PREDICTION.npz",
+      "bytes": 23642,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_010_PREDICTION.json",
+      "bytes": 63389,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_010_PREDICTION.npz",
+      "bytes": 23313,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_011_PREDICTION.json",
+      "bytes": 63323,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_00/REQ_011_PREDICTION.npz",
+      "bytes": 23637,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/MODEL_CONTRACT.json",
+      "bytes": 1348,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/MODEL_STATE_EXPLICIT.json",
+      "bytes": 101540,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_000_PREDICTION.json",
+      "bytes": 63419,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_000_PREDICTION.npz",
+      "bytes": 23572,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_001_PREDICTION.json",
+      "bytes": 63284,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_001_PREDICTION.npz",
+      "bytes": 23528,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_002_PREDICTION.json",
+      "bytes": 63486,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_002_PREDICTION.npz",
+      "bytes": 23626,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_003_PREDICTION.json",
+      "bytes": 63664,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_003_PREDICTION.npz",
+      "bytes": 23690,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_004_PREDICTION.json",
+      "bytes": 63369,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_004_PREDICTION.npz",
+      "bytes": 23631,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_005_PREDICTION.json",
+      "bytes": 63656,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_005_PREDICTION.npz",
+      "bytes": 23596,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_006_PREDICTION.json",
+      "bytes": 63444,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_006_PREDICTION.npz",
+      "bytes": 23623,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_007_PREDICTION.json",
+      "bytes": 63474,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_007_PREDICTION.npz",
+      "bytes": 23007,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_008_PREDICTION.json",
+      "bytes": 63625,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_008_PREDICTION.npz",
+      "bytes": 23598,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_009_PREDICTION.json",
+      "bytes": 63681,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_009_PREDICTION.npz",
+      "bytes": 23578,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_010_PREDICTION.json",
+      "bytes": 63535,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_010_PREDICTION.npz",
+      "bytes": 23626,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_011_PREDICTION.json",
+      "bytes": 63500,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_01/REQ_011_PREDICTION.npz",
+      "bytes": 23664,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/MODEL_CONTRACT.json",
+      "bytes": 1348,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/MODEL_STATE_EXPLICIT.json",
+      "bytes": 103586,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_000_PREDICTION.json",
+      "bytes": 63307,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_000_PREDICTION.npz",
+      "bytes": 23576,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_001_PREDICTION.json",
+      "bytes": 63262,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_001_PREDICTION.npz",
+      "bytes": 23589,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_002_PREDICTION.json",
+      "bytes": 63348,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_002_PREDICTION.npz",
+      "bytes": 23604,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_003_PREDICTION.json",
+      "bytes": 63575,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_003_PREDICTION.npz",
+      "bytes": 23657,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_004_PREDICTION.json",
+      "bytes": 63311,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_004_PREDICTION.npz",
+      "bytes": 23593,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_005_PREDICTION.json",
+      "bytes": 63285,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_005_PREDICTION.npz",
+      "bytes": 23597,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_006_PREDICTION.json",
+      "bytes": 63695,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_006_PREDICTION.npz",
+      "bytes": 23639,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_007_PREDICTION.json",
+      "bytes": 63322,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_007_PREDICTION.npz",
+      "bytes": 23600,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_008_PREDICTION.json",
+      "bytes": 63384,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_008_PREDICTION.npz",
+      "bytes": 22991,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_009_PREDICTION.json",
+      "bytes": 63677,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_009_PREDICTION.npz",
+      "bytes": 23633,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_010_PREDICTION.json",
+      "bytes": 63598,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_010_PREDICTION.npz",
+      "bytes": 23597,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_011_PREDICTION.json",
+      "bytes": 63369,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_02/REQ_011_PREDICTION.npz",
+      "bytes": 23664,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/MODEL_CONTRACT.json",
+      "bytes": 1348,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/MODEL_STATE_EXPLICIT.json",
+      "bytes": 101481,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_000_PREDICTION.json",
+      "bytes": 63205,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_000_PREDICTION.npz",
+      "bytes": 23590,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_001_PREDICTION.json",
+      "bytes": 63139,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_001_PREDICTION.npz",
+      "bytes": 23588,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_002_PREDICTION.json",
+      "bytes": 63423,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_002_PREDICTION.npz",
+      "bytes": 23589,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_003_PREDICTION.json",
+      "bytes": 63377,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_003_PREDICTION.npz",
+      "bytes": 22910,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_004_PREDICTION.json",
+      "bytes": 63460,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_004_PREDICTION.npz",
+      "bytes": 23677,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_005_PREDICTION.json",
+      "bytes": 63372,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_005_PREDICTION.npz",
+      "bytes": 23545,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_006_PREDICTION.json",
+      "bytes": 63510,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_006_PREDICTION.npz",
+      "bytes": 23076,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_007_PREDICTION.json",
+      "bytes": 63430,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_007_PREDICTION.npz",
+      "bytes": 23637,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_008_PREDICTION.json",
+      "bytes": 63437,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_008_PREDICTION.npz",
+      "bytes": 23648,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_009_PREDICTION.json",
+      "bytes": 63530,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_009_PREDICTION.npz",
+      "bytes": 22957,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_010_PREDICTION.json",
+      "bytes": 63640,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_010_PREDICTION.npz",
+      "bytes": 23641,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_011_PREDICTION.json",
+      "bytes": 63413,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_03/REQ_011_PREDICTION.npz",
+      "bytes": 23664,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/MODEL_CONTRACT.json",
+      "bytes": 1348,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/MODEL_STATE_EXPLICIT.json",
+      "bytes": 103461,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_000_PREDICTION.json",
+      "bytes": 63080,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_000_PREDICTION.npz",
+      "bytes": 23679,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_001_PREDICTION.json",
+      "bytes": 63487,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_001_PREDICTION.npz",
+      "bytes": 23663,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_002_PREDICTION.json",
+      "bytes": 63280,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_002_PREDICTION.npz",
+      "bytes": 23596,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_003_PREDICTION.json",
+      "bytes": 63447,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_003_PREDICTION.npz",
+      "bytes": 23003,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_004_PREDICTION.json",
+      "bytes": 63606,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_004_PREDICTION.npz",
+      "bytes": 23634,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_005_PREDICTION.json",
+      "bytes": 63380,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_005_PREDICTION.npz",
+      "bytes": 23635,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_006_PREDICTION.json",
+      "bytes": 63344,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_006_PREDICTION.npz",
+      "bytes": 22832,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_007_PREDICTION.json",
+      "bytes": 63265,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_007_PREDICTION.npz",
+      "bytes": 23632,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_008_PREDICTION.json",
+      "bytes": 63066,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_008_PREDICTION.npz",
+      "bytes": 23605,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_009_PREDICTION.json",
+      "bytes": 63487,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_009_PREDICTION.npz",
+      "bytes": 23615,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_010_PREDICTION.json",
+      "bytes": 63575,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_010_PREDICTION.npz",
+      "bytes": 22914,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_011_PREDICTION.json",
+      "bytes": 63401,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/BW_04/REQ_011_PREDICTION.npz",
+      "bytes": 23651,
+      "category": "results"
+    },
+    {
+      "path": "results/blind/PREDICTION_INDEX.json",
+      "bytes": 9003,
+      "category": "results"
+    },
+    {
+      "path": "results/causal_certificate.json",
+      "bytes": 1643,
+      "category": "results"
+    },
+    {
+      "path": "results/energy_and_dna_certification.png",
+      "bytes": 53772,
+      "category": "results"
+    },
+    {
+      "path": "results/example_3s_prediction.png",
+      "bytes": 210141,
+      "category": "results"
+    },
+    {
+      "path": "results/gate_matrix.csv",
+      "bytes": 627,
+      "category": "results"
+    },
+    {
+      "path": "results/history_causal_ablation.png",
+      "bytes": 66748,
+      "category": "results"
+    },
+    {
+      "path": "results/prediction_horizon_metrics.png",
+      "bytes": 69640,
+      "category": "results"
+    },
+    {
+      "path": "results/prediction_seal.json",
+      "bytes": 15836,
+      "category": "results"
+    },
+    {
+      "path": "results/request_metrics.csv",
+      "bytes": 76579,
+      "category": "results"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 40551,
+      "category": "results"
+    },
+    {
+      "path": "results/world_metrics.csv",
+      "bytes": 1580,
+      "category": "results"
+    },
+    {
+      "path": "screenshots/main_window.png",
+      "bytes": 152638,
+      "category": "screenshots"
+    },
+    {
+      "path": "sources/SOURCE_CLOSURE.json",
+      "bytes": 527,
+      "category": "sources"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 0,
+      "category": "src"
+    },
+    {
+      "path": "src/baselines.py",
+      "bytes": 3814,
+      "category": "src"
+    },
+    {
+      "path": "src/benchmark_data.py",
+      "bytes": 7190,
+      "category": "src"
+    },
+    {
+      "path": "src/blind_execute.py",
+      "bytes": 7670,
+      "category": "src"
+    },
+    {
+      "path": "src/certification.py",
+      "bytes": 7987,
+      "category": "src"
+    },
+    {
+      "path": "src/continuous_dna_model.py",
+      "bytes": 27986,
+      "category": "src"
+    },
+    {
+      "path": "src/create_examples.py",
+      "bytes": 3449,
+      "category": "src"
+    },
+    {
+      "path": "src/cycle_analysis.py",
+      "bytes": 5094,
+      "category": "src"
+    },
+    {
+      "path": "src/experiment_gate.py",
+      "bytes": 18517,
+      "category": "src"
+    },
+    {
+      "path": "src/explicit_state.py",
+      "bytes": 6297,
+      "category": "src"
+    },
+    {
+      "path": "src/gui_app.py",
+      "bytes": 32619,
+      "category": "src"
+    },
+    {
+      "path": "src/hysteretic_world.py",
+      "bytes": 6794,
+      "category": "src"
+    },
+    {
+      "path": "src/io_utils.py",
+      "bytes": 3504,
+      "category": "src"
+    },
+    {
+      "path": "src/trajectory_dna.py",
+      "bytes": 12054,
+      "category": "src"
+    },
+    {
+      "path": "tests/test_hysteretic_trajectory_only_dna_v09b.py",
+      "bytes": 14499,
+      "category": "tests"
+    },
+    {
+      "path": "upstream/RELATIONAL_PURE_DNA_DELAY_EMBEDDED_OBSERVER_AND_NATURAL_SCALAR_HOLDOUT_v0_7.zip",
+      "bytes": 16543878,
+      "category": "upstream"
+    },
+    {
+      "path": "upstream/RELATIONAL_PURE_DNA_FUNCTION_ATLAS_LAB_GUI_v1_0.zip",
+      "bytes": 515527,
+      "category": "upstream"
+    }
+  ]
+}

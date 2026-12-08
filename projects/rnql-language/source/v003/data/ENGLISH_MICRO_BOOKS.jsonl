@@ -1,0 +1,18 @@
+{"book_id":"micro_01","sentence_id":"s01","text":"The difference between state A and state B defines an oriented relation.","frame":"DIFFERENCE","roles":{"source":"state_A","target":"state_B","result":"edge_relation"}}
+{"book_id":"micro_01","sentence_id":"s02","text":"Subtracting the node field along an oriented edge produces the difference.","frame":"DIFFERENCE","roles":{"input":"node_field","result":"edge_relation"}}
+{"book_id":"micro_01","sentence_id":"s03","text":"The mediator returns edge flow to the incident nodes.","frame":"MEDIATION","roles":{"input":"edge_relation","result":"node_state"}}
+{"book_id":"micro_01","sentence_id":"s04","text":"A bridge mediates between the two ports and returns a node contribution.","frame":"MEDIATION","roles":{"input":"edge_relation","result":"node_state"}}
+{"book_id":"micro_02","sentence_id":"s05","text":"Refine the coarse token under the declared context.","frame":"REFINE","roles":{"input":"coarse_token","result":"refined_token"}}
+{"book_id":"micro_02","sentence_id":"s06","text":"Open only the committed detail required by the question.","frame":"REFINE","roles":{"input":"coarse_token","result":"refined_token"}}
+{"book_id":"micro_02","sentence_id":"s07","text":"Order the item stream before compiling the history.","frame":"ORDER","roles":{"input":"item_stream","result":"ordered_history"}}
+{"book_id":"micro_02","sentence_id":"s08","text":"Sequence changes meaning even when the inventory is unchanged.","frame":"ORDER","roles":{"input":"item_stream","result":"ordered_history"}}
+{"book_id":"micro_03","sentence_id":"s09","text":"Observe the system through the declared instrument.","frame":"OBSERVE","roles":{"input":"system_state","result":"readback"}}
+{"book_id":"micro_03","sentence_id":"s10","text":"The observer measures a readback through a legal probe.","frame":"OBSERVE","roles":{"input":"system_state","result":"readback"}}
+{"book_id":"micro_03","sentence_id":"s11","text":"Append the experience to memory without erasing its prefix.","frame":"MEMORY_APPEND","roles":{"input":"experience","result":"memory_state"}}
+{"book_id":"micro_03","sentence_id":"s12","text":"Record the event as a persistent imprint.","frame":"MEMORY_APPEND","roles":{"input":"experience","result":"memory_state"}}
+{"book_id":"micro_controls","sentence_id":"c01","text":"A different atom was selected.","frame":"NOT_DIFFERENCE_OPERATOR","roles":{"result":"entity_modifier"}}
+{"book_id":"micro_controls","sentence_id":"c02","text":"The intermediate result is displayed.","frame":"NOT_MEDIATION_OPERATOR","roles":{"result":"property_predicate"}}
+{"book_id":"micro_controls","sentence_id":"c03","text":"The city develops its industry.","frame":"NOT_REFINE_OPERATOR","roles":{"input":"city","result":"industry_state"}}
+{"book_id":"micro_controls","sentence_id":"c04","text":"The sequence is a noun naming an already ordered result.","frame":"NOT_ORDER_OPERATOR","roles":{"input":"ordered_history","result":"order_predicate"}}
+{"book_id":"micro_controls","sentence_id":"c05","text":"The rod measures two metres.","frame":"NOT_OBSERVE_OPERATOR","roles":{"input":"object","result":"extent"}}
+{"book_id":"micro_controls","sentence_id":"c06","text":"A memory is present.","frame":"NOT_MEMORY_APPEND_OPERATOR","roles":{"input":"memory_state","result":"memory_content"}}

@@ -1,0 +1,112 @@
+{
+  "T": [
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ]
+  ],
+  "T6_is_identity": true,
+  "no_smaller_positive_global_period": true,
+  "characteristic_polynomial": "(lambda - 1)*(lambda + 1)*(lambda**2 + lambda + 1)",
+  "two_parameter_polynomial": "lambda**4 + lambda**3*r - lambda*q - 1",
+  "inherited_q_polynomial": "(lambda - 1)*(lambda + 1)*(lambda**2 + lambda*q + 1)",
+  "inherited_parameter_bounded_interval": "-2 < q=r < 2",
+  "change_of_basis_S": "Matrix([[1, 1, 1, 0], [1, -1, 0, 1], [1, 1, -1, -q], [q + 1, q - 1, 0, -1]])",
+  "det_S": "2*(q - 2)*(q + 2)",
+  "similarity_block": "Matrix([[1, 0, 0, 0], [0, -1, 0, 0], [0, 0, 0, 1], [0, 0, -1, -q]])",
+  "rotation_plane_metric": "Matrix([[1, q/2], [q/2, 1]])",
+  "invariant_metric_q1": [
+    [
+      "11/6",
+      "5/6",
+      "1/2",
+      "-1"
+    ],
+    [
+      "5/6",
+      "5/3",
+      "5/6",
+      "-1/2"
+    ],
+    [
+      "1/2",
+      "5/6",
+      "11/6",
+      "-1"
+    ],
+    [
+      "-1",
+      "-1/2",
+      "-1",
+      "11/6"
+    ]
+  ],
+  "invariant_metric_verified": true,
+  "state_impulse_response_0_to_6": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      -1,
+      1,
+      1
+    ],
+    [
+      -1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "no_attraction": "T^6 delta = delta for every state perturbation",
+  "unit_determinant_magnitude": 1,
+  "one_sided_mismatch_statement": "q != r implies spectral radius > 1 for real q,r: det=-1 and neither +1 nor -1 is an eigenvalue; all-unit real spectrum would require those real eigenvalues."
+}

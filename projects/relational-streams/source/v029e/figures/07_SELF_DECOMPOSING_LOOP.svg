@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#333"/></marker></defs>
+<style>text{font-family:DejaVu Sans,sans-serif}.h{font-size:29px;font-weight:700}.b{font-size:23px}.s{font-size:18px}.a{stroke:#333;stroke-width:2.5;fill:none;marker-end:url(#m)}</style>
+<text x="550" y="45" text-anchor="middle" class="h">Jedna pętla niesie własny dekoder</text>
+<circle cx="220" cy="255" r="95" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+<text x="220" y="245" text-anchor="middle" class="h">H</text><text x="220" y="280" text-anchor="middle" class="b">ord(H)=6</text>
+<line x1="315" y1="230" x2="475" y2="145" class="a"/><text x="385" y="165" class="b">H³</text>
+<line x1="315" y1="280" x2="475" y2="365" class="a"/><text x="385" y="355" class="b">H⁴</text>
+<rect x="500" y="80" width="235" height="145" rx="20" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+<text x="617" y="135" text-anchor="middle" class="h">K=H³</text><text x="617" y="175" text-anchor="middle" class="b">K²=I</text><text x="617" y="205" text-anchor="middle" class="s">dopełnienie, bez punktów stałych</text>
+<rect x="500" y="295" width="235" height="145" rx="20" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+<text x="617" y="350" text-anchor="middle" class="h">R=H⁴</text><text x="617" y="390" text-anchor="middle" class="b">R³=I</text><text x="617" y="420" text-anchor="middle" class="s">obrót trzech kierunków</text>
+<line x1="735" y1="153" x2="895" y2="235" class="a"/><line x1="735" y1="367" x2="895" y2="285" class="a"/>
+<rect x="905" y="190" width="165" height="130" rx="20" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+<text x="987" y="240" text-anchor="middle" class="h">H=KR</text><text x="987" y="278" text-anchor="middle" class="b">=RK</text><text x="987" y="307" text-anchor="middle" class="s">dokładne domknięcie</text>
+</svg>

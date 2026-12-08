@@ -1,0 +1,24 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "ril-compiler",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python reproduce.py",
+      "result": "PASS: 63/63 słowa i wszystkie osiem kontroli audytu, łącznie z potwierdzeniem granicy obecnego kryterium równoważności.",
+      "cwd": "projects/ril-compiler",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Ponownie odtworzono 63/63 słowa automatu pięciostanowego, odmowę dla złego portu, zgodność po zmianie reprezentacji, ukryte przemianowanie i wykrycie uszkodzonej krawędzi. Zmiana holdoutu nie zmienia kalibracji. Kontrprzykład potwierdza, że funkcja exact_blind_bisimulation odrzuca obserwacyjnie równoważne automaty o różnej liczbie stanów.",
+  "known_limits_pl": "Cztery porty adaptera są zadane. Test nazwany bisymulacją w praktyce wymaga izomorfizmu. Kontrola 63 słów dotyczy jednego automatu, a nie ogólnej poprawności języka. Historyczne transfery do EEG, białek i wody nie wykazały przewagi nad punktem odniesienia; nie przeliczano ich tutaj ponownie.",
+  "not_rerun_pl": "Wyniki EEG, białek i wody zachowano z oryginalnej kampanii; pełnego RECOMPUTE_ALL.py nie wykonano w obecnym audycie.",
+  "artifacts": [
+    {
+      "path": "runs/quick_check.json",
+      "bytes": 1891,
+      "sha256": "9ae9f95ca00b5c37e95c8317f9f1b0110963ad60b11c78742c3a731032fd4149"
+    }
+  ]
+}

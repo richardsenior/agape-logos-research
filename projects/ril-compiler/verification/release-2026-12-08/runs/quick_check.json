@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "63_words": true,
+    "wrong_port_blocked": true,
+    "rechart": true,
+    "relabel": true,
+    "edge_damage_rejected": true,
+    "calibration_isolated": true,
+    "target_blocked": true,
+    "documented_bisimulation_limit_reproduced": true
+  },
+  "details": {
+    "new_cycle_length": 5,
+    "fresh_words_executed": 63,
+    "all_words_match": true,
+    "wrong_source_port_blocked": true,
+    "rechart_preserved_output": true,
+    "fresh_hidden_relabel": {
+      "pass": true,
+      "classification": "EXACT_ROOTED_BLIND_BISIMULATION",
+      "attempts": 1,
+      "relation_size": 5,
+      "relation_sha256": "9d760426e33851e2a67b891f5da4f31b860a21fc16a7ad37ba55f3bbd725c618",
+      "action_map_sha256": "46ab31a366f8322a405a441fde6eae95dfb095896977fa965007eca3a051cf0c",
+      "source_minimal_classes": 5,
+      "target_minimal_classes": 5,
+      "state_map": {
+        "s0": "z8",
+        "s1": "z7",
+        "s4": "z3",
+        "s2": "z1",
+        "s3": "z9"
+      },
+      "action_map": {
+        "forward": "opaque_A",
+        "backward": "opaque_B"
+      }
+    },
+    "single_edge_corruption": {
+      "pass": false,
+      "classification": "NO_ROOTED_BISIMULATION",
+      "attempts": 2,
+      "source_minimal_classes": 5,
+      "target_minimal_classes": 5
+    },
+    "calibration_unchanged_after_holdout_mutation": true,
+    "source_hash_changed_as_expected": true,
+    "declared_target_column_blocked": true,
+    "general_bisimulation_boundary": {
+      "description": "Both machines output 0 for every legal word; relation {(a,b),(a,c)} is a bisimulation.",
+      "source_minimal_classes": 1,
+      "target_minimal_classes": 1,
+      "package_verdict": {
+        "pass": false,
+        "classification": "STATE_CARDINALITY_MISMATCH",
+        "attempts": 0
+      }
+    }
+  },
+  "scope": "Fresh finite-state and calibration checks; NOT a physical transfer claim."
+}

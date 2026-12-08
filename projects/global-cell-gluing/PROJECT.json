@@ -1,0 +1,111 @@
+{
+  "id": "global-cell-gluing",
+  "title": "Lokalne i globalne - jak części tworzą wspólną strukturę",
+  "summary": "Odtwarzalny benchmark lokalnego i globalnego składania zliczeń punktów krzywych eliptycznych: relacyjne warstwy tensorowe, prognoza z krótkiej pamięci i kontrola rozdzielająca dualność od dodatniości.",
+  "category": "benchmark",
+  "versions": [
+    "0.22.0"
+  ],
+  "strengths": [
+    "Bezpośrednie zliczanie lokalnych punktów nad ciałami skończonymi, bez rekurencji w generatorze.",
+    "Odtworzone 21/21 kryteriów oryginalnych i 32/32 zmian współrzędnych.",
+    "Dodana prognoza stopni 5–7 z q i macierzy uczonych wyłącznie na stopniach 1–4; wszystkie błędy całkowite równe zero.",
+    "Jawna kontrola negatywna: wzajemność widmowa nie wymusza dodatniej metryki."
+  ],
+  "limitations": [
+    "Globalne liczności generatora są z definicji iloczynem lokalnych liczności; nie jest to odkrycie ogólnej reguły globalności.",
+    "Oryginalny wybór q używa wszystkich siedmiu obserwacji; oryginalna ablacja warstw jest warunkową rekonstrukcją. Dodana kontrola treningowa oddzielnie usuwa tę zależność.",
+    "Tylko trzy wybrane krzywe nad rozszerzeniami F_5 i trzy stopnie prognozy.",
+    "Podstawowe tożsamości rekurencji, iloczynów tensorowych i polaryzacji są znane; nowości matematycznej nie wykazano.",
+    "Brak globalnego certyfikatu dodatniości dla klasycznej funkcji xi; brak dowodu RH."
+  ],
+  "next_step": "Zamrozić dobór modeli i sprawdzić rozpoznawanie sumy, produktu oraz odmowę identyfikacji na nowych rodzinach krzywych, z całym preprocessingiem ograniczonym do treningu.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "Krótka reprodukcja bramki (smoke, około 31 sekund)",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    },
+    {
+      "name": "Oryginalna bramka i prognoza wyłącznie z treningu",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponownie wykonano 21/21 kryteriów oryginalnych i kontrolę prognozy. Wybór q=5 oraz macierzy z pierwszych czterech lokalnych zliczeń daje błędy [0,0,0] na stopniach 5–7. Niezależne potęgowanie całkowitoliczbowe odtwarza wszystkie globalne liczności. Oryginalna bramka obejmuje 32/32 kontroli bazy i ujemną metrykę dla q=5,a=5 mimo wzajemności. Zakres niewykonany ponownie: Nie wykonywano dodatkowej szerokiej kampanii nowych krzywych. Ten bieg odtwarza zamrożony protokół z archiwum oraz jego osobną kontrolę treningową.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1tqKLv4o5ogCYEL3DrJS7d9WHiJGTSOBj/view",
+      "version": "0.22.0"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Liczność globalnego produktu jest iloczynem lokalnych liczności.",
+      "status": "DEFINICJA",
+      "evidence": "source/v022/mrk_global_zeta/experiment.py",
+      "limits": "Tak zdefiniowano generator; nie dotyczy automatycznie innych relacji globalnych."
+    },
+    {
+      "statement": "Ślad potęgi iloczynu tensorowego jest iloczynem odpowiednich śladów.",
+      "status": "ZNANE",
+      "evidence": "source/v022/mrk_global_zeta/global_glue.py",
+      "limits": "Znana tożsamość algebraiczna, nie nowy wynik matematyczny."
+    },
+    {
+      "statement": "Trzy globalne liczności holdout są dokładnie odtwarzane z q i rekurencji uczonych wyłącznie na 4 obserwacjach lokalnych.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/verification.json",
+      "limits": "Trzy wybrane krzywe nad rozszerzeniami F_5; brak szerokiej oceny generalizacji."
+    },
+    {
+      "statement": "Dualność wartości własnych bez dodatniej formy nie zapewnia okręgu widmowego.",
+      "status": "ZNANE",
+      "evidence": "results/original_gate.json",
+      "limits": "W pakiecie ilustruje to skończona kontrola q=5,a=5; nie rozstrzyga klasycznej RH."
+    },
+    {
+      "statement": "Przeniesienie skończonej konstrukcji do klasycznej funkcji xi wymaga skonstruowania odpowiedniej globalnej dodatniej polaryzacji.",
+      "status": "OBOWIĄZEK_DOWODOWY",
+      "evidence": "results/original_gate.json",
+      "limits": "Oryginalny status NO_GLOBAL_POLARIZATION_CERTIFICATE; certyfikatu nie dostarczono."
+    }
+  ],
+  "title_en": "Local and global - composing a shared structure from parts",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Projekt sprawdza, jak z lokalnych opisów odtworzyć całość i jaką rolę odgrywają relacje między częściami. Posługuje się kontrolowanym przykładem matematycznym: zlicza punkty trzech krzywych eliptycznych w arytmetyce ciał skończonych, a następnie buduje opis ich wspólnego obiektu. Lokalna pamięć przyjmuje postać krótkiej reguły odtwarzającej kolejne zliczenia. Połączenie tych reguł wymaga uwzględnienia składników związanych z pojedynczymi częściami, parami i całą trójką. Dzięki temu można dokładnie prześledzić, skąd bierze się informacja potrzebna na poziomie globalnym.\n\nW osobnym teście parametry wyznaczono wyłącznie z czterech pierwszych zliczeń dla każdej z trzech krzywych. Otrzymany model poprawnie przewidział trzy następne globalne liczności, z błędami równymi zeru. Kontrole zmian współrzędnych sprawdziły, czy wynik zależy od struktury, czy od sposobu jej zapisania. Dodatkowy kontrprzykład pokazał, że symetria wzajemności sama nie gwarantuje dodatniości formy matematycznej używanej w opisie.\n\nBadanie stanowi wykonywalny przykład znanych konstrukcji algebraicznych. Reguła globalnego iloczynu jest zadana w generatorze, dlatego wynik dotyczy konkretnej rodziny obiektów. Jego znaczenie polega na precyzyjnym rozwinięciu intuicji, że lokalna perspektywa może ujawniać część większej struktury. Odtworzenie całości wymaga odpowiednich danych, zgodności oraz właściwej reguły składania. Dalsze eksperymenty mają rozróżniać sumę, iloczyn i bardziej złożone zależności, a także wskazywać sytuacje, w których dostępna informacja nie pozwala jednoznacznie wyznaczyć całości.",
+  "description_en": "This project examines how local descriptions can determine a larger object and why relations between parts matter. It uses a controlled mathematical setting: directly counting points on three elliptic curves over finite fields and constructing a description of their combined object. Local memory takes the form of a short recurrence for subsequent counts. Combining the recurrences requires contributions associated with individual parts, pairs, and the full triple. This makes the information needed at the global level explicit.\n\nIn a separate forecasting check, parameters were inferred only from the first four local counts for each curve. The resulting model predicted the next three global cardinalities with zero integer error. Coordinate-change checks tested whether the outcome depended on the underlying structure or its representation. An additional counterexample showed that spectral reciprocity alone does not ensure a positive mathematical form.\n\nThe package is an executable benchmark of established algebraic constructions. The product rule for global cardinalities is imposed by the generator. Its value lies in making a local-to-global intuition precise: reconstruction requires suitable data, compatibility, and the correct composition rule. Further experiments should distinguish disjoint sums, products, and constructions with dependencies, and identify cases where the available observations do not determine the whole uniquely. The current finite example does not provide a proof concerning the classical Riemann hypothesis.",
+  "summary_en": "This project examines how local descriptions can determine a larger object and why relations between parts matter.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "C",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "21/21 oryginalnych kryteriów; q=5 z 4 pierwszych obserwacji dla 3 komórek, prognoza 3 dalszych stopni z błędami [0,0,0]; niezależne potęgi macierzy całkowitych zgodne. Około 31 sekund.",
+    "report": "results/verification.json"
+  }
+}

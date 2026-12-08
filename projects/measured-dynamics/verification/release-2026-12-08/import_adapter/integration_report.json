@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-08",
+  "status": "passed",
+  "scope": "Publication adapter integration check, not new independent scientific data.",
+  "missing_data_test": {
+    "exit_code": 2,
+    "status": "blocked_external_data",
+    "files_missing": 17
+  },
+  "import_test": {
+    "status": "imported_and_verified",
+    "silverbox_archive_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+    "restored_files": 17,
+    "verified_arrays": 104,
+    "prediction_reference": "historical model outputs after initialization",
+    "training_or_forecast_simulation_performed": false,
+    "scientific_replay_performed": false,
+    "next_command": "python run_checks.py",
+    "files": [
+      {
+        "path": "source/benchmark04/data/raw/SilverboxFiles.zip",
+        "numeric_identity_verified": false,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/floor08a/data/raw/SilverboxFiles.zip",
+        "numeric_identity_verified": false,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_arrow_blocks.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_development_windows.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_schroeder_sequence.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_schroeder_windows.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_snls_sequence.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_snls_windows.npz",
+        "numeric_identity_verified": true,
+        "byte_identical_to_original": true
+      }
+    ]
+  },
+  "independent_original_comparison": {
+    "files": 17,
+    "arrays": 104,
+    "all_arrays_exactly_equal": true,
+    "all_files_byte_identical": true,
+    "details": [
+      {
+        "path": "source/benchmark04/data/raw/SilverboxFiles.zip",
+        "byte_identical": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+        "byte_identical": true,
+        "arrays_compared": 4,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/floor08a/data/raw/SilverboxFiles.zip",
+        "byte_identical": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_arrow_blocks.npz",
+        "byte_identical": true,
+        "arrays_compared": 8,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_development_windows.npz",
+        "byte_identical": true,
+        "arrays_compared": 30,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_schroeder_sequence.npz",
+        "byte_identical": true,
+        "arrays_compared": 5,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_schroeder_windows.npz",
+        "byte_identical": true,
+        "arrays_compared": 10,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_snls_sequence.npz",
+        "byte_identical": true,
+        "arrays_compared": 5,
+        "all_arrays_exactly_equal": true
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_snls_windows.npz",
+        "byte_identical": true,
+        "arrays_compared": 10,
+        "all_arrays_exactly_equal": true
+      }
+    ]
+  },
+  "wrong_archive_test": {
+    "exit_code": 2,
+    "hash_mismatch_rejected": true,
+    "existing_data_unchanged": true
+  },
+  "replay_after_import": {
+    "exit_code": 0,
+    "status": "passed",
+    "frozen_models": 15,
+    "max_abs_vs_archived_prediction": 0.0,
+    "inaccessible_tail_change_max_abs": 0.0
+  },
+  "original_source_files_changed": [],
+  "public_reference": {
+    "arrays": 9,
+    "size_bytes": 2164174,
+    "only_post_initialization_model_predictions": true,
+    "measured_input_arrays_included": false
+  },
+  "overlay_files": [
+    "prepare_external_data.py",
+    ".gitignore",
+    "run_checks.py",
+    "external_data/README.md",
+    "external_data/silverbox_prediction_reference.npz",
+    "external_data/silverbox_manifest.json"
+  ]
+}

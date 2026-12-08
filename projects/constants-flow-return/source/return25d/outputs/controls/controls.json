@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "checks": {
+    "duplicate_port_control": true,
+    "orientation_incomplete_control": true,
+    "holdout_refusal_control": true,
+    "symmetry_quotient_control": true,
+    "symmetry_break_control": true,
+    "parallel_fused_control": true
+  }
+}

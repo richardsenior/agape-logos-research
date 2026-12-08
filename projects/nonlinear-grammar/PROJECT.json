@@ -1,0 +1,107 @@
+{
+  "title": "Gramatyka nieliniowa - odkrywanie i składanie reguł",
+  "summary": "Rzadkie dokładne reguły nieliniowe, ich złożenia i certyfikacja zgodnych lokalnych przekrojów.",
+  "category": "research_prototype",
+  "versions": [
+    "0.25K",
+    "0.25L"
+  ],
+  "strengths": [
+    "Nowa reguła 3/7 trafia 12/12 punktów",
+    "Jawny rejestr kompozycji i pochodzenia",
+    "13 kontroli sklejenia i odmowy przy konflikcie"
+  ],
+  "limitations": [
+    "Znany błąd składania pierwszego slotu",
+    "Ograniczony budżet syntezy",
+    "Syntetyczne nakładania i dane wymierne",
+    "Historyczny holdout służy też walidacji"
+  ],
+  "next_step": "Naprawić wszystkie sloty kompozycji; niezależny test i szum.",
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1ih5o4tyUxKUPUlrLPWaElBS2ig18nLWa/view",
+      "version": "0.25L"
+    },
+    {
+      "url": "https://drive.google.com/file/d/16o4kvxIA4X8zGgAM8K0UGIOM6hJLeT_5/view",
+      "version": "0.25K"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Nowa reguła 3/7 trafia 12/12 niezależnych punktów w zadanej klasie.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/release_quick_check.json",
+      "limits": "Dokładna ograniczona metagramatyka; błąd ogólnej kompozycji pozostaje."
+    },
+    {
+      "statement": "Zgodne lokalne dekodery pokrywają 20 zdarzeń i odrzucają konflikty.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/audit_local_global.json",
+      "limits": "Skończone punkty; nakładania przygotowane przez generator."
+    }
+  ],
+  "id": "nonlinear-grammar",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "quick",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    },
+    {
+      "name": "local-global",
+      "command": [
+        "python",
+        "independent_local_global.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    },
+    {
+      "name": "full",
+      "command": [
+        "python",
+        "reproduce.py",
+        "--full"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 1800
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "partial",
+    "details": "Ponownie wykonano syntezę współczynnika 3/7: 8 przykładów uczących, 2 walidacyjne, 12 nietkniętych przez wybór punktów. Uzyskano 12/12 prognoz i odwróceń. Ponownie odtworzono 6 błędów w 18 kontrolach złożenia. Osobna kontrola lokalne/globalne uzyskała 13/13 bramek i 4/4 ilustracje algebraiczne. Zakres niewykonany ponownie: Pełnych historycznych RUN_GATE.py i RUN_TESTS.py nie wykonano ponownie; dodatni wynik dawnego gate nie unieważnia kontrprzykładu kompozycji.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "title_en": "Nonlinear grammar - inducing and composing transformation rules",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Projekt bada, jak z przykładów zmian stanu odtworzyć prostą regułę matematyczną, a następnie włączyć ją do większej biblioteki przekształceń. Punktem wyjścia są niewielkie, rzadkie wielomiany o współczynnikach wymiernych. Reguła zmienia jedną współrzędną na podstawie pozostałych, dzięki czemu można analizować zarówno jej wykonanie, jak i odwrócenie. Rejestr przechowuje pochodzenie reguł oraz sposoby ich składania. Towarzyszący moduł sprawdza, czy lokalne opisy zgadzają się tam, gdzie obejmują te same zdarzenia.\n\nW teście kontrolnym ze współczynnikiem 3/7 system odtworzył właściwy argument, stopień wielomianu i sposób działania reguły. Na 12 punktach niewykorzystanych przy wyborze rozwiązania uzyskał 12 poprawnych przewidywań oraz 12 poprawnych odwróceń. Dodatkowe przykłady pokazały, że złożenie lokalnych widoków wymaga kontroli ich zgodności, nakładania i brakujących informacji. Takie eksperymenty pozwalają badać, kiedy mała kolekcja zasad wystarcza do opisu bogatszej struktury.\n\nProjekt pozostaje prototypem z jawnie opisanym błędem składania funkcji: kontrola podstawień ujawniła sześć niepowodzeń w 18 przypadkach. Ponadto uznanie reguły za nową oznacza jedynie, że nie znaleziono jej wyjaśnienia w dostępnej bibliotece i przy danym budżecie poszukiwań. Kolejne etapy obejmują naprawę składania, testy odporności na szum oraz sprawdzanie lokalnych modeli na nowych obszarach. Wartością naukową jest tu możliwość badania samego procesu budowania języka przekształceń, wraz z jego ograniczeniami.",
+  "description_en": "This project studies how examples of state changes can identify a simple mathematical rule and how that rule can enter a larger library of transformations. Its starting point is a restricted class of small, sparse polynomials with rational coefficients. A rule changes one coordinate using other coordinates, which allows both execution and inversion to be checked. A registry records each rule's origin and composition history. A companion module tests whether local descriptions agree on shared events.\n\nIn a controlled example with coefficient 3/7, the system recovered the relevant argument, polynomial degree, and transformation. It predicted all 12 held-out points correctly and inverted all 12 results. These points were excluded from candidate selection. Additional local-to-global checks illustrate why combining local views requires compatible overlaps and information about what each view omits.\n\nThe implementation remains a research prototype with a documented composition bug: six of 18 substitution cases fail. A rule classified as new is only unexplained within the available library and search budget; this is not a proof of absolute irreducibility. The next steps are to repair composition, separate selection from evaluation throughout the pipeline, and test noisy observations and unfamiliar overlapping regions. Its scientific potential is the explicit study of how a usable transformation language grows while keeping its limitations inspectable.",
+  "summary_en": "This project studies how examples of state changes can identify a simple mathematical rule and how that rule can enter a larger library of transformations.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "partial",
+    "details": "Nowa reguła: 12/12 prognoz i odwróceń. Osobno 13 kontroli sklejenia i 4 ilustracje algebraiczne. Jawnie odtworzono 6 błędów na 18 kontroli kompozycji; nie certyfikuje to operadu.",
+    "report": "results/release_validation.json"
+  }
+}

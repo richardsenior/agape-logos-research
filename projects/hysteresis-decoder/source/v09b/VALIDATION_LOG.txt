@@ -1,0 +1,60 @@
+RELATIONAL_HYSTERETIC_LAW_DECODER_AND_CAUSAL_CERTIFICATION_BENCHMARK_v0_9B
+
+Korekta reprezentacji:
+- A/C/G/T koduje wyłącznie kolejne zmiany czterech twarzy relacyjnych.
+- Kodon ma trzy pozycje: twarz wejściowa / względny obrót / twarz wyjściowa.
+- W DNA nie ma współczynników, pamięci, portów, macierzy modelu, liczb float, nagłówków binarnych ani CRC.
+- Czasy przebywania, współczynniki pętli, deskryptory, porty, pamięć i model są jawne w JSON/CSV.
+
+Środowisko walidacyjne:
+- Linux 6.12.13 x86_64
+- Python 3.13.5
+- NumPy 2.3.5
+- SciPy 1.17.0
+- Matplotlib 3.10.8
+
+Wyniki pełnej rekomputacji:
+- status: PASS_TRAJECTORY_ONLY_DNA_EXPLICIT_STATE_AND_CAUSAL_CERTIFICATION
+- zapieczętowane requesty: 60
+- mediana NRMSE 3 s: 0.05031179183241387
+- p90 NRMSE 3 s: 0.08126984005959866
+- mediana zamrożonego stanu: 0.09742043709930986
+- mediana przetasowanej historii: 0.15272862056781872
+- mediana bez historii: 0.9563089258283649
+- mediana bez DNA trajektorii: 0.050491035357984604
+- bezpośrednia poprawa od DNA trajektorii: 0.0035500069329117037
+- mediana błędu energii pętli: 0.160496052696955
+- mediana zgodności 12 jawnych portów: 0.988584818519626
+- mediana edit distance DNA trajektorii: 0.0
+- mediana pokrycia przedziału ±2 sigma: 0.9717607973421927
+- mediana liczby trajektorii w horyzoncie: 3.0
+- skończone predykcje free-run: 1.0
+- bramki: 14 PASS, 0 FAIL, 1 OPEN
+- otwarta bramka: publiczny zewnętrzny benchmark
+
+Wniosek z ablacji reprezentacji:
+- usunięcie pełnego genomu-kontenera nie pogorszyło predykcji;
+- zasadniczą informację predykcyjną niesie jawny stan ciągły i historia;
+- DNA jest obecnie topologicznym śladem trasy i nie jest deklarowane jako uniwersalny samosterujący kod.
+
+Walidacja przed pakowaniem:
+- MINIMAL_CAUSAL_PROOF: 20/20 PASS
+- unittest: 35/35 PASS
+- compileall: PASS
+- sprawdzenie alfabetu wszystkich plików .dna poza upstreamem: PASS
+- GUI headless demo: PASS
+- screenshot: screenshots/main_window.png
+
+Granica twierdzenia:
+Kontrolowany syntetyczny benchmark Bouc-Wen-like. Publiczny Bouc-Wen, Silverbox i rzeczywisty układ pomiarowy pozostają otwarte.
+
+Kandydat archiwum, z kodem i wynikami identycznymi z finalnym pakietem:
+- manifest: 333/333 PASS
+- minimalny dowód: 20/20 PASS
+- testy: 35/35 PASS
+- compileall: PASS
+- GUI headless: PASS
+- pełna rekomputacja po rozpakowaniu: PASS_RECOMPUTE_MATCH
+- SHA-256 results/summary.json przed/po: identyczny
+
+FINAL_ZIP_SMOKE_TEST: wykonywany po zbudowaniu finalnego archiwum; wynik jest dostarczony jako osobny plik obok ZIP-a.

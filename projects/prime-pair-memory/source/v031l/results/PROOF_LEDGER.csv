@@ -1,0 +1,21 @@
+id,type,status,claim
+L01,THEOREM,PASS,An oriented edge simultaneously connects its endpoints and records their difference
+L02,THEOREM,PASS,A closed cycle need not be fillable; annulus outer-minus-inner is a boundary
+L03,THEOREM,PASS,Hilbert filling exists iff the boundary Gram is positive semidefinite
+L04,THEOREM,PASS,Nested positive Gram restrictions have a canonical isometric direct limit
+L05,THEOREM,PASS,The block Schur complement is the exact energy of the newly attached interior shell
+L06,THEOREM,PASS,Reflection-symmetric pair shells split exactly into common and difference modes
+L07,THEOREM,PASS,Nonnegative two-channel shells on a dense symmetric filtration are equivalent to RH
+L08,THEOREM,PASS,Hyperbolic excess arcosh(chi) measures failure of a two-boundary Hilbert filling
+L09,THEOREM,PASS,A causal signed Krein filling exists through LDL/Schur cells
+L10,DIAGNOSTIC,PASS,Tested screw Grams admit compatible positive Cholesky fillings
+L11,DIAGNOSTIC,PASS,Tested symmetric pair shells have positive common and difference channels
+L12,DIAGNOSTIC,PASS,Independent spectral feature gauges align unitarily to machine precision
+L13,NO-GO,PASS,Closed boundary alone implies an interior
+L14,NO-GO,PASS,Compatible fillings are an easier condition than Weil positivity
+L15,NO-GO,PASS,Any finite positive horizon certifies the infinite tower
+L16,NO-GO,PASS,Spectral positive parts commute with aperture compression
+L17,NO-GO,PASS,Compatibility of contractions alone preserves Julia defect ports
+L18,OPEN,OPEN,Construct positive pair shells causally from prime powers and the archimedean background
+L19,OPEN,OPEN,Build a common ambient Krein decomposition with a compatible defect-bundle connection
+L20,OPEN,OPEN,Prove the unconditional global screw-line Kolmogorov factorization and xi readback

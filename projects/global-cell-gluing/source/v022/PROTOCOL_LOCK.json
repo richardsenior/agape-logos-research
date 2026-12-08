@@ -1,0 +1,62 @@
+{
+  "all_mandatory_criteria_required": true,
+  "anonymous_cells": [
+    "CELL_7F2A",
+    "CELL_31C9",
+    "CELL_A084"
+  ],
+  "classical_rh_boundary": "NO_GLOBAL_POLARIZATION_CERTIFICATE; finite numerical tests are not a proof of RH",
+  "expected_verdict_if_all_pass": "PASS_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION_WITH_CLASSICAL_RH_NO_GO",
+  "frozen_candidate_glue_basis": [
+    "1",
+    "N_A",
+    "N_B",
+    "N_A*N_B"
+  ],
+  "frozen_positive_domain": "three anonymous elliptic-curve point-count streams over F_5 extensions",
+  "generator_rule": "direct finite-field enumeration; no recurrence used in hidden generator",
+  "holdout_extension_degrees": [
+    5,
+    6,
+    7
+  ],
+  "lock_date_utc": "2026-08-18T00:00:00Z",
+  "main_question": "Czy lokalne pamięci komórek, sklejane tą samą regułą, tworzą nieredukowalne warstwy globalnej zety oraz dodatnią polaryzację Weilowską bez dopasowania na holdoucie?",
+  "mandatory_controls": [
+    "disjoint_union",
+    "shuffled_pairing",
+    "reciprocal_duality_without_positive_polarization",
+    "32_random_chart_changes"
+  ],
+  "mandatory_criteria": [
+    "DIRECT_GENERATOR_NO_RECURRENCE",
+    "LOCAL_CELL_ORDER_2",
+    "LOCAL_HOLDOUT",
+    "LOCAL_DUAL_MEMORY",
+    "LOCAL_POSITIVE_POLARIZATION",
+    "BINARY_GLUE_BORN",
+    "BINARY_GLUE_HOLDOUT",
+    "PAIR_RELATION_CELLS",
+    "TRIPLE_RELATION_CELL",
+    "RELATION_LAYER_IMPROVES",
+    "FULL_LAYER_EXACT",
+    "SELF_COMPILER_LAYER_DIMENSIONS",
+    "RELATION_WEIGHT_CIRCLES",
+    "GLOBAL_WEIL_POLARIZATION",
+    "CHART_COVARIANCE",
+    "DISJOINT_UNION_NO_FALSE_RELATION",
+    "SHUFFLED_RELATION_REJECTED",
+    "DUALITY_WITHOUT_POLARIZATION_REJECTED",
+    "ARCHIMEDEAN_COMPLETION_REQUIRED",
+    "ZEROS_RECONSTRUCT_PRIME_MEMORY",
+    "CLASSICAL_RH_NO_GO_IS_EXPLICIT"
+  ],
+  "project": "MRK_GLOBAL_CELL_ZETA_GLUE_AND_WEIL_MEMORY_POLARIZATION",
+  "train_extension_degrees": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "version": "0.22.0"
+}

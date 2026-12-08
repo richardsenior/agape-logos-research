@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-16",
+  "python": "3.12.16",
+  "status": "passed",
+  "benchmark_checks": {
+    "twenty_events_covered_both_ways": true,
+    "three_sections_both_ways": true,
+    "two_adjacent_overlaps_each_size_two": true,
+    "overlap_compatibility": true,
+    "all_training_and_validation_points_fit": true,
+    "eventwise_roundtrip_exact": true,
+    "reciprocal_correspondence_exact": true,
+    "ambiguous_correspondence_refused": true,
+    "missing_event_refused": true,
+    "overlap_perturbation_refused": true,
+    "validation_perturbation_refused": true,
+    "out_of_cover_refused": true,
+    "prefix_preserved_after_last_modifier_update": true
+  },
+  "algebraic_illustration_checks": {
+    "raw_sum_double_counts_overlap": true,
+    "multiplicity_corrected_assembly_recovers_state": true,
+    "one_view_does_not_identify_unobserved_coordinate": true,
+    "finite_overlap_agreement_does_not_certify_continuum": true
+  },
+  "benchmark_summary": {
+    "events": 20,
+    "sections": 3,
+    "overlap_sizes": [
+      2,
+      2
+    ],
+    "forward_signature": [
+      "AFFINE",
+      "SHEAR_X",
+      "SHEAR_Y"
+    ],
+    "reverse_signature": [
+      "SHEAR_Y",
+      "SHEAR_X",
+      "AFFINE"
+    ],
+    "forward_coefficients": [
+      "1/2",
+      "-1/3"
+    ],
+    "reverse_coefficients": [
+      "1/3",
+      "-1/2"
+    ],
+    "global_polynomial_exists_by_degree": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "out_of_cover_decision": "UNTRANSLATED_RELATIONAL_ESCROW",
+    "overlap_failure_reason": "NO_COMPILER_CONSISTENT_CORRESPONDENCE",
+    "validation_failure_reason": "NO_COMPILER_CONSISTENT_CORRESPONDENCE"
+  },
+  "illustrations": {
+    "global_vector": [
+      2,
+      3,
+      5
+    ],
+    "local_views": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "unweighted_sum": [
+      2,
+      6,
+      5
+    ],
+    "multiplicity_corrected_assembly": [
+      2,
+      3,
+      5
+    ],
+    "same_first_view_different_globals": [
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        17
+      ]
+    ],
+    "finite_overlap_example": {
+      "f": "x",
+      "g": "x+x*(x-1)",
+      "overlap": [
+        0,
+        1
+      ],
+      "outside_overlap_x": 2,
+      "outside_values": [
+        2,
+        4
+      ]
+    }
+  },
+  "limits": [
+    "The benchmark has a finite discrete cover and a restricted affine/quadratic-shear grammar.",
+    "Overlap points are generated where added modifiers act as the identity; arbitrary overlap geometry is not tested.",
+    "The points called holdout participate in correspondence/compiler certification. They are validation inputs, not an additional untouched final test set.",
+    "No polynomial of total degree 1-4 fits all benchmark pairs; this is not nonexistence of every possible global function or higher-degree interpolant.",
+    "An exact roundtrip establishes internal consistency on the tested events; it does not establish external physical or semantic correctness."
+  ],
+  "source_sha256": {
+    "mrk_core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mrk_core/adaptive_experiment.py": "c3dbb72424e7d6af930a3f14b17d9e9b3e5ac4adbb9e8e6de67f760e7e372ee1",
+    "mrk_core/adaptive_schedule.py": "c95e9ec0f2094c669a797b52604366dcd71ca49186681d59b044b1f3fb4f51b7",
+    "mrk_core/architecture.py": "32dd48744186499a2b74874b5161ecffdf5262abca9e4f621071c81405fb20bf",
+    "mrk_core/center_birth.py": "525c07258f666b3e1fde78fd32a5060051a9ff71d88532a07c68dea53ec19dce",
+    "mrk_core/decoder_experiment.py": "d530e29d601f800508c2c6838dc52b4fc7e9f56945b458356b79f935486ea288",
+    "mrk_core/decoder_negotiation.py": "8742e94a22fa524582eb390b59c158b54e02963f24fa4a29b7f15eb3e1d72b3e",
+    "mrk_core/endogenous_trust.py": "2c5b5ae1cbf2e6b0e6fbbdd73afd0e3563609829eee97f3ce690844f9fdb05a9",
+    "mrk_core/exact.py": "09c5dee24694828b8c27a7c656e05a268fa5aa4fb8d87ef1d8734a0252dc6d0f",
+    "mrk_core/exact_geometry.py": "c808b29af8df0d244b6bb45d708f960517a1c3ba65b13621c03b0294718ec3b1",
+    "mrk_core/experiment.py": "dd381566602a0f00fc733b7501b69099c7feea5985d21707a9d20c1383ccb88e",
+    "mrk_core/finite_experiment.py": "6d9c60e339a88db209717c639400e48360a03f75889e7288c8d1503396439b21",
+    "mrk_core/finite_resolution.py": "95c636e590c1be82e4e1841c1509d4591dafa635c1d5eb374a9492c7c08c7cbf",
+    "mrk_core/layered_sheaf.py": "2c0f5d928024aba7ce5a5329d70c81b012097edb65822698aaacd80c7f4d745d",
+    "mrk_core/lift.py": "075f46e2a8956de5250ce2c4b29a9e16a32770b1c821f64b0c116800a944021f",
+    "mrk_core/multi_center.py": "d9dd5f605a023b9ad2a15ffefbb79fec305ba5119c419f59a631cb1a4ca401ac",
+    "mrk_core/multi_center_experiment.py": "0a40682f24bed52bd0cb1647a9c540e39937986e44da7354ab50a6727dd42fb4",
+    "mrk_core/network.py": "c22347374bf91c04e71e636c232f8fe971ceff994abbc141af53a890dc74363b",
+    "mrk_core/nonlinear.py": "46e148c667af7be0a62d82435a0b8fa3d40562b84b45302f4fb1c5743402eaf8",
+    "mrk_core/observability.py": "c0f2300d79ae0c6f514f666885cb4a9217b26e81db31ade45b2dd2588549227e",
+    "mrk_core/operad_experiment.py": "69ec8c41e0e9dfda2be6ca97ffa34cb7985da7796421ee0b319d60777e91393d",
+    "mrk_core/operadic_grammar.py": "3f10a6754e7ab5f5a0987bcaee6e00d4c4755d8d95be8f505ff75be3153144ec",
+    "mrk_core/p2p_experiment.py": "28713308445557035acfd719ec8202d7b3c46d32c22ce81a723b485b2b086f8b",
+    "mrk_core/peer_atlas.py": "1a69d0856710102a0fe9e868c2dfaffdd918853822b7975e633b3753490035d2",
+    "mrk_core/peer_witness.py": "74f9cbb94b2e675d49c15fe3b7e80050e2b793cfd1ea6ccae9c8b5a4e7fc57b0",
+    "mrk_core/primitives.py": "565163739b620ac9ab6713181a1326fbcff3bd126234c14e488b34e7f6abd390",
+    "mrk_core/sheaf_experiment.py": "8d989df86507852ec9f7d24f0907db35f167b85938dee0dfb3a1fb40f9a340de",
+    "mrk_core/subspaces.py": "91c9c19b8e2ce8947e59de8de1940cdce0b1da3bf347ed7bd6f4575a539f3a79"
+  },
+  "runtime_seconds": 0.07502533399997446
+}

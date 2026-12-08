@@ -1,0 +1,30 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "rnql-language",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python reproduce.py",
+      "result": "PASS odtwarzalności: 12 kandydatów, 0 PASS / 7 ROUTE / 5 BLOCK; kontrolowany angielski round-trip i wykonanie.",
+      "cwd": "projects/rnql-language",
+      "date": "2026-12-08"
+    },
+    {
+      "command": "python examples/native_public_demo.py",
+      "result": "Publiczny konstruktor działa na sześciu zdaniach syntetycznych; trzy wyświetlone zapytania demonstracyjne mają PASS.",
+      "cwd": "projects/rnql-language",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Ponownie wykonana bramka 12 kandydatów daje 0 PASS / 7 ROUTE / 5 BLOCK. Angielski przykład przechodzi round-trip i wykonanie. Publiczna demonstracja polska z sześcioma syntetycznymi zdaniami działa. W historycznym PUD sama struktura daje 200/3942 unikalnych top1, a sąsiedztwo 195/3942; na PDB struktura przegrywa 403/6463 do 452/6463.",
+  "known_limits_pl": "Role składniowe są wcześniej anotowane, a słownik jest zamknięty. Bramka korzysta z zamrożonych świadectw, nie z nowego zewnętrznego korpusu. Kod pierwszych jest adresem cech. Pełnych korpusów UD i prywatnego korpusu rozmów nie uruchamiano; prywatnego korpusu nie ma w publicznym zestawie.",
+  "not_rerun_pl": "Wyniki pełnych korpusów UD 2.18 pochodzą z archiwum, nie z nowego biegu. Prywatny korpus nie jest częścią wydania.",
+  "artifacts": [
+    {
+      "path": "runs/quick_check.json",
+      "bytes": 115814,
+      "sha256": "37ccb4c589fbe5bc07511e933ef1e68f74a39f51694abeef7517eed4328b6377"
+    }
+  ]
+}

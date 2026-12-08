@@ -1,0 +1,46 @@
+{
+  "interpretation": "Exact opaque relabelling is recovered, while a single transition mutation is rejected despite equal state cardinality.",
+  "pass": true,
+  "pre_unblind": {
+    "exact": {
+      "action_map_sha256": "d9d6b4da44abfdad4ef83f80a56d64fe536cc07bbe411b561da012bad8fc9183",
+      "attempts": 1,
+      "classification": "EXACT_ROOTED_BLIND_BISIMULATION",
+      "pass": true,
+      "relation_sha256": "32b3d7499505fe791500af9ede728c310687313d65908c075a042ab822f463f1",
+      "relation_size": 8,
+      "source_minimal_classes": 8,
+      "target_minimal_classes": 8
+    },
+    "hidden_mapping_disclosed": false,
+    "near_miss": {
+      "attempts": 2,
+      "classification": "NO_ROOTED_BISIMULATION",
+      "pass": false,
+      "source_minimal_classes": 8,
+      "target_minimal_classes": 8
+    },
+    "pass": true
+  },
+  "unblind": {
+    "action_mapping_match": true,
+    "hidden_key_sha256": "2f5d707af906774c85d16c794d4a3509ed536295df7132941181e966b1d433a4",
+    "pass": true,
+    "performed_after_pre_unblind_result": true,
+    "recovered_action_map": {
+      "REFLECT": "G1_a5cb13",
+      "ROTATE": "G0_bd136d"
+    },
+    "recovered_state_map": {
+      "R0": "X00_12f7a183",
+      "R0F": "X03_9bb5dc92",
+      "R1": "X06_44b0d25d",
+      "R1F": "X04_fcb5ccc4",
+      "R2": "X02_4e8d0be0",
+      "R2F": "X07_01ebdec1",
+      "R3": "X05_954afd01",
+      "R3F": "X01_7f0a4376"
+    },
+    "state_mapping_match": true
+  }
+}

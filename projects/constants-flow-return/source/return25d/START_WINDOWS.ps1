@@ -1,0 +1,7 @@
+$ErrorActionPreference = "Stop"
+Set-Location $PSScriptRoot
+python VERIFY_PROTOCOL.py
+python RUN_GATE.py
+python RUN_TESTS.py
+python BUILD_MANIFEST.py
+python VERIFY_MANIFEST.py

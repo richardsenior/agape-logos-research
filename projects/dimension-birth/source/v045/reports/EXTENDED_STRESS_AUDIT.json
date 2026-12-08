@@ -1,0 +1,418 @@
+{
+  "capability_or_no_birth_passes": 10,
+  "claim_boundary": "SYNTHETIC STRESS ONLY",
+  "expected_routes": 6,
+  "passed": 17,
+  "rows": [
+    {
+      "births": 1,
+      "children": 0,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY",
+      "frequencies": [
+        0.414194444444444
+      ],
+      "holdout_explained": [
+        0.995716373802379
+      ],
+      "integrity_address_sha256": "889c20584abc40e165adbbd3b661e0566405dade23c98a0a9a9915e9940b2cfa",
+      "integrity_verified": true,
+      "key": "amp_002",
+      "order_excess": [
+        1.02974304261913
+      ],
+      "pass": true,
+      "residual_fraction": 6.199756778e-06,
+      "route_reasons": [],
+      "source_alias": "AMP_002",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.004303770443778
+    },
+    {
+      "births": 1,
+      "children": 0,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY",
+      "frequencies": [
+        0.414194444444444
+      ],
+      "holdout_explained": [
+        0.990393395194037
+      ],
+      "integrity_address_sha256": "7cbcdabf4d47f1da7047044c2ed68cac8bc8c4d6f575b82994e4932d001f0b14",
+      "integrity_verified": true,
+      "key": "amp_004",
+      "order_excess": [
+        1.022797347111266
+      ],
+      "pass": true,
+      "residual_fraction": 2.4816824776e-05,
+      "route_reasons": [],
+      "source_alias": "AMP_004",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.0097664226982
+    },
+    {
+      "births": 1,
+      "children": 0,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY",
+      "frequencies": [
+        0.414194444444444
+      ],
+      "holdout_explained": [
+        0.96900852317794
+      ],
+      "integrity_address_sha256": "c0bc449ce60c39777f3bfd9ae0e03a23b41c0c4ce802d672d8c0a49698286cd1",
+      "integrity_verified": true,
+      "key": "amp_008",
+      "order_excess": [
+        0.998197961721586
+      ],
+      "pass": true,
+      "residual_fraction": 9.9529060491e-05,
+      "route_reasons": [],
+      "source_alias": "AMP_008",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.031607155391639
+    },
+    {
+      "births": 1,
+      "children": 1,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY",
+      "frequencies": [
+        0.414194444444444
+      ],
+      "holdout_explained": [
+        0.887731523358586,
+        0.911087493968619
+      ],
+      "integrity_address_sha256": "9bd24c421072afbc4407d6a632c3198e2abb84ac4a681a094a3685d16d348cbb",
+      "integrity_verified": true,
+      "key": "amp_016",
+      "order_excess": [
+        0.911881684224586,
+        0.876331563314719
+      ],
+      "pass": true,
+      "residual_fraction": 0.000402346649749,
+      "route_reasons": [],
+      "source_alias": "AMP_016",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.010098790218751
+    },
+    {
+      "births": 1,
+      "children": 2,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY_OR_ROUTE",
+      "frequencies": [
+        0.414194444444444
+      ],
+      "holdout_explained": [
+        0.841747955006909,
+        0.681339869042039,
+        0.659478821626421
+      ],
+      "integrity_address_sha256": "addf2e86f0853dc22a4cf0956961ce290f2edae8ed06cccd9586790361ae440d",
+      "integrity_verified": true,
+      "key": "amp_028",
+      "order_excess": [
+        0.872370431423313,
+        0.640030516704226,
+        0.66679588797433
+      ],
+      "pass": true,
+      "residual_fraction": 0.001700225616079,
+      "route_reasons": [],
+      "source_alias": "AMP_028",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.01766550058627
+    },
+    {
+      "births": 1,
+      "children": 1,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY",
+      "frequencies": [
+        0.381994444444444
+      ],
+      "holdout_explained": [
+        0.95991937524765,
+        0.938014631202374
+      ],
+      "integrity_address_sha256": "e5d2ca26504bba01b23997d0478c7e42773f1d9579caa427bf848f6a80e0a349",
+      "integrity_verified": true,
+      "key": "ratio_phi",
+      "order_excess": [
+        0.953233684137427,
+        0.983360019247113
+      ],
+      "pass": true,
+      "residual_fraction": 0.000472257575739,
+      "route_reasons": [],
+      "source_alias": "RATIO_PHI",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.002481328277683
+    },
+    {
+      "births": 1,
+      "children": 0,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY",
+      "frequencies": [
+        0.267888888888889
+      ],
+      "holdout_explained": [
+        0.974760680326318
+      ],
+      "integrity_address_sha256": "de9f460b9652a6f98c0cc9b2611bcdb0fa0cb0f7450c1fe04fb8ab14ed2424ea",
+      "integrity_verified": true,
+      "key": "ratio_sqrt3",
+      "order_excess": [
+        0.997062629222338
+      ],
+      "pass": true,
+      "residual_fraction": 0.001008369652101,
+      "route_reasons": [],
+      "source_alias": "RATIO_SQRT3",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.025185996658202
+    },
+    {
+      "births": 1,
+      "children": 1,
+      "dimension": 2,
+      "expected_dimension": 2,
+      "expected_kind": "CAPABILITY",
+      "frequencies": [
+        0.281688888888889
+      ],
+      "holdout_explained": [
+        0.947916044322243,
+        0.860601431112937
+      ],
+      "integrity_address_sha256": "5f02f75949dc02133730afd4b87669516312dd50610c2a03a6126bfdbd9c9e75",
+      "integrity_verified": true,
+      "key": "ratio_e",
+      "order_excess": [
+        1.016226854552809,
+        0.863830328541278
+      ],
+      "pass": true,
+      "residual_fraction": 0.006884865919524,
+      "route_reasons": [],
+      "source_alias": "RATIO_E",
+      "status": "PASS_MULTI_CORDON_ATLAS_WITH_CANONICAL_DIMENSION_BIRTH",
+      "unresolved_fraction": 0.007132901815387
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": 1,
+      "expected_kind": "NO_BIRTH",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "105e85103f44c26edf9d6c7a336b0c6776abc0d784193db1612dc52651515360",
+      "integrity_verified": true,
+      "key": "integer_2",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 0.0,
+      "route_reasons": [],
+      "source_alias": "INTEGER_LOCKED_RATIO_2",
+      "status": "PASS_ONE_CORDON_ATLAS_NO_DIMENSION_BIRTH_REQUIRED",
+      "unresolved_fraction": 0.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": 1,
+      "expected_kind": "NO_BIRTH",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "b37648629e23e6673edb6c782f57f8e0db3d7bc26060f230ead7c1eb9f2949ba",
+      "integrity_verified": true,
+      "key": "integer_3",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 0.0,
+      "route_reasons": [],
+      "source_alias": "INTEGER_LOCKED_RATIO_3",
+      "status": "PASS_ONE_CORDON_ATLAS_NO_DIMENSION_BIRTH_REQUIRED",
+      "unresolved_fraction": 0.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": 1,
+      "expected_kind": "NO_BIRTH",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "6162d3f43b7b8e28dee5db960a759faad5a4fe11425e8f5201473bd184a73102",
+      "integrity_verified": true,
+      "key": "phase_locked",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 0.0,
+      "route_reasons": [],
+      "source_alias": "PHASE_LOCKED_COUPLED_PAIR",
+      "status": "PASS_ONE_CORDON_ATLAS_NO_DIMENSION_BIRTH_REQUIRED",
+      "unresolved_fraction": 0.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": 4,
+      "expected_kind": "CAPABILITY_OR_ROUTE",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "9ea5bc92c4ced20f0d38a4e5f5b13a88b36f8d141fef5ae0af856b906891f524",
+      "integrity_verified": true,
+      "key": "four_phase",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 0.001444142245134,
+      "route_reasons": [
+        "DISCOVERY_HARMONIC_EXPLANATION_TOO_LOW",
+        "VERTICAL_TRANSPORT_RESIDUAL_TOO_LARGE"
+      ],
+      "source_alias": "FOUR_INCOMMENSURATE_PHASES_SCALAR",
+      "status": "ROUTE_RESIDUAL_DOES_NOT_FORM_CANONICAL_VERTICAL_CORDON",
+      "unresolved_fraction": 1.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": null,
+      "expected_kind": "ROUTE",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "dd1817cb99d909e09f76c660ae75a8ec8cd303beb970c3b808dbd0c6ed9f540b",
+      "integrity_verified": true,
+      "key": "fast_chirp",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 5.536333296e-06,
+      "route_reasons": [
+        "TOO_FEW_VERTICAL_CYCLES",
+        "RESIDUAL_STEREO_CORDON_COLLAPSED"
+      ],
+      "source_alias": "FAST_SINGLE_PHASE_CHIRP",
+      "status": "ROUTE_RESIDUAL_DOES_NOT_FORM_CANONICAL_VERTICAL_CORDON",
+      "unresolved_fraction": 1.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": null,
+      "expected_kind": "ROUTE",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "221d880875c03b1833cfc7c1670ee458979de3bc4e5a15e5433b255ad21b788b",
+      "integrity_verified": true,
+      "key": "noise_seed_3",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 1.9810824433e-05,
+      "route_reasons": [
+        "DISCOVERY_HARMONIC_EXPLANATION_TOO_LOW",
+        "HOLDOUT_HARMONIC_TRANSFER_TOO_LOW",
+        "ORDER_EXCESS_OVER_PERMUTATION_NULL_TOO_LOW",
+        "VERTICAL_TRANSPORT_RESIDUAL_TOO_LARGE",
+        "VERTICAL_COCYCLE_RESIDUAL_TOO_LARGE"
+      ],
+      "source_alias": "SMOOTH_ORDERLESS_NOISE_seed3_a0.018",
+      "status": "ROUTE_RESIDUAL_DOES_NOT_FORM_CANONICAL_VERTICAL_CORDON",
+      "unresolved_fraction": 1.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": null,
+      "expected_kind": "ROUTE",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "7aa8fe452fe27fd74f0209e7eaefa827ace4fbaf8daf4420633616ea22ecd1e8",
+      "integrity_verified": true,
+      "key": "noise_seed_29",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 2.0994769838e-05,
+      "route_reasons": [
+        "DISCOVERY_HARMONIC_EXPLANATION_TOO_LOW",
+        "HOLDOUT_HARMONIC_TRANSFER_TOO_LOW",
+        "ORDER_EXCESS_OVER_PERMUTATION_NULL_TOO_LOW",
+        "VERTICAL_TRANSPORT_RESIDUAL_TOO_LARGE",
+        "VERTICAL_COCYCLE_RESIDUAL_TOO_LARGE"
+      ],
+      "source_alias": "SMOOTH_ORDERLESS_NOISE_seed29_a0.018",
+      "status": "ROUTE_RESIDUAL_DOES_NOT_FORM_CANONICAL_VERTICAL_CORDON",
+      "unresolved_fraction": 1.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": 1,
+      "expected_dimension": null,
+      "expected_kind": "ROUTE",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "b60db7ca5f79f29aeac44b96072bd78b2ba7270d97dbba2ad490fc640670e7f1",
+      "integrity_verified": true,
+      "key": "rational_half",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": 0.000311936431939,
+      "route_reasons": [
+        "COMPONENT_TOO_SMALL_RELATIVE_TO_INITIAL_RESIDUAL",
+        "DISCOVERY_HARMONIC_EXPLANATION_TOO_LOW",
+        "HOLDOUT_HARMONIC_TRANSFER_TOO_LOW",
+        "ORDER_EXCESS_OVER_PERMUTATION_NULL_TOO_LOW",
+        "RESIDUAL_STEREO_CORDON_COLLAPSED"
+      ],
+      "source_alias": "RATIONAL_THREE_OVER_TWO_SHEET",
+      "status": "ROUTE_RESIDUAL_DOES_NOT_FORM_CANONICAL_VERTICAL_CORDON",
+      "unresolved_fraction": 1.0
+    },
+    {
+      "births": 0,
+      "children": 0,
+      "dimension": null,
+      "expected_dimension": null,
+      "expected_kind": "ROUTE",
+      "frequencies": [],
+      "holdout_explained": [],
+      "integrity_address_sha256": "27278ebe0cf2f03f0d28e70d6468a76b297538b1602bd55bc3795c0428200027",
+      "integrity_verified": true,
+      "key": "short_quasi",
+      "order_excess": [],
+      "pass": true,
+      "residual_fraction": null,
+      "route_reasons": [
+        "INSUFFICIENT_ZERO_BOUND_CELLS"
+      ],
+      "source_alias": "SHORT_QUASI_INSUFFICIENT_CELLS",
+      "status": "ROUTE_INSUFFICIENT_ZERO_BOUND_CELLS",
+      "unresolved_fraction": null
+    }
+  ],
+  "schema": "rnql-relational-dimension-birth-stress-audit/v0.4.5-dev",
+  "status": "PASS",
+  "total": 17
+}

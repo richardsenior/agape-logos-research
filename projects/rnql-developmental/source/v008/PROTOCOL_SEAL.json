@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "spec/CONTINUOUS_MOTOR_TRACE_CONTRACT_v0_8.md",
+      "sha256": "3d301cfda1a4750cc5301bf2b5d3b4bbdd514f99b948c42c684a85c928dbbb62"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/__init__.py",
+      "sha256": "b818803820489e34912b194cf1981938c8b1f4cc0ca72123882132b004135023"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/actions.py",
+      "sha256": "079995fa9836e0e456831e3ecde656cae914e1fe45ebfb7f906357808ae142fd"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/cli.py",
+      "sha256": "bcc6b94545021b3e2e8652155ae07e7b7bd6a3edd02fbd93503eee4ac562c1d6"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/controls.py",
+      "sha256": "f60533b99fbb0fea21a9db66a527cf6df2c716304584ff0e36f850bd10328da4"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/exact.py",
+      "sha256": "1dd1288f9751da650cb8fa213d1958f85dc87c4a8c8402839a40fdd5247d2235"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/group.py",
+      "sha256": "fd615ca099ea348ad1bb3c0465144e57a0dacb0375721e9c2e4aa2bf0d9bd93d"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/kernel_bridge.py",
+      "sha256": "e813fd9ee1cd8a7b1f3741c5f24642b6df85bf17332b65afa88e9376fcefabbd"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/learner.py",
+      "sha256": "b885a2a9c7f7ec38404e119f019e346f295727c966b47db66453f90a4f53dc42"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/memory.py",
+      "sha256": "9a25a4562af1db604d8dc08cbce8f6e19cf9a77d60fe190137f148bea8da4c69"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/model.py",
+      "sha256": "b0ff992c426cb84e33705ce3bd59719cbbec4a12af58cf983e34d51b98c9caf1"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/motor.py",
+      "sha256": "7e450da594fa46fa1e652b7c4c3e9f7a49e08776c983fe0adc40e9c5699a5871"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/quotient.py",
+      "sha256": "cc60fff68bf7e067639787b3a2b6f33c0c472d1ecf225d7f3d2febba9231f6c0"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/report.py",
+      "sha256": "6fc1421004f866106ec903a2f9ce1ce1c015ca0d1d7b29269d015ded037e3d10"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/serialization.py",
+      "sha256": "59d4d59e244f3ab4974943fdaa9b67f99706ceebc6ae682e14cc9f5744f0c78c"
+    },
+    {
+      "path": "src/rnql_developmental_motor_trace_learner/world.py",
+      "sha256": "c5e0ebeede1a8b0ceb4a672040a38b9e5ef79740218f01eb12d2e068c683cfe9"
+    }
+  ],
+  "normative_claims": [
+    "NO_INPUT_ACTION_IDS",
+    "CONTINUOUS_PIECEWISE_LINEAR_MOTOR_TRACE",
+    "IDENTITY_FROM_EFFECT_BAND",
+    "P5_IS_FIRST_COMMUTATOR",
+    "P7_IS_NESTED_COMMUTATOR",
+    "PRIME_RELABELING_IS_GAUGE",
+    "HOLDOUT_WORDS_ARE_SCORED_AFTER_MODEL_FINGERPRINT"
+  ],
+  "schema": "rnql-protocol-integrity-seal/v0.8",
+  "seal_sha256": "fad99078931c190e8589ef6678b8b2408b66b0577b1ec444a1549feae93b8643",
+  "temporal_status": "POST_IMPLEMENTATION_INTEGRITY_SEAL_NOT_A_PREREGISTRATION"
+}

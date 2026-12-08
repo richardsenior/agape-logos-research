@@ -1,0 +1,52 @@
+{
+  "schema": "rnql-dependency-anchor-registry/v0.2",
+  "claim_boundary": [
+    "formal operators and prime assignments are inherited unchanged from RNQL v0.1",
+    "Polish lemmas orient dependency profiles but do not define mathematical operators",
+    "similarity never upgrades an alias to PASS without an operational witness"
+  ],
+  "anchors": [
+    {
+      "operator_id": "DIFFERENCE",
+      "prime": 2,
+      "canonical_lemmas": ["różnica", "różnić"],
+      "candidate_aliases": ["odróżniać", "rozróżniać", "inny"],
+      "allowed_upos": ["NOUN", "VERB", "ADJ"]
+    },
+    {
+      "operator_id": "MEDIATION",
+      "prime": 3,
+      "canonical_lemmas": ["między", "pomiędzy"],
+      "candidate_aliases": ["pośredniczyć", "pośredni", "łącznik"],
+      "allowed_upos": ["ADP", "ADV", "VERB", "ADJ", "NOUN"]
+    },
+    {
+      "operator_id": "REFINE",
+      "prime": 5,
+      "canonical_lemmas": ["doprecyzować", "uszczegółowić"],
+      "candidate_aliases": ["rozwijać", "pogłębiać", "rafinacja"],
+      "allowed_upos": ["VERB", "NOUN"]
+    },
+    {
+      "operator_id": "ORDER",
+      "prime": 7,
+      "canonical_lemmas": ["kolejność", "porządek"],
+      "candidate_aliases": ["następstwo", "szereg", "uporządkować"],
+      "allowed_upos": ["NOUN", "VERB"]
+    },
+    {
+      "operator_id": "OBSERVE",
+      "prime": 11,
+      "canonical_lemmas": ["obserwować", "pomiar"],
+      "candidate_aliases": ["widzieć", "mierzyć", "odczyt"],
+      "allowed_upos": ["VERB", "NOUN"]
+    },
+    {
+      "operator_id": "MEMORY_APPEND",
+      "prime": 13,
+      "canonical_lemmas": ["pamięć", "pamiętać"],
+      "candidate_aliases": ["zapisywać", "ślad", "wspomnienie"],
+      "allowed_upos": ["NOUN", "VERB"]
+    }
+  ]
+}

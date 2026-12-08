@@ -1,0 +1,109 @@
+{
+  "identical": 17,
+  "pass": true,
+  "rows": [
+    {
+      "first_sha256": "a615c137b054481e2204b059cc5b6816d3f96b378325b834567f41d8edba66c8",
+      "identical": true,
+      "path": "compiled/formal_reference_d4.compiled.json",
+      "second_sha256": "a615c137b054481e2204b059cc5b6816d3f96b378325b834567f41d8edba66c8"
+    },
+    {
+      "first_sha256": "0245aa7adca2ab3416f67c512d480e84c41370ff2d51cc243d0d43cd109cf475",
+      "identical": true,
+      "path": "compiled/formal_opaque_exact.compiled.json",
+      "second_sha256": "0245aa7adca2ab3416f67c512d480e84c41370ff2d51cc243d0d43cd109cf475"
+    },
+    {
+      "first_sha256": "3481430a934bc2f25fc4556a46b1f8270deb0a5941173ce803e713a3ceaa0d01",
+      "identical": true,
+      "path": "compiled/formal_opaque_near_miss.compiled.json",
+      "second_sha256": "3481430a934bc2f25fc4556a46b1f8270deb0a5941173ce803e713a3ceaa0d01"
+    },
+    {
+      "first_sha256": "a2744071246485003099b86a1abd2504613a405287aeee48ae20bb85ba3cf64b",
+      "identical": true,
+      "path": "compiled/eeg_source.compiled.json",
+      "second_sha256": "a2744071246485003099b86a1abd2504613a405287aeee48ae20bb85ba3cf64b"
+    },
+    {
+      "first_sha256": "0e912e5cf476c67a11141eecd0b403e35427a08c6f7ff74e1c3f42d1afe2b897",
+      "identical": true,
+      "path": "compiled/protein_target.compiled.json",
+      "second_sha256": "0e912e5cf476c67a11141eecd0b403e35427a08c6f7ff74e1c3f42d1afe2b897"
+    },
+    {
+      "first_sha256": "82fbf86d8d32b692702c0eb739c51eb44bbadb7b1fed960a802888511bf9a1ac",
+      "identical": true,
+      "path": "compiled/water_target.compiled.json",
+      "second_sha256": "82fbf86d8d32b692702c0eb739c51eb44bbadb7b1fed960a802888511bf9a1ac"
+    },
+    {
+      "first_sha256": "f288c9590f83e85af7ad5fb9da20d270ced25348e24553e371ea5d6e83615f44",
+      "identical": true,
+      "path": "results/compiler_receipts.json",
+      "second_sha256": "f288c9590f83e85af7ad5fb9da20d270ced25348e24553e371ea5d6e83615f44"
+    },
+    {
+      "first_sha256": "74373a3c9e42a45cf43bec5ddc76acb4666b63b54a7307184a2b915534977709",
+      "identical": true,
+      "path": "results/formal_blind_audit.json",
+      "second_sha256": "74373a3c9e42a45cf43bec5ddc76acb4666b63b54a7307184a2b915534977709"
+    },
+    {
+      "first_sha256": "9f625310095d6a5651ec8062cf924605c789f4c17362e3278d3142e376b42421",
+      "identical": true,
+      "path": "results/runtime_conformance.json",
+      "second_sha256": "9f625310095d6a5651ec8062cf924605c789f4c17362e3278d3142e376b42421"
+    },
+    {
+      "first_sha256": "c4f00f1098ac7f32a884710afd6a25cd4d638618c5585b86c168efeff84b9ed1",
+      "identical": true,
+      "path": "results/empirical_transfer.json",
+      "second_sha256": "c4f00f1098ac7f32a884710afd6a25cd4d638618c5585b86c168efeff84b9ed1"
+    },
+    {
+      "first_sha256": "172df1cb3018fbe04f475bb7eafff52258db311c7f33b4af567f4468319f7d8e",
+      "identical": true,
+      "path": "results/gate_matrix.csv",
+      "second_sha256": "172df1cb3018fbe04f475bb7eafff52258db311c7f33b4af567f4468319f7d8e"
+    },
+    {
+      "first_sha256": "533189ecfd978c71766acd23ad21df49fec4e1d0659a173df2dc701ad452ff94",
+      "identical": true,
+      "path": "results/control_matrix.csv",
+      "second_sha256": "533189ecfd978c71766acd23ad21df49fec4e1d0659a173df2dc701ad452ff94"
+    },
+    {
+      "first_sha256": "16e5c851cf76b15b07ee554e7dfa504b8094a66538be605ace6e85301cd817ff",
+      "identical": true,
+      "path": "results/obligation_matrix.csv",
+      "second_sha256": "16e5c851cf76b15b07ee554e7dfa504b8094a66538be605ace6e85301cd817ff"
+    },
+    {
+      "first_sha256": "ccbce55b873b4a514401706a05e10c243e3542b2a63e7fe0d088b3d9ff546551",
+      "identical": true,
+      "path": "results/conformance_ladder.json",
+      "second_sha256": "ccbce55b873b4a514401706a05e10c243e3542b2a63e7fe0d088b3d9ff546551"
+    },
+    {
+      "first_sha256": "33335b81da95d96c19268a91ee307332ea8d248ba4261156c0c4b49565a82e49",
+      "identical": true,
+      "path": "results/theorem_status.csv",
+      "second_sha256": "33335b81da95d96c19268a91ee307332ea8d248ba4261156c0c4b49565a82e49"
+    },
+    {
+      "first_sha256": "cc4a00732ef550be8a7477cc48db656b94c4190a296200c3effb9cbfd335e55f",
+      "identical": true,
+      "path": "results/summary.json",
+      "second_sha256": "cc4a00732ef550be8a7477cc48db656b94c4190a296200c3effb9cbfd335e55f"
+    },
+    {
+      "first_sha256": "6d1b6f275a59d0e0c263ca2cf30250173239c6fb90044abe9e2ee4fbdbbc0fca",
+      "identical": true,
+      "path": "results/final_verdict.txt",
+      "second_sha256": "6d1b6f275a59d0e0c263ca2cf30250173239c6fb90044abe9e2ee4fbdbbc0fca"
+    }
+  ],
+  "total": 17
+}

@@ -1,0 +1,18 @@
+{
+  "blindness": {
+    "empirical": "POST_EXPLORATORY_PROTOCOL_SEALED_REPLAY_NOT_INVESTIGATOR_BLIND",
+    "formal": "COMPUTATIONALLY_BLIND_TO_HIDDEN_ISOMORPHISM_DURING_EVALUATION"
+  },
+  "common_mechanism_certified": false,
+  "compiled_bundle_sha256": "78e88b7e493df999e33071433fdd2a2da57d6c8e07b9def127a0b2b7cc6276e4",
+  "compiler_pass": true,
+  "formal_blind_pass": true,
+  "gate_pass": true,
+  "mechanism_verdict": "COMMON_MECHANISM_NOT_CERTIFIED",
+  "protocol_seal": "4fdf9617c6c4fdf8053abbcb461c8cecf1ff93e908b049d6fceb9a6605fc381c",
+  "runtime_pass": true,
+  "schema_transfer_pass": true,
+  "source_operator_sha256": "39eb1a380a970d1cdf91800e086a893ca202f6eb586626bbf76ec0329b4977e5",
+  "verdict": "PASS_ADAPTER_COMPILER_AND_BLIND_BISIMULATION_EVALUATOR_WITH_EXACT_OPAQUE_FORMAL_RECOVERY_AND_SINGLE_EDGE_REJECTION__EEG_HOLDOUT_PROTEIN_AND_WATER_COMMON_OPERATOR_NOT_CERTIFIED",
+  "version": "v0.24B"
+}

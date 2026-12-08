@@ -1,0 +1,15 @@
+{
+  "decision": "PASS",
+  "formal_prime_semantics_changed": false,
+  "full_external_profile_dump_bundled": false,
+  "new_aliases_promoted": 0,
+  "normative_float_literals": 0,
+  "parent_source_files_byte_matched": 60,
+  "report_sha256": "684f940336ddfbed936e085ede97178df8d6972992f8cee767a1df0f2e1ea96f",
+  "runtime_dependencies": 0,
+  "tests_failed": 0,
+  "tests_passed": 61,
+  "wheel_report_identical": true,
+  "wheel_reproducible": true,
+  "wheel_sha256": "9ad301992c93405ad80115aedce8058ac2a82bd7737ff5cf1eb81dbb7cd5b0b3"
+}

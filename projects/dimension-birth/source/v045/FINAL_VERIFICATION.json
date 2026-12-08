@@ -1,0 +1,88 @@
+{
+  "claim_layers": {
+    "clinical_claim": "BLOCK",
+    "physical_dna_quantum_rh_claims": "BLOCK",
+    "real_signal": "NOT RUN",
+    "semantic_token": "NOT DEFINED",
+    "software_validation": "PASS",
+    "synthetic_result": "PASS — SOFTWARE WITNESS ONLY"
+  },
+  "fresh_replays_all_byte_identical": true,
+  "fresh_representative_replays": [
+    {
+      "byte_identical": true,
+      "case": "single_phase_sine",
+      "fresh_output_sha256": "e3ec1b74695008c5914f5dcebdca5b98eb43b78e8e0142afcca2b7516446c2b3",
+      "frozen_output_sha256": "e3ec1b74695008c5914f5dcebdca5b98eb43b78e8e0142afcca2b7516446c2b3",
+      "frozen_path": "reports/worlds/sine.json"
+    },
+    {
+      "byte_identical": true,
+      "case": "quasiperiodic_pair",
+      "fresh_output_sha256": "bda3baa81712ae5b4fdc8243406fb237713758b2f778d1026475695242223797",
+      "frozen_output_sha256": "bda3baa81712ae5b4fdc8243406fb237713758b2f778d1026475695242223797",
+      "frozen_path": "reports/worlds/quasi.json"
+    },
+    {
+      "byte_identical": true,
+      "case": "three_phase_scalar",
+      "fresh_output_sha256": "50947b36ad00c64d71f89d99de6bafbc230d2105213e1d0cdbdf3c0d1ac24226",
+      "frozen_output_sha256": "50947b36ad00c64d71f89d99de6bafbc230d2105213e1d0cdbdf3c0d1ac24226",
+      "frozen_path": "reports/worlds/three_scalar.json"
+    },
+    {
+      "byte_identical": true,
+      "case": "three_independent_observables",
+      "fresh_output_sha256": "c1d2d1d9cf48524ae8c56609381c2f34369b2b7eab12071c919de5c219684a7c",
+      "frozen_output_sha256": "c1d2d1d9cf48524ae8c56609381c2f34369b2b7eab12071c919de5c219684a7c",
+      "frozen_path": "reports/worlds/three_independent.json"
+    },
+    {
+      "byte_identical": true,
+      "case": "four_phase_route",
+      "fresh_output_sha256": "a4471b2e0c5e7d70f178050ddf6db02f24eaf7694780b286c642d398071f4ad4",
+      "frozen_output_sha256": "a4471b2e0c5e7d70f178050ddf6db02f24eaf7694780b286c642d398071f4ad4",
+      "frozen_path": "reports/stress_cases/four_phase.json"
+    },
+    {
+      "byte_identical": true,
+      "case": "orderless_noise_route",
+      "fresh_output_sha256": "bade91008aa045061b07d7b805c28169ab88995b48236b4f0edd5125cdd106bc",
+      "frozen_output_sha256": "bade91008aa045061b07d7b805c28169ab88995b48236b4f0edd5125cdd106bc",
+      "frozen_path": "reports/stress_cases/noise_seed_3.json"
+    }
+  ],
+  "frozen_evidence": {
+    "independent_audit": {
+      "checks": "10/10",
+      "sha256": "bf4e263df972b66de24ebd6cd9d7cc83ba8c96b03bec80b61479318ff2f11fd3",
+      "status": "PASS"
+    },
+    "stress_audit": {
+      "cases": "17/17",
+      "sha256": "e40be41834e2cce58081c2c81cb4108db70f529162dcbe49d248ea226157c556",
+      "status": "PASS"
+    },
+    "synthetic_witness": {
+      "checks": "23/23",
+      "sha256": "cd5a51aba9c6be67729bc8db8effa6bf76bddc4bc4ad5e946b79d8febf97bb50",
+      "status": "PASS"
+    }
+  },
+  "known_limit": "Four incommensurate phases mixed in one scalar observation route because the current readout does not form a canonical vertical cordon.",
+  "project": "RelationalDimensionBirthAtlas",
+  "runtime": {
+    "executable": "/opt/pyvenv/bin/python",
+    "implementation": "CPython",
+    "version": "3.13.5"
+  },
+  "schema": "rnql-relational-dimension-birth-final-verification/v0.4.5-dev",
+  "software": {
+    "independent_mathematical_audit": "PASS — 10/10",
+    "quick_capability": "PASS_SYNTHETIC_MULTI_CORDON_DIMENSION_BIRTH_WITH_ROUTED_HIGHER_RANK_LIMIT",
+    "quick_runner": "PASS",
+    "unit_tests": "PASS — 15/15"
+  },
+  "status": "PASS",
+  "version": "0.4.5-dev"
+}

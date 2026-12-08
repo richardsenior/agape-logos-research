@@ -1,0 +1,35 @@
+{
+  "decision": "BLOCK",
+  "measured_signal_preflight": {
+    "channel_count": 2,
+    "local_zero_candidates": 0,
+    "predictive_split_candidates": 0,
+    "reason": "MEASURED_SIGNAL_BYTES_NOT_PRESENT_IN_THE_SOURCE_LOCK;_NO_REAL_SIGNAL_SCIENTIFIC_CLAIM",
+    "repeated_curvature_words": 0,
+    "sample_count": 0,
+    "sample_rate": 360,
+    "source_id": "PHYSIONET_MIT_BIH_RECORD_100",
+    "source_kind": "MEASURED_TWO_CHANNEL_AMBULATORY_ECG",
+    "status": "BLOCK"
+  },
+  "next_required_protocol": [
+    "source-locked measured two-channel signal",
+    "train/holdout split by subject or recording",
+    "observer-specific nuisance model learned only on train",
+    "external event annotations used only after pre-unblind fingerprint",
+    "baselines and time-shuffle/phase-randomized controls"
+  ],
+  "project_generated_audio": {
+    "channel_count": 1,
+    "local_zero_candidates": 338,
+    "predictive_split_candidates": 12,
+    "reason": "CONTINUOUS_WAVEFORM_PARSER_AND_LOCAL_CURVATURE_DIAGNOSTIC_EXECUTED;_THE_FILE_IS_PROJECT_GENERATED_AND_HAS_NO_GROUNDED_ACTION_OR_STATE_LABELS",
+    "repeated_curvature_words": 30,
+    "sample_count": 74088,
+    "sample_rate": 44100,
+    "source_id": "PROJECT_RH_GROWTH_PROTO_ZETA_RELAX",
+    "source_kind": "PROJECT_GENERATED_AUDIO",
+    "status": "ROUTE"
+  },
+  "reason": "THE_SYNTHETIC_GATE_PASSES_AND_A_CONTINUOUS_PROJECT_WAV_CAN_BE_PARSED, BUT_NO_SOURCE_LOCKED_MEASURED_SIGNAL_BYTES_WITH_ACTIONS_OR_GROUND_TRUTH WERE_EXECUTED; REAL_SIGNAL_CAPABILITY_IS_NOT_ESTABLISHED"
+}

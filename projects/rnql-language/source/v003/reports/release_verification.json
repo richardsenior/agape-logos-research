@@ -1,0 +1,8 @@
+{
+  "decision": "PASS",
+  "errors": [],
+  "locked_files_checked": 98,
+  "protocol_seal_sha256": "8f8208bbaddbfcf215240c61ddd09746fa81efb3568bb03386703dfeb412466c",
+  "release_manifest_files_checked": 128,
+  "report_sha256": "684f940336ddfbed936e085ede97178df8d6972992f8cee767a1df0f2e1ea96f"
+}

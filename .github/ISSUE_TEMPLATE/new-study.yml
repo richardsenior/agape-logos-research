@@ -1,0 +1,31 @@
+name: Nowa praca naukowa
+description: Zaproponuj sprawdzalny projekt do kolekcji
+title: "[Praca] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Pytanie i proponowany wkład
+      description: Co dokładnie chcemy ustalić? Co jest już znane?
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Kod, dane i pochodzenie
+      description: Link do wersji, instrukcja uruchomienia, licencje i jawne dane.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Wynik oraz kontrola
+      description: Baseline, kontrprzykład, ablacja albo niezależny test. Oddziel wynik archiwalny od nowej reprodukcji.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Ograniczenia i następny test
+    validations:
+      required: true

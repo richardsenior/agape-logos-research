@@ -1,0 +1,16 @@
+{
+  "schema": "rnql-hysteretic-gui-defaults/v0.9B",
+  "duration": 120.0,
+  "dt": 0.01,
+  "variant": 1,
+  "training_fraction": 0.58,
+  "prediction_horizon_seconds": 3.0,
+  "harmonic_count": 8,
+  "history_depth": 3,
+  "memory_rank": 8,
+  "checkpoint_fraction": 0.35,
+  "representation": {
+    "dna": "face-change route only",
+    "continuous_state": "explicit JSON"
+  }
+}

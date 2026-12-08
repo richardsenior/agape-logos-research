@@ -1,0 +1,142 @@
+{
+  "version": "MRK measured external benchmark and residual-chain certification v0.4",
+  "date_frozen": "2026-08-04",
+  "seed": 20260804,
+  "purpose": "Test whether the v0.3 active repair grammar transfers from constructed oscillator families to public measured nonlinear-system benchmarks and a separate hysteretic positive control.",
+  "claim_scope": "finite frozen repair library; operational residual-chain recognition; not open-ended law discovery",
+  "test_access_disclosure": {
+    "status": "locally sealed, not pristine blind and not externally preregistered",
+    "known_pre_seal_exposure": "archive presence, official split definitions and descriptive global ranges were inspected for integrity; no official test trajectory was used to fit a model, select an operation, threshold, lag, delay or ridge value",
+    "prohibited_after_freeze": [
+      "changing feature definitions",
+      "changing candidate order or dependencies",
+      "changing acceptance thresholds",
+      "changing train-validation split",
+      "choosing hyperparameters from official test outputs"
+    ],
+    "pre_test_amendment": "Before any official test scoring, delay search was removed (official samples kept aligned) and deterministic even subsampling was reduced to 8000/4000/8000 rows solely to meet compute limits. The operation library, thresholds, validation splits and hypotheses were unchanged."
+  },
+  "official_sources": {
+    "silverbox": {
+      "archive": "data/raw/SilverboxFiles.zip",
+      "expected_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+      "official_split": {
+        "arrow_full": [
+          100,
+          40575
+        ],
+        "arrow_no_extrapolation_length": 32000,
+        "multisine": [
+          40650,
+          127400
+        ],
+        "multisine_train_fraction": 0.75,
+        "state_initialization": 50
+      }
+    },
+    "cascaded_tanks": {
+      "archive": "data/raw/CascadedTanksFiles.zip",
+      "expected_sha256": "eb0fa05851e8a7136846c2e3b61fbef87def78d0852c86ab91b02ac5db541b51",
+      "official_split": "uEst/yEst for train-validation; uVal/yVal for final test",
+      "state_initialization": 50
+    },
+    "bouc_wen_control": {
+      "status": "locally generated canonical positive control, not the official MATLAB benchmark test set",
+      "train_seed": 31,
+      "validation_seed": 47,
+      "test_seed": 59,
+      "train_length": 30000,
+      "validation_length": 8000,
+      "test_length": 8000,
+      "sampling_time": 0.02,
+      "noise_relative": 0.001
+    }
+  },
+  "development_splits": {
+    "silverbox": {
+      "train_fraction_of_official_train_val": 0.8,
+      "validation_window_length": 2048,
+      "validation_window_count": 3,
+      "max_fit_rows": 8000
+    },
+    "cascaded_tanks": {
+      "train_fraction_of_official_train_val": 0.7,
+      "validation_window_length": 180,
+      "validation_window_count": 3,
+      "max_fit_rows": 4000
+    },
+    "bouc_wen_control": {
+      "validation_window_length": 1200,
+      "validation_window_count": 3,
+      "max_fit_rows": 8000
+    }
+  },
+  "model": {
+    "state_initialization": 50,
+    "short_lags": 4,
+    "extended_lags": 12,
+    "input_delay_grid": [
+      0
+    ],
+    "ridge_grid": [
+      0.001,
+      0.01
+    ],
+    "cycle_alpha_grid": [
+      0.98
+    ],
+    "max_operations": 4,
+    "operation_order_for_ties": [
+      "PORT",
+      "REFINE",
+      "EXTEND",
+      "BRANCH",
+      "CYCLE"
+    ],
+    "dependencies": {
+      "BRANCH": [
+        "PORT"
+      ],
+      "CYCLE": [
+        "PORT"
+      ]
+    },
+    "operations": {
+      "RETURN": "demean, scale, initialize from the allowed first 50 outputs and preserve causal orientation",
+      "PORT": "add the measured exogenous input lag bank",
+      "REFINE": "add a smooth polynomial local chart without adding memory depth",
+      "EXTEND": "increase temporal state capacity from 4 to 12 lags",
+      "BRANCH": "add oriented high/low hinge coordinates for non-smooth regime changes",
+      "CYCLE": "add internal branch-memory states and antisymmetric oriented loop-area memory"
+    },
+    "matched_controls": {
+      "PORT": "half-record circularly shifted input with unchanged marginal distribution",
+      "REFINE": "fixed random Fourier feature bank with at least the same feature count",
+      "BRANCH": "same hinge count at central rather than tail thresholds",
+      "CYCLE": "same state count using non-oriented absolute and symmetric exact-gradient memories",
+      "EXTEND": "no stochastic control; certified only by held-out free-run gain and stability"
+    }
+  },
+  "acceptance": {
+    "minimum_relative_validation_nrmse_gain": 0.02,
+    "minimum_relative_gain_over_matched_control": 0.05,
+    "minimum_validation_window_win_rate": 0.6666666666666666,
+    "minimum_control_window_win_rate": 0.6666666666666666,
+    "maximum_guard_clip_rate": 0.001,
+    "selection_rule": "greedily accept the passing operation with the largest relative validation gain; stop when none passes",
+    "metric": "median free-run NRMSE over frozen validation windows"
+  },
+  "pre_test_hypotheses": {
+    "H1_silverbox": "PORT and REFINE are accepted; CYCLE is not accepted; the final chain improves official-test RMSE over PORT-only",
+    "H2_cascaded_tanks": "PORT and BRANCH are accepted; the final chain improves official-test RMSE over the same chain with BRANCH removed",
+    "H3_bouc_wen": "PORT and CYCLE are accepted; the final chain improves held-out-test NRMSE over the same chain with CYCLE removed",
+    "H4_conservatism": "no specialized operation is accepted unless it beats its matched control on at least two of three validation windows",
+    "H5_stability": "all final simulations remain finite with guard clipping at or below 0.1 percent"
+  },
+  "external_pass_rule": {
+    "measured_benchmark_relative_gain_minimum": 0.05,
+    "bouc_wen_cycle_relative_gain_minimum": 0.1,
+    "overall_pass": "all integrity gates, all three mechanism hypotheses and both measured benchmark gain gates pass",
+    "partial_pass": "all integrity gates and at least two of the three mechanism hypotheses pass, with at least one measured benchmark gain gate passing"
+  }
+}

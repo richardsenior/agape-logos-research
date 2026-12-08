@@ -1,0 +1,20 @@
+{
+  "evaluator_sha256": "98df9eca919963813511b259ab0a28eb129d2d6ff16639990effa9ff18602f86",
+  "files": [
+    {
+      "bytes": 1293,
+      "file": "evaluate_blind_challenge.py",
+      "sha256": "170f42050550cee14fdfc0dac3de4d53253009768eb9fa908fcb8e20364c7278"
+    },
+    {
+      "bytes": 33217,
+      "file": "src/core.py",
+      "sha256": "ca90254e33a2a7d7f9bfe4d032c94067eed6a7c4adbf9e3cb50c33539a76066e"
+    },
+    {
+      "bytes": 53,
+      "file": "requirements.txt",
+      "sha256": "1cf064fe3f0038df782b270f4ec9a9eee2e00e7d95dbbe57cd38cf59dbe8e4e3"
+    }
+  ]
+}

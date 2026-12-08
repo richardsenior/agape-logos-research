@@ -1,0 +1,328 @@
+{
+  "generic_integer_matrices": {
+    "max_entry": 5,
+    "enumerated": 1296,
+    "legal": 5,
+    "minimum_synthesis_mass": 2,
+    "winner_count": 1,
+    "winners": [
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "atomic": true,
+        "causal_shift": true,
+        "source_coverage": true,
+        "exact_readback": true,
+        "strict_growth": true,
+        "legal": true,
+        "synthesis_mass": 2
+      }
+    ]
+  },
+  "continuous_equal_parameter_budget": {
+    "seed": 2501,
+    "count": 2048,
+    "exact_atomic_count": 0,
+    "exact_readback_count": 1024,
+    "both_count": 0,
+    "sample": [
+      {
+        "left": 0.9251815858416216,
+        "right": 1.0,
+        "determinant": -1.0,
+        "atomic": false,
+        "exact_readback": true
+      },
+      {
+        "left": 0.6342861763462,
+        "right": 0.16157464394826498,
+        "determinant": -0.16157464394826498,
+        "atomic": false,
+        "exact_readback": false
+      },
+      {
+        "left": 0.3322594946148874,
+        "right": 1.0,
+        "determinant": -1.0,
+        "atomic": false,
+        "exact_readback": true
+      },
+      {
+        "left": 1.1383104665483923,
+        "right": 0.9922075030107381,
+        "determinant": -0.9922075030107381,
+        "atomic": false,
+        "exact_readback": false
+      },
+      {
+        "left": 3.750830598181174,
+        "right": 1.0,
+        "determinant": -1.0,
+        "atomic": false,
+        "exact_readback": true
+      },
+      {
+        "left": 2.822403140292485,
+        "right": 1.7366385057671287,
+        "determinant": -1.7366385057671287,
+        "atomic": false,
+        "exact_readback": false
+      },
+      {
+        "left": 2.376337982739914,
+        "right": 1.0,
+        "determinant": -1.0,
+        "atomic": false,
+        "exact_readback": true
+      },
+      {
+        "left": 2.013436973201265,
+        "right": 2.2059867537326463,
+        "determinant": -2.2059867537326463,
+        "atomic": false,
+        "exact_readback": false
+      },
+      {
+        "left": 1.0562063385818854,
+        "right": 1.0,
+        "determinant": -1.0,
+        "atomic": false,
+        "exact_readback": true
+      },
+      {
+        "left": 1.846295483617648,
+        "right": 1.90225988040443,
+        "determinant": -1.90225988040443,
+        "atomic": false,
+        "exact_readback": false
+      },
+      {
+        "left": 0.45556150078322366,
+        "right": 1.0,
+        "determinant": -1.0,
+        "atomic": false,
+        "exact_readback": true
+      },
+      {
+        "left": 0.3041891475571325,
+        "right": 1.4556511096450944,
+        "determinant": -1.4556511096450944,
+        "atomic": false,
+        "exact_readback": false
+      }
+    ],
+    "interpretation": "continuous coefficients can approximate many ratios but do not preserve exact atom accounting"
+  },
+  "third_order_memory": {
+    "two_slot_reference_cost": 4,
+    "controls": [
+      {
+        "label": "three_source_sum",
+        "matrix": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "memory_slots": 3,
+        "synthesis_mass": 3,
+        "determinant": 1,
+        "complexity_cost": 6,
+        "beats_two_slot_cost": false
+      },
+      {
+        "label": "two_source_with_redundant_slot",
+        "matrix": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "memory_slots": 3,
+        "synthesis_mass": 2,
+        "determinant": 0,
+        "complexity_cost": 5,
+        "beats_two_slot_cost": false
+      },
+      {
+        "label": "duplicated_current_three_slot",
+        "matrix": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "memory_slots": 3,
+        "synthesis_mass": 3,
+        "determinant": 0,
+        "complexity_cost": 6,
+        "beats_two_slot_cost": false
+      }
+    ],
+    "any_control_beats_reference": false
+  },
+  "mirror_chart": {
+    "original": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "mirrored": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "recovered": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "chart_equivalent": true
+  },
+  "random_seed_holdout": {
+    "seed": 9173,
+    "count": 128,
+    "depth": 36,
+    "max_error": 5.329070518200751e-15,
+    "mean_error": 1.4363510381087963e-15,
+    "all_below_1e_12": true,
+    "sample": [
+      {
+        "seed_current": 3004,
+        "seed_previous": 8364,
+        "final_ratio": 1.6180339887498922,
+        "error": 2.6645352591003757e-15
+      },
+      {
+        "seed_current": 9989,
+        "seed_previous": 1890,
+        "final_ratio": 1.618033988749896,
+        "error": 1.1102230246251565e-15
+      },
+      {
+        "seed_current": 943,
+        "seed_previous": 2796,
+        "final_ratio": 1.6180339887498922,
+        "error": 2.6645352591003757e-15
+      },
+      {
+        "seed_current": 1231,
+        "seed_previous": 4136,
+        "final_ratio": 1.618033988749892,
+        "error": 2.886579864025407e-15
+      },
+      {
+        "seed_current": 838,
+        "seed_previous": 3165,
+        "final_ratio": 1.6180339887498918,
+        "error": 3.1086244689504383e-15
+      },
+      {
+        "seed_current": 8001,
+        "seed_previous": 9817,
+        "final_ratio": 1.6180339887498938,
+        "error": 1.1102230246251565e-15
+      },
+      {
+        "seed_current": 9920,
+        "seed_previous": 594,
+        "final_ratio": 1.6180339887498967,
+        "error": 1.7763568394002505e-15
+      },
+      {
+        "seed_current": 7977,
+        "seed_previous": 2675,
+        "final_ratio": 1.6180339887498956,
+        "error": 6.661338147750939e-16
+      },
+      {
+        "seed_current": 4380,
+        "seed_previous": 2224,
+        "final_ratio": 1.6180339887498951,
+        "error": 2.220446049250313e-16
+      },
+      {
+        "seed_current": 4891,
+        "seed_previous": 1745,
+        "final_ratio": 1.6180339887498956,
+        "error": 6.661338147750939e-16
+      },
+      {
+        "seed_current": 266,
+        "seed_previous": 3207,
+        "final_ratio": 1.6180339887498905,
+        "error": 4.440892098500626e-15
+      },
+      {
+        "seed_current": 5395,
+        "seed_previous": 3852,
+        "final_ratio": 1.6180339887498947,
+        "error": 2.220446049250313e-16
+      }
+    ]
+  },
+  "premature_lift": {
+    "level": 8,
+    "crossing_count": 16,
+    "true_carry_count": 4,
+    "premature_if_each_crossing": 16,
+    "overproduction_factor": 4.0,
+    "full_return_gate_required": true
+  }
+}

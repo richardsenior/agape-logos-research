@@ -1,0 +1,194 @@
+{
+  "gate": "MRK_RH_BRUN_HALF_DENSITY_DERIVATIVE_TWIN_PORT_INNER_LOOP_v0.31B",
+  "status": "PASS_EXACT_XI_DERIVATIVE_TWIN_PORT_TARGET_WITH_BRUN_COMPACT_BED_AND_DECISIVE_PASSIVITY_NO_GO",
+  "RH_PROVED": false,
+  "main_new_exact_bridge": {
+    "ports": "E_+=xi+xi', E_-=xi-xi'",
+    "common_difference": "xi=(E_++E_-)/2, xi'=(E_+-E_-)/2",
+    "reflection": "Theta_xi=E_-/E_+",
+    "cayley": "(1-Theta_xi)/(1+Theta_xi)=xi'/xi",
+    "flux": "|E_+|^2-|E_-|^2=4|xi|^2 Re(xi'/xi)",
+    "known_equivalence": "RH iff Theta_xi is meromorphic inner in C_+"
+  },
+  "brun_layer": {
+    "sieve_limit": 10000000,
+    "twin_pairs_up_to_limit": 58980,
+    "partial_brun_endpoint_mass": 1.7383570439172709,
+    "partial_log_euler_state_l2_sq_at_half": 1.8053271123245436,
+    "partial_derivative_energy_at_half": 37.22047124187729,
+    "exact_implication": "Brun convergence makes the diagonal reciprocal bed trace-class and the full twin log-Euler state square summable at sigma=1/2.",
+    "orbit_statement": "The phase orbit t -> (p^{-m/2-it m}/m) is relatively compact in l2 by uniform tail truncation plus finite-dimensional torus compactness.",
+    "boundary_warning": "Brun convergence alone does not put the scale derivative in l2 at sigma=1/2; the derivative carries log(p) weights.",
+    "dilog_terms": 40,
+    "dilog_uniform_tail_bound_for_x_le_1_over_3": 2.446538768581184e-23
+  },
+  "intergate": {
+    "intervals": 58979,
+    "handle_identity_max_error": 3.574719594770168e-15,
+    "max_abs_residual": 0.08357752562134435,
+    "median_abs_residual": 5.4244601200570465e-06,
+    "sum_abs_residual": 2.039360819718725,
+    "sum_brun_weighted_abs_residual": 0.054849739684810474,
+    "max_mass_to_brun_weight_gain": 789.3502339171429,
+    "max_unweighted_residual_to_brun_weight_gain": 147.62067899189202,
+    "inverse_centre_derivative_sum": 0.24999989999972003,
+    "inverse_centre_exact_telescoping": 0.24999989999972,
+    "interpretation": "The scalar mass mismatch is exactly a discrete derivative of a boundary handle. It is not support-faithful: different interior event locations can share the same scalar mass."
+  },
+  "naive_passivity": {
+    "definition": "Normalize Lambda(n)/n inside each log-cell to a probability measure; compare its characteristic function with the uniform bed via Theta_naive=(phi_bed-phi_echo)/(phi_bed+phi_echo).",
+    "intervals_scanned": 5000,
+    "omega_points": 100,
+    "samples": 500000,
+    "contractivity_violations": 54328,
+    "fraction_violating": 0.108656,
+    "median_modulus": 0.03690574748331389,
+    "p90_modulus": 1.033178703791857,
+    "p99_modulus": 3.134856326167622,
+    "p999_modulus": 25.637059091336834,
+    "worst": {
+      "interval_index": 3186,
+      "left_centre": 321618,
+      "right_centre": 321708,
+      "events": 6,
+      "omega": 16.628235040951814,
+      "max_modulus": 649.1648032268477,
+      "atomic_real": 0.04759278897166665,
+      "atomic_imag": 0.09635769043788199,
+      "uniform_real": -0.047856325957379146,
+      "uniform_imag": -0.09655888958012712
+    },
+    "verdict": "NO_GO_NAIVE_EQUAL_MASS_CELL_NORMALIZATION_IS_PASSIVE"
+  },
+  "trace_class_sandwich": {
+    "dimension": 256,
+    "J_hilbert_schmidt_sq": 1.625673921776344,
+    "bounded_W_operator_norm": 0.7500000000000001,
+    "K_trace_norm": 0.014014569031280802,
+    "ideal_bound_HS2_times_Wnorm": 1.2192554413322583,
+    "bound_margin": 1.2052408723009775,
+    "unbounded_control_W_diagonal_max": 6878.9999636575085,
+    "unbounded_control_K_identity_error": 1.926164957854745e-15,
+    "unbounded_control_K_trace_norm": 256.0,
+    "theorem": "If J is Hilbert-Schmidt and W bounded, J W J is trace-class with ||J W J||_1 <= ||J||_2^2 ||W||.",
+    "countermodel": "W=diag(1/b_j) is unbounded as b_j->0 and gives J W J=I, hence no compact infinite limit."
+  },
+  "xi_grid_diagnostic": {
+    "levels": [
+      {
+        "z_imag": 0.0,
+        "samples": 151,
+        "skipped": 0,
+        "min_theta_modulus": 1.0,
+        "max_theta_modulus": 1.0,
+        "contractivity_violations": 0,
+        "min_real_xi_log_derivative": -1.2234945877497233e-55,
+        "max_cayley_error": 2.962030890467513e-54
+      },
+      {
+        "z_imag": 0.02,
+        "samples": 151,
+        "skipped": 0,
+        "min_theta_modulus": 0.8617421656135151,
+        "max_theta_modulus": 0.9981532152469716,
+        "contractivity_violations": 0,
+        "min_real_xi_log_derivative": 0.0009242828626839344,
+        "max_cayley_error": 4.907553906483973e-54
+      },
+      {
+        "z_imag": 0.05,
+        "samples": 151,
+        "skipped": 0,
+        "min_theta_modulus": 0.6891092452272756,
+        "max_theta_modulus": 0.9953894397214826,
+        "contractivity_violations": 0,
+        "min_real_xi_log_derivative": 0.002310699344867628,
+        "max_cayley_error": 6.726129890218193e-55
+      },
+      {
+        "z_imag": 0.1,
+        "samples": 151,
+        "skipped": 0,
+        "min_theta_modulus": 0.47458028413575687,
+        "max_theta_modulus": 0.9908001983619762,
+        "contractivity_violations": 0,
+        "min_real_xi_log_derivative": 0.004621342892942088,
+        "max_cayley_error": 4.9614846895911226e-55
+      },
+      {
+        "z_imag": 0.25,
+        "samples": 151,
+        "skipped": 0,
+        "min_theta_modulus": 0.17522089513603806,
+        "max_theta_modulus": 0.9771600092643141,
+        "contractivity_violations": 0,
+        "min_real_xi_log_derivative": 0.011552381015881996,
+        "max_cayley_error": 1.8238780455409753e-55
+      },
+      {
+        "z_imag": 0.5,
+        "samples": 151,
+        "skipped": 0,
+        "min_theta_modulus": 0.06628824090069445,
+        "max_theta_modulus": 0.9548491014304092,
+        "contractivity_violations": 0,
+        "min_real_xi_log_derivative": 0.023097795546907177,
+        "max_cayley_error": 4.559695113852438e-56
+      },
+      {
+        "z_imag": 1.0,
+        "samples": 151,
+        "skipped": 0,
+        "min_theta_modulus": 0.11257949042932,
+        "max_theta_modulus": 0.9117932516037689,
+        "contractivity_violations": 0,
+        "min_real_xi_log_derivative": 0.04614006110578327,
+        "max_cayley_error": 2.883804399142896e-56
+      }
+    ],
+    "positive_depth_total_violations": 0,
+    "diagnostic_only": "Finite-grid agreement is not a proof of innerness or RH."
+  },
+  "what_was_missing": [
+    "The Brun layer compacts the logarithmic state, but the derivative/scale generator is a boundary flux with log(p) weights and is not controlled by Brun convergence at sigma=1/2.",
+    "Common/difference plus compact closure lacks an oriented flux metric: the missing sign is |E_+|^2-|E_-|^2, equivalently Re(xi'/xi).",
+    "Closed compact reflection is insufficient; the exact required property is one-sided analyticity and contractivity (inner/passive reflection).",
+    "A faithful proof needs a bounded prime-plus-completion intergate response in the Brun metric; arbitrary or exact unweighted readback may be unbounded.",
+    "Minimality/observability is required so that no dark interior sector carries an off-axis free orbit invisible at the twin boundary.",
+    "Using successive actual twin gates as an exhaustive layer would additionally require infinitely many twin primes; the construction should instead live on all 6k cells or all admissible even-gap layers unless that issue is resolved."
+  ],
+  "next_target": {
+    "name": "MRK_RH_BRUN_DE_BRANGES_MINIMAL_PASSIVE_COLLIGATION_v0.31C",
+    "operator": "K(s)=J_T W(s) J_T",
+    "required_properties": [
+      "W(s) bounded/causal in the Brun graph metric",
+      "characteristic reflection exactly Theta_xi=(xi-xi')/(xi+xi')",
+      "J-unitary boundary closure and strict Schur contractivity in Im z>0",
+      "minimal controllable-observable realization with no hidden sector",
+      "four-channel horizontal/vertical intertwining with the Sonin-Weil readback"
+    ]
+  },
+  "verdicts": [
+    "PASS_BRUN_TWIN_RECIPROCAL_BED_IS_TRACE_CLASS",
+    "PASS_TWIN_LOG_EULER_STATE_IS_L2_AT_HALF",
+    "PASS_TWIN_PHASE_ORBIT_IS_RELATIVELY_COMPACT",
+    "PASS_EXACT_XI_PLUS_MINUS_DERIVATIVE_TWO_PORT",
+    "PASS_EXACT_CAYLEY_BRIDGE_TO_XI_LOG_DERIVATIVE",
+    "PASS_IMPORTED_EQUIVALENCE_RH_IFF_XI_REFLECTION_IS_MEROMORPHIC_INNER",
+    "PASS_INTERGATE_SCALAR_HANDLE_IS_AN_EXACT_DISCRETE_DERIVATIVE",
+    "PASS_BOUNDED_BRUN_SANDWICH_IS_TRACE_CLASS",
+    "PASS_FINITE_XI_REFLECTION_GRID_DIAGNOSTIC",
+    "NO_GO_BRUN_CONVERGENCE_ALONE_CONTROLS_DERIVATIVE_AT_HALF",
+    "NO_GO_COMPACTNESS_AND_REFLECTION_SYMMETRY_ALONE_IMPLY_RH",
+    "NO_GO_FIXED_GAP_COMPACTNESS_UNIQUELY_SELECTS_TWIN_GAP_H2",
+    "NO_GO_NAIVE_EQUAL_MASS_INTERGATE_NORMALIZATION_IS_PASSIVE",
+    "NO_GO_ARBITRARY_INTERIOR_RESPONSE_IS_BOUNDED_IN_BRUN_METRIC",
+    "NO_GO_SCALAR_INTERGATE_MASS_ECHO_IS_SUPPORT_FAITHFUL",
+    "OPEN_EXACT_PRIME_COMPLETION_TO_THETA_XI_INTERTWINER",
+    "OPEN_BOUNDARY_GENERATOR_RIGGED_HILBERT_SPACE",
+    "OPEN_MINIMAL_PASSIVE_COLLIGATION_WITH_NO_DARK_SECTOR",
+    "OPEN_TWIN_LAYER_EXHAUSTION_WITHOUT_TWIN_PRIME_CONJECTURE",
+    "OPEN_FOUR_CHANNEL_BRUN_TO_SONIN_WEIL_INTERTWINING",
+    "RH_PROVED_FALSE"
+  ]
+}

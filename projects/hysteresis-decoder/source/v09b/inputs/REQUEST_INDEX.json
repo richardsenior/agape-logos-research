@@ -1,0 +1,482 @@
+[
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 63,
+    "request_id": "REQ_000",
+    "request_path": "inputs/requests/BW_00/REQ_000.npz",
+    "target_path": "evaluation/BW_00/REQ_000_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 66,
+    "request_id": "REQ_001",
+    "request_path": "inputs/requests/BW_00/REQ_001.npz",
+    "target_path": "evaluation/BW_00/REQ_001_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 69,
+    "request_id": "REQ_002",
+    "request_path": "inputs/requests/BW_00/REQ_002.npz",
+    "target_path": "evaluation/BW_00/REQ_002_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 73,
+    "request_id": "REQ_003",
+    "request_path": "inputs/requests/BW_00/REQ_003.npz",
+    "target_path": "evaluation/BW_00/REQ_003_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 76,
+    "request_id": "REQ_004",
+    "request_path": "inputs/requests/BW_00/REQ_004.npz",
+    "target_path": "evaluation/BW_00/REQ_004_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 80,
+    "request_id": "REQ_005",
+    "request_path": "inputs/requests/BW_00/REQ_005.npz",
+    "target_path": "evaluation/BW_00/REQ_005_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 83,
+    "request_id": "REQ_006",
+    "request_path": "inputs/requests/BW_00/REQ_006.npz",
+    "target_path": "evaluation/BW_00/REQ_006_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 87,
+    "request_id": "REQ_007",
+    "request_path": "inputs/requests/BW_00/REQ_007.npz",
+    "target_path": "evaluation/BW_00/REQ_007_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 90,
+    "request_id": "REQ_008",
+    "request_path": "inputs/requests/BW_00/REQ_008.npz",
+    "target_path": "evaluation/BW_00/REQ_008_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 94,
+    "request_id": "REQ_009",
+    "request_path": "inputs/requests/BW_00/REQ_009.npz",
+    "target_path": "evaluation/BW_00/REQ_009_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 97,
+    "request_id": "REQ_010",
+    "request_path": "inputs/requests/BW_00/REQ_010.npz",
+    "target_path": "evaluation/BW_00/REQ_010_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 101,
+    "request_id": "REQ_011",
+    "request_path": "inputs/requests/BW_00/REQ_011.npz",
+    "target_path": "evaluation/BW_00/REQ_011_TARGET.npz",
+    "world_id": "BW_00"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 63,
+    "request_id": "REQ_000",
+    "request_path": "inputs/requests/BW_01/REQ_000.npz",
+    "target_path": "evaluation/BW_01/REQ_000_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 66,
+    "request_id": "REQ_001",
+    "request_path": "inputs/requests/BW_01/REQ_001.npz",
+    "target_path": "evaluation/BW_01/REQ_001_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 69,
+    "request_id": "REQ_002",
+    "request_path": "inputs/requests/BW_01/REQ_002.npz",
+    "target_path": "evaluation/BW_01/REQ_002_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 73,
+    "request_id": "REQ_003",
+    "request_path": "inputs/requests/BW_01/REQ_003.npz",
+    "target_path": "evaluation/BW_01/REQ_003_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 76,
+    "request_id": "REQ_004",
+    "request_path": "inputs/requests/BW_01/REQ_004.npz",
+    "target_path": "evaluation/BW_01/REQ_004_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 79,
+    "request_id": "REQ_005",
+    "request_path": "inputs/requests/BW_01/REQ_005.npz",
+    "target_path": "evaluation/BW_01/REQ_005_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 83,
+    "request_id": "REQ_006",
+    "request_path": "inputs/requests/BW_01/REQ_006.npz",
+    "target_path": "evaluation/BW_01/REQ_006_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 86,
+    "request_id": "REQ_007",
+    "request_path": "inputs/requests/BW_01/REQ_007.npz",
+    "target_path": "evaluation/BW_01/REQ_007_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 89,
+    "request_id": "REQ_008",
+    "request_path": "inputs/requests/BW_01/REQ_008.npz",
+    "target_path": "evaluation/BW_01/REQ_008_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 93,
+    "request_id": "REQ_009",
+    "request_path": "inputs/requests/BW_01/REQ_009.npz",
+    "target_path": "evaluation/BW_01/REQ_009_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 96,
+    "request_id": "REQ_010",
+    "request_path": "inputs/requests/BW_01/REQ_010.npz",
+    "target_path": "evaluation/BW_01/REQ_010_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 100,
+    "request_id": "REQ_011",
+    "request_path": "inputs/requests/BW_01/REQ_011.npz",
+    "target_path": "evaluation/BW_01/REQ_011_TARGET.npz",
+    "world_id": "BW_01"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 63,
+    "request_id": "REQ_000",
+    "request_path": "inputs/requests/BW_02/REQ_000.npz",
+    "target_path": "evaluation/BW_02/REQ_000_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 66,
+    "request_id": "REQ_001",
+    "request_path": "inputs/requests/BW_02/REQ_001.npz",
+    "target_path": "evaluation/BW_02/REQ_001_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 69,
+    "request_id": "REQ_002",
+    "request_path": "inputs/requests/BW_02/REQ_002.npz",
+    "target_path": "evaluation/BW_02/REQ_002_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 73,
+    "request_id": "REQ_003",
+    "request_path": "inputs/requests/BW_02/REQ_003.npz",
+    "target_path": "evaluation/BW_02/REQ_003_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 76,
+    "request_id": "REQ_004",
+    "request_path": "inputs/requests/BW_02/REQ_004.npz",
+    "target_path": "evaluation/BW_02/REQ_004_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 79,
+    "request_id": "REQ_005",
+    "request_path": "inputs/requests/BW_02/REQ_005.npz",
+    "target_path": "evaluation/BW_02/REQ_005_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 83,
+    "request_id": "REQ_006",
+    "request_path": "inputs/requests/BW_02/REQ_006.npz",
+    "target_path": "evaluation/BW_02/REQ_006_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 86,
+    "request_id": "REQ_007",
+    "request_path": "inputs/requests/BW_02/REQ_007.npz",
+    "target_path": "evaluation/BW_02/REQ_007_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 89,
+    "request_id": "REQ_008",
+    "request_path": "inputs/requests/BW_02/REQ_008.npz",
+    "target_path": "evaluation/BW_02/REQ_008_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 93,
+    "request_id": "REQ_009",
+    "request_path": "inputs/requests/BW_02/REQ_009.npz",
+    "target_path": "evaluation/BW_02/REQ_009_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 96,
+    "request_id": "REQ_010",
+    "request_path": "inputs/requests/BW_02/REQ_010.npz",
+    "target_path": "evaluation/BW_02/REQ_010_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 100,
+    "request_id": "REQ_011",
+    "request_path": "inputs/requests/BW_02/REQ_011.npz",
+    "target_path": "evaluation/BW_02/REQ_011_TARGET.npz",
+    "world_id": "BW_02"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 63,
+    "request_id": "REQ_000",
+    "request_path": "inputs/requests/BW_03/REQ_000.npz",
+    "target_path": "evaluation/BW_03/REQ_000_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 66,
+    "request_id": "REQ_001",
+    "request_path": "inputs/requests/BW_03/REQ_001.npz",
+    "target_path": "evaluation/BW_03/REQ_001_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 69,
+    "request_id": "REQ_002",
+    "request_path": "inputs/requests/BW_03/REQ_002.npz",
+    "target_path": "evaluation/BW_03/REQ_002_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 73,
+    "request_id": "REQ_003",
+    "request_path": "inputs/requests/BW_03/REQ_003.npz",
+    "target_path": "evaluation/BW_03/REQ_003_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 76,
+    "request_id": "REQ_004",
+    "request_path": "inputs/requests/BW_03/REQ_004.npz",
+    "target_path": "evaluation/BW_03/REQ_004_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 79,
+    "request_id": "REQ_005",
+    "request_path": "inputs/requests/BW_03/REQ_005.npz",
+    "target_path": "evaluation/BW_03/REQ_005_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 83,
+    "request_id": "REQ_006",
+    "request_path": "inputs/requests/BW_03/REQ_006.npz",
+    "target_path": "evaluation/BW_03/REQ_006_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 86,
+    "request_id": "REQ_007",
+    "request_path": "inputs/requests/BW_03/REQ_007.npz",
+    "target_path": "evaluation/BW_03/REQ_007_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 89,
+    "request_id": "REQ_008",
+    "request_path": "inputs/requests/BW_03/REQ_008.npz",
+    "target_path": "evaluation/BW_03/REQ_008_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 93,
+    "request_id": "REQ_009",
+    "request_path": "inputs/requests/BW_03/REQ_009.npz",
+    "target_path": "evaluation/BW_03/REQ_009_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 96,
+    "request_id": "REQ_010",
+    "request_path": "inputs/requests/BW_03/REQ_010.npz",
+    "target_path": "evaluation/BW_03/REQ_010_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 100,
+    "request_id": "REQ_011",
+    "request_path": "inputs/requests/BW_03/REQ_011.npz",
+    "target_path": "evaluation/BW_03/REQ_011_TARGET.npz",
+    "world_id": "BW_03"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 63,
+    "request_id": "REQ_000",
+    "request_path": "inputs/requests/BW_04/REQ_000.npz",
+    "target_path": "evaluation/BW_04/REQ_000_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 66,
+    "request_id": "REQ_001",
+    "request_path": "inputs/requests/BW_04/REQ_001.npz",
+    "target_path": "evaluation/BW_04/REQ_001_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 69,
+    "request_id": "REQ_002",
+    "request_path": "inputs/requests/BW_04/REQ_002.npz",
+    "target_path": "evaluation/BW_04/REQ_002_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 73,
+    "request_id": "REQ_003",
+    "request_path": "inputs/requests/BW_04/REQ_003.npz",
+    "target_path": "evaluation/BW_04/REQ_003_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 76,
+    "request_id": "REQ_004",
+    "request_path": "inputs/requests/BW_04/REQ_004.npz",
+    "target_path": "evaluation/BW_04/REQ_004_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 80,
+    "request_id": "REQ_005",
+    "request_path": "inputs/requests/BW_04/REQ_005.npz",
+    "target_path": "evaluation/BW_04/REQ_005_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 83,
+    "request_id": "REQ_006",
+    "request_path": "inputs/requests/BW_04/REQ_006.npz",
+    "target_path": "evaluation/BW_04/REQ_006_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 87,
+    "request_id": "REQ_007",
+    "request_path": "inputs/requests/BW_04/REQ_007.npz",
+    "target_path": "evaluation/BW_04/REQ_007_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 90,
+    "request_id": "REQ_008",
+    "request_path": "inputs/requests/BW_04/REQ_008.npz",
+    "target_path": "evaluation/BW_04/REQ_008_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 94,
+    "request_id": "REQ_009",
+    "request_path": "inputs/requests/BW_04/REQ_009.npz",
+    "target_path": "evaluation/BW_04/REQ_009_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 97,
+    "request_id": "REQ_010",
+    "request_path": "inputs/requests/BW_04/REQ_010.npz",
+    "target_path": "evaluation/BW_04/REQ_010_TARGET.npz",
+    "world_id": "BW_04"
+  },
+  {
+    "checkpoint_fraction": 0.35,
+    "checkpoint_loop_index": 101,
+    "request_id": "REQ_011",
+    "request_path": "inputs/requests/BW_04/REQ_011.npz",
+    "target_path": "evaluation/BW_04/REQ_011_TARGET.npz",
+    "world_id": "BW_04"
+  }
+]

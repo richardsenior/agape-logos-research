@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "project_count": 16,
+  "description_count": 32,
+  "pl_word_range": [
+    190,
+    210
+  ],
+  "en_word_range": [
+    203,
+    217
+  ],
+  "targeted_reruns": 16,
+  "scientific_model_core_files_compared": 610,
+  "scientific_model_core_files_changed": 0,
+  "tooling_functional_checks": 17,
+  "tooling_passed": true,
+  "silverbox_adapter": {
+    "restored_files_byte_identical": 17,
+    "arrays_exactly_equal": 104,
+    "frozen_model_replays": 15,
+    "missing_input": "blocked_external_data",
+    "incorrect_archive": "rejected_before_write"
+  },
+  "pdf": {
+    "pages": 20,
+    "visual_review": "All pages rendered; overview and representative pages inspected; no clipping or layout overflow."
+  },
+  "scope": "Publication structure and targeted reproducibility. Not independent validation on new data or certification of scientific novelty."
+}

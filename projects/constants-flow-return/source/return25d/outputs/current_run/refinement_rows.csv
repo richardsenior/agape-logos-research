@@ -1,0 +1,9 @@
+network,refinement,distance_from_previous,selected_scalar_rank,holdout_scalar_rank,oriented_module_rank,oriented_certified,monodromy
+single_coupled_relation_q_port,1,,2,2,1,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 4}"
+single_coupled_relation_q_port,2,0.1297339218503326,2,2,1,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 4}"
+single_coupled_relation_q_port,4,0.049894725389177746,2,2,1,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 4}"
+single_coupled_relation_q_port,8,0.022492131177442982,2,2,1,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 4}"
+connected_chain_resolved,1,,4,4,2,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 6}"
+connected_chain_resolved,2,0.4283620548444925,4,4,2,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 6}"
+connected_chain_resolved,4,0.1274221813993349,4,4,2,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 6}"
+connected_chain_resolved,8,0.04571013303108368,4,4,2,True,"{""determinant"": ""1"", ""unimodular"": true, ""symplectic"": true, ""state_dimension"": 6}"

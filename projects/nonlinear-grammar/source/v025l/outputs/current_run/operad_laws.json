@@ -1,0 +1,224 @@
+{
+  "forward_registry": {
+    "derived": [
+      {
+        "arity": 2,
+        "degree": 3,
+        "expression": {
+          "equivalent_witness_count": 1,
+          "insertion_slot": 1,
+          "kind": "OPERAD_COMPOSED",
+          "parent_digests": [
+            "884286d0c47fd75391c3618858bdc798762bf88937d9735c3669c218a28eb136",
+            "c93087631792c3fb2506357defe043412384f10975b4ede6e16af3b4229e14ee"
+          ],
+          "sign": 1,
+          "variable_permutation": [
+            0,
+            1
+          ]
+        },
+        "law_digest": "f43a8fb8434b2040d9ef0f1a01b7a60691ca55001730dcdb4c3be2043f448bd1",
+        "term_count": 1,
+        "terms": [
+          {
+            "coefficient": "1/6",
+            "exponents": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "derived_count": 1,
+    "history": [
+      {
+        "derived_count_after": 0,
+        "law_digest": "c93087631792c3fb2506357defe043412384f10975b4ede6e16af3b4229e14ee",
+        "layer_index": 1,
+        "operadic_witness_count": 0,
+        "origin": "PRIMITIVE_BORN",
+        "primitive_count_after": 1,
+        "scope_digest": "48b79a8301bd6a0076c64cfdef651dd66e23185b4e8b42a54b6e42761f6e5d4a"
+      },
+      {
+        "derived_count_after": 0,
+        "law_digest": "884286d0c47fd75391c3618858bdc798762bf88937d9735c3669c218a28eb136",
+        "layer_index": 2,
+        "operadic_witness_count": 0,
+        "origin": "PRIMITIVE_BORN",
+        "primitive_count_after": 2,
+        "scope_digest": "b20ea14e54e8057f2cab8ec6f70a5741dcb2fc49d820e8137c8f953dc81553e4"
+      },
+      {
+        "derived_count_after": 1,
+        "law_digest": "f43a8fb8434b2040d9ef0f1a01b7a60691ca55001730dcdb4c3be2043f448bd1",
+        "layer_index": 3,
+        "operadic_witness_count": 1,
+        "origin": "OPERAD_COMPOSED",
+        "primitive_count_after": 2,
+        "scope_digest": "6727b6a501bfaada569b77b328d8dff98a84ffc069775f6604da58a9acf119f2"
+      }
+    ],
+    "primitive_count": 2,
+    "primitives": [
+      {
+        "arity": 1,
+        "degree": 2,
+        "expression": {
+          "equivalent_witness_count": 1,
+          "insertion_slot": null,
+          "kind": "PRIMITIVE_BORN",
+          "parent_digests": [],
+          "sign": 1,
+          "variable_permutation": []
+        },
+        "law_digest": "c93087631792c3fb2506357defe043412384f10975b4ede6e16af3b4229e14ee",
+        "term_count": 1,
+        "terms": [
+          {
+            "coefficient": "1/2",
+            "exponents": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arity": 2,
+        "degree": 2,
+        "expression": {
+          "equivalent_witness_count": 1,
+          "insertion_slot": null,
+          "kind": "PRIMITIVE_BORN",
+          "parent_digests": [],
+          "sign": 1,
+          "variable_permutation": []
+        },
+        "law_digest": "884286d0c47fd75391c3618858bdc798762bf88937d9735c3669c218a28eb136",
+        "term_count": 1,
+        "terms": [
+          {
+            "coefficient": "1/3",
+            "exponents": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reverse_registry": {
+    "derived": [
+      {
+        "arity": 2,
+        "degree": 3,
+        "expression": {
+          "equivalent_witness_count": 1,
+          "insertion_slot": 1,
+          "kind": "OPERAD_COMPOSED_INVERSE",
+          "parent_digests": [
+            "4a54e69c0286060be4f8018043509833ed1893ef96ca855b96552dbcaab4bd41",
+            "90a95e2178c8a662f97414fd896ce1684687006d8d60f197a1817ee979a837e6"
+          ],
+          "sign": -1,
+          "variable_permutation": [
+            0,
+            1
+          ]
+        },
+        "law_digest": "79f0226a72fcab160c9f5e533830cc8d5a850748e4200249b4a25a77492a4046",
+        "term_count": 1,
+        "terms": [
+          {
+            "coefficient": "-1/6",
+            "exponents": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "derived_count": 1,
+    "history": [
+      {
+        "derived_count_after": 0,
+        "law_digest": "90a95e2178c8a662f97414fd896ce1684687006d8d60f197a1817ee979a837e6",
+        "layer_index": 1,
+        "operadic_witness_count": 0,
+        "origin": "PRIMITIVE_BORN",
+        "primitive_count_after": 1,
+        "scope_digest": "48b79a8301bd6a0076c64cfdef651dd66e23185b4e8b42a54b6e42761f6e5d4a"
+      },
+      {
+        "derived_count_after": 0,
+        "law_digest": "4a54e69c0286060be4f8018043509833ed1893ef96ca855b96552dbcaab4bd41",
+        "layer_index": 2,
+        "operadic_witness_count": 0,
+        "origin": "PRIMITIVE_BORN",
+        "primitive_count_after": 2,
+        "scope_digest": "b20ea14e54e8057f2cab8ec6f70a5741dcb2fc49d820e8137c8f953dc81553e4"
+      },
+      {
+        "derived_count_after": 1,
+        "law_digest": "79f0226a72fcab160c9f5e533830cc8d5a850748e4200249b4a25a77492a4046",
+        "layer_index": 3,
+        "operadic_witness_count": 1,
+        "origin": "OPERAD_COMPOSED_INVERSE",
+        "primitive_count_after": 2,
+        "scope_digest": "6727b6a501bfaada569b77b328d8dff98a84ffc069775f6604da58a9acf119f2"
+      }
+    ],
+    "primitive_count": 2,
+    "primitives": [
+      {
+        "arity": 1,
+        "degree": 2,
+        "expression": {
+          "equivalent_witness_count": 1,
+          "insertion_slot": null,
+          "kind": "PRIMITIVE_BORN",
+          "parent_digests": [],
+          "sign": 1,
+          "variable_permutation": []
+        },
+        "law_digest": "90a95e2178c8a662f97414fd896ce1684687006d8d60f197a1817ee979a837e6",
+        "term_count": 1,
+        "terms": [
+          {
+            "coefficient": "-1/2",
+            "exponents": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arity": 2,
+        "degree": 2,
+        "expression": {
+          "equivalent_witness_count": 1,
+          "insertion_slot": null,
+          "kind": "PRIMITIVE_BORN",
+          "parent_digests": [],
+          "sign": 1,
+          "variable_permutation": []
+        },
+        "law_digest": "4a54e69c0286060be4f8018043509833ed1893ef96ca855b96552dbcaab4bd41",
+        "term_count": 1,
+        "terms": [
+          {
+            "coefficient": "-1/3",
+            "exponents": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

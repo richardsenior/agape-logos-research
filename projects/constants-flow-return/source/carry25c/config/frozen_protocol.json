@@ -1,0 +1,312 @@
+{
+  "gate_name": "MRK_RAW_RELATIONAL_CARRY_MULTIPLICITY_SELECTION_AND_PREDICTIVE_RANK_LIFT_BIRTH_v0_25C",
+  "frozen_at": "2026-08-20",
+  "research_question": "Is one carry universal, or is the admissible carry count the minimal future-distinguishing relational rank?",
+  "training_horizons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "holdout_horizons": [
+    6,
+    7,
+    8
+  ],
+  "stability_window": 2,
+  "return_clock_levels": [
+    6,
+    8,
+    10
+  ],
+  "return_clock_closures": 8,
+  "state_test_radius": 2,
+  "state_test_limit": 192,
+  "lift_iteration_depth": 48,
+  "collapsed_multiplicity_max": 8,
+  "main_domains": [
+    {
+      "name": "sealed_single_channel",
+      "transition": [
+        [
+          1
+        ]
+      ],
+      "readout": [
+        [
+          0
+        ]
+      ],
+      "meaning": "observed residual is future-silent"
+    },
+    {
+      "name": "single_predictive_channel",
+      "transition": [
+        [
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1
+        ]
+      ],
+      "meaning": "one future-distinguishing residual"
+    },
+    {
+      "name": "duplicated_view_of_one_relation",
+      "transition": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1,
+          1
+        ]
+      ],
+      "meaning": "two raw coordinates but only their sum affects the future"
+    },
+    {
+      "name": "delayed_dual_relation",
+      "transition": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1,
+          0
+        ]
+      ],
+      "meaning": "second residual becomes visible only after another full return"
+    },
+    {
+      "name": "direct_dual_relation",
+      "transition": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "meaning": "two independent future directions are visible immediately"
+    },
+    {
+      "name": "three_raw_two_predictive",
+      "transition": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "meaning": "three raw coordinates compress exactly to predictive rank two"
+    },
+    {
+      "name": "delayed_triad_relation",
+      "transition": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "meaning": "three independent directions are revealed over three returns"
+    },
+    {
+      "name": "delayed_quad_relation",
+      "transition": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "meaning": "four independent directions are revealed over four returns"
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "late_reveal_six_channel_control",
+      "transition": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "readout": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "meaning": "training horizon is deliberately too short; a new predictive direction appears only on holdout"
+    }
+  ],
+  "selection_order": [
+    "exact_future_map",
+    "minimum_predictive_rank",
+    "exact_train_factorization",
+    "rank_plateau_before_freeze",
+    "exact_holdout_reconstruction",
+    "holdout_rank_stability",
+    "unimodular_rechart_invariance",
+    "return_clock_invariance"
+  ],
+  "lift_constitutions": {
+    "rank_preserving": "expand state to one whole plus k independent carry coordinates and keep full-lattice readback",
+    "collapsed_multiplicity": "keep two slots and multiply one aggregate carry by k; admissible only on an indexed sublattice or with an explicit congruence tag when k>1"
+  },
+  "kernel_forbidden": [
+    "named constants",
+    "trigonometric functions",
+    "exponential functions",
+    "square-root target construction",
+    "named recursive sequences",
+    "digit streams",
+    "target-derived thresholds",
+    "hard-coded expected predictive ranks"
+  ],
+  "claim_boundary": "exact finite-dimensional structural gate; synthetic relational domains; no physical universality claim"
+}

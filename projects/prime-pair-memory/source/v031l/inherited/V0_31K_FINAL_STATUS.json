@@ -1,0 +1,48 @@
+{
+  "gate_id": "MRK_RH_TWIN_CYCLOIDAL_ARCHIMEDEAN_BALANCE_CANONICAL_MONODROMY_v0_31K",
+  "version": "v0.31K",
+  "date": "2026-09-04",
+  "RH_PROVED": false,
+  "verdict": "PASS_WITH_EXACT_BALANCING_CONTRACTION_JULIA_DILATION_AND_CIRCULARITY_NO_GO",
+  "passes": [
+    "exact prime/archimedean screw-kernel decomposition",
+    "affine gauge invariance",
+    "single-prime-ramp positivity no-go",
+    "finite balancing contraction equivalence",
+    "defect-port identity",
+    "exact conservative Julia dilation",
+    "archimedean balanced-curvature telescoping",
+    "midpoint left-right gauge selection",
+    "large-scale proxy squeeze suppression",
+    "order-memory diagnostic"
+  ],
+  "no_go": [
+    "raw prime and archimedean terms are separate positive Hamiltonians",
+    "local ellipticity implies global positivity",
+    "balanced squeeze decreases monotonically with every prefix",
+    "finite positive Grams or finite Julia dilations prove the global kernel"
+  ],
+  "open": [
+    "causal prime-side construction of the balancing contraction",
+    "coherent direct limit of Julia colligations",
+    "unconditional screw-line feature identity",
+    "spectral tightness and minimal observability",
+    "exact xi or Theta_xi characteristic"
+  ],
+  "missing_object": "A coherent, causally constructed family of balancing contractions C_a whose Julia defect ports factor the full screw kernel and whose direct limit realizes the Suzuki screw-line feature map without assuming Weil positivity.",
+  "next_gate": "MRK_RH_TWIN_CYCLOIDAL_BALANCING_CONTRACTION_JULIA_DIRECT_LIMIT_v0.31L",
+  "headline_metrics": {
+    "event_count": 665134,
+    "full_kernel_min_eigenvalue_aperture_16": 0.007177175053261641,
+    "kernel_cancellation_factor_aperture_16": 93102.35629986522,
+    "contraction_gap_aperture_16": 2.074712e-07,
+    "julia_unitarity_error_aperture_16": 1.994361e-13,
+    "balanced_curvature_sum": -0.4368824150143819,
+    "balanced_telescoping_error": 5.96e-13,
+    "prime_only_squeeze_1e7": 1.9452916418037913,
+    "balanced_squeeze_1e7": 0.23350488397229716,
+    "squeeze_reduction_fraction": 0.879964,
+    "balanced_local_hyperbolic_fraction": 0.41020907065343226,
+    "balanced_shuffle_mean": 3.910665
+  }
+}

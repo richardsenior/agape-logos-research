@@ -1,0 +1,24 @@
+test_finite_euler_fold (test_v026a.TestArithmeticCompiler.test_finite_euler_fold) ... ok
+test_mobius_inversion (test_v026a.TestArithmeticCompiler.test_mobius_inversion) ... ok
+test_prime_power_stream (test_v026a.TestArithmeticCompiler.test_prime_power_stream) ... ok
+test_primes_are_derived (test_v026a.TestArithmeticCompiler.test_primes_are_derived) ... ok
+test_spectral_character (test_v026a.TestArithmeticCompiler.test_spectral_character) ... ok
+test_structure_code_reconstructs (test_v026a.TestArithmeticCompiler.test_structure_code_reconstructs) ... ok
+test_common_difference_characters (test_v026a.TestCompiledCell.test_common_difference_characters) ... ok
+test_four_ports_and_two_axes (test_v026a.TestCompiledCell.test_four_ports_and_two_axes) ... ok
+test_local_hilbert_class_emerges (test_v026a.TestCompiledCell.test_local_hilbert_class_emerges) ... ok
+test_scale_order_interchange (test_v026a.TestCompiledCell.test_scale_order_interchange) ... ok
+test_e_two_witnesses (test_v026a.TestGenesis3Plus1.test_e_two_witnesses) ... ok
+test_genesis_external_identity_internal_memory (test_v026a.TestGenesis3Plus1.test_genesis_external_identity_internal_memory) ... ok
+test_orientation_search_and_pi (test_v026a.TestGenesis3Plus1.test_orientation_search_and_pi) ... ok
+test_phi_two_witnesses (test_v026a.TestGenesis3Plus1.test_phi_two_witnesses) ... ok
+test_source_has_no_target_literals (test_v026a.TestGenesis3Plus1.test_source_has_no_target_literals) ... ok
+test_wallis_independent_witness (test_v026a.TestGenesis3Plus1.test_wallis_independent_witness) ... ok
+test_no_layer_index_to_su_n_rule (test_v026a.TestMirrorAndPhysicsBoundary.test_no_layer_index_to_su_n_rule) ... ok
+test_quaternion_skeleton (test_v026a.TestMirrorAndPhysicsBoundary.test_quaternion_skeleton) ... ok
+test_theta_mirror_selects_derived_closure (test_v026a.TestMirrorAndPhysicsBoundary.test_theta_mirror_selects_derived_closure) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.405s
+
+OK

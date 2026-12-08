@@ -1,0 +1,105 @@
+{
+  "version": "MRK measured external benchmark and residual-chain certification v0.4",
+  "protocol_sha256": "9a461db4972f0227e101186bf23d7f3881ac2090baaee327ebb0d998f0e327ca",
+  "verdict": "PARTIAL_PASS_MECHANISM_TRANSFER_WITH_EXTERNAL_LIMITATIONS",
+  "gates": {
+    "protocol_hash_verified": true,
+    "source_hashes_verified": true,
+    "official_test_not_used_for_selection": true,
+    "silverbox_chain_hypothesis": true,
+    "cascaded_tanks_branch_hypothesis": true,
+    "bouc_wen_cycle_hypothesis": true,
+    "silverbox_external_gain_all_reported_splits": true,
+    "cascaded_tanks_external_branch_gain": false,
+    "bouc_wen_external_cycle_gain": true,
+    "causal_tail_invariance": true,
+    "stable_clip_rate": true
+  },
+  "selected_chains": {
+    "silverbox": [
+      "PORT",
+      "REFINE",
+      "EXTEND"
+    ],
+    "cascaded_tanks": [
+      "PORT",
+      "BRANCH",
+      "REFINE"
+    ],
+    "bouc_wen_control": [
+      "PORT",
+      "CYCLE",
+      "EXTEND"
+    ]
+  },
+  "comparisons": [
+    {
+      "dataset": "silverbox",
+      "split": "silverbox_test_arrow_full",
+      "final_rmse_native": 0.0006541614165656293,
+      "port_only_rmse_native": 0.014230790717933737,
+      "mechanism_ablation_rmse_native": 0.014230790717933737,
+      "relative_gain_vs_port": 0.9540319697980462,
+      "relative_gain_vs_mechanism_ablation": 0.9540319697980462
+    },
+    {
+      "dataset": "silverbox",
+      "split": "silverbox_test_arrow_no_extrapolation",
+      "final_rmse_native": 0.00038654946151098375,
+      "port_only_rmse_native": 0.0065866806427721065,
+      "mechanism_ablation_rmse_native": 0.0065866806427721065,
+      "relative_gain_vs_port": 0.9413134652464928,
+      "relative_gain_vs_mechanism_ablation": 0.9413134652464928
+    },
+    {
+      "dataset": "silverbox",
+      "split": "silverbox_test_multisine",
+      "final_rmse_native": 0.0003790555047395343,
+      "port_only_rmse_native": 0.006964422861455092,
+      "mechanism_ablation_rmse_native": 0.006964422861455092,
+      "relative_gain_vs_port": 0.9455725889674208,
+      "relative_gain_vs_mechanism_ablation": 0.9455725889674208
+    },
+    {
+      "dataset": "cascaded_tanks",
+      "split": "cascaded_tanks_test",
+      "final_rmse_native": 0.7588481150541381,
+      "port_only_rmse_native": 0.6612350825314377,
+      "mechanism_ablation_rmse_native": 0.6207276099562935,
+      "relative_gain_vs_port": -0.1476222830598403,
+      "relative_gain_vs_mechanism_ablation": -0.22251387385095914
+    },
+    {
+      "dataset": "bouc_wen_control",
+      "split": "independent_seed_test",
+      "final_rmse_native": 0.5793199790151382,
+      "port_only_rmse_native": 2.407834312840255,
+      "mechanism_ablation_rmse_native": 1.5573294215644717,
+      "relative_gain_vs_port": 0.7594020585525513,
+      "relative_gain_vs_mechanism_ablation": 0.6280042160676645
+    }
+  ],
+  "prediction_hashes": {
+    "silverbox__silverbox_test_multisine__mrk_final.npz": "08c3cae86afe7eadc07065b1e6ddb55f9cfc806fb4119bdd74c3727033f5e36f",
+    "silverbox__silverbox_test_arrow_full__mrk_final.npz": "e56e0cec3219225e1ff6e4502e94cc8ca90513b778912d56140f0e34608fef3e",
+    "silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz": "5312508209b53285bbe4dd898a886dacb3017b3e8c65934e8e015bcda221e252",
+    "silverbox__silverbox_test_multisine__port_only.npz": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+    "silverbox__silverbox_test_arrow_full__port_only.npz": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+    "silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+    "silverbox__silverbox_test_multisine__mechanism_ablation.npz": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+    "silverbox__silverbox_test_arrow_full__mechanism_ablation.npz": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+    "silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+    "cascaded_tanks__test__mrk_final.npz": "284bb03b6f434c43132e1e121f7127fdba1e1c440a354815b35f7d05553b9d13",
+    "cascaded_tanks__test__port_only.npz": "2361c46a539605606e1795154cc20bf623f712ed1fa458c9a7a799480d4e573d",
+    "cascaded_tanks__test__mechanism_ablation.npz": "341032362b4a8d90cab79595cc7a6921cf26d6caf6de32c3afeb5adbeb42e8f7",
+    "bouc_wen_control__test__mrk_final.npz": "33a1aad06f2e45770188207c6f7a2cddaef1b1130c5440f230b9bb385b3e9918",
+    "bouc_wen_control__test__port_only.npz": "ec71d44a6920fef58e52a601f2eb8bd35186fa323bec1ef2263bc0204ea74d55",
+    "bouc_wen_control__test__mechanism_ablation.npz": "818a077983eb0a60a621a852b366f26dc4e13dcceb5dad1b995f1fdb66f6a16a"
+  },
+  "claim_boundary": [
+    "Silverbox and Cascaded Tanks are public measured datasets; Bouc-Wen is a locally generated positive control.",
+    "The protocol is locally sealed but not externally preregistered or independently administered.",
+    "Descriptive ranges of the archives were inspected before the final seal; no official test output was used for fitting or operation selection.",
+    "The result concerns a finite repair library and an operational loss; it does not establish a unique physical ontology of residuals."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "claim_scope": "SOURCE_TRANSCRIBED_RELATIONAL_IDENTITY__NOT_NEW_QED_DERIVATION",
+  "experiment": {
+    "channels": {
+      "nu_2S_to_6P1_2_F1": 730690111486300,
+      "nu_2S_to_6P3_2_F1": 730690516650910
+    },
+    "common_convention_id": "MPQ2026_DISPLAYED_TRANSITION_REGISTER_HZ_COMMON_LOWER_2S_F0",
+    "common_lower_level": "2S1/2_F0",
+    "derived_splitting_hz": 405164610,
+    "source_id": "MAISENBACHER_ET_AL_NATURE_2026",
+    "source_locator": "Equations (4) and (5), plus equation (6) uncertainty only",
+    "unit": "Hz"
+  },
+  "historical_theory_control": {
+    "convention_id": "HFS_F1_E6P3_2_MINUS_E6P1_2",
+    "derived_splitting_hz": 405164500,
+    "level_frequencies": {
+      "E_over_h_6P1_2_F1": -91335465605800,
+      "E_over_h_6P3_2_F1": -91335060441300
+    },
+    "role": "SOURCE_SEPARATED_CONTROL_FROM_v0.2__NOT_PRIMARY_SENTENCE_ENGINE_TARGET",
+    "source_id": "HH2016_ARXIV_1601.01057_V1",
+    "source_locator": "Table IV, row n=6, columns E(6P1/2,f=1) and E(6P3/2,f=1)",
+    "unit": "Hz"
+  },
+  "relation": {
+    "cycle_coefficients": [
+      -1,
+      1,
+      -1
+    ],
+    "edge_order": [
+      "nu_2S_to_6P1_2_F1",
+      "nu_2S_to_6P3_2_F1",
+      "nu_6P1_2_to_6P3_2_F1"
+    ],
+    "equation": "-nu_2S_to_6P1_2_F1 + nu_2S_to_6P3_2_F1 - nu_6P1_2_to_6P3_2_F1 = 0"
+  },
+  "witness_id": "H1_2S6P_RELATIONAL_FREQUENCY_GRAPH"
+}

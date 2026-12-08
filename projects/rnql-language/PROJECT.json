@@ -1,0 +1,101 @@
+{
+  "title": "RNQL - język pytań i kontrola znaczenia",
+  "summary": "Ograniczony język pytań oraz rozliczalny kontrakt między użyciem słowa, typem i wykonaniem.",
+  "category": "research_prototype",
+  "versions": [
+    "0.1",
+    "0.2.1",
+    "0.3"
+  ],
+  "strengths": [
+    "Wykonywalna składnia i typy",
+    "Realny archiwalny eksperyment UD",
+    "Jawna odmowa awansu bez świadectw"
+  ],
+  "limitations": [
+    "Zamknięty słownik, role UD podane",
+    "Brak ogólnej przewagi samej struktury",
+    "0/12 nowych aliasów przeszło wszystkie bramki",
+    "Prywatny korpus 10k celowo wyłączony"
+  ],
+  "next_step": "Nowe zdania z wieloznacznością i test poprawnego wykonania konkretnej rodziny pytań.",
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1-iX4_oeLmc4dn6yPyrW1rDryOxq9HI6w/view",
+      "version": "0.3"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1M9C0yBMA6o4qMWzdPB0fLPJ68ijgOr_h/view",
+      "version": "0.2.1"
+    },
+    {
+      "url": "https://drive.google.com/file/d/10cgPsCysB02y-Ad1XQvOA-1lt6WpOEJL/view",
+      "version": "0.1"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Bramka 12 reguł odtwarza 0 PASS, 7 ROUTE, 5 BLOCK.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "results/release_quick_check.json",
+      "limits": "Replay zamrożonych dowodów, bez nowego biegu pełnego korpusu."
+    },
+    {
+      "statement": "Numery pierwsze indeksują cechy histogramu.",
+      "status": "DEFINICJA",
+      "evidence": "source/v003/src/rnql_dependency_induction/factorization.py",
+      "limits": "Indeks nie jest naturalnym znaczeniem danej liczby."
+    }
+  ],
+  "id": "rnql-language",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "quick",
+      "command": [
+        "python",
+        "reproduce.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    },
+    {
+      "name": "public-polish-demo",
+      "command": [
+        "python",
+        "examples/native_public_demo.py"
+      ],
+      "cwd": ".",
+      "kind": "smoke",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponownie wykonana bramka 12 kandydatów daje 0 PASS / 7 ROUTE / 5 BLOCK. Angielski przykład przechodzi round-trip i wykonanie. Publiczna demonstracja polska z sześcioma syntetycznymi zdaniami działa. W historycznym PUD sama struktura daje 200/3942 unikalnych top1, a sąsiedztwo 195/3942; na PDB struktura przegrywa 403/6463 do 452/6463. Zakres niewykonany ponownie: Wyniki pełnych korpusów UD 2.18 pochodzą z archiwum, nie z nowego biegu. Prywatny korpus nie jest częścią wydania.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "title_en": "RNQL - typed questions and accountable interpretation",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "RNQL bada przejście od zdania do jawnie określonej operacji: co dane pytanie oznacza, jakiego kontekstu wymaga i kiedy można je poprawnie wykonać. Projekt łączy parser ograniczonego podjęzyka polskiego, opis gramatyki, typowanie operatorów i analizę profili użycia słów. Celem jest język, którego interpretację można prześledzić krok po kroku. Każda proponowana reguła znaczenia musi przejść kontrolę zgodności z zadaniem i dostępnym świadectwem wykonania, zanim zostanie uznana za obowiązującą.\n\nW aktualnej kontroli oceniono 12 kandydatów na nowe reguły lub aliasy. Żaden nie spełnił wszystkich warunków zatwierdzenia nowego znaczenia. Jednocześnie kontrolowany przykład potwierdził możliwość przejścia od zdania do reprezentacji, ponownego odtworzenia zdania i wykonania jawnie zdefiniowanej operacji. Publiczna demonstracja polska korzysta z sześciu syntetycznych zdań. Wyniki pokazują działanie określonego języka oraz jego mechanizmu kwalifikowania hipotez, przy zachowaniu widocznej granicy między przygotowaną interpretacją a nowo rozpoznanym znaczeniem.\n\nBadania profili gramatycznych korzystają z wcześniej oznaczonych ról składniowych i zamkniętego słownika. Kodowanie cech za pomocą liczb pierwszych służy ich odwracalnemu adresowaniu. Naukowy potencjał projektu dotyczy przejrzystego łączenia gramatyki, kontekstu i działania. Następnym krokiem jest jedna dobrze określona rodzina czynności, obejmująca wieloznaczność, nowe zdania i porównanie z mocną metodą leksykalną. RNQL może w ten sposób stać się narzędziem badania, kiedy uzasadnione jest wykonanie polecenia, a kiedy potrzebne jest doprecyzowanie.",
+  "description_en": "RNQL studies how a sentence can become an explicitly defined operation: what a question means, which context it requires, and when it can be executed. The project combines a parser for a restricted Polish sublanguage, a grammar specification, typed operators, and profiles of word usage. Its aim is an interpretation process that can be inspected step by step. A proposed meaning rule must satisfy checks against the task and available execution evidence before it is promoted.\n\nThe current gate evaluates 12 candidate rules or aliases. None satisfies every condition for promotion: seven receive ROUTE and five receive BLOCK. A controlled English example nevertheless passes parsing, rendering, parsing again, and execution of its explicit operator witness. The public Polish demonstration uses six synthetic sentences. These results establish functionality within the designed language while making the boundary between predefined interpretation and newly supported meaning visible.\n\nThe grammatical-profile experiments use annotated syntactic roles and a closed vocabulary. Prime-number encoding provides reversible feature addresses; it does not derive natural meaning from the primes. The research potential concerns transparent links between grammar, context, and action. The next step is a well-defined task family with ambiguity, previously unseen sentences, and a strong lexical baseline, measuring both correct execution and appropriate requests for clarification.",
+  "summary_en": "RNQL studies how a sentence can become an explicitly defined operation: what a question means, which context it requires, and when it can be executed.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Odtworzono zamrożoną bramkę 12 kandydatów (0 PASS / 7 ROUTE / 5 BLOCK), angielski round-trip z wykonaniem oraz polski przykład syntetyczny. Pełnego UD i prywatnego korpusu nie uruchamiano.",
+    "report": "results/release_validation.json"
+  }
+}

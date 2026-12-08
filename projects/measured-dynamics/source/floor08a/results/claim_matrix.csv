@@ -1,0 +1,11 @@
+claim_id,claim,status,evidence,allowed_wording,forbidden_wording
+C01,The detector recovers one injected relational axis on a measured Silverbox carrier,supported,selected rank [1] and NECESSARY_FLOOR holdout,The v0.8A certifier detected the controlled rank-1 relation,The physical Silverbox contains this injected floor naturally
+C02,The detector recovers two injected axes and individual necessity witnesses,supported,selected rank [2] and two NECESSARY_AXIS witnesses,The certifier recovered controlled rank 2,Every real floor has exactly two axes
+C03,The null measured-carrier control creates no floor,supported,NO_BIRTH and no contextual axis,No false floor was created in the declared null control,The false-positive rate is zero in all domains
+C04,The raw Silverbox data require a new floor in the frozen representation,not_supported,all three depths rejected and holdout gains below threshold,No required raw floor was found,Silverbox has no higher relational structure
+C05,The raw Cascaded Tanks data require a new floor in the frozen representation,not_supported,depth-2 fails invariance random specificity topology specificity and free-run,The depth-2 signal is an explicitly rejected diagnostic,Tanks contains a certified hidden floor
+C06,The minimal MRK core changed in v0.8A,refuted,bitwise-identical core hash,The measured audit adds a certification layer,The successful result required rebuilding the core
+C07,The 12-site ring is a physical topology of the measured devices,not_supported,ring is a model-imposed cyclic delay chart,The audit uses a 12-site cyclic chart,The devices are proven to consist of 12 physical modes
+C08,Near-degenerate rank can be certified without fixing an arbitrary basis,supported,subspace cosine 0.999995 and axiswise cosine 0.926593,A necessary rank-2 subspace was identified with ambiguous axis basis,The individual degenerate axes were uniquely recovered
+C09,v0.8A is an independently preregistered blind test,refuted,retrospective public-data audit and local integrity seal,The protocol is locally frozen and selection is separated from diagnostics,The result is an external blind validation
+C10,A fixed synthetic relational lift is sufficient for measured autonomous floor discovery,not_supported,no raw floor crystallized,The fixed lift remained conservative on these records,The universal lift has been established

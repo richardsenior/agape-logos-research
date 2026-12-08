@@ -1,0 +1,1971 @@
+{
+  "schema_version": "2.0",
+  "release_date": "2026-12-08",
+  "project": "measured-dynamics",
+  "public_attribution": "Agape Logos",
+  "homepage": "https://www.agapelogos.pl",
+  "input_collection_sha256": "d1b666438eb703ebd19180fb6c72bc3685d907d368bcc6a523f19c015156a241",
+  "license_scope": "AGPL-3.0-or-later for original code and new release material; retained historical and third-party grants as specified in LICENSE_SCOPE.md and THIRD_PARTY_NOTICES.md.",
+  "historical_import": {
+    "note": "Verbatim provenance record from the 2026-11-16 curated input. Its hashes and unchanged-source statements refer to that earlier snapshot, not the current publication.",
+    "record": {
+      "date": "2026-11-16",
+      "sources": [
+        {
+          "version": "benchmark04",
+          "url": "https://drive.google.com/file/d/1TTcgQxB19j3rR7QIFBQiPTswmr5n2-Ve/view",
+          "source_folder": "MRK_MEASURED_EXTERNAL_BENCHMARK_v0_4",
+          "copied_prefix": "source/benchmark04"
+        },
+        {
+          "version": "floor08a",
+          "url": "https://drive.google.com/file/d/13wDoyRvvFu8Buy6yOuVxkyFr9FxpMXXl/view",
+          "source_folder": "MRK_MEASURED_AUTONOMOUS_FLOOR_CRYSTALLIZATION_v0_8A",
+          "copied_prefix": "source/floor08a"
+        }
+      ],
+      "source_files": [
+        {
+          "path": "source/benchmark04/CHECK_DETERMINISM.py",
+          "sha256": "6267fad975bd3735ae2ab305e63849c4821343653754feda440504c01662040a",
+          "bytes": 3877
+        },
+        {
+          "path": "source/benchmark04/COMBINE_DEVELOPMENT.py",
+          "sha256": "64348254d79bd511f75bbe8e80ea5e7c95ecd1b08394c7393bfeb51d1bc504b4",
+          "bytes": 877
+        },
+        {
+          "path": "source/benchmark04/CREATE_REPORT_ASSETS.py",
+          "sha256": "7aad3c6e02017a780788692567ae6996e74df1d6a01d9e2249161635fe4831a5",
+          "bytes": 6152
+        },
+        {
+          "path": "source/benchmark04/FOUNDATIONS_EXTENSION_MRK_v0_4.md",
+          "sha256": "fe81d560d81393b0ee39b4cef4002aa33bc987db44bf8753e39f660441f2351f",
+          "bytes": 10949
+        },
+        {
+          "path": "source/benchmark04/NOTICE_LICENSE.md",
+          "sha256": "0fb5d52635f1cc59a871eed337db55ad2e1edf574d3f201554a6e36f5dfad1b0",
+          "bytes": 611
+        },
+        {
+          "path": "source/benchmark04/PACKAGE_CONTENT_SHA256.txt",
+          "sha256": "abd7d6a11f99927d5757ee8ec79b4c29ae671b73c204497085f3da927ec9429c",
+          "bytes": 121
+        },
+        {
+          "path": "source/benchmark04/PACKAGE_INVENTORY.json",
+          "sha256": "c09e4a51d4cc65ee11e0713818ac34a79559aa7b49cb6ac7207527f98caec6ff",
+          "bytes": 17471
+        },
+        {
+          "path": "source/benchmark04/README.md",
+          "sha256": "19a9121c16f78f01636ffb0e75cb0f2ffe4b433fbb1a4671f7b9ecd1eddcf195",
+          "bytes": 4760
+        },
+        {
+          "path": "source/benchmark04/RECOMPUTE_ALL.py",
+          "sha256": "dd8ef2e0dbbfc1d2129a86a87068d601be60f180023e292e274b9f043583c714",
+          "bytes": 1022
+        },
+        {
+          "path": "source/benchmark04/RUN_DEVELOPMENT_DISCOVERY.py",
+          "sha256": "85b9db493fd448898592d5508f8fbd828090ccc1288a58e141f8fa815e3efe41",
+          "bytes": 6262
+        },
+        {
+          "path": "source/benchmark04/RUN_GATE.py",
+          "sha256": "fa7f704d4efdf69f9e7f6ff0ea0748f8356f4cdf18068ce8a70407e3b2d9933d",
+          "bytes": 7632
+        },
+        {
+          "path": "source/benchmark04/RUN_ONE_DEVELOPMENT.py",
+          "sha256": "a2372f896854371295d196e0634710ee2e9b106873ef2156e051873d0fd8b617",
+          "bytes": 2801
+        },
+        {
+          "path": "source/benchmark04/RUN_POSTHOC_AUDIT.py",
+          "sha256": "cd48531920389563f0a435b3c4d29c9d93f43aab1629c437b1bd41fd8a88f2f7",
+          "bytes": 15850
+        },
+        {
+          "path": "source/benchmark04/RUN_SEALED_TEST.py",
+          "sha256": "302cb602a25b9302424ec0ddbd372b5ef1e97f79f26e07a36e2039900c106503",
+          "bytes": 11970
+        },
+        {
+          "path": "source/benchmark04/THEOREM_MAP_PL.md",
+          "sha256": "dccbf5155df380f0a74cccf2ba59f7ec563b6a88d6c5537e15746bc23de6d0e1",
+          "bytes": 1354
+        },
+        {
+          "path": "source/benchmark04/config/frozen_protocol.json",
+          "sha256": "571442747e977eed159955193f65f702b6deea3c44311fd0312d2521f7f2b3d2",
+          "bytes": 6163
+        },
+        {
+          "path": "source/benchmark04/config/posttest_code_freeze.json",
+          "sha256": "4c3f35f1a1069eb9a71b5fc7dc7efaa780c06fe75491c1aeea747c475bc0a221",
+          "bytes": 1895
+        },
+        {
+          "path": "source/benchmark04/config/protocol_seal.json",
+          "sha256": "815f23e7b03057fae5a76a2f6bbd9cf61124a6ddc32983837211e0465d09ee3a",
+          "bytes": 410
+        },
+        {
+          "path": "source/benchmark04/config/protocol_seal_superseded_precompute.json",
+          "sha256": "ae8069add6617ca712a44aeae053dde53146a4cc1c7dffef284a5793c3106e93",
+          "bytes": 362
+        },
+        {
+          "path": "source/benchmark04/data/README_SOURCES.md",
+          "sha256": "9ae3d9f24fd924eae7204102dcc1300873a78afc7173c688022ec92d4cfd2a0d",
+          "bytes": 1166
+        },
+        {
+          "path": "source/benchmark04/data/raw/CascadedTanksFiles.zip",
+          "sha256": "eb0fa05851e8a7136846c2e3b61fbef87def78d0852c86ab91b02ac5db541b51",
+          "bytes": 7520592
+        },
+        {
+          "path": "source/benchmark04/data/raw/SilverboxFiles.zip",
+          "sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+          "bytes": 5793999
+        },
+        {
+          "path": "source/benchmark04/docs/01_PROTOCOL_POMIAROWY_PL.md",
+          "sha256": "7945cc88685abf2e245d9a479a2302240709764459d3dd974f7eefaa819b5587",
+          "bytes": 3706
+        },
+        {
+          "path": "source/benchmark04/docs/02_FORMALIZACJA_LANCUCHA_RESIDUALU_PL.md",
+          "sha256": "94dd3090f12fa6827e27464187d40f8eef3d6db4d9672ad1bcc26acba7a65750",
+          "bytes": 3127
+        },
+        {
+          "path": "source/benchmark04/docs/03_RAPORT_WYNIKOW_PL.md",
+          "sha256": "73a8d704deff99e24639dfe25d6e7aae431856a20bc16309d3d92baff0072487",
+          "bytes": 3968
+        },
+        {
+          "path": "source/benchmark04/docs/04_ANALIZA_NEGATYWNEJ_BRAMY_CASCADED_TANKS_PL.md",
+          "sha256": "f7b8b3e59961c687a62f04083d4f089f1a8e64c12675dc2973318dc203f0f3d8",
+          "bytes": 3326
+        },
+        {
+          "path": "source/benchmark04/docs/05_GRANICE_ROSZCZEN_PL.md",
+          "sha256": "69019ab29cd4831468b62b62bad955b1fd2cddb93ba2aa7e6bf46120ef72f9ab",
+          "bytes": 2298
+        },
+        {
+          "path": "source/benchmark04/docs/06_NASTEPNY_MODUL_PL.md",
+          "sha256": "62a4d2f9e6c0092f0c1c2b8859049bb1f6b07fc2664717fc3df700537bee66ad",
+          "bytes": 1774
+        },
+        {
+          "path": "source/benchmark04/manifests/official_split_manifest.json",
+          "sha256": "2d6b9784eed758375e3d724af913a6040baae1b69d7aafb0695e7555648e65d9",
+          "bytes": 425
+        },
+        {
+          "path": "source/benchmark04/manifests/source_manifest.json",
+          "sha256": "ec5d7fc4a5028eecae13261f24898fd7c01ed2a7372e6134cb90a79fe8c2bb98",
+          "bytes": 450
+        },
+        {
+          "path": "source/benchmark04/models/bouc_wen_control_mechanism_ablation.json",
+          "sha256": "fc96b7fb5bca9496f066bbf55667bb9a9b62d7039781d53f87896f46e35a9c02",
+          "bytes": 5048
+        },
+        {
+          "path": "source/benchmark04/models/bouc_wen_control_mrk_final.json",
+          "sha256": "aff4096c217307ba40ef7e25a84c46314b88d9980fb162e7f17fed08885ace01",
+          "bytes": 5768
+        },
+        {
+          "path": "source/benchmark04/models/bouc_wen_control_port_only.json",
+          "sha256": "f6a5e04bb37956144cbf0e6f49211a3fd9a2879dbf6ca225578d44ceefccdee9",
+          "bytes": 3786
+        },
+        {
+          "path": "source/benchmark04/models/cascaded_tanks_mechanism_ablation.json",
+          "sha256": "c06c4e3236e972c31cd51f40153710add3f4a9c26ea5cf02afb5c72ac8490037",
+          "bytes": 4880
+        },
+        {
+          "path": "source/benchmark04/models/cascaded_tanks_mrk_final.json",
+          "sha256": "1c4c72d530f185fca568d3933128b5fca74c9209b35836a18de29b75fcdd3a53",
+          "bytes": 5524
+        },
+        {
+          "path": "source/benchmark04/models/cascaded_tanks_port_only.json",
+          "sha256": "c6d48c92e58961a8ecab547833c1b78a33a2f46cd587927efa63d61041476186",
+          "bytes": 3761
+        },
+        {
+          "path": "source/benchmark04/models/silverbox_mechanism_ablation.json",
+          "sha256": "b7744f451f4f402f427e6ef377dadf7de55568fc65d67d15d4ef427b55e8970d",
+          "bytes": 3780
+        },
+        {
+          "path": "source/benchmark04/models/silverbox_mrk_final.json",
+          "sha256": "4df4ab69dfb9f895e108088b8e5e84b4b9c7334cad152303d7b4f774e7933215",
+          "bytes": 6175
+        },
+        {
+          "path": "source/benchmark04/models/silverbox_port_only.json",
+          "sha256": "b7744f451f4f402f427e6ef377dadf7de55568fc65d67d15d4ef427b55e8970d",
+          "bytes": 3780
+        },
+        {
+          "path": "source/benchmark04/requirements.txt",
+          "sha256": "1b2f46480f696783d47d6c99da778ed11f6934d37f0e5b6ea5f8c05f56b1a3b4",
+          "bytes": 69
+        },
+        {
+          "path": "source/benchmark04/results/claim_matrix.csv",
+          "sha256": "46e0dff7699c52bc5b29d80e44fc2d59cf8255ed10e41120997964e7fd634b60",
+          "bytes": 1555
+        },
+        {
+          "path": "source/benchmark04/results/determinism_certificate.json",
+          "sha256": "44e330a541e823fde500efbb744b22443d99199104e966bbde71e4735da55787",
+          "bytes": 3701
+        },
+        {
+          "path": "source/benchmark04/results/development_bouc_wen_control.json",
+          "sha256": "745d4939ba8b6af6c6ec21f8f56b2f1a53efec07edbf2deb6dea19be585b6d07",
+          "bytes": 10011
+        },
+        {
+          "path": "source/benchmark04/results/development_candidate_table.csv",
+          "sha256": "87e956097defffd92c10c78b92c8d95affcc6cbf6c978f9838ac2fe3b190bc58",
+          "bytes": 5074
+        },
+        {
+          "path": "source/benchmark04/results/development_candidates_bouc_wen_control.csv",
+          "sha256": "46d5e4b2d3ecfffa82055f19524b0a4791e2d0805105cd11b9f4fd903f7f1c9c",
+          "bytes": 1941
+        },
+        {
+          "path": "source/benchmark04/results/development_candidates_cascaded_tanks.csv",
+          "sha256": "14dfd4028dcdb49b4ae21f5aa2cb0e01d1166ecc8d6f47ee9976947836c12803",
+          "bytes": 1810
+        },
+        {
+          "path": "source/benchmark04/results/development_candidates_silverbox.csv",
+          "sha256": "29f372ff124083e4a434cff1aaaeede2701185a0af1a0c01e955d8093d0e5d51",
+          "bytes": 1774
+        },
+        {
+          "path": "source/benchmark04/results/development_cascaded_tanks.json",
+          "sha256": "f2044fc4e653b2031fbb4fc456e9b522d7e87c339776309be74ed5a297325e73",
+          "bytes": 9884
+        },
+        {
+          "path": "source/benchmark04/results/development_discovery.json",
+          "sha256": "dfda938fc0d85e40ad699351d614362dc6d8d69d86c4f67f85f6c7e41e045242",
+          "bytes": 31362
+        },
+        {
+          "path": "source/benchmark04/results/development_silverbox.json",
+          "sha256": "fe2be07a8570382a87b1a195b1287d4260a0fdd2e56f3301854b8eac3d79f50b",
+          "bytes": 9831
+        },
+        {
+          "path": "source/benchmark04/results/environment.json",
+          "sha256": "6c203903327fba8349d3d46bbdbb2bd006920dab4dc2959341d7bfcf4b6e7faa",
+          "bytes": 235
+        },
+        {
+          "path": "source/benchmark04/results/executive_summary.json",
+          "sha256": "ac94c47ae2543c8001323a5fe8c684d16625768de0eb3cffe3d7c47ef2b403c2",
+          "bytes": 928
+        },
+        {
+          "path": "source/benchmark04/results/figures/01_external_mechanism_gain.png",
+          "sha256": "67907355df6eacf131c2c37c0b622a323b4b4e6de36417b57e3541f72531ac12",
+          "bytes": 79533
+        },
+        {
+          "path": "source/benchmark04/results/figures/02_development_signatures.png",
+          "sha256": "7ecc71efb8040c202673c01bd368017c338ff842831513572cd1bcb15b3e93b8",
+          "bytes": 60639
+        },
+        {
+          "path": "source/benchmark04/results/figures/03_silverbox_prediction_crop.png",
+          "sha256": "f06c8190a679c48613e4fb3f78e91d2cfcb3261c0dd6898ed6c4700b7496ec9b",
+          "bytes": 371313
+        },
+        {
+          "path": "source/benchmark04/results/figures/04_cascaded_tanks_prediction.png",
+          "sha256": "2a2f92c0c6b828ab91a6afaff15073e9d13c325c38032bc9013bc4ee0c437a7c",
+          "bytes": 213219
+        },
+        {
+          "path": "source/benchmark04/results/figures/05_bouc_wen_prediction_crop.png",
+          "sha256": "77d746d9534609a2e5adc0215bf3df72a4b5ba5f2d1fea48c068c02a1a9c685c",
+          "bytes": 192696
+        },
+        {
+          "path": "source/benchmark04/results/figures/06_tanks_branch_activation_shift.png",
+          "sha256": "eede31c79cf2525064bc89f136717bc5f7bd20777c8aa9bb55a820d78c6a4df8",
+          "bytes": 63223
+        },
+        {
+          "path": "source/benchmark04/results/figures/07_tanks_reference_models_posthoc.png",
+          "sha256": "55ab8471c9044d1c64848d2c3bd143a7a36085b6325699b59d53259d2aa164b6",
+          "bytes": 55203
+        },
+        {
+          "path": "source/benchmark04/results/figures/08_bootstrap_gain_intervals.png",
+          "sha256": "7cab38d17ebc08f0d75e4e35489742a415098c9c987e3c9544fe692c0dbe4a25",
+          "bytes": 85893
+        },
+        {
+          "path": "source/benchmark04/results/final_verdict.txt",
+          "sha256": "afb6a5d329c5f80ebed0460606225cfbfe28ffbbcdc879f6c2354e385c65d603",
+          "bytes": 58
+        },
+        {
+          "path": "source/benchmark04/results/gate_matrix.csv",
+          "sha256": "76784f12ba6394bd76d4989906145361276e3ccc43b4865705367a90fcf57373",
+          "bytes": 2424
+        },
+        {
+          "path": "source/benchmark04/results/posthoc/cascaded_tanks_branch_activation.csv",
+          "sha256": "b80b65208c7cd43d50932b72d721d2e697f3468b2b4c13a0b2192ce1cc8ab63c",
+          "bytes": 725
+        },
+        {
+          "path": "source/benchmark04/results/posthoc/cascaded_tanks_diagnosis.json",
+          "sha256": "ca9b07854bdf1533732e84e848a9ecd1063141f11e1be302eb983ef28dda10f1",
+          "bytes": 2824
+        },
+        {
+          "path": "source/benchmark04/results/posthoc/cascaded_tanks_distribution_quantiles.csv",
+          "sha256": "9584a48698aa04a65184dbff611f49aa31bb080b33b95e3fc2b6ea651fb98779",
+          "bytes": 1828
+        },
+        {
+          "path": "source/benchmark04/results/posthoc/paired_block_bootstrap.csv",
+          "sha256": "2a18d70b294bafe82f120c50265a33d0ee5e81c92e9cfdde1e072320748ad61d",
+          "bytes": 1568
+        },
+        {
+          "path": "source/benchmark04/results/posthoc/posthoc_summary.json",
+          "sha256": "ea2c77bf006c75d762608c7e26bf0144e86fe413c8f414ab853818b7874d0232",
+          "bytes": 429
+        },
+        {
+          "path": "source/benchmark04/results/posthoc/reference_and_ablation_metrics.csv",
+          "sha256": "42c02e38fd04cbf194aa912263323bde83aa0ad26767420c4d50744680822dd7",
+          "bytes": 6292
+        },
+        {
+          "path": "source/benchmark04/results/predictions/bouc_wen_control__test__mechanism_ablation.npz",
+          "sha256": "818a077983eb0a60a621a852b366f26dc4e13dcceb5dad1b995f1fdb66f6a16a",
+          "bytes": 185803
+        },
+        {
+          "path": "source/benchmark04/results/predictions/bouc_wen_control__test__mrk_final.npz",
+          "sha256": "33a1aad06f2e45770188207c6f7a2cddaef1b1130c5440f230b9bb385b3e9918",
+          "bytes": 185627
+        },
+        {
+          "path": "source/benchmark04/results/predictions/bouc_wen_control__test__port_only.npz",
+          "sha256": "ec71d44a6920fef58e52a601f2eb8bd35186fa323bec1ef2263bc0204ea74d55",
+          "bytes": 185787
+        },
+        {
+          "path": "source/benchmark04/results/predictions/cascaded_tanks__test__mechanism_ablation.npz",
+          "sha256": "341032362b4a8d90cab79595cc7a6921cf26d6caf6de32c3afeb5adbeb42e8f7",
+          "bytes": 20369
+        },
+        {
+          "path": "source/benchmark04/results/predictions/cascaded_tanks__test__mrk_final.npz",
+          "sha256": "284bb03b6f434c43132e1e121f7127fdba1e1c440a354815b35f7d05553b9d13",
+          "bytes": 20395
+        },
+        {
+          "path": "source/benchmark04/results/predictions/cascaded_tanks__test__port_only.npz",
+          "sha256": "2361c46a539605606e1795154cc20bf623f712ed1fa458c9a7a799480d4e573d",
+          "bytes": 20412
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+          "sha256": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+          "bytes": 906799
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+          "sha256": "e56e0cec3219225e1ff6e4502e94cc8ca90513b778912d56140f0e34608fef3e",
+          "bytes": 906788
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+          "sha256": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+          "bytes": 906799
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+          "sha256": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+          "bytes": 715203
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+          "sha256": "5312508209b53285bbe4dd898a886dacb3017b3e8c65934e8e015bcda221e252",
+          "bytes": 715179
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+          "sha256": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+          "bytes": 715203
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+          "sha256": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+          "bytes": 490098
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+          "sha256": "08c3cae86afe7eadc07065b1e6ddb55f9cfc806fb4119bdd74c3727033f5e36f",
+          "bytes": 490111
+        },
+        {
+          "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+          "sha256": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+          "bytes": 490098
+        },
+        {
+          "path": "source/benchmark04/results/sealed_test_comparisons.csv",
+          "sha256": "4236da682978be11a2322fff570e3691ceaba21f7efc0a7a7b1869a5e0e92c20",
+          "bytes": 837
+        },
+        {
+          "path": "source/benchmark04/results/sealed_test_metrics.csv",
+          "sha256": "ef93147eb31f290f10e9fc506c47296536cd551b73a8fa622c9a34a0c8b85812",
+          "bytes": 2360
+        },
+        {
+          "path": "source/benchmark04/results/sealed_test_summary.json",
+          "sha256": "9316f4be082641deed79289426710d19359b1127bccb823c0ce3790a5abb5ada",
+          "bytes": 5297
+        },
+        {
+          "path": "source/benchmark04/results/validation_summary.json",
+          "sha256": "8320b2734bf4f6972186e0e58b4cf1736630f87e00a6ad0634714bbadcfc0cd1",
+          "bytes": 314
+        },
+        {
+          "path": "source/benchmark04/src/__init__.py",
+          "sha256": "cd7b711e15fc85250c6c5c73022eae2391c6ed269fcc0d23405e55e27069159c",
+          "bytes": 44
+        },
+        {
+          "path": "source/benchmark04/src/benchmark_data.py",
+          "sha256": "682260b52ad1c9c64d612e9733689ed85fb520ae7000c15df640294d19b35e61",
+          "bytes": 6019
+        },
+        {
+          "path": "source/benchmark04/src/bouc_wen_control.py",
+          "sha256": "858bd768e37272f94ba96605c1c5d91fecb17a8d9ec52ee6af94a40d7a792333",
+          "bytes": 2560
+        },
+        {
+          "path": "source/benchmark04/src/mrk_v04.py",
+          "sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+          "bytes": 13975
+        },
+        {
+          "path": "source/benchmark04/tests/test_v04.py",
+          "sha256": "fe38666b9bc74bb1c8090ca2d0be4b43856930595bbbba318b7d58cf9ebdbaf9",
+          "bytes": 4369
+        },
+        {
+          "path": "source/floor08a/BUILD_MANIFEST.py",
+          "sha256": "7399f0e1af1c660b763d567dba9c9f281669c1920de314f716cf92bfd1bcc125",
+          "bytes": 695
+        },
+        {
+          "path": "source/floor08a/CHECK_DETERMINISM.py",
+          "sha256": "ffd4fab749a4f0c59c8c4fa021e0f8573558f7adfccdbdeb0011bcc2f7cc2220",
+          "bytes": 2200
+        },
+        {
+          "path": "source/floor08a/CREATE_REPORT_ASSETS.py",
+          "sha256": "5e85187fc1ca66ed5beeb5167a254608795a15339f8751090a80e1cf901da942",
+          "bytes": 4021
+        },
+        {
+          "path": "source/floor08a/FOUNDATIONS_EXTENSION_MRK_v0_8A.md",
+          "sha256": "5bccd85746e71ad3a58532ffdd9e000cbe726c6820d554aeace45cc285cac230",
+          "bytes": 4665
+        },
+        {
+          "path": "source/floor08a/FREEZE_PROTOCOL.py",
+          "sha256": "db78adaf25b928857497ff807afa84b96c1b3dbcca598993d2f194a836af292a",
+          "bytes": 596
+        },
+        {
+          "path": "source/floor08a/PREPARE_DATA.py",
+          "sha256": "ce495e832f145ee4690972407ca5c326c9549fa936e76ba60f8ad42eeff6b1e7",
+          "bytes": 321
+        },
+        {
+          "path": "source/floor08a/README.md",
+          "sha256": "0a00a4d4cd78f5149ae1c7a764133f60d43ce841897ff8571a118a9b98b39653",
+          "bytes": 1988
+        },
+        {
+          "path": "source/floor08a/RECOMPUTE_ALL.py",
+          "sha256": "1cb89c516fdafd70851dec840905ebfb309099301bbcd13cb8b1fd860222c9a6",
+          "bytes": 569
+        },
+        {
+          "path": "source/floor08a/RUN_CONTROLS.py",
+          "sha256": "bd4bec09cf8064a16ab3875a62667760ff822ca841328cd67bd6cbfdd79d43ce",
+          "bytes": 7161
+        },
+        {
+          "path": "source/floor08a/RUN_FORMAL_CERTIFICATES.py",
+          "sha256": "37163768413ce153739a2946f6cf24196cd55913403baf451d3f10976b9cc277",
+          "bytes": 3948
+        },
+        {
+          "path": "source/floor08a/RUN_GATE.py",
+          "sha256": "0c091052795e3537cf81e6afd1c92700ee43b1ca884666b568062a0520494e31",
+          "bytes": 9975
+        },
+        {
+          "path": "source/floor08a/RUN_MEASURED_AUDIT.py",
+          "sha256": "898bebf1b1ca8f04a688bf5a7160731a87588ef6e4a5f34758901dc69006f912",
+          "bytes": 6423
+        },
+        {
+          "path": "source/floor08a/THEOREM_MAP_PL.md",
+          "sha256": "28760000e1a60272b062e6b959fb1451fe1cd273deacce061e57594331ef424e",
+          "bytes": 1775
+        },
+        {
+          "path": "source/floor08a/VERSION.txt",
+          "sha256": "d5ef6d48797f8c75ad639140d26f3e782bbbb076d6368d9d21353a1ca54d4804",
+          "bytes": 56
+        },
+        {
+          "path": "source/floor08a/config/frozen_protocol.json",
+          "sha256": "b87475ba4ffee5abc94cbdbf20da51617afbe79d174b1f8b9e405230185733a0",
+          "bytes": 4481
+        },
+        {
+          "path": "source/floor08a/config/protocol_seal.json",
+          "sha256": "62463a504882e0b0f9fd9f260d4b93b0667458ad0e2be4821efe11625726505a",
+          "bytes": 1976
+        },
+        {
+          "path": "source/floor08a/data/raw/CascadedTanksFiles.zip",
+          "sha256": "eb0fa05851e8a7136846c2e3b61fbef87def78d0852c86ab91b02ac5db541b51",
+          "bytes": 7520592
+        },
+        {
+          "path": "source/floor08a/data/raw/SilverboxFiles.zip",
+          "sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+          "bytes": 5793999
+        },
+        {
+          "path": "source/floor08a/data/splits/cascaded_tanks_development_windows.npz",
+          "sha256": "8ed3f6c0352eb9c1cb91b7dfeafd77fa2036c9418662e8932fc50b6ac91c78d3",
+          "bytes": 214487
+        },
+        {
+          "path": "source/floor08a/data/splits/cascaded_tanks_holdout_sequence.npz",
+          "sha256": "901f1bc27bb2d9cd1706583ff24e8abd87b844e59518e050f3b1e13928b24742",
+          "bytes": 16255
+        },
+        {
+          "path": "source/floor08a/data/splits/cascaded_tanks_holdout_windows.npz",
+          "sha256": "54d8e42a5779316c02c55ba2b4354b56efafcdc11e058e1b078df4c4a2801d8e",
+          "bytes": 310533
+        },
+        {
+          "path": "source/floor08a/data/splits/cascaded_tanks_series.npz",
+          "sha256": "68e65bf6ffbcecb208fe742b80eec89e135953b486d65439458bc01c6f24c8a8",
+          "bytes": 32097
+        },
+        {
+          "path": "source/floor08a/data/splits/silverbox_arrow_blocks.npz",
+          "sha256": "d9baeea934721f0151db602c8071a346a874ea768f2e7ded6adc624ce6ead83c",
+          "bytes": 616948
+        },
+        {
+          "path": "source/floor08a/data/splits/silverbox_development_windows.npz",
+          "sha256": "06b6b5bdc07532d075c9c6614a015c25b140808d83e4f9401e9e5151da557e93",
+          "bytes": 7584658
+        },
+        {
+          "path": "source/floor08a/data/splits/silverbox_schroeder_sequence.npz",
+          "sha256": "74f5bbd8693c89370fe015266d2cd2c790c14d83a0f70e55a5fe71bf16cc9a68",
+          "bytes": 174784
+        },
+        {
+          "path": "source/floor08a/data/splits/silverbox_schroeder_windows.npz",
+          "sha256": "12f9dfc7ab3ef03e9ee685dbf3a22bad49d57ed319069cfe07ac583299b79cb7",
+          "bytes": 1129060
+        },
+        {
+          "path": "source/floor08a/data/splits/silverbox_snls_sequence.npz",
+          "sha256": "d1360d099e70c4334de87d153474c7792fa03a6be2656c263e9ced7160a5929f",
+          "bytes": 1264923
+        },
+        {
+          "path": "source/floor08a/data/splits/silverbox_snls_windows.npz",
+          "sha256": "ff6c5c4551ba2a2e36b575330575a08873b9c4db2f2e004228860af62d21b6a2",
+          "bytes": 5373414
+        },
+        {
+          "path": "source/floor08a/docs/01_MODEL_FORMALNY_PL.md",
+          "sha256": "198098d16c837d885be280c7002a78abfd22bf42fd56fe22cfda7c2f72da7022",
+          "bytes": 2546
+        },
+        {
+          "path": "source/floor08a/docs/02_PROTOCOL_MEASURED_PL.md",
+          "sha256": "1d4e00f4422dd18aca154297a8d686c91c6cde5a09a7a4a7abb65a9ad05584da",
+          "bytes": 2726
+        },
+        {
+          "path": "source/floor08a/docs/03_TWIERDZENIA_I_DOWODY_PL.md",
+          "sha256": "3f08d508d61fb4a9a84df6bd75f0ab626cbf35fe6b6bd9dcdeaa66adb3fa726e",
+          "bytes": 2651
+        },
+        {
+          "path": "source/floor08a/docs/04_RAPORT_WYNIKOW_PL.md",
+          "sha256": "e8cd60e86dbc7c3a13650ab31777bcd419c863f8db206a5357c73e38da17550f",
+          "bytes": 3928
+        },
+        {
+          "path": "source/floor08a/docs/05_ANALIZA_NEGATYWNEJ_BRAMY_PL.md",
+          "sha256": "980c19dd63bb2f73622af8728e396c24805f4dde60662bc6fc8626a3ca11b859",
+          "bytes": 3369
+        },
+        {
+          "path": "source/floor08a/docs/06_GRANICE_ROSZCZEN_PL.md",
+          "sha256": "d3f74c8a5b8735125f332c65c31a7738bdf8b707eff903b286925bf297367283",
+          "bytes": 2360
+        },
+        {
+          "path": "source/floor08a/docs/07_DECYZJA_ARCHITEKTONICZNA_PO_V08A_PL.md",
+          "sha256": "d493758cbed571cc6fcc6d47321a741ca96f7dfe75abb4e9cbed5d2184c2b136",
+          "bytes": 1918
+        },
+        {
+          "path": "source/floor08a/docs/08_NASTEPNY_MODUL_PL.md",
+          "sha256": "e99f7615e079b81e6e0e605f39723b6faf7e8ca44d63489403e801688b9513e8",
+          "bytes": 2482
+        },
+        {
+          "path": "source/floor08a/manifests/data_split_manifest.json",
+          "sha256": "46bb9e533f686dec803338878150e32b1de2d4acd8ee04f9bead8d176e9c10cc",
+          "bytes": 857
+        },
+        {
+          "path": "source/floor08a/manifests/package_sha256.csv",
+          "sha256": "1bf01521756d96597754fc52d25323b8f7e42373e14dabc38084f5cddd7c8960",
+          "bytes": 7211
+        },
+        {
+          "path": "source/floor08a/requirements.txt",
+          "sha256": "9159ca83b6048709ca44b9d0fe1a3bb17622161df8ae09e428076427c4af8daf",
+          "bytes": 52
+        },
+        {
+          "path": "source/floor08a/results/claim_matrix.csv",
+          "sha256": "e07e3273f0812d91877c3f7b84c81df3c8c95a443aa3f6484b555dd5b06563c2",
+          "bytes": 2367
+        },
+        {
+          "path": "source/floor08a/results/control_summary.json",
+          "sha256": "a04a524839f7c5ef21d9ed488c21694c8fb0f6c9fafc77e64de3e64849418f21",
+          "bytes": 2829
+        },
+        {
+          "path": "source/floor08a/results/determinism_certificate.json",
+          "sha256": "9837bc627da5bbd074fe38342cf12207f7cac612fa8f4845cdf76ec88fd68a85",
+          "bytes": 571
+        },
+        {
+          "path": "source/floor08a/results/figures/01_raw_development_gains.png",
+          "sha256": "458741ea6dffbca6a4c2e49c8b7dead1b5461fc2e89bef3235ad304507d205a0",
+          "bytes": 63127
+        },
+        {
+          "path": "source/floor08a/results/figures/02_holdout_topology_specificity.png",
+          "sha256": "ebba2358931b78dad0dea49587b1154245dfcd44d1d9b072f81c960c3637517e",
+          "bytes": 94370
+        },
+        {
+          "path": "source/floor08a/results/figures/03_measured_carrier_controls.png",
+          "sha256": "04d10ae320d9f1d5ded4b3e59a112732f9b1dec3f6eaa6049565ebba73278e4f",
+          "bytes": 42541
+        },
+        {
+          "path": "source/floor08a/results/figures/04_tanks_depth2_free_run.png",
+          "sha256": "5fe89ccd56b0bec105b7385d52125f8d996657c7703d7031d16dd3459a1d0bd9",
+          "bytes": 203863
+        },
+        {
+          "path": "source/floor08a/results/figures/05_positive_axis_witnesses.png",
+          "sha256": "6cea70cde7037ec2dc02e7dc09a4c945d3c56aafbfc0475e84e1f8570af909cd",
+          "bytes": 42117
+        },
+        {
+          "path": "source/floor08a/results/formal_certificates.json",
+          "sha256": "3f5841270887afe1ffa8e11f5553c483dcf5c5df49c456f84cd52f3c42a15cbf",
+          "bytes": 1331
+        },
+        {
+          "path": "source/floor08a/results/gate_matrix.csv",
+          "sha256": "b513b6269ea98f7ce06e29b29155b280def6fd7c740e0cdc83b2253ab2ac02c9",
+          "bytes": 5158
+        },
+        {
+          "path": "source/floor08a/results/measured_audit_summary.json",
+          "sha256": "519e3c255678fe6d2f14b701e01342e3274ce63a2a3056ef7b67f4e60cc03791",
+          "bytes": 3037
+        },
+        {
+          "path": "source/floor08a/results/raw_discovery.json",
+          "sha256": "db5b17bbdc8a4164bb4729c30e189f7359e8950d58080e2c4c9d35eed7b8fa2b",
+          "bytes": 360699
+        },
+        {
+          "path": "source/floor08a/results/raw_holdout_diagnostics.json",
+          "sha256": "4a838487225f0ba55178d8b596cab8391a8efd52426d35734a2b60b4a00e97d9",
+          "bytes": 7058
+        },
+        {
+          "path": "source/floor08a/results/summary.json",
+          "sha256": "dada473c6d09329f4903dbadb3f8f9d3469119b0931fca1267e7195f4479697b",
+          "bytes": 397
+        },
+        {
+          "path": "source/floor08a/results/tanks_depth2_free_run.npz",
+          "sha256": "e0d29b3fcec84e738b2371b937033a39280207ffd6373393f3500a80ec401f97",
+          "bytes": 23577
+        },
+        {
+          "path": "source/floor08a/results/theorem_status.csv",
+          "sha256": "fe7972fc675eca8b895dc483aa07183c02dded1558b9e09ed5157bef0df5fb2a",
+          "bytes": 1237
+        },
+        {
+          "path": "source/floor08a/src/__init__.py",
+          "sha256": "f1dc9cecbe79a0815c1af12e0704839605f6364050d3efbb9ae45715095cc3ef",
+          "bytes": 48
+        },
+        {
+          "path": "source/floor08a/src/measured_crystallizer.py",
+          "sha256": "d4b54429fee54302b2279d51f2cff16b535b34ad6c47d00e753ca519656321d8",
+          "bytes": 22819
+        },
+        {
+          "path": "source/floor08a/src/measured_data.py",
+          "sha256": "2e54b23a3a517fdf482909f34547fefd84b6432dd10a0b9ed8fd15d92feff8f0",
+          "bytes": 12166
+        },
+        {
+          "path": "source/floor08a/src/mrk_core.py",
+          "sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6",
+          "bytes": 13975
+        },
+        {
+          "path": "source/floor08a/src/protocol.py",
+          "sha256": "fcdda48eb4cce2c554054433f041874d633a3fe8e69a15abc918c99e117bb781",
+          "bytes": 1541
+        },
+        {
+          "path": "source/floor08a/src/ring_foliation.py",
+          "sha256": "8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da",
+          "bytes": 9675
+        },
+        {
+          "path": "source/floor08a/tests/test_v08a.py",
+          "sha256": "bba2c2a02d818eeb2c25c00bdf591a837a02fc4b993d7284ffa189599560c101",
+          "bytes": 2561
+        }
+      ],
+      "exclusions": [
+        {
+          "version": "benchmark04",
+          "path": "logs/final_gate.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "logs/final_unit_tests.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "logs/sealed_test_summary_snapshot.json",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "logs/unit_tests.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "logs/v03_dependency_archive.sha256",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "logs/v03_dependency_recompute.exitcode",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "logs/v03_dependency_recompute.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "src/__pycache__/__init__.cpython-312.pyc",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "benchmark04",
+          "path": "src/__pycache__/mrk_v04.cpython-312.pyc",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/controls.exit",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/controls.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/determinism.exit",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/determinism.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/final_gate.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/formal.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/manifest.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/measured_audit.exit",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/measured_audit.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/protocol_seal.log",
+          "reason": "cache/generated log/preview"
+        },
+        {
+          "version": "floor08a",
+          "path": "logs/tests.log",
+          "reason": "cache/generated log/preview"
+        }
+      ],
+      "packaging_changes": [
+        "Dodano opisy, manifesty i przenośne kontrolne entrypointy.",
+        "Oryginalny rdzeń naukowy zachowany bajtowo; audyty opierają się na nim bez poprawiania hipotez.",
+        "Dodano run_checks.py i _verification.py. Kontrole nie nadpisują historycznych wyników źródłowych.",
+        "Audyty przeniesiono na ścieżki względne i zapis do verification; rdzenie modeli niezmienione."
+      ],
+      "license_files": [
+        "source/benchmark04/NOTICE_LICENSE.md"
+      ],
+      "packaging_files": [
+        {
+          "path": "PROJECT.json",
+          "sha256": "6c502752de6e54ffafabdd91d40f2b87be052903f96089186e2d7487aadb5c48"
+        },
+        {
+          "path": "_verification.py",
+          "sha256": "6b79497b78fcbb3e8418fcd31c02e6dce433b89c4048641542e317c6f779064c"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ac0ac6db2f47944b40d2a904f8ddf6af39e50dbea6e2b12a8c451394ba641556"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "1ba18cffa2fe300f4477ec21cd591f88968799996a1602431dba24bb5456fc3c"
+        },
+        {
+          "path": "run_checks.py",
+          "sha256": "a9d44fe8044263d5f13382560cfa1a4dc1ede29f6feda458cef0285015768ddd"
+        },
+        {
+          "path": "__pycache__/_verification.cpython-312.pyc",
+          "sha256": "637c4672d4d9414364034436a71e64009cae97cb2201f87593885101082f1482"
+        },
+        {
+          "path": "audit/ASSESSMENT_PL.md",
+          "sha256": "7175b78985a5964cb8f2f2ca5aa3c3c1314f0a091a412a7b4b2e43769a6ab737"
+        }
+      ]
+    }
+  },
+  "release_changes": {
+    "modified": [
+      {
+        "path": "PROJECT.json",
+        "original_sha256": "6c502752de6e54ffafabdd91d40f2b87be052903f96089186e2d7487aadb5c48",
+        "release_sha256": "c21009051de2da3515bfc4cb55ce7b92d077953677f50b79a1945561f218362f"
+      },
+      {
+        "path": "README.md",
+        "original_sha256": "ac0ac6db2f47944b40d2a904f8ddf6af39e50dbea6e2b12a8c451394ba641556",
+        "release_sha256": "d114edb4fd0cf2e71ce5f1a6ee019eda144091adf351e092427b30b6276b88df"
+      },
+      {
+        "path": "run_checks.py",
+        "original_sha256": "a9d44fe8044263d5f13382560cfa1a4dc1ede29f6feda458cef0285015768ddd",
+        "release_sha256": "ac662a6a4201b514a8f669e146180dd7cb4b49a62fe48829bdef472e6304dbd9"
+      }
+    ],
+    "added": [
+      ".gitignore",
+      "CITATION.cff",
+      "DESCRIPTION_EN.md",
+      "DESCRIPTION_PL.md",
+      "EXTERNAL_DATA_EN.md",
+      "EXTERNAL_DATA_PL.md",
+      "LICENSE",
+      "LICENSE_SCOPE.md",
+      "NOTICE",
+      "PUBLICATION_EXCLUDES.json",
+      "README_EN.md",
+      "README_PL.md",
+      "SCIENTIFIC_VALUE_PL.md",
+      "THIRD_PARTY_NOTICES.md",
+      "external_data/README.md",
+      "external_data/silverbox_manifest.json",
+      "external_data/silverbox_prediction_reference.npz",
+      "prepare_external_data.py",
+      "verification/release-2026-12-08/INDEX.json",
+      "verification/release-2026-12-08/floor_formal_stderr.txt",
+      "verification/release-2026-12-08/floor_formal_stdout.txt",
+      "verification/release-2026-12-08/import_adapter/integration_report.json",
+      "verification/release-2026-12-08/import_adapter/replay_after_import.json",
+      "verification/release-2026-12-08/latest.json",
+      "verification/release-2026-12-08/measured_frozen_replay.json"
+    ],
+    "omitted_from_publication": [
+      {
+        "path": "source/benchmark04/data/raw/SilverboxFiles.zip",
+        "original_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+        "original_sha256": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+        "original_sha256": "e56e0cec3219225e1ff6e4502e94cc8ca90513b778912d56140f0e34608fef3e",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+        "original_sha256": "bdc9a4e34b7cfd904b18be11ac8cc449a1452b64125e8ab34bcfd50186aa147c",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+        "original_sha256": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+        "original_sha256": "5312508209b53285bbe4dd898a886dacb3017b3e8c65934e8e015bcda221e252",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+        "original_sha256": "e605e020bd9c47bcf9ae2fabd8e6f4aaf588fc6b35618082a0dfeeb5cf46f216",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+        "original_sha256": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+        "original_sha256": "08c3cae86afe7eadc07065b1e6ddb55f9cfc806fb4119bdd74c3727033f5e36f",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+        "original_sha256": "83e407a4318ebfb902ad2fd04ee24019ac0293592c18ecebbbf78897944f360e",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/floor08a/data/raw/SilverboxFiles.zip",
+        "original_sha256": "2398dda503ac4c30f46c7a1ba09d8a8864d001cc71bbeb59f207a054cc592d8c",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_arrow_blocks.npz",
+        "original_sha256": "d9baeea934721f0151db602c8071a346a874ea768f2e7ded6adc624ce6ead83c",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_development_windows.npz",
+        "original_sha256": "06b6b5bdc07532d075c9c6614a015c25b140808d83e4f9401e9e5151da557e93",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_schroeder_sequence.npz",
+        "original_sha256": "74f5bbd8693c89370fe015266d2cd2c790c14d83a0f70e55a5fe71bf16cc9a68",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_schroeder_windows.npz",
+        "original_sha256": "12f9dfc7ab3ef03e9ee685dbf3a22bad49d57ed319069cfe07ac583299b79cb7",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_snls_sequence.npz",
+        "original_sha256": "d1360d099e70c4334de87d153474c7792fa03a6be2656c263e9ced7160a5929f",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      },
+      {
+        "path": "source/floor08a/data/splits/silverbox_snls_windows.npz",
+        "original_sha256": "ff6c5c4551ba2a2e36b575330575a08873b9c4db2f2e004228860af62d21b6a2",
+        "reason": "Silverbox measurement-bearing input; restore using prepare_external_data.py."
+      }
+    ],
+    "scientific_source_code_unchanged": true,
+    "note": "Attribution, licenses, metadata, documentation and wrappers changed. Current hashes are listed below. Historical manifests inside source/history remain evidence of their own versions."
+  },
+  "current_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 1984,
+      "sha256": "b13fece64e2eafa33dd086002d62733c501d85aafa9b16c9b9b7e8b80a6793dd"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 631,
+      "sha256": "a58a24b62ed90664182e88366c7a616c8855755a80232b1d0e6524c848212858"
+    },
+    {
+      "path": "DESCRIPTION_EN.md",
+      "bytes": 1691,
+      "sha256": "6ab975e083f3b819450c0079914095841742ffa0138c93cd30935baf227bdbb4"
+    },
+    {
+      "path": "DESCRIPTION_PL.md",
+      "bytes": 1849,
+      "sha256": "626d183646bb701a828b78ebc640297b6cfd7e0adaf998661bf4ca19a590abef"
+    },
+    {
+      "path": "EXTERNAL_DATA_EN.md",
+      "bytes": 106,
+      "sha256": "17ccc5474fb29bf9369df51009832e0e486b0fbb69be545f713c27abad84cd55"
+    },
+    {
+      "path": "EXTERNAL_DATA_PL.md",
+      "bytes": 104,
+      "sha256": "9cfa3581034bdf6a34286d0dc2ff9367a9f15f4f76fb2a68d3f1f6b5c0a11506"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "bytes": 2376,
+      "sha256": "eabf4b1dbca5d3dcf70d83c3cc0181981ae0d94ba0c388d7a702b5d30c2b858d"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 661,
+      "sha256": "7c4232ef67492806bbe828d48791401a8833073528565479c454761c7ddd48b8"
+    },
+    {
+      "path": "PROJECT.json",
+      "bytes": 7390,
+      "sha256": "c21009051de2da3515bfc4cb55ce7b92d077953677f50b79a1945561f218362f"
+    },
+    {
+      "path": "PUBLICATION_EXCLUDES.json",
+      "bytes": 1750,
+      "sha256": "ce78091f81d70c19ba17a0cd17a9ab3112565f7b6d8d0b7ba2ecc81e0c2b1c6e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4531,
+      "sha256": "d114edb4fd0cf2e71ce5f1a6ee019eda144091adf351e092427b30b6276b88df"
+    },
+    {
+      "path": "README_EN.md",
+      "bytes": 3384,
+      "sha256": "f7c0f7a7dbc6d0c2344137ef0849699fbdb63460818c7b1e629122a81259f3db"
+    },
+    {
+      "path": "README_PL.md",
+      "bytes": 4531,
+      "sha256": "d114edb4fd0cf2e71ce5f1a6ee019eda144091adf351e092427b30b6276b88df"
+    },
+    {
+      "path": "SCIENTIFIC_VALUE_PL.md",
+      "bytes": 3421,
+      "sha256": "76d7df8be0549fd59a6bd40243ae33d0ee38b44f0ffcdecfa223d1b3d61007cd"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 8694,
+      "sha256": "a5abca8c6a83d592ece1fe6955e0b3a82d43e65c76ed407a19bdaa1b4ec30461"
+    },
+    {
+      "path": "_verification.py",
+      "bytes": 2587,
+      "sha256": "6b79497b78fcbb3e8418fcd31c02e6dce433b89c4048641542e317c6f779064c"
+    },
+    {
+      "path": "audit/ASSESSMENT_PL.md",
+      "bytes": 2219,
+      "sha256": "7175b78985a5964cb8f2f2ca5aa3c3c1314f0a091a412a7b4b2e43769a6ab737"
+    },
+    {
+      "path": "external_data/README.md",
+      "bytes": 7420,
+      "sha256": "0f28009e2ce10d6ef1094f8b0e44699599b981170e4b9bf9ad0686fa36f2880f"
+    },
+    {
+      "path": "external_data/silverbox_manifest.json",
+      "bytes": 32050,
+      "sha256": "d5bac33def88fbdc9280009ade4c3e1346cb95e1a3134bbea41ecc39812a88fe"
+    },
+    {
+      "path": "external_data/silverbox_prediction_reference.npz",
+      "bytes": 2164174,
+      "sha256": "9f1ed51014c1f64d270ba1a5bb3bdafba7773c5477f2cb2eb07f4b5207bf6925"
+    },
+    {
+      "path": "prepare_external_data.py",
+      "bytes": 9109,
+      "sha256": "3948fd0666201fc8e5b999b1db8bdb3b72ef595044f8638474c5f4e33f061917"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 79,
+      "sha256": "1ba18cffa2fe300f4477ec21cd591f88968799996a1602431dba24bb5456fc3c"
+    },
+    {
+      "path": "run_checks.py",
+      "bytes": 3094,
+      "sha256": "ac662a6a4201b514a8f669e146180dd7cb4b49a62fe48829bdef472e6304dbd9"
+    },
+    {
+      "path": "source/benchmark04/CHECK_DETERMINISM.py",
+      "bytes": 3877,
+      "sha256": "6267fad975bd3735ae2ab305e63849c4821343653754feda440504c01662040a"
+    },
+    {
+      "path": "source/benchmark04/COMBINE_DEVELOPMENT.py",
+      "bytes": 877,
+      "sha256": "64348254d79bd511f75bbe8e80ea5e7c95ecd1b08394c7393bfeb51d1bc504b4"
+    },
+    {
+      "path": "source/benchmark04/CREATE_REPORT_ASSETS.py",
+      "bytes": 6152,
+      "sha256": "7aad3c6e02017a780788692567ae6996e74df1d6a01d9e2249161635fe4831a5"
+    },
+    {
+      "path": "source/benchmark04/FOUNDATIONS_EXTENSION_MRK_v0_4.md",
+      "bytes": 10949,
+      "sha256": "fe81d560d81393b0ee39b4cef4002aa33bc987db44bf8753e39f660441f2351f"
+    },
+    {
+      "path": "source/benchmark04/NOTICE_LICENSE.md",
+      "bytes": 611,
+      "sha256": "0fb5d52635f1cc59a871eed337db55ad2e1edf574d3f201554a6e36f5dfad1b0"
+    },
+    {
+      "path": "source/benchmark04/PACKAGE_CONTENT_SHA256.txt",
+      "bytes": 121,
+      "sha256": "abd7d6a11f99927d5757ee8ec79b4c29ae671b73c204497085f3da927ec9429c"
+    },
+    {
+      "path": "source/benchmark04/PACKAGE_INVENTORY.json",
+      "bytes": 17471,
+      "sha256": "c09e4a51d4cc65ee11e0713818ac34a79559aa7b49cb6ac7207527f98caec6ff"
+    },
+    {
+      "path": "source/benchmark04/README.md",
+      "bytes": 4760,
+      "sha256": "19a9121c16f78f01636ffb0e75cb0f2ffe4b433fbb1a4671f7b9ecd1eddcf195"
+    },
+    {
+      "path": "source/benchmark04/RECOMPUTE_ALL.py",
+      "bytes": 1022,
+      "sha256": "dd8ef2e0dbbfc1d2129a86a87068d601be60f180023e292e274b9f043583c714"
+    },
+    {
+      "path": "source/benchmark04/RUN_DEVELOPMENT_DISCOVERY.py",
+      "bytes": 6262,
+      "sha256": "85b9db493fd448898592d5508f8fbd828090ccc1288a58e141f8fa815e3efe41"
+    },
+    {
+      "path": "source/benchmark04/RUN_GATE.py",
+      "bytes": 7632,
+      "sha256": "fa7f704d4efdf69f9e7f6ff0ea0748f8356f4cdf18068ce8a70407e3b2d9933d"
+    },
+    {
+      "path": "source/benchmark04/RUN_ONE_DEVELOPMENT.py",
+      "bytes": 2801,
+      "sha256": "a2372f896854371295d196e0634710ee2e9b106873ef2156e051873d0fd8b617"
+    },
+    {
+      "path": "source/benchmark04/RUN_POSTHOC_AUDIT.py",
+      "bytes": 15850,
+      "sha256": "cd48531920389563f0a435b3c4d29c9d93f43aab1629c437b1bd41fd8a88f2f7"
+    },
+    {
+      "path": "source/benchmark04/RUN_SEALED_TEST.py",
+      "bytes": 11970,
+      "sha256": "302cb602a25b9302424ec0ddbd372b5ef1e97f79f26e07a36e2039900c106503"
+    },
+    {
+      "path": "source/benchmark04/THEOREM_MAP_PL.md",
+      "bytes": 1354,
+      "sha256": "dccbf5155df380f0a74cccf2ba59f7ec563b6a88d6c5537e15746bc23de6d0e1"
+    },
+    {
+      "path": "source/benchmark04/config/frozen_protocol.json",
+      "bytes": 6163,
+      "sha256": "571442747e977eed159955193f65f702b6deea3c44311fd0312d2521f7f2b3d2"
+    },
+    {
+      "path": "source/benchmark04/config/posttest_code_freeze.json",
+      "bytes": 1895,
+      "sha256": "4c3f35f1a1069eb9a71b5fc7dc7efaa780c06fe75491c1aeea747c475bc0a221"
+    },
+    {
+      "path": "source/benchmark04/config/protocol_seal.json",
+      "bytes": 410,
+      "sha256": "815f23e7b03057fae5a76a2f6bbd9cf61124a6ddc32983837211e0465d09ee3a"
+    },
+    {
+      "path": "source/benchmark04/config/protocol_seal_superseded_precompute.json",
+      "bytes": 362,
+      "sha256": "ae8069add6617ca712a44aeae053dde53146a4cc1c7dffef284a5793c3106e93"
+    },
+    {
+      "path": "source/benchmark04/data/README_SOURCES.md",
+      "bytes": 1166,
+      "sha256": "9ae3d9f24fd924eae7204102dcc1300873a78afc7173c688022ec92d4cfd2a0d"
+    },
+    {
+      "path": "source/benchmark04/data/raw/CascadedTanksFiles.zip",
+      "bytes": 7520592,
+      "sha256": "eb0fa05851e8a7136846c2e3b61fbef87def78d0852c86ab91b02ac5db541b51"
+    },
+    {
+      "path": "source/benchmark04/docs/01_PROTOCOL_POMIAROWY_PL.md",
+      "bytes": 3706,
+      "sha256": "7945cc88685abf2e245d9a479a2302240709764459d3dd974f7eefaa819b5587"
+    },
+    {
+      "path": "source/benchmark04/docs/02_FORMALIZACJA_LANCUCHA_RESIDUALU_PL.md",
+      "bytes": 3127,
+      "sha256": "94dd3090f12fa6827e27464187d40f8eef3d6db4d9672ad1bcc26acba7a65750"
+    },
+    {
+      "path": "source/benchmark04/docs/03_RAPORT_WYNIKOW_PL.md",
+      "bytes": 3968,
+      "sha256": "73a8d704deff99e24639dfe25d6e7aae431856a20bc16309d3d92baff0072487"
+    },
+    {
+      "path": "source/benchmark04/docs/04_ANALIZA_NEGATYWNEJ_BRAMY_CASCADED_TANKS_PL.md",
+      "bytes": 3326,
+      "sha256": "f7b8b3e59961c687a62f04083d4f089f1a8e64c12675dc2973318dc203f0f3d8"
+    },
+    {
+      "path": "source/benchmark04/docs/05_GRANICE_ROSZCZEN_PL.md",
+      "bytes": 2298,
+      "sha256": "69019ab29cd4831468b62b62bad955b1fd2cddb93ba2aa7e6bf46120ef72f9ab"
+    },
+    {
+      "path": "source/benchmark04/docs/06_NASTEPNY_MODUL_PL.md",
+      "bytes": 1774,
+      "sha256": "62a4d2f9e6c0092f0c1c2b8859049bb1f6b07fc2664717fc3df700537bee66ad"
+    },
+    {
+      "path": "source/benchmark04/manifests/official_split_manifest.json",
+      "bytes": 425,
+      "sha256": "2d6b9784eed758375e3d724af913a6040baae1b69d7aafb0695e7555648e65d9"
+    },
+    {
+      "path": "source/benchmark04/manifests/source_manifest.json",
+      "bytes": 450,
+      "sha256": "ec5d7fc4a5028eecae13261f24898fd7c01ed2a7372e6134cb90a79fe8c2bb98"
+    },
+    {
+      "path": "source/benchmark04/models/bouc_wen_control_mechanism_ablation.json",
+      "bytes": 5048,
+      "sha256": "fc96b7fb5bca9496f066bbf55667bb9a9b62d7039781d53f87896f46e35a9c02"
+    },
+    {
+      "path": "source/benchmark04/models/bouc_wen_control_mrk_final.json",
+      "bytes": 5768,
+      "sha256": "aff4096c217307ba40ef7e25a84c46314b88d9980fb162e7f17fed08885ace01"
+    },
+    {
+      "path": "source/benchmark04/models/bouc_wen_control_port_only.json",
+      "bytes": 3786,
+      "sha256": "f6a5e04bb37956144cbf0e6f49211a3fd9a2879dbf6ca225578d44ceefccdee9"
+    },
+    {
+      "path": "source/benchmark04/models/cascaded_tanks_mechanism_ablation.json",
+      "bytes": 4880,
+      "sha256": "c06c4e3236e972c31cd51f40153710add3f4a9c26ea5cf02afb5c72ac8490037"
+    },
+    {
+      "path": "source/benchmark04/models/cascaded_tanks_mrk_final.json",
+      "bytes": 5524,
+      "sha256": "1c4c72d530f185fca568d3933128b5fca74c9209b35836a18de29b75fcdd3a53"
+    },
+    {
+      "path": "source/benchmark04/models/cascaded_tanks_port_only.json",
+      "bytes": 3761,
+      "sha256": "c6d48c92e58961a8ecab547833c1b78a33a2f46cd587927efa63d61041476186"
+    },
+    {
+      "path": "source/benchmark04/models/silverbox_mechanism_ablation.json",
+      "bytes": 3780,
+      "sha256": "b7744f451f4f402f427e6ef377dadf7de55568fc65d67d15d4ef427b55e8970d"
+    },
+    {
+      "path": "source/benchmark04/models/silverbox_mrk_final.json",
+      "bytes": 6175,
+      "sha256": "4df4ab69dfb9f895e108088b8e5e84b4b9c7334cad152303d7b4f774e7933215"
+    },
+    {
+      "path": "source/benchmark04/models/silverbox_port_only.json",
+      "bytes": 3780,
+      "sha256": "b7744f451f4f402f427e6ef377dadf7de55568fc65d67d15d4ef427b55e8970d"
+    },
+    {
+      "path": "source/benchmark04/requirements.txt",
+      "bytes": 69,
+      "sha256": "1b2f46480f696783d47d6c99da778ed11f6934d37f0e5b6ea5f8c05f56b1a3b4"
+    },
+    {
+      "path": "source/benchmark04/results/claim_matrix.csv",
+      "bytes": 1555,
+      "sha256": "46e0dff7699c52bc5b29d80e44fc2d59cf8255ed10e41120997964e7fd634b60"
+    },
+    {
+      "path": "source/benchmark04/results/determinism_certificate.json",
+      "bytes": 3701,
+      "sha256": "44e330a541e823fde500efbb744b22443d99199104e966bbde71e4735da55787"
+    },
+    {
+      "path": "source/benchmark04/results/development_bouc_wen_control.json",
+      "bytes": 10011,
+      "sha256": "745d4939ba8b6af6c6ec21f8f56b2f1a53efec07edbf2deb6dea19be585b6d07"
+    },
+    {
+      "path": "source/benchmark04/results/development_candidate_table.csv",
+      "bytes": 5074,
+      "sha256": "87e956097defffd92c10c78b92c8d95affcc6cbf6c978f9838ac2fe3b190bc58"
+    },
+    {
+      "path": "source/benchmark04/results/development_candidates_bouc_wen_control.csv",
+      "bytes": 1941,
+      "sha256": "46d5e4b2d3ecfffa82055f19524b0a4791e2d0805105cd11b9f4fd903f7f1c9c"
+    },
+    {
+      "path": "source/benchmark04/results/development_candidates_cascaded_tanks.csv",
+      "bytes": 1810,
+      "sha256": "14dfd4028dcdb49b4ae21f5aa2cb0e01d1166ecc8d6f47ee9976947836c12803"
+    },
+    {
+      "path": "source/benchmark04/results/development_candidates_silverbox.csv",
+      "bytes": 1774,
+      "sha256": "29f372ff124083e4a434cff1aaaeede2701185a0af1a0c01e955d8093d0e5d51"
+    },
+    {
+      "path": "source/benchmark04/results/development_cascaded_tanks.json",
+      "bytes": 9884,
+      "sha256": "f2044fc4e653b2031fbb4fc456e9b522d7e87c339776309be74ed5a297325e73"
+    },
+    {
+      "path": "source/benchmark04/results/development_discovery.json",
+      "bytes": 31362,
+      "sha256": "dfda938fc0d85e40ad699351d614362dc6d8d69d86c4f67f85f6c7e41e045242"
+    },
+    {
+      "path": "source/benchmark04/results/development_silverbox.json",
+      "bytes": 9831,
+      "sha256": "fe2be07a8570382a87b1a195b1287d4260a0fdd2e56f3301854b8eac3d79f50b"
+    },
+    {
+      "path": "source/benchmark04/results/environment.json",
+      "bytes": 235,
+      "sha256": "6c203903327fba8349d3d46bbdbb2bd006920dab4dc2959341d7bfcf4b6e7faa"
+    },
+    {
+      "path": "source/benchmark04/results/executive_summary.json",
+      "bytes": 928,
+      "sha256": "ac94c47ae2543c8001323a5fe8c684d16625768de0eb3cffe3d7c47ef2b403c2"
+    },
+    {
+      "path": "source/benchmark04/results/figures/01_external_mechanism_gain.png",
+      "bytes": 79533,
+      "sha256": "67907355df6eacf131c2c37c0b622a323b4b4e6de36417b57e3541f72531ac12"
+    },
+    {
+      "path": "source/benchmark04/results/figures/02_development_signatures.png",
+      "bytes": 60639,
+      "sha256": "7ecc71efb8040c202673c01bd368017c338ff842831513572cd1bcb15b3e93b8"
+    },
+    {
+      "path": "source/benchmark04/results/figures/03_silverbox_prediction_crop.png",
+      "bytes": 371313,
+      "sha256": "f06c8190a679c48613e4fb3f78e91d2cfcb3261c0dd6898ed6c4700b7496ec9b"
+    },
+    {
+      "path": "source/benchmark04/results/figures/04_cascaded_tanks_prediction.png",
+      "bytes": 213219,
+      "sha256": "2a2f92c0c6b828ab91a6afaff15073e9d13c325c38032bc9013bc4ee0c437a7c"
+    },
+    {
+      "path": "source/benchmark04/results/figures/05_bouc_wen_prediction_crop.png",
+      "bytes": 192696,
+      "sha256": "77d746d9534609a2e5adc0215bf3df72a4b5ba5f2d1fea48c068c02a1a9c685c"
+    },
+    {
+      "path": "source/benchmark04/results/figures/06_tanks_branch_activation_shift.png",
+      "bytes": 63223,
+      "sha256": "eede31c79cf2525064bc89f136717bc5f7bd20777c8aa9bb55a820d78c6a4df8"
+    },
+    {
+      "path": "source/benchmark04/results/figures/07_tanks_reference_models_posthoc.png",
+      "bytes": 55203,
+      "sha256": "55ab8471c9044d1c64848d2c3bd143a7a36085b6325699b59d53259d2aa164b6"
+    },
+    {
+      "path": "source/benchmark04/results/figures/08_bootstrap_gain_intervals.png",
+      "bytes": 85893,
+      "sha256": "7cab38d17ebc08f0d75e4e35489742a415098c9c987e3c9544fe692c0dbe4a25"
+    },
+    {
+      "path": "source/benchmark04/results/final_verdict.txt",
+      "bytes": 58,
+      "sha256": "afb6a5d329c5f80ebed0460606225cfbfe28ffbbcdc879f6c2354e385c65d603"
+    },
+    {
+      "path": "source/benchmark04/results/gate_matrix.csv",
+      "bytes": 2424,
+      "sha256": "76784f12ba6394bd76d4989906145361276e3ccc43b4865705367a90fcf57373"
+    },
+    {
+      "path": "source/benchmark04/results/posthoc/cascaded_tanks_branch_activation.csv",
+      "bytes": 725,
+      "sha256": "b80b65208c7cd43d50932b72d721d2e697f3468b2b4c13a0b2192ce1cc8ab63c"
+    },
+    {
+      "path": "source/benchmark04/results/posthoc/cascaded_tanks_diagnosis.json",
+      "bytes": 2824,
+      "sha256": "ca9b07854bdf1533732e84e848a9ecd1063141f11e1be302eb983ef28dda10f1"
+    },
+    {
+      "path": "source/benchmark04/results/posthoc/cascaded_tanks_distribution_quantiles.csv",
+      "bytes": 1828,
+      "sha256": "9584a48698aa04a65184dbff611f49aa31bb080b33b95e3fc2b6ea651fb98779"
+    },
+    {
+      "path": "source/benchmark04/results/posthoc/paired_block_bootstrap.csv",
+      "bytes": 1568,
+      "sha256": "2a18d70b294bafe82f120c50265a33d0ee5e81c92e9cfdde1e072320748ad61d"
+    },
+    {
+      "path": "source/benchmark04/results/posthoc/posthoc_summary.json",
+      "bytes": 429,
+      "sha256": "ea2c77bf006c75d762608c7e26bf0144e86fe413c8f414ab853818b7874d0232"
+    },
+    {
+      "path": "source/benchmark04/results/posthoc/reference_and_ablation_metrics.csv",
+      "bytes": 6292,
+      "sha256": "42c02e38fd04cbf194aa912263323bde83aa0ad26767420c4d50744680822dd7"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/bouc_wen_control__test__mechanism_ablation.npz",
+      "bytes": 185803,
+      "sha256": "818a077983eb0a60a621a852b366f26dc4e13dcceb5dad1b995f1fdb66f6a16a"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/bouc_wen_control__test__mrk_final.npz",
+      "bytes": 185627,
+      "sha256": "33a1aad06f2e45770188207c6f7a2cddaef1b1130c5440f230b9bb385b3e9918"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/bouc_wen_control__test__port_only.npz",
+      "bytes": 185787,
+      "sha256": "ec71d44a6920fef58e52a601f2eb8bd35186fa323bec1ef2263bc0204ea74d55"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/cascaded_tanks__test__mechanism_ablation.npz",
+      "bytes": 20369,
+      "sha256": "341032362b4a8d90cab79595cc7a6921cf26d6caf6de32c3afeb5adbeb42e8f7"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/cascaded_tanks__test__mrk_final.npz",
+      "bytes": 20395,
+      "sha256": "284bb03b6f434c43132e1e121f7127fdba1e1c440a354815b35f7d05553b9d13"
+    },
+    {
+      "path": "source/benchmark04/results/predictions/cascaded_tanks__test__port_only.npz",
+      "bytes": 20412,
+      "sha256": "2361c46a539605606e1795154cc20bf623f712ed1fa458c9a7a799480d4e573d"
+    },
+    {
+      "path": "source/benchmark04/results/sealed_test_comparisons.csv",
+      "bytes": 837,
+      "sha256": "4236da682978be11a2322fff570e3691ceaba21f7efc0a7a7b1869a5e0e92c20"
+    },
+    {
+      "path": "source/benchmark04/results/sealed_test_metrics.csv",
+      "bytes": 2360,
+      "sha256": "ef93147eb31f290f10e9fc506c47296536cd551b73a8fa622c9a34a0c8b85812"
+    },
+    {
+      "path": "source/benchmark04/results/sealed_test_summary.json",
+      "bytes": 5297,
+      "sha256": "9316f4be082641deed79289426710d19359b1127bccb823c0ce3790a5abb5ada"
+    },
+    {
+      "path": "source/benchmark04/results/validation_summary.json",
+      "bytes": 314,
+      "sha256": "8320b2734bf4f6972186e0e58b4cf1736630f87e00a6ad0634714bbadcfc0cd1"
+    },
+    {
+      "path": "source/benchmark04/src/__init__.py",
+      "bytes": 44,
+      "sha256": "cd7b711e15fc85250c6c5c73022eae2391c6ed269fcc0d23405e55e27069159c"
+    },
+    {
+      "path": "source/benchmark04/src/benchmark_data.py",
+      "bytes": 6019,
+      "sha256": "682260b52ad1c9c64d612e9733689ed85fb520ae7000c15df640294d19b35e61"
+    },
+    {
+      "path": "source/benchmark04/src/bouc_wen_control.py",
+      "bytes": 2560,
+      "sha256": "858bd768e37272f94ba96605c1c5d91fecb17a8d9ec52ee6af94a40d7a792333"
+    },
+    {
+      "path": "source/benchmark04/src/mrk_v04.py",
+      "bytes": 13975,
+      "sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6"
+    },
+    {
+      "path": "source/benchmark04/tests/test_v04.py",
+      "bytes": 4369,
+      "sha256": "fe38666b9bc74bb1c8090ca2d0be4b43856930595bbbba318b7d58cf9ebdbaf9"
+    },
+    {
+      "path": "source/floor08a/BUILD_MANIFEST.py",
+      "bytes": 695,
+      "sha256": "7399f0e1af1c660b763d567dba9c9f281669c1920de314f716cf92bfd1bcc125"
+    },
+    {
+      "path": "source/floor08a/CHECK_DETERMINISM.py",
+      "bytes": 2200,
+      "sha256": "ffd4fab749a4f0c59c8c4fa021e0f8573558f7adfccdbdeb0011bcc2f7cc2220"
+    },
+    {
+      "path": "source/floor08a/CREATE_REPORT_ASSETS.py",
+      "bytes": 4021,
+      "sha256": "5e85187fc1ca66ed5beeb5167a254608795a15339f8751090a80e1cf901da942"
+    },
+    {
+      "path": "source/floor08a/FOUNDATIONS_EXTENSION_MRK_v0_8A.md",
+      "bytes": 4665,
+      "sha256": "5bccd85746e71ad3a58532ffdd9e000cbe726c6820d554aeace45cc285cac230"
+    },
+    {
+      "path": "source/floor08a/FREEZE_PROTOCOL.py",
+      "bytes": 596,
+      "sha256": "db78adaf25b928857497ff807afa84b96c1b3dbcca598993d2f194a836af292a"
+    },
+    {
+      "path": "source/floor08a/PREPARE_DATA.py",
+      "bytes": 321,
+      "sha256": "ce495e832f145ee4690972407ca5c326c9549fa936e76ba60f8ad42eeff6b1e7"
+    },
+    {
+      "path": "source/floor08a/README.md",
+      "bytes": 1988,
+      "sha256": "0a00a4d4cd78f5149ae1c7a764133f60d43ce841897ff8571a118a9b98b39653"
+    },
+    {
+      "path": "source/floor08a/RECOMPUTE_ALL.py",
+      "bytes": 569,
+      "sha256": "1cb89c516fdafd70851dec840905ebfb309099301bbcd13cb8b1fd860222c9a6"
+    },
+    {
+      "path": "source/floor08a/RUN_CONTROLS.py",
+      "bytes": 7161,
+      "sha256": "bd4bec09cf8064a16ab3875a62667760ff822ca841328cd67bd6cbfdd79d43ce"
+    },
+    {
+      "path": "source/floor08a/RUN_FORMAL_CERTIFICATES.py",
+      "bytes": 3948,
+      "sha256": "37163768413ce153739a2946f6cf24196cd55913403baf451d3f10976b9cc277"
+    },
+    {
+      "path": "source/floor08a/RUN_GATE.py",
+      "bytes": 9975,
+      "sha256": "0c091052795e3537cf81e6afd1c92700ee43b1ca884666b568062a0520494e31"
+    },
+    {
+      "path": "source/floor08a/RUN_MEASURED_AUDIT.py",
+      "bytes": 6423,
+      "sha256": "898bebf1b1ca8f04a688bf5a7160731a87588ef6e4a5f34758901dc69006f912"
+    },
+    {
+      "path": "source/floor08a/THEOREM_MAP_PL.md",
+      "bytes": 1775,
+      "sha256": "28760000e1a60272b062e6b959fb1451fe1cd273deacce061e57594331ef424e"
+    },
+    {
+      "path": "source/floor08a/VERSION.txt",
+      "bytes": 56,
+      "sha256": "d5ef6d48797f8c75ad639140d26f3e782bbbb076d6368d9d21353a1ca54d4804"
+    },
+    {
+      "path": "source/floor08a/config/frozen_protocol.json",
+      "bytes": 4481,
+      "sha256": "b87475ba4ffee5abc94cbdbf20da51617afbe79d174b1f8b9e405230185733a0"
+    },
+    {
+      "path": "source/floor08a/config/protocol_seal.json",
+      "bytes": 1976,
+      "sha256": "62463a504882e0b0f9fd9f260d4b93b0667458ad0e2be4821efe11625726505a"
+    },
+    {
+      "path": "source/floor08a/data/raw/CascadedTanksFiles.zip",
+      "bytes": 7520592,
+      "sha256": "eb0fa05851e8a7136846c2e3b61fbef87def78d0852c86ab91b02ac5db541b51"
+    },
+    {
+      "path": "source/floor08a/data/splits/cascaded_tanks_development_windows.npz",
+      "bytes": 214487,
+      "sha256": "8ed3f6c0352eb9c1cb91b7dfeafd77fa2036c9418662e8932fc50b6ac91c78d3"
+    },
+    {
+      "path": "source/floor08a/data/splits/cascaded_tanks_holdout_sequence.npz",
+      "bytes": 16255,
+      "sha256": "901f1bc27bb2d9cd1706583ff24e8abd87b844e59518e050f3b1e13928b24742"
+    },
+    {
+      "path": "source/floor08a/data/splits/cascaded_tanks_holdout_windows.npz",
+      "bytes": 310533,
+      "sha256": "54d8e42a5779316c02c55ba2b4354b56efafcdc11e058e1b078df4c4a2801d8e"
+    },
+    {
+      "path": "source/floor08a/data/splits/cascaded_tanks_series.npz",
+      "bytes": 32097,
+      "sha256": "68e65bf6ffbcecb208fe742b80eec89e135953b486d65439458bc01c6f24c8a8"
+    },
+    {
+      "path": "source/floor08a/docs/01_MODEL_FORMALNY_PL.md",
+      "bytes": 2546,
+      "sha256": "198098d16c837d885be280c7002a78abfd22bf42fd56fe22cfda7c2f72da7022"
+    },
+    {
+      "path": "source/floor08a/docs/02_PROTOCOL_MEASURED_PL.md",
+      "bytes": 2726,
+      "sha256": "1d4e00f4422dd18aca154297a8d686c91c6cde5a09a7a4a7abb65a9ad05584da"
+    },
+    {
+      "path": "source/floor08a/docs/03_TWIERDZENIA_I_DOWODY_PL.md",
+      "bytes": 2651,
+      "sha256": "3f08d508d61fb4a9a84df6bd75f0ab626cbf35fe6b6bd9dcdeaa66adb3fa726e"
+    },
+    {
+      "path": "source/floor08a/docs/04_RAPORT_WYNIKOW_PL.md",
+      "bytes": 3928,
+      "sha256": "e8cd60e86dbc7c3a13650ab31777bcd419c863f8db206a5357c73e38da17550f"
+    },
+    {
+      "path": "source/floor08a/docs/05_ANALIZA_NEGATYWNEJ_BRAMY_PL.md",
+      "bytes": 3369,
+      "sha256": "980c19dd63bb2f73622af8728e396c24805f4dde60662bc6fc8626a3ca11b859"
+    },
+    {
+      "path": "source/floor08a/docs/06_GRANICE_ROSZCZEN_PL.md",
+      "bytes": 2360,
+      "sha256": "d3f74c8a5b8735125f332c65c31a7738bdf8b707eff903b286925bf297367283"
+    },
+    {
+      "path": "source/floor08a/docs/07_DECYZJA_ARCHITEKTONICZNA_PO_V08A_PL.md",
+      "bytes": 1918,
+      "sha256": "d493758cbed571cc6fcc6d47321a741ca96f7dfe75abb4e9cbed5d2184c2b136"
+    },
+    {
+      "path": "source/floor08a/docs/08_NASTEPNY_MODUL_PL.md",
+      "bytes": 2482,
+      "sha256": "e99f7615e079b81e6e0e605f39723b6faf7e8ca44d63489403e801688b9513e8"
+    },
+    {
+      "path": "source/floor08a/manifests/data_split_manifest.json",
+      "bytes": 857,
+      "sha256": "46bb9e533f686dec803338878150e32b1de2d4acd8ee04f9bead8d176e9c10cc"
+    },
+    {
+      "path": "source/floor08a/manifests/package_sha256.csv",
+      "bytes": 7211,
+      "sha256": "1bf01521756d96597754fc52d25323b8f7e42373e14dabc38084f5cddd7c8960"
+    },
+    {
+      "path": "source/floor08a/requirements.txt",
+      "bytes": 52,
+      "sha256": "9159ca83b6048709ca44b9d0fe1a3bb17622161df8ae09e428076427c4af8daf"
+    },
+    {
+      "path": "source/floor08a/results/claim_matrix.csv",
+      "bytes": 2367,
+      "sha256": "e07e3273f0812d91877c3f7b84c81df3c8c95a443aa3f6484b555dd5b06563c2"
+    },
+    {
+      "path": "source/floor08a/results/control_summary.json",
+      "bytes": 2829,
+      "sha256": "a04a524839f7c5ef21d9ed488c21694c8fb0f6c9fafc77e64de3e64849418f21"
+    },
+    {
+      "path": "source/floor08a/results/determinism_certificate.json",
+      "bytes": 571,
+      "sha256": "9837bc627da5bbd074fe38342cf12207f7cac612fa8f4845cdf76ec88fd68a85"
+    },
+    {
+      "path": "source/floor08a/results/figures/01_raw_development_gains.png",
+      "bytes": 63127,
+      "sha256": "458741ea6dffbca6a4c2e49c8b7dead1b5461fc2e89bef3235ad304507d205a0"
+    },
+    {
+      "path": "source/floor08a/results/figures/02_holdout_topology_specificity.png",
+      "bytes": 94370,
+      "sha256": "ebba2358931b78dad0dea49587b1154245dfcd44d1d9b072f81c960c3637517e"
+    },
+    {
+      "path": "source/floor08a/results/figures/03_measured_carrier_controls.png",
+      "bytes": 42541,
+      "sha256": "04d10ae320d9f1d5ded4b3e59a112732f9b1dec3f6eaa6049565ebba73278e4f"
+    },
+    {
+      "path": "source/floor08a/results/figures/04_tanks_depth2_free_run.png",
+      "bytes": 203863,
+      "sha256": "5fe89ccd56b0bec105b7385d52125f8d996657c7703d7031d16dd3459a1d0bd9"
+    },
+    {
+      "path": "source/floor08a/results/figures/05_positive_axis_witnesses.png",
+      "bytes": 42117,
+      "sha256": "6cea70cde7037ec2dc02e7dc09a4c945d3c56aafbfc0475e84e1f8570af909cd"
+    },
+    {
+      "path": "source/floor08a/results/formal_certificates.json",
+      "bytes": 1331,
+      "sha256": "3f5841270887afe1ffa8e11f5553c483dcf5c5df49c456f84cd52f3c42a15cbf"
+    },
+    {
+      "path": "source/floor08a/results/gate_matrix.csv",
+      "bytes": 5158,
+      "sha256": "b513b6269ea98f7ce06e29b29155b280def6fd7c740e0cdc83b2253ab2ac02c9"
+    },
+    {
+      "path": "source/floor08a/results/measured_audit_summary.json",
+      "bytes": 3037,
+      "sha256": "519e3c255678fe6d2f14b701e01342e3274ce63a2a3056ef7b67f4e60cc03791"
+    },
+    {
+      "path": "source/floor08a/results/raw_discovery.json",
+      "bytes": 360699,
+      "sha256": "db5b17bbdc8a4164bb4729c30e189f7359e8950d58080e2c4c9d35eed7b8fa2b"
+    },
+    {
+      "path": "source/floor08a/results/raw_holdout_diagnostics.json",
+      "bytes": 7058,
+      "sha256": "4a838487225f0ba55178d8b596cab8391a8efd52426d35734a2b60b4a00e97d9"
+    },
+    {
+      "path": "source/floor08a/results/summary.json",
+      "bytes": 397,
+      "sha256": "dada473c6d09329f4903dbadb3f8f9d3469119b0931fca1267e7195f4479697b"
+    },
+    {
+      "path": "source/floor08a/results/tanks_depth2_free_run.npz",
+      "bytes": 23577,
+      "sha256": "e0d29b3fcec84e738b2371b937033a39280207ffd6373393f3500a80ec401f97"
+    },
+    {
+      "path": "source/floor08a/results/theorem_status.csv",
+      "bytes": 1237,
+      "sha256": "fe7972fc675eca8b895dc483aa07183c02dded1558b9e09ed5157bef0df5fb2a"
+    },
+    {
+      "path": "source/floor08a/src/__init__.py",
+      "bytes": 48,
+      "sha256": "f1dc9cecbe79a0815c1af12e0704839605f6364050d3efbb9ae45715095cc3ef"
+    },
+    {
+      "path": "source/floor08a/src/measured_crystallizer.py",
+      "bytes": 22819,
+      "sha256": "d4b54429fee54302b2279d51f2cff16b535b34ad6c47d00e753ca519656321d8"
+    },
+    {
+      "path": "source/floor08a/src/measured_data.py",
+      "bytes": 12166,
+      "sha256": "2e54b23a3a517fdf482909f34547fefd84b6432dd10a0b9ed8fd15d92feff8f0"
+    },
+    {
+      "path": "source/floor08a/src/mrk_core.py",
+      "bytes": 13975,
+      "sha256": "63f3f982c883418f72466df972c2351742f2eb9082fc1b7983cc73474f59f1e6"
+    },
+    {
+      "path": "source/floor08a/src/protocol.py",
+      "bytes": 1541,
+      "sha256": "fcdda48eb4cce2c554054433f041874d633a3fe8e69a15abc918c99e117bb781"
+    },
+    {
+      "path": "source/floor08a/src/ring_foliation.py",
+      "bytes": 9675,
+      "sha256": "8fde3761557cce922cd11f48f652f5d8c54bbde0f9e8d347eafa361aef9f74da"
+    },
+    {
+      "path": "source/floor08a/tests/test_v08a.py",
+      "bytes": 2561,
+      "sha256": "bba2c2a02d818eeb2c25c00bdf591a837a02fc4b993d7284ffa189599560c101"
+    },
+    {
+      "path": "verification/floor_formal_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verification/floor_formal_stdout.txt",
+      "bytes": 1334,
+      "sha256": "9deccfeb2b402775d795af792f952fd7813d730bb0ef7e8a0056cfa1c5fec284"
+    },
+    {
+      "path": "verification/latest.json",
+      "bytes": 6913,
+      "sha256": "6fc4128a8cedfef50725009f4fe3f53f7612701b0843b0ee17f357dc8a932ba8"
+    },
+    {
+      "path": "verification/measured_frozen_replay.json",
+      "bytes": 3899,
+      "sha256": "a3337f9c460996e1bb29a98b5752563beb8ce267e4872202ba734010a0aa341e"
+    },
+    {
+      "path": "verification/release-2026-12-08/INDEX.json",
+      "bytes": 3266,
+      "sha256": "f42f39b3660e14c69384ad1fe2e2a302ab1179c688020743c641c7f0baf05297"
+    },
+    {
+      "path": "verification/release-2026-12-08/floor_formal_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verification/release-2026-12-08/floor_formal_stdout.txt",
+      "bytes": 1334,
+      "sha256": "9deccfeb2b402775d795af792f952fd7813d730bb0ef7e8a0056cfa1c5fec284"
+    },
+    {
+      "path": "verification/release-2026-12-08/import_adapter/integration_report.json",
+      "bytes": 8573,
+      "sha256": "8ad9da20d033da297a658d8baba059606e320bbd2ab9cf2388c34bb6d0e6ae0b"
+    },
+    {
+      "path": "verification/release-2026-12-08/import_adapter/replay_after_import.json",
+      "bytes": 7080,
+      "sha256": "8c20ff34e4d1708601647a0e6252fa850afbe976db946b4478d0db834c9b2718"
+    },
+    {
+      "path": "verification/release-2026-12-08/latest.json",
+      "bytes": 6916,
+      "sha256": "065abfad55b5fbf1ac20abaeb47ae503ba29c575f6c29b77b88339b4b159887c"
+    },
+    {
+      "path": "verification/release-2026-12-08/measured_frozen_replay.json",
+      "bytes": 3899,
+      "sha256": "a3337f9c460996e1bb29a98b5752563beb8ce267e4872202ba734010a0aa341e"
+    }
+  ],
+  "inventory_excludes": [
+    "PROVENANCE.json",
+    "CHECKSUMS.sha256"
+  ],
+  "publication_excludes": {
+    "schema_version": 1,
+    "reason": "Third-party measurements are imported locally; public export must not redistribute these inputs.",
+    "excluded_paths": [
+      "source/benchmark04/data/raw/SilverboxFiles.zip",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mechanism_ablation.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__mrk_final.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_full__port_only.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mechanism_ablation.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__mrk_final.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_arrow_no_extrapolation__port_only.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mechanism_ablation.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__mrk_final.npz",
+      "source/benchmark04/results/predictions/silverbox__silverbox_test_multisine__port_only.npz",
+      "source/floor08a/data/raw/SilverboxFiles.zip",
+      "source/floor08a/data/splits/silverbox_arrow_blocks.npz",
+      "source/floor08a/data/splits/silverbox_development_windows.npz",
+      "source/floor08a/data/splits/silverbox_schroeder_sequence.npz",
+      "source/floor08a/data/splits/silverbox_schroeder_windows.npz",
+      "source/floor08a/data/splits/silverbox_snls_sequence.npz",
+      "source/floor08a/data/splits/silverbox_snls_windows.npz",
+      "external_data/import_status.json"
+    ],
+    "excluded_prefixes": [
+      "source/benchmark04/data/extracted",
+      "source/floor08a/data/extracted"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+claim,status,evidence,limitation
+Anonymous microdomain pairing is recovered from multi-lag boundary memory.,PASS_SYNTHETIC_BLIND,27/27 identifiable worlds; 100% pairing through 8% relative noise.,Eight-port linear stationary synthetic worlds.
+A single time slice identifies the domain.,NO_GO,Single-lag accuracy 13.0–15.7%; multi-lag memory 100% at sealed noise.,"Deliberately constructed cancellation is a counterexample, not a universal rate."
+A larger domain can inherit a smaller identity when a flat larger-scale view obscures it.,PASS_SYNTHETIC,Raw micro accuracy 100% at scales 1–3 and 0% at 4–6; retained identity 100%.,Frozen cumulative-extension certificate; nonlinear cases open.
+Unknown families can be discovered under a finite intervention budget.,PASS_BLIND,4/4 symmetric worlds; 105->15->3->1 plus one macro clamp; max 28/32 queries.,Port count and clamp action type were supplied.
+Correlation alone certifies a derivative braid.,NO_GO,Real-spectrum correlated control rejected despite low recurrence residual.,Finite frozen control family.
+One family may vanish while a deep two-sided relation keeps its identity.,NO_GO_FOR_DEEP_RELATION,Single-family collapse detected by the balance certificate.,Balance threshold is benchmark-specific.
+Endpoint flash determines genealogy.,NO_GO,Eight endpoint-equivalent groups contain distinct public genealogies or one valid equivalence class.,Genealogy recovered only up to observational equivalence.
+Public memory rank is a perfectly identified point under noise.,PARTIAL,26/31 worlds and 88/93 scale points exact; intervals cover 31/31 and 93/93.,Private state dimension and exact algebraic rank are not boundary-identifiable under noise.
+This is a physical or RH result.,NO,All worlds are synthetic; rh_proved=false.,"Unknown port count, nonlinear/nonstationary raw data and real experiments remain open."

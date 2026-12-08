@@ -1,0 +1,3562 @@
+{
+  "date": "2026-11-15",
+  "historical_scripts_reproduced": false,
+  "protocol": "Reconstruction of visible 16 March algorithm, independent seed0..19 composition-preserving shuffle controls; July10 window metrics NOT matched.",
+  "source_conversations": {
+    "six_layer_rule_seq": 10092,
+    "six_layer_result_seq": 10093,
+    "million_counts_seam_window_seq": 14052
+  },
+  "k_max": 3000000,
+  "true_orient": [
+    {
+      "layer": 0,
+      "n": 3000000,
+      "counts": [
+        1946740,
+        477461,
+        477694,
+        98105
+      ],
+      "active_fraction": 0.35108666666666666,
+      "twin_given_active": 0.09314414294666085,
+      "true_seam": 0.47300426580736554,
+      "independent_seam": 0.49566210878605294,
+      "seam_delta": -0.022657842978687392
+    },
+    {
+      "layer": 1,
+      "n": 175543,
+      "counts": [
+        37535,
+        42262,
+        41866,
+        53880
+      ],
+      "active_fraction": 0.7861777456235794,
+      "twin_given_active": 0.3904121500202887,
+      "true_seam": 0.42123950234408397,
+      "independent_seam": 0.42379329328322096,
+      "seam_delta": -0.0025537909391369906
+    },
+    {
+      "layer": 2,
+      "n": 23001,
+      "counts": [
+        2160,
+        4901,
+        4870,
+        11070
+      ],
+      "active_fraction": 0.9060910395200209,
+      "twin_given_active": 0.5311645314524255,
+      "true_seam": 0.36098848368522074,
+      "independent_seam": 0.3589332265211072,
+      "seam_delta": 0.002055257164113533
+    },
+    {
+      "layer": 3,
+      "n": 3473,
+      "counts": [
+        198,
+        629,
+        639,
+        2007
+      ],
+      "active_fraction": 0.9429887705154045,
+      "twin_given_active": 0.612824427480916,
+      "true_seam": 0.3127672571777642,
+      "independent_seam": 0.312227772274343,
+      "seam_delta": 0.0005394849034212057
+    },
+    {
+      "layer": 4,
+      "n": 545,
+      "counts": [
+        20,
+        96,
+        84,
+        345
+      ],
+      "active_fraction": 0.963302752293578,
+      "twin_given_active": 0.6571428571428571,
+      "true_seam": 0.2900763358778626,
+      "independent_seam": 0.2843428571428571,
+      "seam_delta": 0.0057334787350054595
+    },
+    {
+      "layer": 5,
+      "n": 87,
+      "counts": [
+        1,
+        9,
+        15,
+        62
+      ],
+      "active_fraction": 0.9885057471264368,
+      "twin_given_active": 0.7209302325581395,
+      "true_seam": 0.25882352941176473,
+      "independent_seam": 0.2425635478637101,
+      "seam_delta": 0.016259981548054636
+    }
+  ],
+  "true_twin_only": [
+    {
+      "layer": 0,
+      "n": 3000000,
+      "counts": [
+        1946740,
+        477461,
+        477694,
+        98105
+      ],
+      "active_fraction": 0.35108666666666666,
+      "twin_given_active": 0.09314414294666085,
+      "true_seam": 0.47300426580736554,
+      "independent_seam": 0.49566210878605294,
+      "seam_delta": -0.022657842978687392
+    },
+    {
+      "layer": 1,
+      "n": 175543,
+      "counts": [
+        144449,
+        14905,
+        14677,
+        1512
+      ],
+      "active_fraction": 0.17713038970508652,
+      "twin_given_active": 0.048626744709590275,
+      "true_seam": 0.4996944649921204,
+      "independent_seam": 0.49884460339283143,
+      "seam_delta": 0.0008498615992889591
+    },
+    {
+      "layer": 2,
+      "n": 5182,
+      "counts": [
+        4691,
+        242,
+        242,
+        7
+      ],
+      "active_fraction": 0.09475106136626785,
+      "twin_given_active": 0.014256619144602852,
+      "true_seam": 0.5428571428571428,
+      "independent_seam": 0.4998983744052829,
+      "seam_delta": 0.04295876845185992
+    },
+    {
+      "layer": 3,
+      "n": 81,
+      "counts": [
+        79,
+        2,
+        0,
+        0
+      ],
+      "active_fraction": 0.024691358024691357,
+      "twin_given_active": 0.0,
+      "true_seam": 1.0,
+      "independent_seam": 1.0,
+      "seam_delta": 0.0
+    }
+  ],
+  "shuffle_controls_aggregate": [
+    {
+      "layer": 0,
+      "null_n_min": 3000000,
+      "null_n_max": 3000000,
+      "null_twin_fraction_mean": 0.09314414294666085,
+      "null_twin_fraction_min": 0.09314414294666085,
+      "null_twin_fraction_max": 0.09314414294666085,
+      "true_twin_fraction": 0.09314414294666085
+    },
+    {
+      "layer": 1,
+      "null_n_min": 175543,
+      "null_n_max": 175543,
+      "null_twin_fraction_mean": 0.37599270741925533,
+      "null_twin_fraction_min": 0.37398245588847573,
+      "null_twin_fraction_max": 0.37858121730894795,
+      "true_twin_fraction": 0.3904121500202887
+    },
+    {
+      "layer": 2,
+      "null_n_min": 23178,
+      "null_n_max": 23321,
+      "null_twin_fraction_mean": 0.5246490721330573,
+      "null_twin_fraction_min": 0.5163641560668858,
+      "null_twin_fraction_max": 0.5336683417085427,
+      "true_twin_fraction": 0.5311645314524255
+    },
+    {
+      "layer": 3,
+      "null_n_min": 3478,
+      "null_n_max": 3519,
+      "null_twin_fraction_mean": 0.6138331190092426,
+      "null_twin_fraction_min": 0.6020656136087484,
+      "null_twin_fraction_max": 0.631578947368421,
+      "true_twin_fraction": 0.612824427480916
+    },
+    {
+      "layer": 4,
+      "null_n_min": 544,
+      "null_n_max": 555,
+      "null_twin_fraction_mean": 0.6713177952223356,
+      "null_twin_fraction_min": 0.6133333333333333,
+      "null_twin_fraction_max": 0.724007561436673,
+      "true_twin_fraction": 0.6571428571428571
+    },
+    {
+      "layer": 5,
+      "null_n_min": 86,
+      "null_n_max": 89,
+      "null_twin_fraction_mean": 0.7204882703064768,
+      "null_twin_fraction_min": 0.5882352941176471,
+      "null_twin_fraction_max": 0.7816091954022989,
+      "true_twin_fraction": 0.7209302325581395
+    }
+  ],
+  "shuffle_controls": [
+    {
+      "seed": 0,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49570713376292064,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 4.502497686770246e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36271,
+            43487,
+            43502,
+            52283
+          ],
+          "active_fraction": 0.7933782605971187,
+          "twin_given_active": 0.3754020908725372,
+          "true_seam": 0.42873247122516533,
+          "independent_seam": 0.42953664088422233,
+          "seam_delta": -0.0008041696590569969
+        },
+        {
+          "layer": 2,
+          "n": 23211,
+          "counts": [
+            2275,
+            4945,
+            4986,
+            11005
+          ],
+          "active_fraction": 0.901986127267244,
+          "twin_given_active": 0.5256495987772258,
+          "true_seam": 0.36054454263195607,
+          "independent_seam": 0.36184816721857277,
+          "seam_delta": -0.0013036245866167029
+        },
+        {
+          "layer": 3,
+          "n": 3489,
+          "counts": [
+            210,
+            645,
+            635,
+            1999
+          ],
+          "active_fraction": 0.939810834049871,
+          "twin_given_active": 0.6096370844769747,
+          "true_seam": 0.3181818181818182,
+          "independent_seam": 0.31417596298159545,
+          "seam_delta": 0.00400585520022273
+        },
+        {
+          "layer": 4,
+          "n": 546,
+          "counts": [
+            18,
+            86,
+            86,
+            356
+          ],
+          "active_fraction": 0.967032967032967,
+          "twin_given_active": 0.6742424242424242,
+          "true_seam": 0.2732447817836812,
+          "independent_seam": 0.27269857667584935,
+          "seam_delta": 0.0005462051078318764
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            1,
+            10,
+            15,
+            61
+          ],
+          "active_fraction": 0.9885057471264368,
+          "twin_given_active": 0.7093023255813954,
+          "true_seam": 0.27058823529411763,
+          "independent_seam": 0.25013520822065977,
+          "seam_delta": 0.020453027073457863
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49570713376292064,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 4.502497686770246e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144305,
+            14986,
+            14747,
+            1505
+          ],
+          "active_fraction": 0.17795070153751502,
+          "twin_given_active": 0.048178500544208976,
+          "true_seam": 0.5024810321093575,
+          "independent_seam": 0.4988686844684911,
+          "seam_delta": 0.0036123476408663757
+        },
+        {
+          "layer": 2,
+          "n": 5206,
+          "counts": [
+            4713,
+            241,
+            240,
+            12
+          ],
+          "active_fraction": 0.09469842489435266,
+          "twin_given_active": 0.02434077079107505,
+          "true_seam": 0.4735772357723577,
+          "independent_seam": 0.49970582063699087,
+          "seam_delta": -0.026128584864633153
+        },
+        {
+          "layer": 3,
+          "n": 82,
+          "counts": [
+            79,
+            2,
+            1,
+            0
+          ],
+          "active_fraction": 0.036585365853658534,
+          "twin_given_active": 0.0,
+          "true_seam": 0.0,
+          "independent_seam": 0.5555555555555556,
+          "seam_delta": -0.5555555555555556
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4958049254741711,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.00014281668811816361
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36157,
+            43405,
+            43533,
+            52448
+          ],
+          "active_fraction": 0.7940276741311245,
+          "twin_given_active": 0.37627882283730074,
+          "true_seam": 0.43138788248376797,
+          "independent_seam": 0.4292075453916299,
+          "seam_delta": 0.0021803370921380516
+        },
+        {
+          "layer": 2,
+          "n": 23230,
+          "counts": [
+            2293,
+            4940,
+            4999,
+            10998
+          ],
+          "active_fraction": 0.9012914334911752,
+          "twin_given_active": 0.5252901561828343,
+          "true_seam": 0.3619124952235384,
+          "independent_seam": 0.3620390964079862,
+          "seam_delta": -0.00012660118444779433
+        },
+        {
+          "layer": 3,
+          "n": 3489,
+          "counts": [
+            200,
+            610,
+            638,
+            2041
+          ],
+          "active_fraction": 0.942676984809401,
+          "twin_given_active": 0.6205533596837944,
+          "true_seam": 0.30231143552311435,
+          "independent_seam": 0.3074930014002284,
+          "seam_delta": -0.005181565877114047
+        },
+        {
+          "layer": 4,
+          "n": 548,
+          "counts": [
+            26,
+            84,
+            95,
+            343
+          ],
+          "active_fraction": 0.9525547445255474,
+          "twin_given_active": 0.657088122605364,
+          "true_seam": 0.2514395393474088,
+          "independent_seam": 0.2843396309508081,
+          "seam_delta": -0.032900091603399295
+        },
+        {
+          "layer": 5,
+          "n": 86,
+          "counts": [
+            2,
+            15,
+            13,
+            56
+          ],
+          "active_fraction": 0.9767441860465116,
+          "twin_given_active": 0.6666666666666666,
+          "true_seam": 0.26506024096385544,
+          "independent_seam": 0.2780612244897959,
+          "seam_delta": -0.01300098352594048
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4958049254741711,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.00014281668811816361
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144531,
+            14629,
+            14850,
+            1533
+          ],
+          "active_fraction": 0.17666326768939805,
+          "twin_given_active": 0.049432477750548175,
+          "true_seam": 0.503337525394215,
+          "independent_seam": 0.498803606960148,
+          "seam_delta": 0.004533918434066919
+        },
+        {
+          "layer": 2,
+          "n": 5168,
+          "counts": [
+            4682,
+            239,
+            239,
+            8
+          ],
+          "active_fraction": 0.09404024767801858,
+          "twin_given_active": 0.01646090534979424,
+          "true_seam": 0.4927835051546392,
+          "independent_seam": 0.49986451929753256,
+          "seam_delta": -0.00708101414289336
+        },
+        {
+          "layer": 3,
+          "n": 80,
+          "counts": [
+            78,
+            2,
+            0,
+            0
+          ],
+          "active_fraction": 0.025,
+          "twin_given_active": 0.0,
+          "true_seam": 1.0,
+          "independent_seam": 1.0,
+          "seam_delta": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4955124997745094,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.0001496090115435389
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36108,
+            43608,
+            43539,
+            52288
+          ],
+          "active_fraction": 0.7943068080185481,
+          "twin_given_active": 0.3749991035249399,
+          "true_seam": 0.4298592882654159,
+          "independent_seam": 0.4296879586181017,
+          "seam_delta": 0.00017132964731420008
+        },
+        {
+          "layer": 2,
+          "n": 23239,
+          "counts": [
+            2208,
+            5028,
+            5010,
+            10993
+          ],
+          "active_fraction": 0.9049873058221094,
+          "twin_given_active": 0.5227045789548761,
+          "true_seam": 0.3633856395625297,
+          "independent_seam": 0.3633903278345903,
+          "seam_delta": -4.688272060571208e-06
+        },
+        {
+          "layer": 3,
+          "n": 3505,
+          "counts": [
+            192,
+            648,
+            615,
+            2050
+          ],
+          "active_fraction": 0.9452211126961484,
+          "twin_given_active": 0.6187745246000603,
+          "true_seam": 0.30193236714975846,
+          "independent_seam": 0.3086086522292474,
+          "seam_delta": -0.0066762850794889195
+        },
+        {
+          "layer": 4,
+          "n": 552,
+          "counts": [
+            15,
+            82,
+            92,
+            363
+          ],
+          "active_fraction": 0.9728260869565217,
+          "twin_given_active": 0.6759776536312849,
+          "true_seam": 0.28171641791044777,
+          "independent_seam": 0.27170049485208186,
+          "seam_delta": 0.010015923058365905
+        },
+        {
+          "layer": 5,
+          "n": 89,
+          "counts": [
+            3,
+            16,
+            12,
+            58
+          ],
+          "active_fraction": 0.9662921348314607,
+          "twin_given_active": 0.6744186046511628,
+          "true_seam": 0.2823529411764706,
+          "independent_seam": 0.2736614386154678,
+          "seam_delta": 0.008691502561002762
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4955124997745094,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.0001496090115435389
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144285,
+            14960,
+            14792,
+            1506
+          ],
+          "active_fraction": 0.17806463373646342,
+          "twin_given_active": 0.048179666005502594,
+          "true_seam": 0.5050068784592251,
+          "independent_seam": 0.49885380318388706,
+          "seam_delta": 0.006153075275338038
+        },
+        {
+          "layer": 2,
+          "n": 5209,
+          "counts": [
+            4742,
+            231,
+            225,
+            11
+          ],
+          "active_fraction": 0.08965252447686696,
+          "twin_given_active": 0.023554603854389723,
+          "true_seam": 0.49356223175965663,
+          "independent_seam": 0.49980512543044353,
+          "seam_delta": -0.006242893670786898
+        },
+        {
+          "layer": 3,
+          "n": 77,
+          "counts": [
+            73,
+            3,
+            1,
+            0
+          ],
+          "active_fraction": 0.05194805194805195,
+          "twin_given_active": 0.0,
+          "true_seam": 0.3333333333333333,
+          "independent_seam": 0.625,
+          "seam_delta": -0.2916666666666667
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4952979276702122,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00036418111584074486
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36139,
+            43318,
+            43792,
+            52294
+          ],
+          "active_fraction": 0.7941302131101782,
+          "twin_given_active": 0.3751255344179507,
+          "true_seam": 0.4315258638623272,
+          "independent_seam": 0.42964619735772536,
+          "seam_delta": 0.0018796665046018624
+        },
+        {
+          "layer": 2,
+          "n": 23233,
+          "counts": [
+            2338,
+            4846,
+            4898,
+            11151
+          ],
+          "active_fraction": 0.8993672793009942,
+          "twin_given_active": 0.5336683417085427,
+          "true_seam": 0.3564659710921796,
+          "independent_seam": 0.3576021471777351,
+          "seam_delta": -0.0011361760855554959
+        },
+        {
+          "layer": 3,
+          "n": 3482,
+          "counts": [
+            214,
+            605,
+            599,
+            2064
+          ],
+          "active_fraction": 0.9385410683515221,
+          "twin_given_active": 0.631578947368421,
+          "true_seam": 0.2950719314355678,
+          "independent_seam": 0.3005557020415318,
+          "seam_delta": -0.005483770605964
+        },
+        {
+          "layer": 4,
+          "n": 544,
+          "counts": [
+            18,
+            81,
+            67,
+            378
+          ],
+          "active_fraction": 0.9669117647058824,
+          "twin_given_active": 0.7186311787072244,
+          "true_seam": 0.24761904761904763,
+          "independent_seam": 0.24213881941332105,
+          "seam_delta": 0.005480228205726578
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            1,
+            12,
+            11,
+            63
+          ],
+          "active_fraction": 0.9885057471264368,
+          "twin_given_active": 0.7325581395348837,
+          "true_seam": 0.2235294117647059,
+          "independent_seam": 0.23174689021092484,
+          "seam_delta": -0.008217478446218951
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4952979276702122,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00036418111584074486
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144326,
+            14774,
+            14908,
+            1535
+          ],
+          "active_fraction": 0.1778310727286192,
+          "twin_given_active": 0.04917192555338437,
+          "true_seam": 0.4968926191696566,
+          "independent_seam": 0.4988002737880983,
+          "seam_delta": -0.0019076546184417231
+        },
+        {
+          "layer": 2,
+          "n": 5202,
+          "counts": [
+            4685,
+            265,
+            238,
+            14
+          ],
+          "active_fraction": 0.0993848519800077,
+          "twin_given_active": 0.027079303675048357,
+          "true_seam": 0.47093023255813954,
+          "independent_seam": 0.5009970481389058,
+          "seam_delta": -0.030066815580766237
+        },
+        {
+          "layer": 3,
+          "n": 86,
+          "counts": [
+            81,
+            4,
+            1,
+            0
+          ],
+          "active_fraction": 0.05813953488372093,
+          "twin_given_active": 0.0,
+          "true_seam": 0.5,
+          "independent_seam": 0.6800000000000002,
+          "seam_delta": -0.18000000000000016
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49504063103187346,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.000621477754179478
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36253,
+            43605,
+            43327,
+            52358
+          ],
+          "active_fraction": 0.7934807995761722,
+          "twin_given_active": 0.37589202383516407,
+          "true_seam": 0.43001959953765195,
+          "independent_seam": 0.4293545848892727,
+          "seam_delta": 0.0006650146483792585
+        },
+        {
+          "layer": 2,
+          "n": 23214,
+          "counts": [
+            2223,
+            5052,
+            5100,
+            10839
+          ],
+          "active_fraction": 0.9042388214008787,
+          "twin_given_active": 0.5163641560668858,
+          "true_seam": 0.3649356836588852,
+          "independent_seam": 0.36668664365007164,
+          "seam_delta": -0.0017509599911864626
+        },
+        {
+          "layer": 3,
+          "n": 3498,
+          "counts": [
+            203,
+            612,
+            642,
+            2041
+          ],
+          "active_fraction": 0.9419668381932533,
+          "twin_given_active": 0.619423368740516,
+          "true_seam": 0.3105646630236794,
+          "independent_seam": 0.3081987929474234,
+          "seam_delta": 0.0023658700762559937
+        },
+        {
+          "layer": 4,
+          "n": 549,
+          "counts": [
+            13,
+            91,
+            84,
+            361
+          ],
+          "active_fraction": 0.97632058287796,
+          "twin_given_active": 0.6735074626865671,
+          "true_seam": 0.297196261682243,
+          "independent_seam": 0.2732791267542883,
+          "seam_delta": 0.02391713492795472
+        },
+        {
+          "layer": 5,
+          "n": 89,
+          "counts": [
+            2,
+            11,
+            12,
+            64
+          ],
+          "active_fraction": 0.9775280898876404,
+          "twin_given_active": 0.735632183908046,
+          "true_seam": 0.2441860465116279,
+          "independent_seam": 0.22948870392390014,
+          "seam_delta": 0.014697342587727757
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49504063103187346,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.000621477754179478
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144233,
+            15025,
+            14717,
+            1568
+          ],
+          "active_fraction": 0.1783608574537293,
+          "twin_given_active": 0.050079846694346855,
+          "true_seam": 0.49937717589191605,
+          "independent_seam": 0.49879438887109984,
+          "seam_delta": 0.0005827870208162111
+        },
+        {
+          "layer": 2,
+          "n": 5218,
+          "counts": [
+            4717,
+            255,
+            235,
+            11
+          ],
+          "active_fraction": 0.09601379839018781,
+          "twin_given_active": 0.021956087824351298,
+          "true_seam": 0.518,
+          "independent_seam": 0.5005557746781886,
+          "seam_delta": 0.017444225321811446
+        },
+        {
+          "layer": 3,
+          "n": 83,
+          "counts": [
+            79,
+            1,
+            3,
+            0
+          ],
+          "active_fraction": 0.04819277108433735,
+          "twin_given_active": 0.0,
+          "true_seam": 0.3333333333333333,
+          "independent_seam": 0.625,
+          "seam_delta": -0.2916666666666667
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4966641633254499,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.001002054539396946
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            35931,
+            43646,
+            43599,
+            52367
+          ],
+          "active_fraction": 0.7953151079792415,
+          "twin_given_active": 0.3750895338509584,
+          "true_seam": 0.42889886900029367,
+          "independent_seam": 0.42965397746343076,
+          "seam_delta": -0.0007551084631370886
+        },
+        {
+          "layer": 2,
+          "n": 23268,
+          "counts": [
+            2291,
+            4974,
+            5031,
+            10972
+          ],
+          "active_fraction": 0.901538593776861,
+          "twin_given_active": 0.5230490537255089,
+          "true_seam": 0.36961289092295957,
+          "independent_seam": 0.36321353545416885,
+          "seam_delta": 0.006399355468790724
+        },
+        {
+          "layer": 3,
+          "n": 3496,
+          "counts": [
+            197,
+            667,
+            629,
+            2003
+          ],
+          "active_fraction": 0.943649885583524,
+          "twin_given_active": 0.6071536829342224,
+          "true_seam": 0.3174651303820497,
+          "independent_seam": 0.3157485422066135,
+          "seam_delta": 0.0017165881754361845
+        },
+        {
+          "layer": 4,
+          "n": 549,
+          "counts": [
+            22,
+            86,
+            82,
+            359
+          ],
+          "active_fraction": 0.9599271402550091,
+          "twin_given_active": 0.681214421252372,
+          "true_seam": 0.2585551330798479,
+          "independent_seam": 0.2680022611970662,
+          "seam_delta": -0.009447128117218317
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            3,
+            10,
+            11,
+            63
+          ],
+          "active_fraction": 0.9655172413793104,
+          "twin_given_active": 0.75,
+          "true_seam": 0.2289156626506024,
+          "independent_seam": 0.21882086167800455,
+          "seam_delta": 0.01009480097259785
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4966641633254499,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.001002054539396946
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144202,
+            15015,
+            14784,
+            1542
+          ],
+          "active_fraction": 0.1785374523620993,
+          "twin_given_active": 0.049200727481573656,
+          "true_seam": 0.4973516273133376,
+          "independent_seam": 0.4988168066154486,
+          "seam_delta": -0.001465179302110986
+        },
+        {
+          "layer": 2,
+          "n": 5223,
+          "counts": [
+            4700,
+            254,
+            258,
+            11
+          ],
+          "active_fraction": 0.10013402259237986,
+          "twin_given_active": 0.021032504780114723,
+          "true_seam": 0.5287356321839081,
+          "independent_seam": 0.4998080642271935,
+          "seam_delta": 0.028927567956714584
+        },
+        {
+          "layer": 3,
+          "n": 87,
+          "counts": [
+            84,
+            2,
+            1,
+            0
+          ],
+          "active_fraction": 0.034482758620689655,
+          "twin_given_active": 0.0,
+          "true_seam": 0.5,
+          "independent_seam": 0.5555555555555556,
+          "seam_delta": -0.05555555555555558
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49561313978802934,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -4.896899802359078e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36414,
+            43241,
+            43523,
+            52365
+          ],
+          "active_fraction": 0.7925636453746375,
+          "twin_given_active": 0.37637731889110104,
+          "true_seam": 0.4300644011270197,
+          "independent_seam": 0.4291721110656727,
+          "seam_delta": 0.0008922900613470008
+        },
+        {
+          "layer": 2,
+          "n": 23188,
+          "counts": [
+            2317,
+            4904,
+            4893,
+            11074
+          ],
+          "active_fraction": 0.9000776263584612,
+          "twin_given_active": 0.5305926884193378,
+          "true_seam": 0.3644465740297077,
+          "independent_seam": 0.35923583838729195,
+          "seam_delta": 0.005210735642415754
+        },
+        {
+          "layer": 3,
+          "n": 3478,
+          "counts": [
+            186,
+            641,
+            669,
+            1982
+          ],
+          "active_fraction": 0.9465209890741806,
+          "twin_given_active": 0.6020656136087484,
+          "true_seam": 0.32087511394712853,
+          "independent_seam": 0.3187946699462152,
+          "seam_delta": 0.0020804440009133396
+        },
+        {
+          "layer": 4,
+          "n": 548,
+          "counts": [
+            23,
+            71,
+            91,
+            363
+          ],
+          "active_fraction": 0.958029197080292,
+          "twin_given_active": 0.6914285714285714,
+          "true_seam": 0.27099236641221375,
+          "independent_seam": 0.2616888888888889,
+          "seam_delta": 0.009303477523324832
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            1,
+            8,
+            12,
+            66
+          ],
+          "active_fraction": 0.9885057471264368,
+          "twin_given_active": 0.7674418604651163,
+          "true_seam": 0.18823529411764706,
+          "independent_seam": 0.20659816116819907,
+          "seam_delta": -0.018362867050552012
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49561313978802934,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -4.896899802359078e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144392,
+            14929,
+            14702,
+            1520
+          ],
+          "active_fraction": 0.17745509647208946,
+          "twin_given_active": 0.04879458123334724,
+          "true_seam": 0.49335473515248796,
+          "independent_seam": 0.4988360952285773,
+          "seam_delta": -0.005481360076089348
+        },
+        {
+          "layer": 2,
+          "n": 5191,
+          "counts": [
+            4685,
+            261,
+            233,
+            12
+          ],
+          "active_fraction": 0.09747640146407244,
+          "twin_given_active": 0.023715415019762844,
+          "true_seam": 0.5287128712871287,
+          "independent_seam": 0.5012498242434658,
+          "seam_delta": 0.02746304704366298
+        },
+        {
+          "layer": 3,
+          "n": 84,
+          "counts": [
+            82,
+            1,
+            0,
+            1
+          ],
+          "active_fraction": 0.023809523809523808,
+          "twin_given_active": 0.5,
+          "true_seam": 0.0,
+          "independent_seam": 0.5,
+          "seam_delta": -0.5
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49582581302414697,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.00016370423809403123
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36092,
+            43555,
+            43436,
+            52460
+          ],
+          "active_fraction": 0.7943979537777068,
+          "twin_given_active": 0.3761894859126145,
+          "true_seam": 0.4292649695231266,
+          "independent_seam": 0.42924109944438665,
+          "seam_delta": 2.3870078739940404e-05
+        },
+        {
+          "layer": 2,
+          "n": 23241,
+          "counts": [
+            2262,
+            5010,
+            4935,
+            11034
+          ],
+          "active_fraction": 0.9026720020653156,
+          "twin_given_active": 0.525954525954526,
+          "true_seam": 0.3583277719515683,
+          "independent_seam": 0.36169230863925556,
+          "seam_delta": -0.0033645366876872695
+        },
+        {
+          "layer": 3,
+          "n": 3496,
+          "counts": [
+            204,
+            663,
+            621,
+            2008
+          ],
+          "active_fraction": 0.9416475972540046,
+          "twin_given_active": 0.6099635479951397,
+          "true_seam": 0.31175934366453967,
+          "independent_seam": 0.3140536209139133,
+          "seam_delta": -0.002294277249373644
+        },
+        {
+          "layer": 4,
+          "n": 548,
+          "counts": [
+            19,
+            90,
+            72,
+            367
+          ],
+          "active_fraction": 0.9653284671532847,
+          "twin_given_active": 0.6937618147448015,
+          "true_seam": 0.2537878787878788,
+          "independent_seam": 0.25992617236216276,
+          "seam_delta": -0.006138293574283971
+        },
+        {
+          "layer": 5,
+          "n": 88,
+          "counts": [
+            3,
+            17,
+            9,
+            59
+          ],
+          "active_fraction": 0.9659090909090909,
+          "twin_given_active": 0.6941176470588235,
+          "true_seam": 0.19047619047619047,
+          "independent_seam": 0.26352941176470585,
+          "seam_delta": -0.07305322128851538
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49582581302414697,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.00016370423809403123
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144404,
+            14760,
+            14857,
+            1522
+          ],
+          "active_fraction": 0.1773867371527204,
+          "twin_given_active": 0.04887761328237901,
+          "true_seam": 0.4946367782131158,
+          "independent_seam": 0.4988103412739824,
+          "seam_delta": -0.004173563060866581
+        },
+        {
+          "layer": 2,
+          "n": 5189,
+          "counts": [
+            4691,
+            259,
+            226,
+            13
+          ],
+          "active_fraction": 0.09597224898824436,
+          "twin_given_active": 0.02610441767068273,
+          "true_seam": 0.5513078470824949,
+          "independent_seam": 0.5018548087934066,
+          "seam_delta": 0.049453038289088314
+        },
+        {
+          "layer": 3,
+          "n": 82,
+          "counts": [
+            77,
+            1,
+            4,
+            0
+          ],
+          "active_fraction": 0.06097560975609756,
+          "twin_given_active": 0.0,
+          "true_seam": 0.5,
+          "independent_seam": 0.6800000000000002,
+          "seam_delta": -0.18000000000000016
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4958381556673145,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.000176046881261549
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36388,
+            43236,
+            43424,
+            52495
+          ],
+          "active_fraction": 0.7927117572332705,
+          "twin_given_active": 0.3772412058495922,
+          "true_seam": 0.4287120743923998,
+          "independent_seam": 0.4288454489205581,
+          "seam_delta": -0.0001333745281583143
+        },
+        {
+          "layer": 2,
+          "n": 23192,
+          "counts": [
+            2246,
+            5062,
+            4996,
+            10888
+          ],
+          "active_fraction": 0.9031562607795791,
+          "twin_given_active": 0.5198128520958656,
+          "true_seam": 0.365576509906899,
+          "independent_seam": 0.36490226367121414,
+          "seam_delta": 0.00067424623568485
+        },
+        {
+          "layer": 3,
+          "n": 3490,
+          "counts": [
+            171,
+            641,
+            655,
+            2023
+          ],
+          "active_fraction": 0.951002865329513,
+          "twin_given_active": 0.6095209400421814,
+          "true_seam": 0.3152501506931887,
+          "independent_seam": 0.31425100816911333,
+          "seam_delta": 0.000999142524075347
+        },
+        {
+          "layer": 4,
+          "n": 553,
+          "counts": [
+            27,
+            86,
+            89,
+            351
+          ],
+          "active_fraction": 0.9511754068716094,
+          "twin_given_active": 0.6673003802281369,
+          "true_seam": 0.2571428571428571,
+          "independent_seam": 0.27737136578525057,
+          "seam_delta": -0.02022850864239345
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            0,
+            8,
+            11,
+            68
+          ],
+          "active_fraction": 1.0,
+          "twin_given_active": 0.7816091954022989,
+          "true_seam": 0.1744186046511628,
+          "independent_seam": 0.19513806315233184,
+          "seam_delta": -0.020719458501169047
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4958381556673145,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.000176046881261549
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144443,
+            14720,
+            14883,
+            1497
+          ],
+          "active_fraction": 0.177164569364771,
+          "twin_given_active": 0.048135048231511254,
+          "true_seam": 0.4980867552011319,
+          "independent_seam": 0.4988552434321398,
+          "seam_delta": -0.0007684882310079466
+        },
+        {
+          "layer": 2,
+          "n": 5183,
+          "counts": [
+            4720,
+            216,
+            239,
+            8
+          ],
+          "active_fraction": 0.08933050356936137,
+          "twin_given_active": 0.017278617710583154,
+          "true_seam": 0.5324675324675324,
+          "independent_seam": 0.501084578460505,
+          "seam_delta": 0.0313829540070274
+        },
+        {
+          "layer": 3,
+          "n": 77,
+          "counts": [
+            73,
+            2,
+            2,
+            0
+          ],
+          "active_fraction": 0.05194805194805195,
+          "twin_given_active": 0.0,
+          "true_seam": 0.0,
+          "independent_seam": 0.5,
+          "seam_delta": -0.5
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4957242235765372,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 6.211479048429114e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36474,
+            43468,
+            43378,
+            52223
+          ],
+          "active_fraction": 0.7922218487777923,
+          "twin_given_active": 0.3755186274439307,
+          "true_seam": 0.4295380677078839,
+          "independent_seam": 0.42949308962983906,
+          "seam_delta": 4.497807804482168e-05
+        },
+        {
+          "layer": 2,
+          "n": 23178,
+          "counts": [
+            2249,
+            4963,
+            4993,
+            10973
+          ],
+          "active_fraction": 0.9029683320390025,
+          "twin_given_active": 0.5242964307898131,
+          "true_seam": 0.3646788990825688,
+          "independent_seam": 0.3625576536737482,
+          "seam_delta": 0.0021212454088205823
+        },
+        {
+          "layer": 3,
+          "n": 3488,
+          "counts": [
+            186,
+            630,
+            637,
+            2035
+          ],
+          "active_fraction": 0.9466743119266054,
+          "twin_given_active": 0.6162931556632344,
+          "true_seam": 0.3062708270221145,
+          "independent_seam": 0.3100936201872404,
+          "seam_delta": -0.003822793165125904
+        },
+        {
+          "layer": 4,
+          "n": 550,
+          "counts": [
+            21,
+            74,
+            72,
+            383
+          ],
+          "active_fraction": 0.9618181818181818,
+          "twin_given_active": 0.724007561436673,
+          "true_seam": 0.22916666666666666,
+          "independent_seam": 0.237913672406831,
+          "seam_delta": -0.008747005740164349
+        },
+        {
+          "layer": 5,
+          "n": 88,
+          "counts": [
+            1,
+            10,
+            14,
+            63
+          ],
+          "active_fraction": 0.9886363636363636,
+          "twin_given_active": 0.7241379310344828,
+          "true_seam": 0.2441860465116279,
+          "independent_seam": 0.23886907121152068,
+          "seam_delta": 0.005316975300107218
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4957242235765372,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 6.211479048429114e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144396,
+            14741,
+            14928,
+            1478
+          ],
+          "active_fraction": 0.17743231003229978,
+          "twin_given_active": 0.04745240312068578,
+          "true_seam": 0.4975277724266358,
+          "independent_seam": 0.49889215745713344,
+          "seam_delta": -0.001364385030497628
+        },
+        {
+          "layer": 2,
+          "n": 5191,
+          "counts": [
+            4704,
+            239,
+            235,
+            13
+          ],
+          "active_fraction": 0.0938162203814294,
+          "twin_given_active": 0.026694045174537988,
+          "true_seam": 0.5370370370370371,
+          "independent_seam": 0.4996774451973066,
+          "seam_delta": 0.03735959183973048
+        },
+        {
+          "layer": 3,
+          "n": 81,
+          "counts": [
+            76,
+            2,
+            3,
+            0
+          ],
+          "active_fraction": 0.06172839506172839,
+          "twin_given_active": 0.0,
+          "true_seam": 0.5,
+          "independent_seam": 0.52,
+          "seam_delta": -0.020000000000000018
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4953767306996665,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00028537808638645634
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36235,
+            43619,
+            43393,
+            52296
+          ],
+          "active_fraction": 0.7935833385552258,
+          "twin_given_active": 0.3753983977948144,
+          "true_seam": 0.4306675185023007,
+          "independent_seam": 0.4295393374025434,
+          "seam_delta": 0.0011281810997572639
+        },
+        {
+          "layer": 2,
+          "n": 23217,
+          "counts": [
+            2265,
+            5015,
+            4909,
+            11028
+          ],
+          "active_fraction": 0.9024421759917302,
+          "twin_given_active": 0.5263459335624284,
+          "true_seam": 0.36208295546751945,
+          "independent_seam": 0.3614927767769265,
+          "seam_delta": 0.0005901786905929685
+        },
+        {
+          "layer": 3,
+          "n": 3491,
+          "counts": [
+            199,
+            664,
+            642,
+            1986
+          ],
+          "active_fraction": 0.9429962761386422,
+          "twin_given_active": 0.6032806804374241,
+          "true_seam": 0.3290793072014585,
+          "independent_seam": 0.31804854066487626,
+          "seam_delta": 0.011030766536582248
+        },
+        {
+          "layer": 4,
+          "n": 548,
+          "counts": [
+            23,
+            104,
+            99,
+            322
+          ],
+          "active_fraction": 0.958029197080292,
+          "twin_given_active": 0.6133333333333333,
+          "true_seam": 0.3148854961832061,
+          "independent_seam": 0.31195646258503407,
+          "seam_delta": 0.0029290335981720372
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            1,
+            18,
+            9,
+            59
+          ],
+          "active_fraction": 0.9885057471264368,
+          "twin_given_active": 0.686046511627907,
+          "true_seam": 0.29411764705882354,
+          "independent_seam": 0.27014602487831263,
+          "seam_delta": 0.02397162218051091
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4953767306996665,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00028537808638645634
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144482,
+            14708,
+            14848,
+            1505
+          ],
+          "active_fraction": 0.17694240157682165,
+          "twin_given_active": 0.04845304401017353,
+          "true_seam": 0.5017707662588539,
+          "independent_seam": 0.4988363089590129,
+          "seam_delta": 0.002934457299840987
+        },
+        {
+          "layer": 2,
+          "n": 5176,
+          "counts": [
+            4642,
+            257,
+            265,
+            12
+          ],
+          "active_fraction": 0.10316846986089645,
+          "twin_given_active": 0.02247191011235955,
+          "true_seam": 0.5046904315196998,
+          "independent_seam": 0.4998597259044172,
+          "seam_delta": 0.004830705615282649
+        },
+        {
+          "layer": 3,
+          "n": 88,
+          "counts": [
+            82,
+            3,
+            3,
+            0
+          ],
+          "active_fraction": 0.06818181818181818,
+          "twin_given_active": 0.0,
+          "true_seam": 0.2,
+          "independent_seam": 0.5,
+          "seam_delta": -0.3
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49593309907629557,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.0002709902902426342
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36170,
+            43167,
+            43442,
+            52764
+          ],
+          "active_fraction": 0.7939536182018081,
+          "twin_given_active": 0.37858121730894795,
+          "true_seam": 0.431155468817266,
+          "independent_seam": 0.4283400775566065,
+          "seam_delta": 0.0028153912606594944
+        },
+        {
+          "layer": 2,
+          "n": 23228,
+          "counts": [
+            2258,
+            4917,
+            4985,
+            11068
+          ],
+          "active_fraction": 0.9027897365248838,
+          "twin_given_active": 0.5278016213638531,
+          "true_seam": 0.36234441318136296,
+          "independent_seam": 0.36071798188433235,
+          "seam_delta": 0.001626431297030606
+        },
+        {
+          "layer": 3,
+          "n": 3494,
+          "counts": [
+            207,
+            611,
+            624,
+            2052
+          ],
+          "active_fraction": 0.9407555809959931,
+          "twin_given_active": 0.6242774566473989,
+          "true_seam": 0.30949482653682286,
+          "independent_seam": 0.3051466494711537,
+          "seam_delta": 0.004348177065669145
+        },
+        {
+          "layer": 4,
+          "n": 547,
+          "counts": [
+            17,
+            81,
+            79,
+            370
+          ],
+          "active_fraction": 0.9689213893967094,
+          "twin_given_active": 0.6981132075471698,
+          "true_seam": 0.2646502835538752,
+          "independent_seam": 0.2563260946956212,
+          "seam_delta": 0.008324188858254034
+        },
+        {
+          "layer": 5,
+          "n": 88,
+          "counts": [
+            1,
+            11,
+            8,
+            68
+          ],
+          "active_fraction": 0.9886363636363636,
+          "twin_given_active": 0.7816091954022989,
+          "true_seam": 0.1744186046511628,
+          "independent_seam": 0.19513806315233184,
+          "seam_delta": -0.020719458501169047
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49593309907629557,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.0002709902902426342
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144549,
+            14790,
+            14688,
+            1516
+          ],
+          "active_fraction": 0.17656072871034448,
+          "twin_given_active": 0.0489126927792476,
+          "true_seam": 0.499403091020553,
+          "independent_seam": 0.4988091894498903,
+          "seam_delta": 0.0005939015706627471
+        },
+        {
+          "layer": 2,
+          "n": 5165,
+          "counts": [
+            4676,
+            243,
+            232,
+            14
+          ],
+          "active_fraction": 0.094675701839303,
+          "twin_given_active": 0.028629856850715747,
+          "true_seam": 0.48975409836065575,
+          "independent_seam": 0.49984317563074765,
+          "seam_delta": -0.010089077270091895
+        },
+        {
+          "layer": 3,
+          "n": 81,
+          "counts": [
+            75,
+            3,
+            3,
+            0
+          ],
+          "active_fraction": 0.07407407407407407,
+          "twin_given_active": 0.0,
+          "true_seam": 0.2,
+          "independent_seam": 0.5,
+          "seam_delta": -0.3
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4957090326311002,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 4.6923845047286417e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36238,
+            43472,
+            43369,
+            52464
+          ],
+          "active_fraction": 0.7935662487253835,
+          "twin_given_active": 0.3766124690427479,
+          "true_seam": 0.4287314075690576,
+          "independent_seam": 0.4290817974257062,
+          "seam_delta": -0.0003503898566485919
+        },
+        {
+          "layer": 2,
+          "n": 23217,
+          "counts": [
+            2255,
+            4984,
+            4959,
+            11019
+          ],
+          "active_fraction": 0.9028728948615239,
+          "twin_given_active": 0.5256654899341666,
+          "true_seam": 0.3618625065598015,
+          "independent_seam": 0.36183860753441194,
+          "seam_delta": 2.3899025389573225e-05
+        },
+        {
+          "layer": 3,
+          "n": 3493,
+          "counts": [
+            199,
+            645,
+            607,
+            2042
+          ],
+          "active_fraction": 0.9430289149728027,
+          "twin_given_active": 0.6199149969641773,
+          "true_seam": 0.3115699969632554,
+          "independent_seam": 0.307919239374344,
+          "seam_delta": 0.0036507575889113686
+        },
+        {
+          "layer": 4,
+          "n": 548,
+          "counts": [
+            16,
+            96,
+            88,
+            348
+          ],
+          "active_fraction": 0.9708029197080292,
+          "twin_given_active": 0.6541353383458647,
+          "true_seam": 0.2617702448210923,
+          "independent_seam": 0.28616654417999887,
+          "seam_delta": -0.02439629935890658
+        },
+        {
+          "layer": 5,
+          "n": 88,
+          "counts": [
+            3,
+            18,
+            17,
+            50
+          ],
+          "active_fraction": 0.9659090909090909,
+          "twin_given_active": 0.5882352941176471,
+          "true_seam": 0.34523809523809523,
+          "independent_seam": 0.32705882352941174,
+          "seam_delta": 0.018179271708683498
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4957090326311002,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 4.6923845047286417e-05
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144617,
+            14665,
+            14681,
+            1580
+          ],
+          "active_fraction": 0.17617335923391989,
+          "twin_given_active": 0.05108969798874733,
+          "true_seam": 0.4977849636216653,
+          "independent_seam": 0.4986950552124792,
+          "seam_delta": -0.0009100915908138996
+        },
+        {
+          "layer": 2,
+          "n": 5154,
+          "counts": [
+            4633,
+            238,
+            270,
+            13
+          ],
+          "active_fraction": 0.10108653473030656,
+          "twin_given_active": 0.02495201535508637,
+          "true_seam": 0.48653846153846153,
+          "independent_seam": 0.501574927884881,
+          "seam_delta": -0.015036466346419475
+        },
+        {
+          "layer": 3,
+          "n": 86,
+          "counts": [
+            81,
+            3,
+            2,
+            0
+          ],
+          "active_fraction": 0.05813953488372093,
+          "twin_given_active": 0.0,
+          "true_seam": 0.25,
+          "independent_seam": 0.52,
+          "seam_delta": -0.27
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4962559066668312,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.0005937978807782907
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            35959,
+            43367,
+            43658,
+            52559
+          ],
+          "active_fraction": 0.7951556029007137,
+          "twin_given_active": 0.37654029115084825,
+          "true_seam": 0.42735863249822686,
+          "independent_seam": 0.429110877694993,
+          "seam_delta": -0.0017522451967661445
+        },
+        {
+          "layer": 2,
+          "n": 23263,
+          "counts": [
+            2272,
+            4917,
+            4908,
+            11166
+          ],
+          "active_fraction": 0.9023341787387698,
+          "twin_given_active": 0.5319422609689867,
+          "true_seam": 0.3581705574082897,
+          "independent_seam": 0.3585188074131037,
+          "seam_delta": -0.00034825000481403245
+        },
+        {
+          "layer": 3,
+          "n": 3498,
+          "counts": [
+            191,
+            618,
+            605,
+            2084
+          ],
+          "active_fraction": 0.9453973699256718,
+          "twin_given_active": 0.6301784094345328,
+          "true_seam": 0.3027828191167574,
+          "independent_seam": 0.3014453127393131,
+          "seam_delta": 0.0013375063774443419
+        },
+        {
+          "layer": 4,
+          "n": 551,
+          "counts": [
+            13,
+            80,
+            84,
+            374
+          ],
+          "active_fraction": 0.9764065335753176,
+          "twin_given_active": 0.6951672862453532,
+          "true_seam": 0.2569832402234637,
+          "independent_seam": 0.2583988612650461,
+          "seam_delta": -0.0014156210415823822
+        },
+        {
+          "layer": 5,
+          "n": 89,
+          "counts": [
+            1,
+            13,
+            16,
+            59
+          ],
+          "active_fraction": 0.9887640449438202,
+          "twin_given_active": 0.6704545454545454,
+          "true_seam": 0.2413793103448276,
+          "independent_seam": 0.2758264462809917,
+          "seam_delta": -0.03444713593616408
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4962559066668312,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.0005937978807782907
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144405,
+            14759,
+            14872,
+            1507
+          ],
+          "active_fraction": 0.17738104054277298,
+          "twin_given_active": 0.048397456484038794,
+          "true_seam": 0.5015897485306869,
+          "independent_seam": 0.4988354279465138,
+          "seam_delta": 0.002754320584173131
+        },
+        {
+          "layer": 2,
+          "n": 5189,
+          "counts": [
+            4721,
+            223,
+            235,
+            10
+          ],
+          "active_fraction": 0.09019078820582001,
+          "twin_given_active": 0.021367521367521368,
+          "true_seam": 0.5010706638115632,
+          "independent_seam": 0.5001004456132662,
+          "seam_delta": 0.0009702181982970126
+        },
+        {
+          "layer": 3,
+          "n": 77,
+          "counts": [
+            72,
+            3,
+            2,
+            0
+          ],
+          "active_fraction": 0.06493506493506493,
+          "twin_given_active": 0.0,
+          "true_seam": 0.25,
+          "independent_seam": 0.52,
+          "seam_delta": -0.27
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49527609068614653,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00038601809990640445
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36105,
+            43416,
+            43580,
+            52442
+          ],
+          "active_fraction": 0.7943238978483904,
+          "twin_given_active": 0.3760954689539437,
+          "true_seam": 0.42982852471008415,
+          "independent_seam": 0.42927679078053665,
+          "seam_delta": 0.0005517339295474932
+        },
+        {
+          "layer": 2,
+          "n": 23239,
+          "counts": [
+            2331,
+            4874,
+            4978,
+            11056
+          ],
+          "active_fraction": 0.8996944791083954,
+          "twin_given_active": 0.528792806581213,
+          "true_seam": 0.36083608360836084,
+          "independent_seam": 0.36020145505033774,
+          "seam_delta": 0.0006346285580230981
+        },
+        {
+          "layer": 3,
+          "n": 3484,
+          "counts": [
+            209,
+            619,
+            653,
+            2003
+          ],
+          "active_fraction": 0.9400114810562572,
+          "twin_given_active": 0.6116030534351145,
+          "true_seam": 0.3188759926695174,
+          "independent_seam": 0.3130247421478935,
+          "seam_delta": 0.005851250521623885
+        },
+        {
+          "layer": 4,
+          "n": 545,
+          "counts": [
+            15,
+            90,
+            83,
+            357
+          ],
+          "active_fraction": 0.9724770642201835,
+          "twin_given_active": 0.6735849056603773,
+          "true_seam": 0.2722117202268431,
+          "independent_seam": 0.2732289070843716,
+          "seam_delta": -0.001017186857528496
+        },
+        {
+          "layer": 5,
+          "n": 88,
+          "counts": [
+            5,
+            10,
+            11,
+            62
+          ],
+          "active_fraction": 0.9431818181818182,
+          "twin_given_active": 0.7469879518072289,
+          "true_seam": 0.23170731707317074,
+          "independent_seam": 0.22107707940194515,
+          "seam_delta": 0.01063023767122559
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49527609068614653,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00038601809990640445
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144328,
+            14713,
+            15028,
+            1474
+          ],
+          "active_fraction": 0.17781967950872435,
+          "twin_given_active": 0.047220887393881146,
+          "true_seam": 0.5023707310822068,
+          "independent_seam": 0.49893601108750374,
+          "seam_delta": 0.003434719994703017
+        },
+        {
+          "layer": 2,
+          "n": 5202,
+          "counts": [
+            4682,
+            255,
+            251,
+            14
+          ],
+          "active_fraction": 0.09996155324875049,
+          "twin_given_active": 0.026923076923076925,
+          "true_seam": 0.48940269749518306,
+          "independent_seam": 0.49966715976331366,
+          "seam_delta": -0.010264462268130603
+        },
+        {
+          "layer": 3,
+          "n": 86,
+          "counts": [
+            81,
+            3,
+            2,
+            0
+          ],
+          "active_fraction": 0.05813953488372093,
+          "twin_given_active": 0.0,
+          "true_seam": 0.25,
+          "independent_seam": 0.52,
+          "seam_delta": -0.27
+        }
+      ]
+    },
+    {
+      "seed": 15,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49577739188556663,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.00011528309951369664
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36051,
+            43418,
+            43755,
+            52319
+          ],
+          "active_fraction": 0.7946315147855512,
+          "twin_given_active": 0.3750681042640438,
+          "true_seam": 0.432515359413869,
+          "independent_seam": 0.4296648768904134,
+          "seam_delta": 0.0028504825234555997
+        },
+        {
+          "layer": 2,
+          "n": 23248,
+          "counts": [
+            2353,
+            4906,
+            5072,
+            10917
+          ],
+          "active_fraction": 0.8987869924294563,
+          "twin_given_active": 0.5224694903086863,
+          "true_seam": 0.3634536230496793,
+          "independent_seam": 0.36354437326389694,
+          "seam_delta": -9.075021421761642e-05
+        },
+        {
+          "layer": 3,
+          "n": 3482,
+          "counts": [
+            192,
+            627,
+            638,
+            2025
+          ],
+          "active_fraction": 0.9448592762780011,
+          "twin_given_active": 0.6155015197568389,
+          "true_seam": 0.3159014898145333,
+          "independent_seam": 0.3105845289677664,
+          "seam_delta": 0.005316960846766916
+        },
+        {
+          "layer": 4,
+          "n": 548,
+          "counts": [
+            23,
+            86,
+            88,
+            351
+          ],
+          "active_fraction": 0.958029197080292,
+          "twin_given_active": 0.6685714285714286,
+          "true_seam": 0.27099236641221375,
+          "independent_seam": 0.2765133786848073,
+          "seam_delta": -0.005521012272593551
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            5,
+            6,
+            12,
+            64
+          ],
+          "active_fraction": 0.9425287356321839,
+          "twin_given_active": 0.7804878048780488,
+          "true_seam": 0.1728395061728395,
+          "independent_seam": 0.19809637120761447,
+          "seam_delta": -0.025256865034774978
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49577739188556663,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.00011528309951369664
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144165,
+            14826,
+            14970,
+            1582
+          ],
+          "active_fraction": 0.17874822693015385,
+          "twin_given_active": 0.050417489961119256,
+          "true_seam": 0.4950441406125506,
+          "independent_seam": 0.49873956874338166,
+          "seam_delta": -0.003695428130831069
+        },
+        {
+          "layer": 2,
+          "n": 5229,
+          "counts": [
+            4726,
+            230,
+            258,
+            15
+          ],
+          "active_fraction": 0.09619430101357812,
+          "twin_given_active": 0.02982107355864811,
+          "true_seam": 0.5,
+          "independent_seam": 0.5011047037852409,
+          "seam_delta": -0.001104703785240857
+        },
+        {
+          "layer": 3,
+          "n": 83,
+          "counts": [
+            78,
+            3,
+            2,
+            0
+          ],
+          "active_fraction": 0.060240963855421686,
+          "twin_given_active": 0.0,
+          "true_seam": 0.25,
+          "independent_seam": 0.52,
+          "seam_delta": -0.27
+        }
+      ]
+    },
+    {
+      "seed": 16,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49612583419652717,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.0004637254104742361
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            35614,
+            43405,
+            43698,
+            52826
+          ],
+          "active_fraction": 0.7971209333325738,
+          "twin_given_active": 0.3775200280142072,
+          "true_seam": 0.429070664913384,
+          "independent_seam": 0.4287415064725888,
+          "seam_delta": 0.0003291584407952297
+        },
+        {
+          "layer": 2,
+          "n": 23321,
+          "counts": [
+            2202,
+            5097,
+            4995,
+            11027
+          ],
+          "active_fraction": 0.9055786630075897,
+          "twin_given_active": 0.5221364647947346,
+          "true_seam": 0.36234491902642296,
+          "independent_seam": 0.36369841942493586,
+          "seam_delta": -0.0013535003985128968
+        },
+        {
+          "layer": 3,
+          "n": 3519,
+          "counts": [
+            207,
+            633,
+            649,
+            2030
+          ],
+          "active_fraction": 0.9411764705882353,
+          "twin_given_active": 0.6129227053140096,
+          "true_seam": 0.3122923588039867,
+          "independent_seam": 0.31217454753903245,
+          "seam_delta": 0.00011781126495424843
+        },
+        {
+          "layer": 4,
+          "n": 551,
+          "counts": [
+            23,
+            98,
+            92,
+            338
+          ],
+          "active_fraction": 0.9582577132486388,
+          "twin_given_active": 0.6401515151515151,
+          "true_seam": 0.2732447817836812,
+          "independent_seam": 0.29516758494031214,
+          "seam_delta": -0.02192280315663092
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            0,
+            19,
+            8,
+            60
+          ],
+          "active_fraction": 1.0,
+          "twin_given_active": 0.6896551724137931,
+          "true_seam": 0.2558139534883721,
+          "independent_seam": 0.2701810014532963,
+          "seam_delta": -0.014367047964924218
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49612583419652717,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": 0.0004637254104742361
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144453,
+            14671,
+            14810,
+            1609
+          ],
+          "active_fraction": 0.17710760326529681,
+          "twin_given_active": 0.05175297523319395,
+          "true_seam": 0.5001125800122229,
+          "independent_seam": 0.498670809210252,
+          "seam_delta": 0.001441770801970943
+        },
+        {
+          "layer": 2,
+          "n": 5181,
+          "counts": [
+            4657,
+            267,
+            246,
+            11
+          ],
+          "active_fraction": 0.10113877629801196,
+          "twin_given_active": 0.02099236641221374,
+          "true_seam": 0.49904397705544934,
+          "independent_seam": 0.5005827166249053,
+          "seam_delta": -0.001538739569455938
+        },
+        {
+          "layer": 3,
+          "n": 87,
+          "counts": [
+            84,
+            2,
+            1,
+            0
+          ],
+          "active_fraction": 0.034482758620689655,
+          "twin_given_active": 0.0,
+          "true_seam": 0.5,
+          "independent_seam": 0.5555555555555556,
+          "seam_delta": -0.05555555555555558
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4954840167518151,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00017809203423785336
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            35853,
+            43487,
+            43560,
+            52643
+          ],
+          "active_fraction": 0.7957594435551404,
+          "twin_given_active": 0.37685589519650653,
+          "true_seam": 0.4257600813235115,
+          "independent_seam": 0.42898995367574005,
+          "seam_delta": -0.0032298723522285466
+        },
+        {
+          "layer": 2,
+          "n": 23281,
+          "counts": [
+            2234,
+            5105,
+            5036,
+            10906
+          ],
+          "active_fraction": 0.9040419225978266,
+          "twin_given_active": 0.5181736114410604,
+          "true_seam": 0.3611612657987266,
+          "independent_seam": 0.36575342808082945,
+          "seam_delta": -0.004592162282102852
+        },
+        {
+          "layer": 3,
+          "n": 3507,
+          "counts": [
+            176,
+            656,
+            667,
+            2008
+          ],
+          "active_fraction": 0.9498146564014828,
+          "twin_given_active": 0.6028219753827679,
+          "true_seam": 0.32222222222222224,
+          "independent_seam": 0.3183082856288204,
+          "seam_delta": 0.003913936593401834
+        },
+        {
+          "layer": 4,
+          "n": 555,
+          "counts": [
+            19,
+            95,
+            106,
+            335
+          ],
+          "active_fraction": 0.9657657657657658,
+          "twin_given_active": 0.625,
+          "true_seam": 0.30467289719626167,
+          "independent_seam": 0.3048980842058365,
+          "seam_delta": -0.00022518700957480098
+        },
+        {
+          "layer": 5,
+          "n": 89,
+          "counts": [
+            2,
+            8,
+            11,
+            68
+          ],
+          "active_fraction": 0.9775280898876404,
+          "twin_given_active": 0.7816091954022989,
+          "true_seam": 0.22093023255813954,
+          "independent_seam": 0.19513806315233184,
+          "seam_delta": 0.025792169405807697
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4954840167518151,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00017809203423785336
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144117,
+            15007,
+            14884,
+            1535
+          ],
+          "active_fraction": 0.17902166420763005,
+          "twin_given_active": 0.04884490549226755,
+          "true_seam": 0.4950198886237072,
+          "independent_seam": 0.49881474713184515,
+          "seam_delta": -0.0037948585081379327
+        },
+        {
+          "layer": 2,
+          "n": 5237,
+          "counts": [
+            4769,
+            210,
+            243,
+            15
+          ],
+          "active_fraction": 0.08936413977468016,
+          "twin_given_active": 0.03205128205128205,
+          "true_seam": 0.4925053533190578,
+          "independent_seam": 0.5019723865877712,
+          "seam_delta": -0.009467033268713398
+        },
+        {
+          "layer": 3,
+          "n": 77,
+          "counts": [
+            69,
+            4,
+            4,
+            0
+          ],
+          "active_fraction": 0.1038961038961039,
+          "twin_given_active": 0.0,
+          "true_seam": 0.2857142857142857,
+          "independent_seam": 0.5,
+          "seam_delta": -0.2142857142857143
+        },
+        {
+          "layer": 4,
+          "n": 1,
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "active_fraction": 0.0,
+          "twin_given_active": null,
+          "true_seam": null,
+          "independent_seam": null,
+          "seam_delta": null
+        }
+      ]
+    },
+    {
+      "seed": 18,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4952447593611828,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00041734942487015037
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36127,
+            43786,
+            43337,
+            52293
+          ],
+          "active_fraction": 0.7941985724295472,
+          "twin_given_active": 0.37508607333448096,
+          "true_seam": 0.42841157694652654,
+          "independent_seam": 0.42966040485422063,
+          "seam_delta": -0.0012488279076940945
+        },
+        {
+          "layer": 2,
+          "n": 23235,
+          "counts": [
+            2267,
+            4973,
+            5019,
+            10976
+          ],
+          "active_fraction": 0.9024316763503335,
+          "twin_given_active": 0.5234643265929034,
+          "true_seam": 0.3618543425382744,
+          "independent_seam": 0.3629949558135571,
+          "seam_delta": -0.001140613275282698
+        },
+        {
+          "layer": 3,
+          "n": 3494,
+          "counts": [
+            201,
+            651,
+            656,
+            1986
+          ],
+          "active_fraction": 0.9424728105323411,
+          "twin_given_active": 0.6030974795019739,
+          "true_seam": 0.3195625759416768,
+          "independent_seam": 0.3181378678364113,
+          "seam_delta": 0.0014247081052655153
+        },
+        {
+          "layer": 4,
+          "n": 548,
+          "counts": [
+            24,
+            92,
+            91,
+            341
+          ],
+          "active_fraction": 0.9562043795620438,
+          "twin_given_active": 0.6507633587786259,
+          "true_seam": 0.29636711281070743,
+          "independent_seam": 0.2882553464250335,
+          "seam_delta": 0.008111766385673957
+        },
+        {
+          "layer": 5,
+          "n": 87,
+          "counts": [
+            4,
+            14,
+            11,
+            58
+          ],
+          "active_fraction": 0.9540229885057471,
+          "twin_given_active": 0.6987951807228916,
+          "true_seam": 0.2804878048780488,
+          "independent_seam": 0.2564958629699521,
+          "seam_delta": 0.023991941908096726
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.4952447593611828,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00041734942487015037
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144316,
+            14790,
+            14920,
+            1517
+          ],
+          "active_fraction": 0.1778880388280934,
+          "twin_given_active": 0.0485797546994588,
+          "true_seam": 0.5014090821751105,
+          "independent_seam": 0.4988286692676672,
+          "seam_delta": 0.0025804129074432636
+        },
+        {
+          "layer": 2,
+          "n": 5204,
+          "counts": [
+            4754,
+            208,
+            230,
+            12
+          ],
+          "active_fraction": 0.08647194465795542,
+          "twin_given_active": 0.02666666666666667,
+          "true_seam": 0.49665924276169265,
+          "independent_seam": 0.5008395061728395,
+          "seam_delta": -0.004180263411146801
+        },
+        {
+          "layer": 3,
+          "n": 74,
+          "counts": [
+            71,
+            2,
+            1,
+            0
+          ],
+          "active_fraction": 0.04054054054054054,
+          "twin_given_active": 0.0,
+          "true_seam": 0.5,
+          "independent_seam": 0.5555555555555556,
+          "seam_delta": -0.05555555555555558
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "orient": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49520203482714126,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00046007395891167757
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            36237,
+            43773,
+            43435,
+            52098
+          ],
+          "active_fraction": 0.7935719453353309,
+          "twin_given_active": 0.37398245588847573,
+          "true_seam": 0.4316858691360683,
+          "independent_seam": 0.43007150484191714,
+          "seam_delta": 0.0016143642941511827
+        },
+        {
+          "layer": 2,
+          "n": 23217,
+          "counts": [
+            2294,
+            5131,
+            4937,
+            10855
+          ],
+          "active_fraction": 0.9011930912693286,
+          "twin_given_active": 0.5188070544377001,
+          "true_seam": 0.3644011088806042,
+          "independent_seam": 0.36546260598632396,
+          "seam_delta": -0.0010614971057197886
+        },
+        {
+          "layer": 3,
+          "n": 3487,
+          "counts": [
+            203,
+            670,
+            617,
+            1997
+          ],
+          "active_fraction": 0.941783768282191,
+          "twin_given_active": 0.6080998781973204,
+          "true_seam": 0.3116052391105696,
+          "independent_seam": 0.31523750038944215,
+          "seam_delta": -0.0036322612788725617
+        },
+        {
+          "layer": 4,
+          "n": 547,
+          "counts": [
+            15,
+            109,
+            77,
+            346
+          ],
+          "active_fraction": 0.9725776965265083,
+          "twin_given_active": 0.650375939849624,
+          "true_seam": 0.288135593220339,
+          "independent_seam": 0.2903146022952117,
+          "seam_delta": -0.0021790090748727287
+        },
+        {
+          "layer": 5,
+          "n": 88,
+          "counts": [
+            0,
+            10,
+            12,
+            66
+          ],
+          "active_fraction": 1.0,
+          "twin_given_active": 0.75,
+          "true_seam": 0.21839080459770116,
+          "independent_seam": 0.2190082644628099,
+          "seam_delta": -0.0006174598651087493
+        }
+      ],
+      "twin_only": [
+        {
+          "layer": 0,
+          "n": 3000000,
+          "counts": [
+            1946740,
+            477461,
+            477694,
+            98105
+          ],
+          "active_fraction": 0.35108666666666666,
+          "twin_given_active": 0.09314414294666085,
+          "true_seam": 0.49520203482714126,
+          "independent_seam": 0.49566210878605294,
+          "seam_delta": -0.00046007395891167757
+        },
+        {
+          "layer": 1,
+          "n": 175543,
+          "counts": [
+            144363,
+            14760,
+            14848,
+            1572
+          ],
+          "active_fraction": 0.17762029816056465,
+          "twin_given_active": 0.0504169339320077,
+          "true_seam": 0.49873312165239425,
+          "independent_seam": 0.4987330491371873,
+          "seam_delta": 7.251520695028546e-08
+        },
+        {
+          "layer": 2,
+          "n": 5196,
+          "counts": [
+            4674,
+            242,
+            264,
+            16
+          ],
+          "active_fraction": 0.10046189376443418,
+          "twin_given_active": 0.03065134099616858,
+          "true_seam": 0.510556621880998,
+          "independent_seam": 0.5004183731888845,
+          "seam_delta": 0.01013824869211355
+        },
+        {
+          "layer": 3,
+          "n": 86,
+          "counts": [
+            82,
+            1,
+            3,
+            0
+          ],
+          "active_fraction": 0.046511627906976744,
+          "twin_given_active": 0.0,
+          "true_seam": 0.3333333333333333,
+          "independent_seam": 0.625,
+          "seam_delta": -0.2916666666666667
+        }
+      ]
+    }
+  ],
+  "independent_row_null_theory": [
+    {
+      "layer": 1,
+      "left_marginal": 0.5466826804397774,
+      "right_marginal": 0.5464614625068834,
+      "active_probability": 0.7944031258663569,
+      "twin_given_active": 0.3760572023863882
+    },
+    {
+      "layer": 2,
+      "left_marginal": 0.6881678365043925,
+      "right_marginal": 0.6878893658819957,
+      "active_probability": 0.9026738657129967,
+      "twin_given_active": 0.5244234431219289
+    },
+    {
+      "layer": 3,
+      "left_marginal": 0.7623659691984415,
+      "right_marginal": 0.7620574739234875,
+      "active_probability": 0.9434567584293334,
+      "twin_given_active": 0.6157851745741785
+    },
+    {
+      "layer": 4,
+      "left_marginal": 0.8080560792925244,
+      "right_marginal": 0.807729095281654,
+      "active_probability": 0.9630947687103872,
+      "twin_given_active": 0.6777011225362206
+    },
+    {
+      "layer": 5,
+      "left_marginal": 0.8390203181920879,
+      "right_marginal": 0.8386808043441327,
+      "active_probability": 0.9740308872138101,
+      "twin_given_active": 0.7224311308394344
+    }
+  ],
+  "million_seam_reconstruction": {
+    "n": 1000000,
+    "counts": [
+      625068,
+      168430,
+      168587,
+      37915
+    ],
+    "active_fraction": 0.374932,
+    "twin_given_active": 0.10112500400072547,
+    "true_seam": 0.47184148549999866,
+    "independent_seam": 0.4948869544556086,
+    "seam_delta": -0.023045468955609938
+  },
+  "simple_wheel_sequence_controls": [
+    {
+      "prime_cutoff": 5,
+      "n": 1000000,
+      "counts": [
+        0,
+        199999,
+        200000,
+        600001
+      ],
+      "active_fraction": 1.0,
+      "twin_given_active": 0.600001,
+      "true_seam": 0.3999993999994,
+      "independent_seam": 0.3199994,
+      "seam_delta": 0.0799999999994
+    },
+    {
+      "prime_cutoff": 7,
+      "n": 1000000,
+      "counts": [
+        57142,
+        257142,
+        257144,
+        428572
+      ],
+      "active_fraction": 0.942858,
+      "twin_given_active": 0.4545456473827448,
+      "true_seam": 0.4242435491278105,
+      "independent_seam": 0.3966941272249505,
+      "seam_delta": 0.027549421902859972
+    },
+    {
+      "prime_cutoff": 13,
+      "n": 1000000,
+      "counts": [
+        145854,
+        278719,
+        278721,
+        296706
+      ],
+      "active_fraction": 0.854146,
+      "twin_given_active": 0.3473715266476691,
+      "true_seam": 0.4411674832727464,
+      "independent_seam": 0.4396665112399752,
+      "seam_delta": 0.0015009720327712195
+    },
+    {
+      "prime_cutoff": 31,
+      "n": 1000000,
+      "counts": [
+        269157,
+        272286,
+        272277,
+        186280
+      ],
+      "active_fraction": 0.730843,
+      "twin_given_active": 0.2548837438410165,
+      "true_seam": 0.45411456922289634,
+      "independent_seam": 0.46751713863861755,
+      "seam_delta": -0.01340256941572121
+    }
+  ],
+  "haar_identity_reconstruction": {
+    "N": 262144,
+    "twin_count": 12088.0,
+    "coarse_bed": 13565.411853790283,
+    "signed_detail_sum": -1477.4118537902827,
+    "roundtrip_error": 0.0,
+    "detail_products_fine_to_coarse": [
+      -27.0,
+      -1041.2499999999998,
+      -220.37499999999994,
+      -181.9999999999999,
+      -62.624999999999964,
+      -32.18749999999997,
+      -11.210937499999982,
+      -9.445312499999986,
+      -0.5683593749999981,
+      -2.5156249999999867,
+      1.4082031249999976,
+      1.7153320312499998,
+      4.718627929687484,
+      6.890197753906263,
+      10.863586425781246,
+      16.95996093749995,
+      27.381362915039034,
+      41.82860946655275
+    ],
+    "meaning": "An orthonormal identity valid for arbitrary real sequences; not evidence of a prime-specific gate."
+  },
+  "new_window_protocol_baselines": [
+    {
+      "target": "activity",
+      "evaluation": "all_pairs_descriptive",
+      "window_size": 512,
+      "threshold_train_median_count": 197.0,
+      "n": 1952,
+      "positive_fraction": 0.2735655737704918,
+      "trend_only_auc": 0.8991643027315995,
+      "previous_count_auc": 0.811379772111377
+    },
+    {
+      "target": "activity",
+      "evaluation": "chronological_heldout_second_half",
+      "window_size": 512,
+      "threshold_train_median_count": 197.0,
+      "n": 977,
+      "positive_fraction": 0.05424769703172978,
+      "trend_only_auc": 0.6479825206240301,
+      "previous_count_auc": 0.44217103651065914
+    },
+    {
+      "target": "twins",
+      "evaluation": "all_pairs_descriptive",
+      "window_size": 512,
+      "threshold_train_median_count": 21.0,
+      "n": 1952,
+      "positive_fraction": 0.2863729508196721,
+      "trend_only_auc": 0.7719545850900298,
+      "previous_count_auc": 0.6356514234859448
+    },
+    {
+      "target": "twins",
+      "evaluation": "chronological_heldout_second_half",
+      "window_size": 512,
+      "threshold_train_median_count": 21.0,
+      "n": 977,
+      "positive_fraction": 0.13613101330603888,
+      "trend_only_auc": 0.5881587855895662,
+      "previous_count_auc": 0.48336332537504895
+    }
+  ],
+  "elapsed_seconds": 2.369145937999974
+}

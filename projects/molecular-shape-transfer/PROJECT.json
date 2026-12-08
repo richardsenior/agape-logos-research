@@ -1,0 +1,73 @@
+{
+  "id": "molecular-shape-transfer",
+  "title": "Molecular Shape Transfer — przenoszenie kształtu oddziaływania między cząsteczkami",
+  "summary": "Przenoszenie krzywej energii dimeru z kotwicy wodnej przy zadanej energii równowagi i skali odległości celu.",
+  "category": "method",
+  "versions": [
+    "K124.C9"
+  ],
+  "strengths": [
+    "Mały, w pełni przejrzysty algorytm i zewnętrzne referencyjne obliczenia S66x8.",
+    "Dobry wynik na pięciu wybranych układach wodorowych i jawne porażki dla innych rodzin."
+  ],
+  "limitations": [
+    "E(re) i re celu są podane; nie jest to ab initio force field.",
+    "Źródłowy status PASS jest stałym napisem, dlatego używać metryk liczbowych.",
+    "Mały wybrany podzbiór benchmarku; brak dowodu szerokiej nowości."
+  ],
+  "next_step": "Pełny S66x8, leave-family-out, identyczna liczba kotwic dla baseline; również siły/pochodne.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Ponowne pełne obliczenie małego modelu: kotwica wodna i 12 układów nowych/stress, w tym 5 wybranych wodorowych. Średni względny MAE dla tych pięciu wynosi 1,8929%, dla wszystkich dwunastu 14,2203%; występują błędy przekraczające 50%. Odwzorowanie samej kotwicy ma błąd numerycznie zerowy. Zakres niewykonany ponownie: Dane referencyjne i wybór układów pochodzą z archiwalnej konfiguracji; nie dodano nowych cząsteczek ani niezależnego pomiaru.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1rbra74CvpMZTzIf63E2fHHDu2YelLXjV/view",
+      "version": "c9"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Znormalizowany kształt kotwicy wodnej przenosi się na pięć wybranych układów wodorowych z około 1,89% średnim względnym MAE.",
+      "status": "TRANSFER",
+      "evidence": "verification/holdout/k124_c9_new_molecule_holdout_summary.json",
+      "limits": "Energia i skala równowagi celu podane; 12 układów łącznie ma 14,22% błędu."
+    }
+  ],
+  "title_en": "Molecular Shape Transfer - transferring interaction curves between molecules",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Molecular Shape Transfer sprawdza, czy kształt krzywej energii oddziaływania można przenieść między parami cząsteczek po odpowiednim przeskalowaniu. Punktem odniesienia jest para cząsteczek wody. Jej krzywa zostaje znormalizowana, a następnie wykorzystana do odtworzenia przebiegu energii w innych układach. Projekt bada w ten sposób zakres wspólnej struktury różnych oddziaływań. Jest to prosty, przejrzysty eksperyment: niewielka liczba założeń pozwala dokładnie zobaczyć zarówno działanie metody, jak i przyczyny jej ograniczeń.\n\nModel korzysta z podanej energii minimum oraz odpowiadającej mu odległości badanego układu. Na tej podstawie przewiduje pozostały kształt krzywej. Porównanie wykonano z referencyjnymi obliczeniami chemii kwantowej S66x8. Dla pięciu wybranych układów z wiązaniem wodorowym średni względny błąd bezwzględny wyniósł około 1,9%. W całej próbie 12 nowych układów wzrósł do około 14,2%, a niektóre przypadki oddziaływań dyspersyjnych dały znacznie większe odchylenia. Wyniki wskazują więc na wyraźną zależność jakości transferu od rodziny oddziaływania.\n\nProjekt może służyć jako niewielki wzorzec porównawczy dla metod przenoszenia informacji między podobnymi układami molekularnymi. Jego zakres obejmuje przewidywanie kształtu przy znanych punktach odniesienia, co pozwala oddzielić to zadanie od obliczania całej energii od podstaw. Następnym krokiem jest badanie pełnego zestawu referencyjnego, sprawdzanie nowych rodzin cząsteczek oraz ocena pochodnych energii, związanych z siłami. Szczególnie istotne będzie porównanie metod korzystających z dokładnie takiej samej informacji wejściowej.",
+  "description_en": "Molecular Shape Transfer tests whether an interaction energy curve can be transferred between molecular pairs after rescaling. A water dimer supplies the reference shape. Its normalized curve is used to predict energies in other systems, exploring how much structure different interactions share. The algorithm is small and transparent, making both its successful behavior and its limitations directly inspectable.\n\nThe model receives the target system's equilibrium energy and corresponding distance. It then predicts the remaining curve shape from those anchors. Evaluation uses S66x8 reference calculations from quantum chemistry. For five selected systems with hydrogen bonds, mean relative absolute error is approximately 1.9%. Across all 12 new or stress systems, the mean increases to approximately 14.2%, with substantially larger errors for some dispersion interactions. These results show that transfer quality depends strongly on the interaction family.\n\nThe project can serve as a compact benchmark for transferring information between related molecular systems. Its task is shape prediction with supplied anchors, so it does not calculate the complete energy surface from first principles. Further work should cover the full reference collection, hold out entire molecular families and evaluate energy derivatives associated with forces. Comparisons must receive the same input information. The key question is how much predictive value remains once target anchors and family selection are accounted for.",
+  "summary_en": "Molecular Shape Transfer tests whether an interaction energy curve can be transferred between molecular pairs after rescaling.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "C",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Pełne ponowne obliczenie małego C9 z referencji S66x8, wraz z negatywnymi układami. Energia równowagi celu jest wejściem.",
+    "report": "verification/latest.json"
+  }
+}

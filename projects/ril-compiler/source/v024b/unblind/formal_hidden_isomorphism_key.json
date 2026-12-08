@@ -1,0 +1,39 @@
+{
+  "action_forward": {
+    "REFLECT": "G1_a5cb13",
+    "ROTATE": "G0_bd136d"
+  },
+  "action_inverse": {
+    "G0_bd136d": "ROTATE",
+    "G1_a5cb13": "REFLECT"
+  },
+  "exact_target_sha256": "06499ae3b8aeb6af22930200c477a18edcb526983a5ee5ae07d42af9809697e8",
+  "near_miss_mutation": {
+    "mutated_target": "X00_12f7a183",
+    "opaque_action": "G0_bd136d",
+    "opaque_state": "X06_44b0d25d",
+    "original_target": "X02_4e8d0be0"
+  },
+  "near_miss_sha256": "7a7b4c25e9f5416dff2440d0dac7f5520c97d925cd440e8dfadd3a885b60b503",
+  "seed": 2402,
+  "state_forward": {
+    "R0": "X00_12f7a183",
+    "R0F": "X03_9bb5dc92",
+    "R1": "X06_44b0d25d",
+    "R1F": "X04_fcb5ccc4",
+    "R2": "X02_4e8d0be0",
+    "R2F": "X07_01ebdec1",
+    "R3": "X05_954afd01",
+    "R3F": "X01_7f0a4376"
+  },
+  "state_inverse": {
+    "X00_12f7a183": "R0",
+    "X01_7f0a4376": "R3F",
+    "X02_4e8d0be0": "R2",
+    "X03_9bb5dc92": "R0F",
+    "X04_fcb5ccc4": "R1F",
+    "X05_954afd01": "R3",
+    "X06_44b0d25d": "R1",
+    "X07_01ebdec1": "R2F"
+  }
+}

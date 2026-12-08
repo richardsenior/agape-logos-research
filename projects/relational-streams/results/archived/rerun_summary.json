@@ -1,0 +1,183 @@
+{
+  "audit_date": "2026-11-16",
+  "source_drive_id": "1NYwXeyPcMpPAk5qaarZI9Z0ks_d2UbFo",
+  "source_url": "https://drive.google.com/file/d/1NYwXeyPcMpPAk5qaarZI9Z0ks_d2UbFo/view",
+  "command": "python evaluate_blind_challenge.py --challenge public/CHALLENGE.json --output predictions_rerun.json",
+  "world_count": 24,
+  "predictions_equal": true,
+  "predictions_byte_identical": true,
+  "sha256_rerun": "b88ea3f52ba77b2e2ab185da6c2d259b8a2dda46316bc9fe61db1f0a1ad5ccf5",
+  "score_source_note": "Archived scoring labels were checked against byte-identical rerun predictions; the robustness campaign of 26 parameter settings times 12 realizations and the package-integrity verifier were not rerun.",
+  "reported_exact_worlds": 24,
+  "reported_false_axis_birth": 0,
+  "world_summary": [
+    {
+      "world_id": "W000",
+      "private_tag": "dual_zero",
+      "expected_overall": "RETURN_ZERO",
+      "predicted_overall": "RETURN_ZERO",
+      "world_exact": true
+    },
+    {
+      "world_id": "W001",
+      "private_tag": "dual_sparse_loop_replicates",
+      "expected_overall": "HOLONOMY_EXTEND_Z2",
+      "predicted_overall": "HOLONOMY_EXTEND_Z2",
+      "world_exact": true
+    },
+    {
+      "world_id": "W002",
+      "private_tag": "factor_6x2",
+      "expected_overall": "OTHER_FACTORISED_CODE",
+      "predicted_overall": "OTHER_FACTORISED_CODE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W003",
+      "private_tag": "dual_short",
+      "expected_overall": "HOLONOMY_EXTEND_Z2",
+      "predicted_overall": "HOLONOMY_EXTEND_Z2",
+      "world_exact": true
+    },
+    {
+      "world_id": "W004",
+      "private_tag": "dual_gauge",
+      "expected_overall": "RETURN_GAUGE",
+      "predicted_overall": "RETURN_GAUGE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W005",
+      "private_tag": "factor_4x3",
+      "expected_overall": "OTHER_FACTORISED_CODE",
+      "predicted_overall": "OTHER_FACTORISED_CODE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W006",
+      "private_tag": "dual_memorize",
+      "expected_overall": "MEMORIZATION_REJECTED",
+      "predicted_overall": "MEMORIZATION_REJECTED",
+      "world_exact": true
+    },
+    {
+      "world_id": "W007",
+      "private_tag": "dual_long",
+      "expected_overall": "HOLONOMY_EXTEND_Z2",
+      "predicted_overall": "HOLONOMY_EXTEND_Z2",
+      "world_exact": true
+    },
+    {
+      "world_id": "W008",
+      "private_tag": "dual_high_noise_long",
+      "expected_overall": "HOLONOMY_EXTEND_Z2",
+      "predicted_overall": "HOLONOMY_EXTEND_Z2",
+      "world_exact": true
+    },
+    {
+      "world_id": "W009",
+      "private_tag": "unstable_loop",
+      "expected_overall": "NO_STABLE_LOOP",
+      "predicted_overall": "NO_STABLE_LOOP",
+      "world_exact": true
+    },
+    {
+      "world_id": "W010",
+      "private_tag": "dual_no_orbit_coverage",
+      "expected_overall": "NO_LOOP_EVIDENCE",
+      "predicted_overall": "NO_LOOP_EVIDENCE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W011",
+      "private_tag": "random_regular_control",
+      "expected_overall": "STABLE_NONCODE_RELATION",
+      "predicted_overall": "STABLE_NONCODE_RELATION",
+      "world_exact": true
+    },
+    {
+      "world_id": "W012",
+      "private_tag": "factor_2x8",
+      "expected_overall": "OTHER_FACTORISED_CODE",
+      "predicted_overall": "OTHER_FACTORISED_CODE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W013",
+      "private_tag": "low_bed_few_sessions",
+      "expected_overall": "INSUFFICIENT_RELATIONAL_BED",
+      "predicted_overall": "INSUFFICIENT_RELATIONAL_BED",
+      "world_exact": true
+    },
+    {
+      "world_id": "W014",
+      "private_tag": "dual_more_background_noise",
+      "expected_overall": "HOLONOMY_EXTEND_Z2",
+      "predicted_overall": "HOLONOMY_EXTEND_Z2",
+      "world_exact": true
+    },
+    {
+      "world_id": "W015",
+      "private_tag": "dual_unstable_cocycle",
+      "expected_overall": "NO_STABLE_COCYCLE",
+      "predicted_overall": "NO_STABLE_COCYCLE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W016",
+      "private_tag": "geometry_no_loop",
+      "expected_overall": "NO_LOOP_EVIDENCE",
+      "predicted_overall": "NO_LOOP_EVIDENCE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W017",
+      "private_tag": "order12_c4_noisy",
+      "expected_overall": "TRANSFORM_EXTEND_C4",
+      "predicted_overall": "TRANSFORM_EXTEND_C4",
+      "world_exact": true
+    },
+    {
+      "world_id": "W018",
+      "private_tag": "low_bed_short_context",
+      "expected_overall": "INSUFFICIENT_RELATIONAL_BED",
+      "predicted_overall": "INSUFFICIENT_RELATIONAL_BED",
+      "world_exact": true
+    },
+    {
+      "world_id": "W019",
+      "private_tag": "rotation3_only",
+      "expected_overall": "STABLE_AUTOMORPHISM_OTHER",
+      "predicted_overall": "STABLE_AUTOMORPHISM_OTHER",
+      "world_exact": true
+    },
+    {
+      "world_id": "W020",
+      "private_tag": "rewired_regular_control",
+      "expected_overall": "STABLE_NONCODE_RELATION",
+      "predicted_overall": "STABLE_NONCODE_RELATION",
+      "world_exact": true
+    },
+    {
+      "world_id": "W021",
+      "private_tag": "dual_high_noise_gauge",
+      "expected_overall": "RETURN_GAUGE",
+      "predicted_overall": "RETURN_GAUGE",
+      "world_exact": true
+    },
+    {
+      "world_id": "W022",
+      "private_tag": "dual_no_fiber",
+      "expected_overall": "NO_FIBER_DATA",
+      "predicted_overall": "NO_FIBER_DATA",
+      "world_exact": true
+    },
+    {
+      "world_id": "W023",
+      "private_tag": "order12_c4",
+      "expected_overall": "TRANSFORM_EXTEND_C4",
+      "predicted_overall": "TRANSFORM_EXTEND_C4",
+      "world_exact": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-16T00:14:07.817134+00:00",
+  "python": "3.12.14",
+  "status": "passed",
+  "scope": "Ukierunkowane odtworzenie z tej paczki. Status nie oznacza prawdziwości wszystkich hipotez źródłowych.",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "checks": {
+    "computed_metrics": {
+      "module": "K124.C9",
+      "gate_result": "PASS_SECOND_EXTERNAL_NEW_MOLECULE_SHAPE_WITNESS",
+      "claim_boundary": "external new-molecule radial/tail shape witness, not arbitrary-molecule ab-initio force prediction",
+      "source": "S66x8 2022 sterling-silver reference table, selected molecules",
+      "frozen_anchor": "Water-Water",
+      "system_count": 13,
+      "new_or_stress_holdout_count": 12,
+      "hbond_holdout_count": 5,
+      "hbond_mean_relative_mae": 0.018928584850076754,
+      "hbond_mean_corr": 0.9993266239828575,
+      "hbond_pass_count": 5,
+      "stress_expected_fail_count": 3,
+      "overall_mean_relative_mae": 0.1422028845319777,
+      "water_anchor_self_mae": 6.344131569286608e-17
+    },
+    "gate_string_not_used_as_acceptance": true,
+    "scope": "Pełne ponowne obliczenie małego C9 z referencji S66x8, wraz z negatywnymi układami. Energia równowagi celu jest wejściem."
+  }
+}

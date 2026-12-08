@@ -1,0 +1,84 @@
+{
+  "all_byte_match": true,
+  "kernel_file_count": 9,
+  "kernel_files": [
+    {
+      "byte_match": true,
+      "bytes": 872,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/__init__.py",
+      "parent_sha256": "1bc3ceddd2602b6320cffe419d3acf0c3b87174b40d7eda59a1d41c8a9731162",
+      "path": "src/relational_kernel/__init__.py",
+      "sha256": "1bc3ceddd2602b6320cffe419d3acf0c3b87174b40d7eda59a1d41c8a9731162"
+    },
+    {
+      "byte_match": true,
+      "bytes": 3367,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/canonical.py",
+      "parent_sha256": "3b3dd8ef5bd93f4001cbc680f855a6fb5ed82ee3415607d0bda7a032165470f5",
+      "path": "src/relational_kernel/canonical.py",
+      "sha256": "3b3dd8ef5bd93f4001cbc680f855a6fb5ed82ee3415607d0bda7a032165470f5"
+    },
+    {
+      "byte_match": true,
+      "bytes": 2351,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/causal.py",
+      "parent_sha256": "4b71e5b7abad099c1d5134da5845feb631757948387a3334c6535f0fecf89feb",
+      "path": "src/relational_kernel/causal.py",
+      "sha256": "4b71e5b7abad099c1d5134da5845feb631757948387a3334c6535f0fecf89feb"
+    },
+    {
+      "byte_match": true,
+      "bytes": 2228,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/compiler.py",
+      "parent_sha256": "a21236aeb105bd007b74c9b45fbd9384e08dfa28ac442576864b8b37aec1b69c",
+      "path": "src/relational_kernel/compiler.py",
+      "sha256": "a21236aeb105bd007b74c9b45fbd9384e08dfa28ac442576864b8b37aec1b69c"
+    },
+    {
+      "byte_match": true,
+      "bytes": 2456,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/contracts.py",
+      "parent_sha256": "e7e15d86d26fc808c1297f37df799906da04c8c1585ff7e6304b6064ee2bc330",
+      "path": "src/relational_kernel/contracts.py",
+      "sha256": "e7e15d86d26fc808c1297f37df799906da04c8c1585ff7e6304b6064ee2bc330"
+    },
+    {
+      "byte_match": true,
+      "bytes": 185,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/decision.py",
+      "parent_sha256": "bba18ff962e44f3bf5a5f3b9bacdeb93bb36ea21ba5dc2bba91826dd2f2414e0",
+      "path": "src/relational_kernel/decision.py",
+      "sha256": "bba18ff962e44f3bf5a5f3b9bacdeb93bb36ea21ba5dc2bba91826dd2f2414e0"
+    },
+    {
+      "byte_match": true,
+      "bytes": 888,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/ledger.py",
+      "parent_sha256": "9d4fb101b45d0b17e2b1133c0725a7f4a62ef7138c915b934c76ce19593567c8",
+      "path": "src/relational_kernel/ledger.py",
+      "sha256": "9d4fb101b45d0b17e2b1133c0725a7f4a62ef7138c915b934c76ce19593567c8"
+    },
+    {
+      "byte_match": true,
+      "bytes": 2872,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/model.py",
+      "parent_sha256": "1c417860f3115af8dbfb3764e236d7441e02be3999078c99e874d3361da6a158",
+      "path": "src/relational_kernel/model.py",
+      "sha256": "1c417860f3115af8dbfb3764e236d7441e02be3999078c99e874d3361da6a158"
+    },
+    {
+      "byte_match": true,
+      "bytes": 3240,
+      "parent_member": "RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8/src/relational_kernel/runtime.py",
+      "parent_sha256": "e8b2af4ce980893fbe0e198803a79bad3b24c276738463b88ada886e14c0faaa",
+      "path": "src/relational_kernel/runtime.py",
+      "sha256": "e8b2af4ce980893fbe0e198803a79bad3b24c276738463b88ada886e14c0faaa"
+    }
+  ],
+  "parent_artifact": {
+    "bytes": 2814625,
+    "path": "sources/parent/RNQL_DEVELOPMENTAL_MOTOR_TRACE_LEARNER_v0_8.zip",
+    "sha256": "da3d9d18804428275f1f8661788a2f8f6e3bd20ab4d1a692d5d92bd2fbb007b9"
+  },
+  "schema": "rnql-parent-kernel-lock/v0.9"
+}

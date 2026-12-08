@@ -1,0 +1,34 @@
+{
+  "coefficient_count": 17,
+  "config": {
+    "direct_ridge": 0.08,
+    "harmonic_count": 8,
+    "history_depth": 3,
+    "loop_domain_count": 96,
+    "memory_forgetting": 0.72,
+    "memory_rank": 8,
+    "minimum_training_loops": 24,
+    "partial_prior_floor": 0.2,
+    "partial_prior_strength": 30.0,
+    "port_softness": 5.0,
+    "prediction_sigma_growth": 0.35,
+    "transition_ridge": 0.08
+  },
+  "explicit_state_contract": "Fourier coefficients, descriptors, ports, memory and model weights are public JSON arrays",
+  "fit_summary": {
+    "coefficient_count": 17,
+    "direct_residual_rms": 1.1284067302930088,
+    "explicit_state_count": 60,
+    "memory_rank": 8,
+    "training_loop_count": 60,
+    "transition_feature_count": 139,
+    "transition_residual_rms": 0.006385936161356072
+  },
+  "input_future_contract": "future displacement command is a known environment port",
+  "memory_rank": 8,
+  "output_future_contract": "future restoring force is never read by forecast runtime",
+  "schema": "rnql-hysteretic-trajectory-dna-explicit-state-model/v0.9B",
+  "trajectory_dna_contract": "A/C/G/T encodes only face changes; no continuous values are hidden in DNA",
+  "transition_feature_count": 139,
+  "update_contract": "trajectory DNA and explicit state are recomputed after each completed loop; current loop is updated by partial readback"
+}

@@ -1,0 +1,294 @@
+{
+  "difference_graph": {
+    "answer": {
+      "answer_token_id": "ea87c95d9a685a7cec28ac65c4b3e06acb1efbf1c067f96f13b48790a811f636",
+      "operator_id": "DIFFERENCE",
+      "realization": {
+        "environment": "ORIENTED_GRAPH",
+        "observer": "EDGE_READBACK",
+        "operator_id": "DIFFERENCE",
+        "ports": [
+          "node_state",
+          "orientation"
+        ],
+        "realization_id": "GRAPH_EDGE_DIFFERENCE"
+      },
+      "witness": {
+        "evidence": {
+          "antisymmetric": true,
+          "forward": 5,
+          "node_state": [
+            2,
+            7
+          ],
+          "reverse": -5
+        },
+        "law": "d(x)_edge = x_target - x_source and reversing orientation changes sign",
+        "operator_id": "DIFFERENCE",
+        "witness_id": "ff040f3a0f151b475f3ccd3644842ac4d4922eaddef9cf82fde6702cebbe85e8"
+      }
+    },
+    "canonical_surface": "What is the difference between node A and node B?",
+    "cycle_identity": true,
+    "query_token": {
+      "frame_id": "267115ea2e2d701e3aaf7bfbd0e2cf798b501323da303bb1ecb287ac3afe39ac",
+      "operator_id": "DIFFERENCE",
+      "prime": 2,
+      "roles": [
+        [
+          "source",
+          "node A"
+        ],
+        [
+          "target",
+          "node B"
+        ]
+      ],
+      "schema": "rnql-relational-interlingua-frame/v0.3",
+      "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+    },
+    "reason": "BOOK_FRAME_AND_WORLD_REALIZATION_COHERENT",
+    "status": "PASS",
+    "surface": "What is the difference between node A and node B?",
+    "world": {
+      "context": {
+        "environment": "ORIENTED_GRAPH",
+        "observer": "EDGE_READBACK"
+      },
+      "frame": {
+        "frame_id": "267115ea2e2d701e3aaf7bfbd0e2cf798b501323da303bb1ecb287ac3afe39ac",
+        "operator_id": "DIFFERENCE",
+        "prime": 2,
+        "roles": [
+          [
+            "source",
+            "node A"
+          ],
+          [
+            "target",
+            "node B"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+      },
+      "realization_fiber": [
+        {
+          "environment": "ORIENTED_GRAPH",
+          "observer": "EDGE_READBACK",
+          "operator_id": "DIFFERENCE",
+          "ports": [
+            "node_state",
+            "orientation"
+          ],
+          "realization_id": "GRAPH_EDGE_DIFFERENCE"
+        }
+      ],
+      "reason": "CONTEXT_SELECTS_ONE_WORLD_REALIZATION",
+      "status": "PASS"
+    }
+  },
+  "difference_hydrogen": {
+    "answer": {
+      "answer_token_id": "059aad5bcde98d78dc5fd00daed583c9a38463fc50b22e2cdefda88f64e75281",
+      "operator_id": "DIFFERENCE",
+      "realization": {
+        "environment": "VACUUM",
+        "observer": "COMMON_F1_REGISTER",
+        "operator_id": "DIFFERENCE",
+        "ports": [
+          "J12",
+          "J32"
+        ],
+        "realization_id": "HYDROGEN_FREQUENCY_DIFFERENCE"
+      },
+      "witness": {
+        "evidence": {
+          "antisymmetric": true,
+          "forward": 5,
+          "node_state": [
+            2,
+            7
+          ],
+          "reverse": -5
+        },
+        "law": "d(x)_edge = x_target - x_source and reversing orientation changes sign",
+        "operator_id": "DIFFERENCE",
+        "witness_id": "ff040f3a0f151b475f3ccd3644842ac4d4922eaddef9cf82fde6702cebbe85e8"
+      }
+    },
+    "canonical_surface": "What is the difference between transition J32 and transition J12?",
+    "cycle_identity": true,
+    "query_token": {
+      "frame_id": "bbec67a106c33d787d3170669cd2a4c96b1a5632cc5c8508530909ae0b56806f",
+      "operator_id": "DIFFERENCE",
+      "prime": 2,
+      "roles": [
+        [
+          "source",
+          "transition J32"
+        ],
+        [
+          "target",
+          "transition J12"
+        ]
+      ],
+      "schema": "rnql-relational-interlingua-frame/v0.3",
+      "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+    },
+    "reason": "BOOK_FRAME_AND_WORLD_REALIZATION_COHERENT",
+    "status": "PASS",
+    "surface": "What is the difference between transition J32 and transition J12?",
+    "world": {
+      "context": {
+        "environment": "VACUUM",
+        "observer": "COMMON_F1_REGISTER"
+      },
+      "frame": {
+        "frame_id": "bbec67a106c33d787d3170669cd2a4c96b1a5632cc5c8508530909ae0b56806f",
+        "operator_id": "DIFFERENCE",
+        "prime": 2,
+        "roles": [
+          [
+            "source",
+            "transition J32"
+          ],
+          [
+            "target",
+            "transition J12"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+      },
+      "realization_fiber": [
+        {
+          "environment": "VACUUM",
+          "observer": "COMMON_F1_REGISTER",
+          "operator_id": "DIFFERENCE",
+          "ports": [
+            "J12",
+            "J32"
+          ],
+          "realization_id": "HYDROGEN_FREQUENCY_DIFFERENCE"
+        }
+      ],
+      "reason": "CONTEXT_SELECTS_ONE_WORLD_REALIZATION",
+      "status": "PASS"
+    }
+  },
+  "difference_invalid": {
+    "query_token": {
+      "frame_id": "267115ea2e2d701e3aaf7bfbd0e2cf798b501323da303bb1ecb287ac3afe39ac",
+      "operator_id": "DIFFERENCE",
+      "prime": 2,
+      "roles": [
+        [
+          "source",
+          "node A"
+        ],
+        [
+          "target",
+          "node B"
+        ]
+      ],
+      "schema": "rnql-relational-interlingua-frame/v0.3",
+      "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+    },
+    "reason": "NO_WORLD_REALIZATION_MATCHES_CONTEXT",
+    "status": "BLOCK",
+    "surface": "What is the difference between node A and node B?",
+    "world": {
+      "context": {
+        "environment": "LIQUID_WATER",
+        "observer": "EDGE_READBACK"
+      },
+      "frame": {
+        "frame_id": "267115ea2e2d701e3aaf7bfbd0e2cf798b501323da303bb1ecb287ac3afe39ac",
+        "operator_id": "DIFFERENCE",
+        "prime": 2,
+        "roles": [
+          [
+            "source",
+            "node A"
+          ],
+          [
+            "target",
+            "node B"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+      },
+      "realization_fiber": [],
+      "reason": "NO_WORLD_REALIZATION_MATCHES_CONTEXT",
+      "status": "BLOCK"
+    }
+  },
+  "difference_without_context": {
+    "query_token": {
+      "frame_id": "bbec67a106c33d787d3170669cd2a4c96b1a5632cc5c8508530909ae0b56806f",
+      "operator_id": "DIFFERENCE",
+      "prime": 2,
+      "roles": [
+        [
+          "source",
+          "transition J32"
+        ],
+        [
+          "target",
+          "transition J12"
+        ]
+      ],
+      "schema": "rnql-relational-interlingua-frame/v0.3",
+      "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+    },
+    "reason": "FRAME_UNFOLDS_TO_MULTIPLE_WORLD_REALIZATIONS",
+    "status": "ROUTE",
+    "surface": "What is the difference between transition J32 and transition J12?",
+    "world": {
+      "context": {},
+      "frame": {
+        "frame_id": "bbec67a106c33d787d3170669cd2a4c96b1a5632cc5c8508530909ae0b56806f",
+        "operator_id": "DIFFERENCE",
+        "prime": 2,
+        "roles": [
+          [
+            "source",
+            "transition J32"
+          ],
+          [
+            "target",
+            "transition J12"
+          ]
+        ],
+        "schema": "rnql-relational-interlingua-frame/v0.3",
+        "signature": "C0_NODE_STATE->C1_EDGE_RELATION"
+      },
+      "realization_fiber": [
+        {
+          "environment": "ORIENTED_GRAPH",
+          "observer": "EDGE_READBACK",
+          "operator_id": "DIFFERENCE",
+          "ports": [
+            "node_state",
+            "orientation"
+          ],
+          "realization_id": "GRAPH_EDGE_DIFFERENCE"
+        },
+        {
+          "environment": "VACUUM",
+          "observer": "COMMON_F1_REGISTER",
+          "operator_id": "DIFFERENCE",
+          "ports": [
+            "J12",
+            "J32"
+          ],
+          "realization_id": "HYDROGEN_FREQUENCY_DIFFERENCE"
+        }
+      ],
+      "reason": "FRAME_UNFOLDS_TO_MULTIPLE_WORLD_REALIZATIONS",
+      "status": "ROUTE"
+    }
+  }
+}

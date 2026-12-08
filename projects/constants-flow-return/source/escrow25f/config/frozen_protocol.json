@@ -1,0 +1,808 @@
+{
+  "gate_name": "MRK_FINITE_RESOLUTION_ESCROW_HYSTERESIS_AND_ENERGY_BOUNDED_SEAL_REOPEN_v0_25F",
+  "frozen_at": "2026-08-20",
+  "research_question": "Can a quotient center with exact relational escrow replace the ideal exact-symmetry boundary by a finite-resolution, bounded-noise and energy-feasible SEAL/REOPEN decision, with hysteresis emerging from certified lower and upper future-loss bounds rather than hand-set dual thresholds?",
+  "training_horizons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "holdout_horizons": [
+    6,
+    7,
+    8
+  ],
+  "stability_window": 2,
+  "main_refinement": 1,
+  "refinement_levels": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "refinement_networks": [
+    "single_coupled_relation_q_port",
+    "connected_chain_resolved"
+  ],
+  "return_stride_factors": [
+    1,
+    2,
+    3
+  ],
+  "architecture_horizon": 8,
+  "lift_iteration_depth": 64,
+  "linear_networks": [
+    {
+      "name": "single_coupled_relation_q_port",
+      "role": "single_active_relation",
+      "ring_count": 2,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "one active conservative relation, observed through one scalar closure port"
+    },
+    {
+      "name": "single_relation_duplicated_port",
+      "role": "duplicate_port_control",
+      "ring_count": 2,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01_a",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        },
+        {
+          "name": "q01_b",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "two raw readouts of the same relation must not create another carry"
+    },
+    {
+      "name": "parallel_disjoint_relations",
+      "role": "parallel_resolved",
+      "ring_count": 4,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r23",
+          "left": 2,
+          "right": 3,
+          "strength": "1/3"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        },
+        {
+          "name": "q23",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 2,
+              "right": 3,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "two resolved relations with no future dependency between their sources"
+    },
+    {
+      "name": "connected_chain_resolved",
+      "role": "fused_resolved",
+      "ring_count": 3,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r12",
+          "left": 1,
+          "right": 2,
+          "strength": "1/3"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        },
+        {
+          "name": "q12",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 1,
+              "right": 2,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "two source relations become one future-connected relational component"
+    },
+    {
+      "name": "connected_chain_single_port",
+      "role": "horizon_reveal",
+      "ring_count": 3,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r12",
+          "left": 1,
+          "right": 2,
+          "strength": "1/4"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "one local port reveals the full connected relation only over several returns"
+    },
+    {
+      "name": "triangle_cycle_resolved",
+      "role": "cycle_redundancy",
+      "ring_count": 3,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r12",
+          "left": 1,
+          "right": 2,
+          "strength": "1/3"
+        },
+        {
+          "name": "r20",
+          "left": 2,
+          "right": 0,
+          "strength": "1/5"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        },
+        {
+          "name": "q12",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 1,
+              "right": 2,
+              "coefficient": "1"
+            }
+          ]
+        },
+        {
+          "name": "q20",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 2,
+              "right": 0,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "three raw edges contain only two independent oriented relation modes because the cycle closes"
+    },
+    {
+      "name": "symmetric_star_resolved",
+      "role": "symmetry_resolved",
+      "ring_count": 3,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r02",
+          "left": 0,
+          "right": 2,
+          "strength": "1/4"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        },
+        {
+          "name": "q02",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 2,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "equal couplings retain two relation modes when the observer resolves both ports"
+    },
+    {
+      "name": "symmetric_star_aggregate",
+      "role": "symmetry_quotient",
+      "ring_count": 3,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r02",
+          "left": 0,
+          "right": 2,
+          "strength": "1/4"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01_plus_q02",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            },
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 2,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "a symmetric aggregate perspective identifies two sources as one oriented carry"
+    },
+    {
+      "name": "perturbed_star_aggregate",
+      "role": "symmetry_broken_reveal",
+      "ring_count": 3,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r02",
+          "left": 0,
+          "right": 2,
+          "strength": "1/3"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01_plus_q02",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            },
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 2,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "the same aggregate port can distinguish both relation modes after symmetry is broken"
+    },
+    {
+      "name": "mixed_parallel_resolved_and_quotient",
+      "role": "mixed_parallel_quotient",
+      "ring_count": 5,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/5"
+        },
+        {
+          "name": "r23",
+          "left": 2,
+          "right": 3,
+          "strength": "1/4"
+        },
+        {
+          "name": "r24",
+          "left": 2,
+          "right": 4,
+          "strength": "1/4"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        },
+        {
+          "name": "q23_plus_q24",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 2,
+              "right": 3,
+              "coefficient": "1"
+            },
+            {
+              "kind": "q_difference",
+              "left": 2,
+              "right": 4,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "one autonomous relation is fully resolved while an independent symmetric two-edge component is seen only through its aggregate quotient"
+    }
+  ],
+  "diagnostic_controls": [
+    {
+      "name": "uncoupled_pair_scalar_port",
+      "role": "orientation_incomplete_control",
+      "ring_count": 2,
+      "edges": [],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "a stable scalar trace without its oriented partner must not be certified as a complete carry"
+    },
+    {
+      "name": "late_reveal_chain_four",
+      "role": "holdout_refusal_control",
+      "ring_count": 4,
+      "edges": [
+        {
+          "name": "r01",
+          "left": 0,
+          "right": 1,
+          "strength": "1/4"
+        },
+        {
+          "name": "r12",
+          "left": 1,
+          "right": 2,
+          "strength": "1/4"
+        },
+        {
+          "name": "r23",
+          "left": 2,
+          "right": 3,
+          "strength": "1/4"
+        }
+      ],
+      "ports": [
+        {
+          "name": "q01",
+          "terms": [
+            {
+              "kind": "q_difference",
+              "left": 0,
+              "right": 1,
+              "coefficient": "1"
+            }
+          ]
+        }
+      ],
+      "meaning": "the training horizon is too short and must not freeze the relational fiber"
+    }
+  ],
+  "selection_order": [
+    "inherit_exact_quotient_and_orientation_complete_escrow_from_v0_25E",
+    "generate_broken_symmetry_return_from_local_shears_and_edge_kicks",
+    "derive_future_and_probe_uncertainty_balls_from_sensor_bound_and_quantization",
+    "construct_physical_orthonormal_probe_bank_from_exact_escrow_decoder",
+    "measure_the_complete_oriented_hidden_response_under_bounded_noise",
+    "bound_singular_values_by_Weyl_interval",
+    "compare_lower_and_upper_hidden_future_loss_to_one_derived_resolution_ball",
+    "hold_previous_state_inside_the_undecidable_interval",
+    "enforce_probe_and_active_memory_energy_feasibility_as_hard_constraints",
+    "keep_exact_live_escrow_and_reversible_readback",
+    "test_holdout_noise_recharts_unit_scaling_horizon_and_refinement_controls"
+  ],
+  "kernel_forbidden": [
+    "named mathematical constants",
+    "trigonometric target functions",
+    "exponential target functions",
+    "named recursive sequences",
+    "digit streams",
+    "hand-set reopen epsilon",
+    "hand-set reseal epsilon",
+    "fitted p-value threshold",
+    "weighted architecture score",
+    "case-name decision map",
+    "dropping nonempty relational escrow",
+    "using point estimates without uncertainty bounds",
+    "unbounded probe energy",
+    "unbounded active memory"
+  ],
+  "claim_boundary": "exact finite-dimensional structural gate generated from a frozen local return grammar; synthetic coupled-ring networks; no physical universality claim",
+  "decision_horizon": 8,
+  "reveal_horizon": 8,
+  "state_sweep_epsilons": [
+    "-1/32",
+    "-1/128",
+    "-1/512",
+    "-1/2048",
+    "0",
+    "1/2048",
+    "1/512",
+    "1/128",
+    "1/32"
+  ],
+  "state_sweep_horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "reopen_pairs": [
+    {
+      "base": "symmetric_star_aggregate",
+      "reveal": "symmetric_star_resolved",
+      "kind": "perspective_reveal"
+    },
+    {
+      "base": "symmetric_star_aggregate",
+      "reveal": "perturbed_star_aggregate",
+      "kind": "symmetry_break"
+    },
+    {
+      "base": "mixed_parallel_resolved_and_quotient",
+      "reveal": "canonical",
+      "kind": "mixed_component_reveal"
+    }
+  ],
+  "hard_constraints": [
+    "exact_v0_25E_quotient_and_escrow_contract_preserved",
+    "finite_resolution_radius_derived_from_declared_sensor_and_quantization_bounds",
+    "complete_oriented_escrow_probe_bank",
+    "measurement_noise_inside_declared_spectral_bound",
+    "true_singular_values_inside_certified_interval",
+    "reopen_only_when_lower_future_loss_bound_exceeds_resolution_ball",
+    "reseal_only_when_upper_future_loss_bound_lies_inside_resolution_ball",
+    "ambiguous_zone_retains_previous_state",
+    "probe_energy_ledger_closes",
+    "active_memory_energy_reserve_is_feasible_before_reopen",
+    "escrow_remains_live_and_exactly_updateable_while_sealed",
+    "reopen_reseal_preserves_provenance_and_lower_layer_readback"
+  ],
+  "finite_resolution": {
+    "base_quotient_network": "symmetric_star_aggregate",
+    "sensor_noise_bound": "1/512",
+    "quantization_step": "1/256",
+    "difference_read_count": 2,
+    "default_horizon": 8,
+    "default_refinement": 1,
+    "hidden_residual_radius": "1",
+    "probe_amplitudes": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "memory_activation_energy_per_scalar": "1",
+    "memory_maintenance_energy_per_scalar_return": "1/16",
+    "memory_maintenance_reserve_returns": 8,
+    "default_memory_budget": "4",
+    "epsilon_sweep": [
+      "0",
+      "1/65536",
+      "1/32768",
+      "1/16384",
+      "1/8192",
+      "1/4096",
+      "1/2048",
+      "1/1536",
+      "1/1024",
+      "1/768",
+      "1/512",
+      "1/384",
+      "1/256"
+    ],
+    "energy_budget_sweep": [
+      2,
+      8,
+      32,
+      128,
+      512,
+      2048,
+      8192,
+      32768,
+      131072
+    ],
+    "horizon_sweep": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "refinement_sweep": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "static_scenarios": [
+      {
+        "name": "exact_symmetry_robust_seal",
+        "epsilon": "0",
+        "initial_state": "SEALED",
+        "probe_budget": 170,
+        "memory_budget": "4",
+        "noise_kind": "adversarial_high",
+        "horizon": 8
+      },
+      {
+        "name": "subresolution_break_robust_seal",
+        "epsilon": "1/8192",
+        "initial_state": "SEALED",
+        "probe_budget": 170,
+        "memory_budget": "4",
+        "noise_kind": "adversarial_high",
+        "horizon": 8
+      },
+      {
+        "name": "strong_break_robust_reopen",
+        "epsilon": "1/512",
+        "initial_state": "SEALED",
+        "probe_budget": 170,
+        "memory_budget": "4",
+        "noise_kind": "adversarial_low",
+        "horizon": 8
+      },
+      {
+        "name": "medium_break_high_energy_reopen",
+        "epsilon": "1/768",
+        "initial_state": "SEALED",
+        "probe_budget": 682,
+        "memory_budget": "4",
+        "noise_kind": "adversarial_low",
+        "horizon": 8
+      },
+      {
+        "name": "medium_break_low_energy_hold",
+        "epsilon": "1/768",
+        "initial_state": "SEALED",
+        "probe_budget": 170,
+        "memory_budget": "4",
+        "noise_kind": "adversarial_low",
+        "horizon": 8
+      },
+      {
+        "name": "near_boundary_energy_limited",
+        "epsilon": "1/1024",
+        "initial_state": "SEALED",
+        "probe_budget": 43690,
+        "memory_budget": "4",
+        "noise_kind": "adversarial_low",
+        "horizon": 8
+      },
+      {
+        "name": "detected_memory_limited",
+        "epsilon": "1/512",
+        "initial_state": "SEALED",
+        "probe_budget": 170,
+        "memory_budget": "2",
+        "noise_kind": "adversarial_low",
+        "horizon": 8
+      },
+      {
+        "name": "open_ambiguous_holds",
+        "epsilon": "1/2048",
+        "initial_state": "OPEN",
+        "probe_budget": 170,
+        "memory_budget": "4",
+        "noise_kind": "zero",
+        "horizon": 8
+      },
+      {
+        "name": "open_subresolution_reseal",
+        "epsilon": "1/8192",
+        "initial_state": "OPEN",
+        "probe_budget": 170,
+        "memory_budget": "4",
+        "noise_kind": "adversarial_high",
+        "horizon": 8
+      },
+      {
+        "name": "short_horizon_orientation_refusal",
+        "epsilon": "1/256",
+        "initial_state": "SEALED",
+        "probe_budget": 43690,
+        "memory_budget": "4",
+        "noise_kind": "zero",
+        "horizon": 1
+      },
+      {
+        "name": "invalid_noise_bound_control",
+        "epsilon": "1/512",
+        "initial_state": "SEALED",
+        "probe_budget": 2,
+        "memory_budget": "4",
+        "noise_kind": "invalid_overbound",
+        "horizon": 8
+      }
+    ],
+    "hysteresis_trajectory_epsilons": [
+      "0",
+      "1/8192",
+      "1/4096",
+      "1/2048",
+      "1/1024",
+      "1/768",
+      "1/512",
+      "1/768",
+      "1/1024",
+      "1/2048",
+      "1/4096",
+      "1/8192",
+      "0"
+    ],
+    "hysteresis_probe_amplitude": 8,
+    "flicker_epsilon": "1/1024",
+    "flicker_probe_amplitude": 64,
+    "flicker_noise_sequence": [
+      "adversarial_low",
+      "adversarial_raise_min",
+      "adversarial_low",
+      "adversarial_raise_min",
+      "adversarial_low",
+      "adversarial_raise_min",
+      "adversarial_low",
+      "adversarial_raise_min"
+    ],
+    "live_escrow_epsilon": "1/512",
+    "live_escrow_steps": 6,
+    "claim_boundary": "bounded deterministic sensor and quantization envelope; quadratic probe action in an orthonormal escrow bank; declared memory-resource quanta; synthetic linear return grammar; no physical universality claim"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "bundle_witness": "c29a16fb301bf7cfb36be03c4a94a3d583ad23dc8353a07bd72d7f2e185a6e26",
+  "files": {
+    "config/preregistration.json": "473c8fc3d565ae704e3bb696d6ae6c386e2399e3669f3b8c4a597705b14cdc76",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/baselines.py": "f34143f69726215e4657db7be166d7481cc396910a10b31de465a943ae32d736",
+    "src/blind_execute.py": "8c5e33b6cf662e67f228114d717b33433d28470277be75d516446f00d61bb488",
+    "src/continuous_dna_model.py": "3b8bf80a25e2e83e1cc3b4c275cd657909210d0d172858a573cdc9d6eab8dff1",
+    "src/cycle_analysis.py": "aaf1e805e5f01bc72750913376ced80d1b3a6f3ca9eeb1f16dc41bc614971ba1",
+    "src/explicit_state.py": "6f201847201f57790b46fb2fa3baae3a81fa9db795b029b61fe845e5047bea67",
+    "src/hysteretic_world.py": "7fab1a9df46cbbf9dbad181e1b26f2f102c43e7a81370a47cfa3a2f5fffce51d",
+    "src/io_utils.py": "143118dec2db42f96b2b01f050461b27084f1460d3a89e5eda6bf43fc52a4fa4",
+    "src/trajectory_dna.py": "17bf98fc95f581e9591e6112d33222e80995f259df102c56dda1b152f1a8f3ea"
+  },
+  "frozen_before_holdout_generation": true,
+  "input_contract": "train u,y; request causal y history + known future u; future y absent",
+  "schema": "rnql-hysteretic-runtime-freeze/v0.9B"
+}

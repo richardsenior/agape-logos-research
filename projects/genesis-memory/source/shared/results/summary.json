@@ -1,0 +1,89 @@
+{
+  "seed": 260921117,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "seconds": 4.0267543719996866,
+  "source_sha256": "30d406666f58a8c439e5be7e22c30428e1dd1795c68316e531f242e10a8baeae",
+  "native_tests": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "cwd": "sources/native_v026a",
+    "exit_code": 0,
+    "seconds": 0.7577557709996654,
+    "log": "results/native_tests.log"
+  },
+  "causal": {
+    "baseline_states": 512,
+    "steps": 24,
+    "amplitudes": [
+      1e-06,
+      0.001,
+      0.1
+    ],
+    "A_to_B_intervention_cases": 1536,
+    "A_to_B_expected_private_response_at_step1": "delta_w=epsilon",
+    "A_to_B_max_gain_error": 3.043112428713357e-10,
+    "A_to_B_projective_positive_fraction": 1.0,
+    "matched_baseline_memory_replay_max_receiver_error": 0.0,
+    "perturbed_memory_transplant_max_receiver_error": 0.0,
+    "wrong_marker_cut_max_change": 0.0,
+    "B_to_A_cases": 512,
+    "B_to_A_private_response_delay": 2,
+    "B_to_A_gain_error": 1.1013412404281553e-13,
+    "B_to_A_early_response_max": 0.0,
+    "B_to_A_cut_error": 0.0,
+    "B_to_A_transplant_error": 0.0,
+    "scale_control_cases": 2560,
+    "scale_invariance_max_error": 7.355227538141662e-16,
+    "normalization_max_ray_error": 1.4042733865534859e-15,
+    "normalization_max_receiver_effect_error": 1.4671423798073846e-14,
+    "state_perturbation_return_error_max": 8.881784197001252e-16,
+    "normalization_rule": "raw matched units for mediation; projective readout or separate global rescaling for normalization controls"
+  },
+  "split_control": {
+    "cases": 12800,
+    "raw_receiver_max": 0.0,
+    "projective_receiver_max": 0.0,
+    "apparent_effect_global_denominator_max": 0.19376102674598897
+  },
+  "ports": {
+    "counterflow_labelled_schedule_cases": 24,
+    "exact_period6_cases": 8,
+    "counterflow_inequivalent_port_choices": 6,
+    "bounded_inequivalent_port_choices": 2,
+    "forward_schedule_cases": 24,
+    "forward_bounded_cases": 0,
+    "port_selection_not_derived": true
+  },
+  "parameters": {
+    "sampled_common_parameters": 19,
+    "states_per_parameter": 16,
+    "steps": 256,
+    "invariant_metric_relative_error_max": 4.5326772454556076e-14,
+    "common_parameter_does_not_mean_autonomous_repair": true,
+    "exact_bounded_region": "q=r and -2<q<2; endpoints have nontrivial Jordan blocks",
+    "mismatch_always_has_expanding_mode": true
+  },
+  "historical_ledger": {
+    "source": "native/MRK_DUAL_CYCLE_LEDGER_WRITE_AND_TIME_ARROW_CAUSAL_LOCKBOX_v0_22E/MRK_DUAL_CYCLE_LEDGER_WRITE_AND_TIME_ARROW_CAUSAL_LOCKBOX_v0_22E/src/dual_cycle_ledger.py",
+    "function": "simulate_dual_cycle",
+    "generator_has_ledger_dependency": false,
+    "audit_type": "static source dependency, not global Genesis theorem",
+    "sha256": "fa1de06cd33e70a73ddeedc1cfc367f5c58bb9e01049bf2d8ea9cbbd705e7879",
+    "lines": [
+      30,
+      75
+    ]
+  },
+  "overall_status": "PASS_CAUSAL_SHARED_REGISTER_AND_NEUTRAL_BOUNDING; NO_AUTONOMOUS_TOPOLOGY_SELECTION_NO_ATTRACTION_NO_EXCHANGE_STATISTICS",
+  "scope": "New overlapping-register realization from inherited F2/F3 operators. Not a native full Genesis particle simulation."
+}

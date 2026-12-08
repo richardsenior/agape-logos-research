@@ -1,0 +1,78 @@
+{
+  "adapters": {
+    "eeg_source": {
+      "cross_sequence_blocked_cases": 0,
+      "pass": true,
+      "rechart_cases": 59920,
+      "reverse_order_blocked_cases": 14977,
+      "roundtrip_cases": 14980,
+      "route_cases": 14977,
+      "state_count": 14980,
+      "violation_count": 0,
+      "violations": [],
+      "write_cases": 1024
+    },
+    "formal_opaque_exact": {
+      "observer_cases": 8,
+      "pass": true,
+      "rechart_cases": 8,
+      "roundtrip_cases": 8,
+      "route_cases": 16,
+      "type_blocked_cases": 16,
+      "violations": []
+    },
+    "formal_opaque_near_miss": {
+      "observer_cases": 8,
+      "pass": true,
+      "rechart_cases": 8,
+      "roundtrip_cases": 8,
+      "route_cases": 16,
+      "type_blocked_cases": 16,
+      "violations": []
+    },
+    "formal_reference_d4": {
+      "observer_cases": 8,
+      "pass": true,
+      "rechart_cases": 8,
+      "roundtrip_cases": 8,
+      "route_cases": 16,
+      "type_blocked_cases": 16,
+      "violations": []
+    },
+    "protein_target": {
+      "cross_sequence_blocked_cases": 3,
+      "pass": true,
+      "rechart_cases": 7232,
+      "reverse_order_blocked_cases": 1797,
+      "roundtrip_cases": 1808,
+      "route_cases": 1797,
+      "state_count": 1808,
+      "violation_count": 0,
+      "violations": [],
+      "write_cases": 1024
+    },
+    "water_target": {
+      "cross_sequence_blocked_cases": 3,
+      "pass": true,
+      "rechart_cases": 11640,
+      "reverse_order_blocked_cases": 2809,
+      "roundtrip_cases": 2910,
+      "route_cases": 2809,
+      "state_count": 2910,
+      "violation_count": 0,
+      "violations": [],
+      "write_cases": 1024
+    }
+  },
+  "pass": true,
+  "total_violations": 0,
+  "totals": {
+    "cross_sequence_blocked_cases": 6,
+    "rechart_cases": 78816,
+    "reverse_order_blocked_cases": 19583,
+    "roundtrip_cases": 19722,
+    "route_cases": 19631,
+    "type_blocked_cases": 48,
+    "write_cases": 3072
+  }
+}

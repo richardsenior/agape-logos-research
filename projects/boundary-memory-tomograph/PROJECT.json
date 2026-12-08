@@ -1,0 +1,78 @@
+{
+  "id": "boundary-memory-tomograph",
+  "title": "Tomograf pamięci — odkrywanie ukrytej struktury",
+  "summary": "Parowanie i hierarchiczne grupowanie kanałów na podstawie odpowiedzi wielolagowych i kontrolowanych zacisków.",
+  "category": "research_prototype",
+  "versions": [
+    "0.29I",
+    "0.29J"
+  ],
+  "strengths": [
+    "Jawny kontrakt oracle oraz rozróżnienie obserwacji i interwencji.",
+    "Pary i makrogrupy odtwarzane27/27 także po zmianie nazw portów."
+  ],
+  "limitations": [
+    "Globalna klasyfikacja29J spada31/31→10/31 po samej permutacji portów.",
+    "Rodzina8→4→2 i konwencja orientacji są silnie zadane.",
+    "Nie naprawiono błędu gauge w tym wydaniu; dołączono kontrprzykład."
+  ],
+  "next_step": "Niezmiennicze podprzestrzenie lub orientacja z danych, potem niezależny generator i silny aktywny baseline.",
+  "requirements": "requirements.txt",
+  "entrypoints": [
+    {
+      "name": "reproducibility_check",
+      "command": [
+        "python",
+        "run_checks.py"
+      ],
+      "cwd": ".",
+      "kind": "reproduce",
+      "timeout_seconds": 180
+    }
+  ],
+  "verification": {
+    "date": "2026-12-08",
+    "status": "passed",
+    "details": "Świeżo powtórzony oryginalny przypadek: klasy 31/31, pary 27/27, makrogrupy 27/27. Po permutacji portów [3,0,6,1,7,4,2,5], z poprawnie przepisanymi odpowiedziami i prawdą, klasy 10/31; pary i grupy nadal 27/27. Przypadek permutacji nie zawiera szumu, więc spadku nie wyjaśnia zaszumienie pomiaru. Zakres niewykonany ponownie: Szersze próby z nowymi ziarnami, bezszumowy oryginał i kampania 1%/2% szumu pozostają wynikami historycznymi; nie zostały ponowione w tej ocenie.",
+    "report": "verification/release-2026-12-08/INDEX.json"
+  },
+  "license": "AGPL-3.0-or-later dla autorskiego kodu i nowych materiałów wydania. Wcześniejsze MIT, dokumentacja CC oraz dane i kod zewnętrzny zachowują odrębne uprawnienia; patrz LICENSE_SCOPE.md i THIRD_PARTY_NOTICES.md.",
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/12YcIf0HNx8-tMNxd2duVsXIb89Cj493Z/view",
+      "version": "v029i"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1Ff_jwlrrLmg4IhdWOQUKxnjSWtHB9mg1/view",
+      "version": "v029j"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Permutacja portów zachowuje pary i grupy 27/27, lecz zmienia poprawność klasyfikacji 31/31→10/31.",
+      "status": "WYNIK_NUMERYCZNY",
+      "evidence": "verification/tomograph/audit_results.json",
+      "limits": "Potwierdzenie ograniczenia modelu; nie naprawiono zależności od orientacji."
+    }
+  ],
+  "title_en": "Memory Tomograph - reconstructing hidden structure from boundary responses",
+  "homepage": "https://www.agapelogos.pl",
+  "public_attribution": "Agape Logos",
+  "description_pl": "Tomograf pamięci bada, ile można dowiedzieć się o wnętrzu układu, obserwując jego odpowiedzi na zewnętrzne pobudzenia. Punktem wyjścia jest sytuacja, w której dostępne są wejścia i wyjścia, natomiast połączenia wewnętrzne pozostają ukryte. Projekt analizuje odpowiedzi pojawiające się z różnym opóźnieniem oraz wyniki kontrolowanego blokowania wybranych kanałów. Na tej podstawie próbuje rozpoznać, które elementy tworzą pary i większe grupy. Rozdziela przy tym zwykłą obserwację od interwencji, która zmienia warunki działania badanego układu.\n\nW zaprojektowanej rodzinie eksperymentów poprawnie odtworzono wszystkie 27 sprawdzanych par i grup, także po zmianie nazw portów. Jednocześnie kontrola ujawniła słabość globalnego klasyfikatora: po zmianie numeracji tych samych portów skuteczność spadła z 31/31 do 10/31. Projekt zachowuje ten kontrprzykład: ujawnia on zależność globalnego klasyfikatora od numeracji portów, przy zachowanej poprawności parowania i grupowania.\n\nWartość badawcza polega na sprawdzaniu granic poznawania układu z jego zachowania. Zestaw pozwala porównywać skuteczność różnych pytań eksperymentalnych i oceniać, kiedy dostępne obserwacje wystarczają do rekonstrukcji. Obecne wyniki dotyczą syntetycznej, z góry określonej hierarchii. Dalsze prace obejmują odporność na szum, nowe struktury i usunięcie zależności od oznaczeń. Tak rozwijana metoda może stać się punktem wyjścia do identyfikacji układów dynamicznych oraz analizy sieci o częściowo niedostępnym wnętrzu.",
+  "description_en": "Memory Tomograph investigates what can be learned about a system's interior from responses to external stimulation. Inputs and outputs are accessible while internal connections remain hidden. The project studies responses across multiple delays and controlled clamping of selected channels. It uses this information to identify pairs and larger groups, distinguishing passive observation from interventions that change how the system operates.\n\nWithin the specified synthetic hierarchy, all 27 evaluated pairings and macrogroupings are recovered, including after port labels are permuted. A separate control reveals a serious weakness in the global classifier: correct classifications fall from 31 out of 31 to 10 out of 31 after relabeling the same ports. Pairing and grouping remain correct. The package retains this counterexample so that local reconstruction and global interpretation can be assessed separately.\n\nThe research value lies in testing the limits of identifying hidden structure from behavior. The setup supports comparisons between experimental queries and clarifies when observations contain enough information for reconstruction. Current results concern a constructed hierarchy of eight channels grouped into four pairs and two larger groups. Further work must remove dependence on label and orientation conventions, then test noise, independently generated structures and stronger comparison methods. The resulting evidence will determine whether the approach can support practical identification of partially observed dynamical networks.",
+  "summary_en": "Memory Tomograph investigates what can be learned about a system's interior from responses to external stimulation.",
+  "description_status": "reviewed",
+  "license_spdx": "AGPL-3.0-or-later",
+  "scientific_assessment": {
+    "date": "2026-12-08",
+    "development_priority": "B",
+    "priority_is_not_a_proof_or_novelty_score": true,
+    "report": "SCIENTIFIC_VALUE_PL.md"
+  },
+  "previous_verification": {
+    "date": "2026-11-16",
+    "status": "passed",
+    "details": "Sukces źródłowy i kontrprzykład po samej permutacji portów. Ten PASS oznacza odtworzenie także porażki klasyfikatora, a nie jego niezmienniczość.",
+    "report": "verification/latest.json"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "global-cell-gluing",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python reproduce.py",
+      "result": "PASS: 21/21 kryteriów, q=5 z treningu, prognoza stopni 5–7 z błędami [0,0,0], zgodność niezależnych potęg macierzy.",
+      "cwd": "projects/global-cell-gluing",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Ponownie wykonano 21/21 kryteriów oryginalnych i kontrolę prognozy. Wybór q=5 oraz macierzy z pierwszych czterech lokalnych zliczeń daje błędy [0,0,0] na stopniach 5–7. Niezależne potęgowanie całkowitoliczbowe odtwarza wszystkie globalne liczności. Oryginalna bramka obejmuje 32/32 kontroli bazy i ujemną metrykę dla q=5,a=5 mimo wzajemności.",
+  "known_limits_pl": "Tylko trzy wybrane krzywe nad rozszerzeniami F5. Generator definiuje globalne zliczenie jako iloczyn lokalnych. Oryginalny wybór q używał wszystkich siedmiu obserwacji; osobny test dodany do wydania usuwa tę zależność. Nie skonstruowano dodatniej globalnej polaryzacji dla klasycznej funkcji xi. Wynik nie dowodzi, że globalna struktura jest zawsze sumą lokalnych.",
+  "not_rerun_pl": "Nie wykonywano dodatkowej szerokiej kampanii nowych krzywych. Ten bieg odtwarza zamrożony protokół z archiwum oraz jego osobną kontrolę treningową.",
+  "artifacts": [
+    {
+      "path": "results/original_gate.json",
+      "bytes": 27669,
+      "sha256": "ecdaa4dc114859db43dab1090a0978054eaa4d6354b80f91d70184fbaedc0a2e"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 2611,
+      "sha256": "4b2c70141d99b01dad4153798fc6a7ed2cca6c8952fc9a8fdc7428e92c9ff3b0"
+    }
+  ]
+}

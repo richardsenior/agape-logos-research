@@ -1,0 +1,182 @@
+{
+  "audit_date_local": "2026-11-16",
+  "timezone": "Europe/Warsaw",
+  "scope": "Independent mathematical controls; not a semiconductor simulation and not a full MRK gate rerun.",
+  "log_phase_difference": {
+    "formula": "|a^(it)-b^(it)|=2*|sin(t*log(b/a)/2)|",
+    "conclusion": "Suppression for fixed t and small relative gap is real; not uniform in t and not specific to primes.",
+    "rows": [
+      {
+        "pair": [
+          5,
+          7
+        ],
+        "type": "twin",
+        "log_gap": 0.33647223662121295,
+        "difference_at_t_1": 0.33488726371624894,
+        "frequency_of_maximum": 9.336855501473286,
+        "difference_at_maximum": 2.0,
+        "same_closed_formula_for_all_pairs": 0.33488726371624894
+      },
+      {
+        "pair": [
+          29,
+          31
+        ],
+        "type": "twin",
+        "log_gap": 0.06669137449867221,
+        "difference_at_t_1": 0.0666790157751233,
+        "frequency_of_maximum": 47.10643133696908,
+        "difference_at_maximum": 2.0,
+        "same_closed_formula_for_all_pairs": 0.06667901577512338
+      },
+      {
+        "pair": [
+          101,
+          103
+        ],
+        "type": "twin",
+        "log_gap": 0.01960847138837632,
+        "difference_at_t_1": 0.019608157252247373,
+        "frequency_of_maximum": 160.2160918801704,
+        "difference_at_maximum": 2.0,
+        "same_closed_formula_for_all_pairs": 0.019608157252247526
+      },
+      {
+        "pair": [
+          25,
+          27
+        ],
+        "type": "both_composite",
+        "log_gap": 0.07696104113612832,
+        "difference_at_t_1": 0.0769420491927479,
+        "frequency_of_maximum": 40.82055813191195,
+        "difference_at_maximum": 1.9999999999999998,
+        "same_closed_formula_for_all_pairs": 0.07694204919274766
+      },
+      {
+        "pair": [
+          119,
+          121
+        ],
+        "type": "both_composite",
+        "log_gap": 0.016667052485211702,
+        "difference_at_t_1": 0.01666685957125024,
+        "frequency_of_maximum": 188.4911958114524,
+        "difference_at_maximum": 2.0,
+        "same_closed_formula_for_all_pairs": 0.01666685957125022
+      }
+    ]
+  },
+  "local_positive_global_negative": {
+    "matrix": [
+      [
+        1,
+        -0.75,
+        -0.75
+      ],
+      [
+        -0.75,
+        1,
+        -0.75
+      ],
+      [
+        -0.75,
+        -0.75,
+        1
+      ]
+    ],
+    "each_2x2_principal_eigenvalues": [
+      0.25,
+      1.75
+    ],
+    "full_eigenvalues": [
+      -0.5,
+      1.75,
+      1.75
+    ],
+    "quadratic_form_at_ones": -1.5,
+    "conclusion": "Positive pairwise blocks do not imply global positive semidefiniteness."
+  },
+  "six_k_midpoint_defect": {
+    "definition": "eta(k)=log(6k)-0.5*log((6k-1)*(6k+1))=-0.5*log(1-1/(36k^2))",
+    "full_exact_sum": "0.5*log(pi/3), from the classical Euler sine product",
+    "n": 100000,
+    "full_partial_sum": 0.023058659702450794,
+    "full_exact_numeric": 0.023058798590645187,
+    "full_tail": 1.3888819439325517e-07,
+    "proven_tail_upper_bound": 1.3888888888927468e-07,
+    "tail_within_bound": true,
+    "twin_pair_count": 5330,
+    "twin_restricted_partial_sum": 0.020443388346812776,
+    "non_twin_partial_sum": 0.002615271355638019,
+    "conclusion": "The closed form uses ALL cells 6k, including non-twins; it is not a twin-prime-only result."
+  },
+  "two_port_reversible_coordinates": [
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "common": 0,
+      "difference": 0,
+      "recovered": [
+        0,
+        0
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "common": 1,
+      "difference": 1,
+      "recovered": [
+        0,
+        1
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "common": 1,
+      "difference": -1,
+      "recovered": [
+        1,
+        0
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "common": 2,
+      "difference": 0,
+      "recovered": [
+        1,
+        1
+      ]
+    }
+  ],
+  "erasing_silence_collision": {
+    "first": [
+      "11",
+      "00",
+      "01"
+    ],
+    "second": [
+      "11",
+      "01",
+      "00"
+    ],
+    "active_word_for_both": [
+      "11",
+      "01"
+    ],
+    "conclusion": "Removing 00 without gap lengths and boundary information is not invertible."
+  }
+}

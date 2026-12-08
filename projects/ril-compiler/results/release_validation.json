@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-16",
+  "status": "passed",
+  "command": [
+    "python",
+    "reproduce.py"
+  ],
+  "cwd": ".",
+  "scope": "Uruchomiono nowy automat i 63 słowa oraz kontrolowane odmowy i granicę bisymulacji. Pełnego historycznego transferu fizycznego nie powtarzano.",
+  "report": "results/release_quick_check.json",
+  "result_sha256": "9ae9f95ca00b5c37e95c8317f9f1b0110963ad60b11c78742c3a731032fd4149",
+  "environment": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "sympy": "1.14.0",
+      "matplotlib": "3.10.8",
+      "jsonschema": "4.26.0",
+      "mpmath": "1.3.0",
+      "networkx": "3.7"
+    },
+    "networkx_note": "relational-streams and the local-global check used the existing separately installed networkx dependency; not vendored in this repository."
+  }
+}

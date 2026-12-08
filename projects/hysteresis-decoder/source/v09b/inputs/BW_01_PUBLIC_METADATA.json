@@ -1,0 +1,7 @@
+{
+  "hidden_parameters_withheld": true,
+  "input_future_known": true,
+  "train_stop_sample": 9615,
+  "training_loop_count": 60,
+  "world_id": "BW_01"
+}

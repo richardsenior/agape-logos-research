@@ -1,0 +1,29 @@
+{
+  "execution_date": "2026-12-08",
+  "project": "qed-one-loop",
+  "scope_pl": "Ponowne wykonanie wskazanych kontroli na archiwalnym kodzie i danych, nie nowy zbiór ani niezależna replikacja. Sukces obejmuje odtworzenie znanych porażek.",
+  "protocol_dates_pl": "Część źródłowych skryptów wpisuje stałą datę 2026-11-16. Jest to data protokołu, nie bieżącego uruchomienia.",
+  "checks": [
+    {
+      "command": "python run_checks.py",
+      "result": "PASS: 38 016 punktów, rangi 8/7/8, cztery zmiany bazy; zakres nie obejmuje pełnej kampanii zeta ani regulatorów.",
+      "cwd": "projects/qed-one-loop",
+      "date": "2026-12-08"
+    }
+  ],
+  "evidence_pl": "Ponownie wykonano 38 016 punktów kwadratury i cztery zmiany bazy. Residual pełnej tożsamości Warda wyniósł około 2,86e-16, poprzeczności 3,93e-11, a względny błąd rekonstrukcji 2,07e-7. Pełna ranga 8 spada do 7 po projekcji i wraca do 8 po przywróceniu kanału.",
+  "known_limits_pl": "Teoria QED, algebra Diraca, baza i regulatory są założeniami. Mały residual w jednym ustawieniu nie dowodzi zbieżności ani poprawności usuwania regulatorów. Ranga 8→7 jest skutkiem odrzucenia informacji. Kanoniczna warstwa zeta nie ma potwierdzonej przewagi.",
+  "not_rerun_pl": "Zachowana źródłowa kampania przypisania zer zeta ma wynik negatywny. Nie została ponownie wykonana 08.12.2026.",
+  "artifacts": [
+    {
+      "path": "verification/latest.json",
+      "bytes": 4736,
+      "sha256": "3046887cb6dc48079f11319cafb8745050abc23d7dbcd43f44fdcf00577a4146"
+    },
+    {
+      "path": "verification/one_loop_recompute.json",
+      "bytes": 3860,
+      "sha256": "dbcad34a4436b8b30f7946ea1af998f580d1761fb0187c16ce0f475c4d1ad01f"
+    }
+  ]
+}

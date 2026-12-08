@@ -1,0 +1,1 @@
+# Biblioteka standardowa Pythona; brak zależności zewnętrznych.
